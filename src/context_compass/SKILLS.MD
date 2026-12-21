@@ -11,8 +11,8 @@ Purpose
 - This table is the only place roles are declared. No other file lists roles.
 - `config/context_compass_config.yaml` holds **behaviour settings only**. It does
   not enumerate roles and is never consulted to discover or resolve a role.
-- Adding a role is a two-step change: add one row here, and create the
-  `SKILLS.MD` it points to. Nothing else needs editing.
+- Adding a role is a two-step change: add one row under **Your project's roles**
+  below, and create the `SKILLS.MD` it points to. Nothing else needs editing.
 - Role selection is **per agent, per session**. There is no stored or global
   active role. Multiple agents may hold different roles in the same repository
   at the same time, which is why no single value can represent "the" role.
@@ -43,7 +43,17 @@ Purpose
 | `synaptic_python_developer` | `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
 
-Column meanings
+### Your project's roles
+
+Register the roles you add here, between the markers, not in the table above. An
+upgrade replaces the table above and keeps this one.
+
+| role | skills path | extends | user-defined | selectable after onboarding | reads README |
+| --- | --- | --- | --- | --- | --- |
+<!-- BEGIN USER-DEFINED: project_roles -->
+<!-- END USER-DEFINED: project_roles -->
+
+Column meanings, for both tables
 - **extends**: the parent role whose `SKILLS.MD` chain is read first. Must match
   the `INHERITS_SKILLS_FROM` header inside the role's own `SKILLS.MD`.
 - **user-defined**: lives under `agent_onboarding/user_defined/` rather than
@@ -58,7 +68,7 @@ Column meanings
 Unregistered overlays
 - `agent_onboarding/user_defined/<name>/SKILLS.MD` is the path convention for a
   new user-defined role, but a role at that path is **not selectable until it has
-  a row in the table above**. A directory on disk with no row is not a role.
+  a row under Your project's roles**. A directory on disk with no row is not a role.
 
 ## Role selection directive (non-negotiable)
 

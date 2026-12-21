@@ -58,11 +58,13 @@ version and lose the local edit knowingly.
 
 An upgrade that rewrites someone's architecture map is not an upgrade.
 
-Two lanes get partial handling:
+Three things get partial handling:
 
 - **the boards** carry a package-owned block between `<!-- BEGIN MANAGED: ... -->`
   and `<!-- END MANAGED: ... -->`. Only that block is swapped; your routing rows
   below it survive.
+- **`SKILLS.MD`** is replaced, except the rows under **Your project's roles**. The
+  row of a role you added to the package's table instead is moved there.
 - **`config/context_compass_config.yaml`** is merged key by key. New top-level
   keys arrive with package defaults and their comments; a value you already set
   is never overwritten; keys dropped upstream are reported, not deleted.

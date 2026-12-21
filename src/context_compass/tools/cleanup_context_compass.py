@@ -18,6 +18,7 @@ TWO MODES, BECAUSE "CLEAN" MEANS TWO DIFFERENT THINGS
 WHAT EACH MODE DOES, BY OWNERSHIP CLASS
 
     PACKAGE   both modes: restore if missing, restore if the hash differs.
+              repair: keeps USER-DEFINED regions and the roles a project added.
     RESET     reset:  unlisted files removed; listed files restored to shipped.
               repair: untouched entirely.
     INSTANCE  never touched, in either mode. Two lanes, and they are NOT
@@ -106,6 +107,11 @@ MANAGED_END = "<!-- END MANAGED: {name} -->"
 # purgeable, and only by explicit request. See the purge handling in main().
 ROLE_OVERLAY_ROOT = "agent_onboarding/user_defined/"
 FREE_SPACE_ROOT = "user_defined/"
+
+# The region of `SKILLS.MD` holding the rows of roles a project added, and a row
+# of either registry table: the role's name, then the path of its `SKILLS.MD`.
+ROLE_REGION = "project_roles"
+_ROLE_ROW = re.compile(r"^\|\s*`([^`]+)`\s*\|\s*`([^`]+)`\s*\|.*$", re.M)
 
 
 def sha_of(path: pathlib.Path) -> str:
@@ -212,6 +218,63 @@ def orphaned_user_regions(incoming: str, current: str) -> list[str]:
     theirs = {n for n, _, _ in user_regions(incoming)}
     return sorted({(n or "(unnamed)") for n, _, _ in user_regions(current)
                    if n not in theirs})
+
+
+def without_user_text(text: str) -> str:
+    """`text` with every user region emptied, which is how the package ships them."""
+    for _, s, e in sorted(user_regions(text), key=lambda r: -r[1]):
+        text = text[:s] + "\n" + text[e:]
+    return text
+
+
+def only_user_text_differs(path: pathlib.Path, digest: str) -> bool:
+    """True if a package file matches its hash once its user regions are emptied.
+
+    What a project wrote in the space offered to it is not damage to repair.
+    """
+    try:
+        return sha_bytes(without_user_text(path.read_text(encoding="utf-8")).encode("utf-8")) == digest
+    except (UnicodeDecodeError, ValueError):
+        return False
+
+
+def keep_added_roles(incoming: str, current: str, root: pathlib.Path) -> tuple[str, list[str]]:
+    """Return `incoming` with rows for the roles this install added, and their names.
+
+    A role a project adds has its files in `agent_onboarding/user_defined/`, which
+    no tool touches, but its registration is a row in `SKILLS.MD`, which the
+    package owns. Conforming that file erased the row: the files stayed and the
+    role stopped resolving. A row inside the registry's own-roles region rides
+    across with the region. This moves in the ones written in the package's
+    table, which is where every version before the region said to put them.
+
+    Only a row in the user-defined lane whose `SKILLS.MD` still exists is moved,
+    so a default role the package retired is not brought back, and neither is a
+    row left over from a role somebody deleted.
+    """
+    if USER_BEGIN.format(suffix=f": {ROLE_REGION}") not in incoming:
+        return incoming, []
+    end = next(e for name, _, e in user_regions(incoming) if name == ROLE_REGION)
+    listed = {m[1].casefold() for m in _ROLE_ROW.finditer(incoming)}
+    added: dict[str, str] = {}
+    for m in _ROLE_ROW.finditer(current):
+        name, path = m[1], m[2]
+        if (name.casefold() not in listed and path.startswith(ROLE_OVERLAY_ROOT)
+                and (root / path).is_file()):
+            listed.add(name.casefold())
+            added[name] = m[0].rstrip() + "\n"
+    return incoming[:end] + "".join(added.values()) + incoming[end:], list(added)
+
+
+def carry_project_text(incoming: str, current: str, root: pathlib.Path) -> tuple[str, list[str]]:
+    """Return `incoming` with everything in `current` that belongs to the project.
+
+    The one definition of that, used by an upgrade and by a repair, so the two
+    cannot disagree about what is the project's to keep.
+    """
+    merged, carried = carry_user_regions(incoming, current)
+    merged, roles = keep_added_roles(merged, current, root)
+    return merged, carried + [f"role {name}" for name in roles]
 
 
 def diff_config_keys(current: str, shipped: str) -> tuple[list[str], list[str], list[str]]:
@@ -331,7 +394,8 @@ def main() -> int:
         if not p.exists():
             restore.append(rel)
         elif cls in ("PACKAGE", "RESET") and sha_of(p) != digest:
-            repair.append(rel)
+            if reset_mode or not only_user_text_differs(p, digest):
+                repair.append(rel)
         elif cls == "LIVE" and reset_mode and sha_of(p) != digest:
             # Preparing a release: ship the board as the package ships it. Keeping
             # someone's routing rows would publish one project's work state.
@@ -426,8 +490,16 @@ def main() -> int:
             continue
         dst.parent.mkdir(parents=True, exist_ok=True)
         # Restore content in the convention the install already uses; a repair
-        # should not also flip the file's line endings.
-        dst.write_bytes(apply_eol(src.read_bytes(), detect_eol(dst)))
+        # should not also flip the file's line endings, or drop what the project
+        # wrote in its own regions. A reset does drop it: it ships the package.
+        raw = src.read_bytes()
+        if not reset_mode and dst.is_file():
+            try:
+                raw = carry_project_text(raw.decode("utf-8"), dst.read_text(encoding="utf-8"),
+                                         dst.parent)[0].encode("utf-8")
+            except (UnicodeDecodeError, ValueError):
+                pass                     # not text, or a broken region: restore it whole
+        dst.write_bytes(apply_eol(raw, detect_eol(dst)))
 
     for rel, _ in blocks:
         p = target / rel

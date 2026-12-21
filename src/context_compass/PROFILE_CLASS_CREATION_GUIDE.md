@@ -113,7 +113,7 @@ The registry `extends` column and that header must agree.
 - [ ] Create profile `SKILLS.MD` file.
 - [ ] Create profile `WORKFLOWS.MD` file if this role should own workflows.
 - [ ] Create profile `workflows/` folder if this role should own workflows.
-- [ ] Add class to config.
+- [ ] Add the class's row under **Your project's roles** in `SKILLS.MD`.
 - [ ] Define `SKILLS.MD` inheritance header.
 - [ ] Validate `SKILLS.MD` paths and overlap rules.
 - [ ] Assign active/default class.
@@ -215,7 +215,8 @@ agent_onboarding/user_defined/data_engineer/skills/data_engineer_skill_overrides
 
 ### Step 4: Register the class in the registry
 
-Add one row to the registry table in `context_compass/SKILLS.MD`:
+Add one row under **Your project's roles** in `context_compass/SKILLS.MD`, between
+the USER-DEFINED markers. An upgrade keeps that table and replaces the one above it.
 
 ```markdown
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
@@ -380,7 +381,7 @@ Skills
 - [ ] I know the class name I want.
 - [ ] I created class folder + files under `user_defined`.
 - [ ] I created `SKILLS.MD` under `agent_onboarding/user_defined/<profile_name>/`.
-- [ ] I updated config profile lists and roles-map role registration.
+- [ ] I added the class's row under **Your project's roles** in `SKILLS.MD`.
 - [ ] I added the `SKILLS.MD` inheritance header.
 - [ ] I validated `SKILLS.MD` paths and overlap contract.
 

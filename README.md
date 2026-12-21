@@ -325,8 +325,8 @@ Registration, counters, tickets and the boards keep their existing jobs.
 ## Roles
 
 `SKILLS.MD` is the **single role registry**. A role exists if and only if it has a
-row in that table; adding one is two steps — add the row, create the `SKILLS.MD`
-it points to.
+row there; adding one is two steps — add the row under **Your project's roles**,
+where an upgrade keeps it, and create the `SKILLS.MD` it points to.
 
 ### Shared foundation
 

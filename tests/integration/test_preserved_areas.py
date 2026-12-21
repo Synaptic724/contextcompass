@@ -12,12 +12,14 @@ import pytest
 
 from conftest import PKG_ROOT, TOOLS, run_tool, write
 from cleanup_context_compass import user_regions
+from reading_routes import registry
 
 pytestmark = pytest.mark.integration
 
 UPDATER = TOOLS / "update_context_compass.py"
 MANIFEST = TOOLS / "package_manifest.py"
 MIGRATE = TOOLS / "migrate_boards.py"
+CLEANUP = TOOLS / "cleanup_context_compass.py"
 
 BOARD_V1 = """\
 # Attention Board
@@ -486,3 +488,91 @@ class TestLegacyDetailsMigration:
         assert "V2 package prose, rewritten." in (install / "attention_board.md").read_text()
         assert bodies["active_attention_details"] == "\n" + DETAIL_T1
         assert bodies["active_items"] == "\n| parser_retry | in_progress |\n"
+
+
+ROLE_COLUMNS = ("| role | skills path | extends | user-defined | selectable after onboarding | reads README |\n"
+                "| --- | --- | --- | --- | --- | --- |\n")
+RETIRED_ROW = "| `retired` | `agent_onboarding/default/retired/SKILLS.MD` | `general` | no | yes | no |\n"
+ADDED_ROW = "| `advisor` | `agent_onboarding/user_defined/advisor/SKILLS.MD` | `general` | yes | yes | no |\n"
+OPEN_ROLES = "<!-- BEGIN USER-DEFINED: project_roles -->\n"
+CLOSE_ROLES = "<!-- END USER-DEFINED: project_roles -->\n"
+
+
+def role_map(prose, extra_rows="", project_rows=None):
+    """A registry like the shipped one; `project_rows` None means one from before the region."""
+    text = ("# SKILLS Role Map\n\n" + prose + "\n\n## Role registry\n\n" + ROLE_COLUMNS
+            + "| `general` | `agent_onboarding/default/general/SKILLS.MD` | - | no | yes | no |\n" + extra_rows)
+    if project_rows is not None:
+        text += "\n### Your project's roles\n\n" + ROLE_COLUMNS + OPEN_ROLES + project_rows + CLOSE_ROLES
+    return text + "\n## Notes\n"
+
+
+class TestAddedRolesKeepTheirRegistration:
+    """A role a project adds lives where no tool writes, but its registration is
+    a row in `SKILLS.MD`, which the package replaces. The role's files survived
+    an upgrade and the role stopped resolving."""
+
+    @staticmethod
+    def pair(tmp_path, installed, incoming, role_files=True):
+        install, new = tmp_path / "install", tmp_path / "new"
+        for root, text in ((install, incoming if installed is None else installed), (new, incoming)):
+            write(root / "AGENTS.MD", "# AGENTS\n")
+            write(root / "SKILLS.MD", text)
+            write(root / "agent_onboarding" / "default" / "general" / "SKILLS.MD", "# general\n")
+        run_tool(MANIFEST, "--root", install, "--version", "1.0.0")
+        run_tool(MANIFEST, "--root", new, "--version", "2.0.0")
+        if role_files:
+            write(install / "agent_onboarding" / "user_defined" / "advisor" / "SKILLS.MD", "# advisor\n")
+        return install, new
+
+    @staticmethod
+    def add_row(install, before):
+        path = install / "SKILLS.MD"
+        write(path, path.read_text(encoding="utf-8").replace(before, ADDED_ROW + before, 1))
+
+    def test_a_row_in_the_projects_own_table_survives(self, tmp_path):
+        install, new = self.pair(tmp_path, role_map("V1", project_rows=""), role_map("V2", project_rows=""))
+        self.add_row(install, CLOSE_ROLES)
+        res = run_tool(UPDATER, "--install", install, "--new", new, "--apply")
+        assert res.returncode == 0, res.stdout
+        assert "V2" in (install / "SKILLS.MD").read_text(encoding="utf-8")
+        assert registry(install)["advisor"]["user_defined"] is True
+
+    def test_a_row_in_the_packages_table_is_moved_and_named(self, tmp_path):
+        """Every version before the region told people to add the row there, so
+        the upgrade that delivers the region has to rescue it."""
+        install, new = self.pair(tmp_path, role_map("V1"), role_map("V2", project_rows=""))
+        self.add_row(install, "\n## Notes\n")
+        plan = run_tool(UPDATER, "--install", install, "--new", new, "--check")
+        assert "SKILLS.MD: role advisor" in plan.stdout, plan.stdout
+        for _ in range(2):
+            assert run_tool(UPDATER, "--install", install, "--new", new, "--apply").returncode == 0
+        text = (install / "SKILLS.MD").read_text(encoding="utf-8")
+        assert text.count(ADDED_ROW) == 1
+        assert ADDED_ROW in text[text.index(OPEN_ROLES):text.index(CLOSE_ROLES)]
+        assert "advisor" in registry(install)
+
+    def test_retired_and_deleted_roles_are_not_brought_back(self, tmp_path):
+        install, new = self.pair(tmp_path, role_map("V1", RETIRED_ROW), role_map("V2", project_rows=""),
+                                 role_files=False)
+        self.add_row(install, "\n## Notes\n")
+        assert run_tool(UPDATER, "--install", install, "--new", new, "--apply").returncode == 0
+        assert set(registry(install)) == {"general"}
+
+    def test_repair_keeps_added_roles_and_restores_the_rest(self, tmp_path):
+        install, new = self.pair(tmp_path, None, role_map("V2", project_rows=""))
+        self.add_row(install, CLOSE_ROLES)
+        flags = ("--target", install, "--reference", new, "--mode", "repair")
+        assert "repair  SKILLS.MD" not in run_tool(CLEANUP, *flags, "--check").stdout
+
+        path = install / "SKILLS.MD"
+        write(path, path.read_text(encoding="utf-8").replace("V2", "damaged"))
+        assert run_tool(CLEANUP, *flags, "--apply").returncode == 0
+        assert "damaged" not in path.read_text(encoding="utf-8")
+        assert "advisor" in registry(install)
+
+    def test_the_shipped_registry_offers_an_empty_table_its_parser_reads(self, tmp_path):
+        text = (PKG_ROOT / "SKILLS.MD").read_text(encoding="utf-8")
+        assert OPEN_ROLES + CLOSE_ROLES in text
+        write(tmp_path / "SKILLS.MD", text.replace(CLOSE_ROLES, ADDED_ROW + CLOSE_ROLES))
+        assert set(registry(tmp_path)) - set(registry(PKG_ROOT)) == {"advisor"}

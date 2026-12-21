@@ -873,7 +873,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 2.23.3 |
+| package_version | 2.23.4 |
 | files | 474 |
 
 ## Lane policy
@@ -1046,7 +1046,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/mailbox_protocol.md` | PACKAGE | `406089bb9b28e38d83546f674011736a3c4a46f992b2e9b1273921a3f8373500` |
 | `agent_onboarding/default/general/skills/memory_management.md` | PACKAGE | `4ab1a61f18aef3db56e730cfdabbd6dbc2b714b9c484ca8cacd822a46e362e44` |
 | `agent_onboarding/default/general/skills/mrp_policy.md` | PACKAGE | `edce5c8dc9ffaeaf6f47cb61fc56757280e47f62459d533537c8f242dc163174` |
-| `agent_onboarding/default/general/skills/package_upgrade.md` | PACKAGE | `8ae971532ae9f2207fe20787de7a76a217a8153515a7eef059168de6600f25ae` |
+| `agent_onboarding/default/general/skills/package_upgrade.md` | PACKAGE | `832f423e324586d23989c01419c4754477939828fa49f83d948d6d06331dd5ed` |
 | `agent_onboarding/default/general/skills/reactive_documentation.md` | PACKAGE | `f0a7eb63ffe980fcc535284950f8962e170a443ca868492ac9b5ddd217fadb14` |
 | `agent_onboarding/default/general/skills/repo_topology.md` | PACKAGE | `72921b765339dfd1a2fb570e5c72679330414a59562061cdc5ec098ad4962f21` |
 | `agent_onboarding/default/general/skills/role_local_workflows.md` | PACKAGE | `16522921503b15518dbf98e4525b18f73bbaf01ed355aa3905a94287aa8dff8b` |
@@ -1333,9 +1333,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `LICENSE` | PACKAGE | `88c41276167ae0f03b2f0dc743040a783b52d4374e75269bce3c3a9c0b5b0b33` |
 | `mailbox_board.md` | LIVE | `ac920f1d82d01795c4e3c2f2f6560e07e9cb6beaec4e5cb214611dfc46b1849c` |
 | `NOTICE` | PACKAGE | `8f903e125dc5d0d04da8a086f3501255a4aa7c7430c7b826ba6a5f9a7e0c696a` |
-| `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `d1fe634a3cf3b2acd6cc4c35cb937fc1a9af18e9c1f66f6cf40e122b3473ec0a` |
+| `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
 | `README.md` | PACKAGE | `82ee7d838aac95d6cd780fdf9d01249425d49fb76c3184429e30aecd5b61f73c` |
-| `SKILLS.MD` | PACKAGE | `f31babaa57eaf7e2979a5e3c5060f049abcf6f1a59fed2487bcdb5d21f0571cc` |
+| `SKILLS.MD` | PACKAGE | `7c1827ecccbbb8a05d7df7acbba3db0cc520d0c031f5233f5757d56cc0535ffc` |
 | `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `system_docs/patches/active/README.md` | RESET | `f0d1e1f0716475bb4e14ad38ae0f8fbb2dcd5a4b4c00d3e366bb38d961dc383b` |
@@ -1364,7 +1364,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tickets/tasks/completed/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `tickets/tasks/README.md` | RESET | `05f35c092fde41fe576f9e716f9965d7b60b1ec44090f0e7003976d7088e6e3a` |
 | `tools/build_llm_full.py` | PACKAGE | `4232f0c3ca47a135607e3f7037f8f9a571d4ef273264a2b5ed51599d9b0e4e74` |
-| `tools/cleanup_context_compass.py` | PACKAGE | `40e0fad8112c3b16438fb9f3f1d36b1f60b7a42c8b7cc22cf3e9acacc9a38c3d` |
+| `tools/cleanup_context_compass.py` | PACKAGE | `695c93f192ba4870af05c747289ce6c75918744945be0a26896d0e089ea06d21` |
 | `tools/migrate_boards.py` | PACKAGE | `14ff0166908e20fc6768fcb42e77ec81048ff34afecedc93fb729bb9487f06fa` |
 | `tools/package_manifest.py` | PACKAGE | `a4ba22ba590cddaad60b546a631c534c53c686d0d2c0b200d08b45c4583033b0` |
 | `tools/reading_routes.py` | PACKAGE | `c6a222cef4ca1903c131180c30c4e0999a6f9a5ca98c44ea5d9253fa42ea62e1` |
@@ -1378,7 +1378,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/ticket_design.py` | PACKAGE | `314a1fffeec0a8bd826f2a6fa662dfa7e54e35f8b3401e3666f59e165cd203dd` |
 | `tools/TOKEN_REPORT.md` | PACKAGE | `3b2dd0311c1a73227aff0248bcd117476d285fc44372c64cd8ff44d74cc8accb` |
 | `tools/token_report.py` | PACKAGE | `22db43a82a8f5636c34c7a40e0d60dc3a86bfc491b08a2883eae678dc9d0da07` |
-| `tools/update_context_compass.py` | PACKAGE | `7fc607d29d47498b7ae682ea24d978b8540da35a44129410745b92904239caba` |
+| `tools/update_context_compass.py` | PACKAGE | `7b0aa5ce4611f953b35e3763a16e1b8add262c56a8c8c1fc6a6a11195fd5de56` |
 | `user_defined/README.md` | INSTANCE | `f58639058dabcaafed2f3b589ca12b7eb94ddd45dd356a807b39f2304b90ab33` |
 
 --- END OF FILE: context_compass/MANIFEST.md ---
@@ -1539,7 +1539,7 @@ The registry `extends` column and that header must agree.
 - [ ] Create profile `SKILLS.MD` file.
 - [ ] Create profile `WORKFLOWS.MD` file if this role should own workflows.
 - [ ] Create profile `workflows/` folder if this role should own workflows.
-- [ ] Add class to config.
+- [ ] Add the class's row under **Your project's roles** in `SKILLS.MD`.
 - [ ] Define `SKILLS.MD` inheritance header.
 - [ ] Validate `SKILLS.MD` paths and overlap rules.
 - [ ] Assign active/default class.
@@ -1641,7 +1641,8 @@ agent_onboarding/user_defined/data_engineer/skills/data_engineer_skill_overrides
 
 ### Step 4: Register the class in the registry
 
-Add one row to the registry table in `context_compass/SKILLS.MD`:
+Add one row under **Your project's roles** in `context_compass/SKILLS.MD`, between
+the USER-DEFINED markers. An upgrade keeps that table and replaces the one above it.
 
 ```markdown
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
@@ -1806,7 +1807,7 @@ Skills
 - [ ] I know the class name I want.
 - [ ] I created class folder + files under `user_defined`.
 - [ ] I created `SKILLS.MD` under `agent_onboarding/user_defined/<profile_name>/`.
-- [ ] I updated config profile lists and roles-map role registration.
+- [ ] I added the class's row under **Your project's roles** in `SKILLS.MD`.
 - [ ] I added the `SKILLS.MD` inheritance header.
 - [ ] I validated `SKILLS.MD` paths and overlap contract.
 
@@ -2188,8 +2189,8 @@ Purpose
 - This table is the only place roles are declared. No other file lists roles.
 - `config/context_compass_config.yaml` holds **behaviour settings only**. It does
   not enumerate roles and is never consulted to discover or resolve a role.
-- Adding a role is a two-step change: add one row here, and create the
-  `SKILLS.MD` it points to. Nothing else needs editing.
+- Adding a role is a two-step change: add one row under **Your project's roles**
+  below, and create the `SKILLS.MD` it points to. Nothing else needs editing.
 - Role selection is **per agent, per session**. There is no stored or global
   active role. Multiple agents may hold different roles in the same repository
   at the same time, which is why no single value can represent "the" role.
@@ -2220,7 +2221,17 @@ Purpose
 | `synaptic_python_developer` | `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
 
-Column meanings
+### Your project's roles
+
+Register the roles you add here, between the markers, not in the table above. An
+upgrade replaces the table above and keeps this one.
+
+| role | skills path | extends | user-defined | selectable after onboarding | reads README |
+| --- | --- | --- | --- | --- | --- |
+<!-- BEGIN USER-DEFINED: project_roles -->
+<!-- END USER-DEFINED: project_roles -->
+
+Column meanings, for both tables
 - **extends**: the parent role whose `SKILLS.MD` chain is read first. Must match
   the `INHERITS_SKILLS_FROM` header inside the role's own `SKILLS.MD`.
 - **user-defined**: lives under `agent_onboarding/user_defined/` rather than
@@ -2235,7 +2246,7 @@ Column meanings
 Unregistered overlays
 - `agent_onboarding/user_defined/<name>/SKILLS.MD` is the path convention for a
   new user-defined role, but a role at that path is **not selectable until it has
-  a row in the table above**. A directory on disk with no row is not a role.
+  a row under Your project's roles**. A directory on disk with no row is not a role.
 
 ## Role selection directive (non-negotiable)
 
@@ -14381,11 +14392,13 @@ version and lose the local edit knowingly.
 
 An upgrade that rewrites someone's architecture map is not an upgrade.
 
-Two lanes get partial handling:
+Three things get partial handling:
 
 - **the boards** carry a package-owned block between `<!-- BEGIN MANAGED: ... -->`
   and `<!-- END MANAGED: ... -->`. Only that block is swapped; your routing rows
   below it survive.
+- **`SKILLS.MD`** is replaced, except the rows under **Your project's roles**. The
+  row of a role you added to the package's table instead is moved there.
 - **`config/context_compass_config.yaml`** is merged key by key. New top-level
   keys arrive with package defaults and their comments; a value you already set
   is never overwritten; keys dropped upstream are reported, not deleted.
@@ -30156,6 +30169,7 @@ TWO MODES, BECAUSE "CLEAN" MEANS TWO DIFFERENT THINGS
 WHAT EACH MODE DOES, BY OWNERSHIP CLASS
 
     PACKAGE   both modes: restore if missing, restore if the hash differs.
+              repair: keeps USER-DEFINED regions and the roles a project added.
     RESET     reset:  unlisted files removed; listed files restored to shipped.
               repair: untouched entirely.
     INSTANCE  never touched, in either mode. Two lanes, and they are NOT
@@ -30244,6 +30258,11 @@ MANAGED_END = "<!-- END MANAGED: {name} -->"
 # purgeable, and only by explicit request. See the purge handling in main().
 ROLE_OVERLAY_ROOT = "agent_onboarding/user_defined/"
 FREE_SPACE_ROOT = "user_defined/"
+
+# The region of `SKILLS.MD` holding the rows of roles a project added, and a row
+# of either registry table: the role's name, then the path of its `SKILLS.MD`.
+ROLE_REGION = "project_roles"
+_ROLE_ROW = re.compile(r"^\|\s*`([^`]+)`\s*\|\s*`([^`]+)`\s*\|.*$", re.M)
 
 
 def sha_of(path: pathlib.Path) -> str:
@@ -30350,6 +30369,63 @@ def orphaned_user_regions(incoming: str, current: str) -> list[str]:
     theirs = {n for n, _, _ in user_regions(incoming)}
     return sorted({(n or "(unnamed)") for n, _, _ in user_regions(current)
                    if n not in theirs})
+
+
+def without_user_text(text: str) -> str:
+    """`text` with every user region emptied, which is how the package ships them."""
+    for _, s, e in sorted(user_regions(text), key=lambda r: -r[1]):
+        text = text[:s] + "\n" + text[e:]
+    return text
+
+
+def only_user_text_differs(path: pathlib.Path, digest: str) -> bool:
+    """True if a package file matches its hash once its user regions are emptied.
+
+    What a project wrote in the space offered to it is not damage to repair.
+    """
+    try:
+        return sha_bytes(without_user_text(path.read_text(encoding="utf-8")).encode("utf-8")) == digest
+    except (UnicodeDecodeError, ValueError):
+        return False
+
+
+def keep_added_roles(incoming: str, current: str, root: pathlib.Path) -> tuple[str, list[str]]:
+    """Return `incoming` with rows for the roles this install added, and their names.
+
+    A role a project adds has its files in `agent_onboarding/user_defined/`, which
+    no tool touches, but its registration is a row in `SKILLS.MD`, which the
+    package owns. Conforming that file erased the row: the files stayed and the
+    role stopped resolving. A row inside the registry's own-roles region rides
+    across with the region. This moves in the ones written in the package's
+    table, which is where every version before the region said to put them.
+
+    Only a row in the user-defined lane whose `SKILLS.MD` still exists is moved,
+    so a default role the package retired is not brought back, and neither is a
+    row left over from a role somebody deleted.
+    """
+    if USER_BEGIN.format(suffix=f": {ROLE_REGION}") not in incoming:
+        return incoming, []
+    end = next(e for name, _, e in user_regions(incoming) if name == ROLE_REGION)
+    listed = {m[1].casefold() for m in _ROLE_ROW.finditer(incoming)}
+    added: dict[str, str] = {}
+    for m in _ROLE_ROW.finditer(current):
+        name, path = m[1], m[2]
+        if (name.casefold() not in listed and path.startswith(ROLE_OVERLAY_ROOT)
+                and (root / path).is_file()):
+            listed.add(name.casefold())
+            added[name] = m[0].rstrip() + "\n"
+    return incoming[:end] + "".join(added.values()) + incoming[end:], list(added)
+
+
+def carry_project_text(incoming: str, current: str, root: pathlib.Path) -> tuple[str, list[str]]:
+    """Return `incoming` with everything in `current` that belongs to the project.
+
+    The one definition of that, used by an upgrade and by a repair, so the two
+    cannot disagree about what is the project's to keep.
+    """
+    merged, carried = carry_user_regions(incoming, current)
+    merged, roles = keep_added_roles(merged, current, root)
+    return merged, carried + [f"role {name}" for name in roles]
 
 
 def diff_config_keys(current: str, shipped: str) -> tuple[list[str], list[str], list[str]]:
@@ -30469,7 +30545,8 @@ def main() -> int:
         if not p.exists():
             restore.append(rel)
         elif cls in ("PACKAGE", "RESET") and sha_of(p) != digest:
-            repair.append(rel)
+            if reset_mode or not only_user_text_differs(p, digest):
+                repair.append(rel)
         elif cls == "LIVE" and reset_mode and sha_of(p) != digest:
             # Preparing a release: ship the board as the package ships it. Keeping
             # someone's routing rows would publish one project's work state.
@@ -30564,8 +30641,16 @@ def main() -> int:
             continue
         dst.parent.mkdir(parents=True, exist_ok=True)
         # Restore content in the convention the install already uses; a repair
-        # should not also flip the file's line endings.
-        dst.write_bytes(apply_eol(src.read_bytes(), detect_eol(dst)))
+        # should not also flip the file's line endings, or drop what the project
+        # wrote in its own regions. A reset does drop it: it ships the package.
+        raw = src.read_bytes()
+        if not reset_mode and dst.is_file():
+            try:
+                raw = carry_project_text(raw.decode("utf-8"), dst.read_text(encoding="utf-8"),
+                                         dst.parent)[0].encode("utf-8")
+            except (UnicodeDecodeError, ValueError):
+                pass                     # not text, or a broken region: restore it whole
+        dst.write_bytes(apply_eol(raw, detect_eol(dst)))
 
     for rel, _ in blocks:
         p = target / rel
@@ -35465,6 +35550,8 @@ WHAT GETS SPECIAL HANDLING
 
     LIVE files    the boards. Only the text between MANAGED markers is swapped.
                   Routing rows are the install's, and survive.
+    SKILLS.MD     the role registry. The package's table is replaced; rows for
+                  roles the project added are kept, in their own table.
     CONFIG        merged key by key: new keys are added with package defaults, a
                   value the user already set is never overwritten, and keys the
                   new version dropped are reported rather than deleted.
@@ -35484,17 +35571,15 @@ from package_manifest import (  # noqa: E402
     sha_bytes, detect_eol, apply_eol,
 )
 from cleanup_context_compass import (  # noqa: E402
-    swap_managed, carry_user_regions, orphaned_user_regions, user_regions,
+    swap_managed, carry_project_text, orphaned_user_regions, user_regions,
 )
 
 
 def conform_text(new_bytes: bytes, install_path: pathlib.Path) -> tuple[bytes, list[str], list[str]]:
     """The new version's file, with the install's user regions carried across.
 
-    Returns (bytes_to_write, carried_names, orphaned_names).
-
-    Binary or undecodable files, and files with no user region on either side,
-    pass through untouched - the fast path is also the common one.
+    Returns (bytes_to_write, carried_names, orphaned_names). Binary or undecodable
+    files, and files holding nothing of the project's, pass through untouched.
     """
     if not install_path.is_file():
         return new_bytes, [], []
@@ -35504,9 +35589,7 @@ def conform_text(new_bytes: bytes, install_path: pathlib.Path) -> tuple[bytes, l
     except (UnicodeDecodeError, ValueError):
         return new_bytes, [], []
     try:
-        if not user_regions(current):
-            return new_bytes, [], []
-        merged, carried = carry_user_regions(incoming, current)
+        merged, carried = carry_project_text(incoming, current, install_path.parent)
         orphaned = orphaned_user_regions(incoming, current)
     except ValueError:
         # An unterminated region means we cannot tell where the install's text
