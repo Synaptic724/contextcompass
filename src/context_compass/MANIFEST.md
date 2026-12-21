@@ -6,7 +6,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 2.23.3 |
+| package_version | 2.23.4 |
 | files | 474 |
 
 ## Lane policy
@@ -179,7 +179,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/mailbox_protocol.md` | PACKAGE | `406089bb9b28e38d83546f674011736a3c4a46f992b2e9b1273921a3f8373500` |
 | `agent_onboarding/default/general/skills/memory_management.md` | PACKAGE | `4ab1a61f18aef3db56e730cfdabbd6dbc2b714b9c484ca8cacd822a46e362e44` |
 | `agent_onboarding/default/general/skills/mrp_policy.md` | PACKAGE | `edce5c8dc9ffaeaf6f47cb61fc56757280e47f62459d533537c8f242dc163174` |
-| `agent_onboarding/default/general/skills/package_upgrade.md` | PACKAGE | `8ae971532ae9f2207fe20787de7a76a217a8153515a7eef059168de6600f25ae` |
+| `agent_onboarding/default/general/skills/package_upgrade.md` | PACKAGE | `832f423e324586d23989c01419c4754477939828fa49f83d948d6d06331dd5ed` |
 | `agent_onboarding/default/general/skills/reactive_documentation.md` | PACKAGE | `f0a7eb63ffe980fcc535284950f8962e170a443ca868492ac9b5ddd217fadb14` |
 | `agent_onboarding/default/general/skills/repo_topology.md` | PACKAGE | `72921b765339dfd1a2fb570e5c72679330414a59562061cdc5ec098ad4962f21` |
 | `agent_onboarding/default/general/skills/role_local_workflows.md` | PACKAGE | `16522921503b15518dbf98e4525b18f73bbaf01ed355aa3905a94287aa8dff8b` |
@@ -466,9 +466,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `LICENSE` | PACKAGE | `88c41276167ae0f03b2f0dc743040a783b52d4374e75269bce3c3a9c0b5b0b33` |
 | `mailbox_board.md` | LIVE | `ac920f1d82d01795c4e3c2f2f6560e07e9cb6beaec4e5cb214611dfc46b1849c` |
 | `NOTICE` | PACKAGE | `8f903e125dc5d0d04da8a086f3501255a4aa7c7430c7b826ba6a5f9a7e0c696a` |
-| `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `d1fe634a3cf3b2acd6cc4c35cb937fc1a9af18e9c1f66f6cf40e122b3473ec0a` |
+| `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
 | `README.md` | PACKAGE | `82ee7d838aac95d6cd780fdf9d01249425d49fb76c3184429e30aecd5b61f73c` |
-| `SKILLS.MD` | PACKAGE | `f31babaa57eaf7e2979a5e3c5060f049abcf6f1a59fed2487bcdb5d21f0571cc` |
+| `SKILLS.MD` | PACKAGE | `7c1827ecccbbb8a05d7df7acbba3db0cc520d0c031f5233f5757d56cc0535ffc` |
 | `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `system_docs/patches/active/README.md` | RESET | `f0d1e1f0716475bb4e14ad38ae0f8fbb2dcd5a4b4c00d3e366bb38d961dc383b` |
@@ -497,7 +497,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tickets/tasks/completed/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `tickets/tasks/README.md` | RESET | `05f35c092fde41fe576f9e716f9965d7b60b1ec44090f0e7003976d7088e6e3a` |
 | `tools/build_llm_full.py` | PACKAGE | `4232f0c3ca47a135607e3f7037f8f9a571d4ef273264a2b5ed51599d9b0e4e74` |
-| `tools/cleanup_context_compass.py` | PACKAGE | `40e0fad8112c3b16438fb9f3f1d36b1f60b7a42c8b7cc22cf3e9acacc9a38c3d` |
+| `tools/cleanup_context_compass.py` | PACKAGE | `695c93f192ba4870af05c747289ce6c75918744945be0a26896d0e089ea06d21` |
 | `tools/migrate_boards.py` | PACKAGE | `14ff0166908e20fc6768fcb42e77ec81048ff34afecedc93fb729bb9487f06fa` |
 | `tools/package_manifest.py` | PACKAGE | `a4ba22ba590cddaad60b546a631c534c53c686d0d2c0b200d08b45c4583033b0` |
 | `tools/reading_routes.py` | PACKAGE | `c6a222cef4ca1903c131180c30c4e0999a6f9a5ca98c44ea5d9253fa42ea62e1` |
@@ -511,5 +511,5 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/ticket_design.py` | PACKAGE | `314a1fffeec0a8bd826f2a6fa662dfa7e54e35f8b3401e3666f59e165cd203dd` |
 | `tools/TOKEN_REPORT.md` | PACKAGE | `3b2dd0311c1a73227aff0248bcd117476d285fc44372c64cd8ff44d74cc8accb` |
 | `tools/token_report.py` | PACKAGE | `22db43a82a8f5636c34c7a40e0d60dc3a86bfc491b08a2883eae678dc9d0da07` |
-| `tools/update_context_compass.py` | PACKAGE | `7fc607d29d47498b7ae682ea24d978b8540da35a44129410745b92904239caba` |
+| `tools/update_context_compass.py` | PACKAGE | `7b0aa5ce4611f953b35e3763a16e1b8add262c56a8c8c1fc6a6a11195fd5de56` |
 | `user_defined/README.md` | INSTANCE | `f58639058dabcaafed2f3b589ca12b7eb94ddd45dd356a807b39f2304b90ab33` |

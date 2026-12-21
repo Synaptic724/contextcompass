@@ -180,6 +180,12 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "        if False:",
     ),
     (
+        "registry: a role the project added loses its registration",
+        "tools/cleanup_context_compass.py",
+        "    merged, roles = keep_added_roles(merged, current, root)",
+        "    roles = []",
+    ),
+    (
         "regions: carried front-to-back, corrupting later offsets",
         "tools/cleanup_context_compass.py",
         "    for name, s, e in sorted(user_regions(incoming), key=lambda r: -r[1]):",

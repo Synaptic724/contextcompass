@@ -52,6 +52,8 @@ WHAT GETS SPECIAL HANDLING
 
     LIVE files    the boards. Only the text between MANAGED markers is swapped.
                   Routing rows are the install's, and survive.
+    SKILLS.MD     the role registry. The package's table is replaced; rows for
+                  roles the project added are kept, in their own table.
     CONFIG        merged key by key: new keys are added with package defaults, a
                   value the user already set is never overwritten, and keys the
                   new version dropped are reported rather than deleted.
@@ -71,17 +73,15 @@ from package_manifest import (  # noqa: E402
     sha_bytes, detect_eol, apply_eol,
 )
 from cleanup_context_compass import (  # noqa: E402
-    swap_managed, carry_user_regions, orphaned_user_regions, user_regions,
+    swap_managed, carry_project_text, orphaned_user_regions, user_regions,
 )
 
 
 def conform_text(new_bytes: bytes, install_path: pathlib.Path) -> tuple[bytes, list[str], list[str]]:
     """The new version's file, with the install's user regions carried across.
 
-    Returns (bytes_to_write, carried_names, orphaned_names).
-
-    Binary or undecodable files, and files with no user region on either side,
-    pass through untouched - the fast path is also the common one.
+    Returns (bytes_to_write, carried_names, orphaned_names). Binary or undecodable
+    files, and files holding nothing of the project's, pass through untouched.
     """
     if not install_path.is_file():
         return new_bytes, [], []
@@ -91,9 +91,7 @@ def conform_text(new_bytes: bytes, install_path: pathlib.Path) -> tuple[bytes, l
     except (UnicodeDecodeError, ValueError):
         return new_bytes, [], []
     try:
-        if not user_regions(current):
-            return new_bytes, [], []
-        merged, carried = carry_user_regions(incoming, current)
+        merged, carried = carry_project_text(incoming, current, install_path.parent)
         orphaned = orphaned_user_regions(incoming, current)
     except ValueError:
         # An unterminated region means we cannot tell where the install's text
