@@ -873,7 +873,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 2.24.0 |
+| package_version | 2.24.1 |
 | files | 476 |
 
 ## Lane policy
@@ -1033,10 +1033,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `43122addc3a7e44871c9cf3c6089d86cb7faa06ac0e41fb7b05d2f59812424a6` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `7a7a56a5aed17fc9bb930524f25115ee9467ed80a07cb991ab0ec0f981182bcf` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `bc28a8b9676d1fd0779a32ef23d22f10d3ed8c34035419f346794320517b9fa9` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `017380b0f6959a937b2997d69b61910891e79d4c97a24b31ca9663f25c669c45` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
-| `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `a4b3e7add29cdd023476ba1b5fa93ec49c079206c7b6a631b58742ac568c349f` |
+| `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
 | `agent_onboarding/default/general/skills/github/setup.sh` | PACKAGE | `c215cdf40e2265a0e84be71db604963350e3efd142e9741f7fafe205c5c54db8` |
 | `agent_onboarding/default/general/skills/github/workflow.md` | PACKAGE | `79288e6d7570e468cf1acaca5b8c5e4c2d4c3413b15bd30f57ffb05d1ca2067a` |
@@ -1344,9 +1344,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `system_docs/patches/active/_template_patch_id/component_patch_TEMPLATE_COMPONENT.md` | RESET | `fedc2095f94e5be8f11bed1fae34faee05730d78c435819e907970356ecebd1c` |
 | `system_docs/system_docs_read_first.md` | RESET | `792b745c1eb7947c135f188ee2a055408bff9e0a39f7ff4432f25468b32cc61b` |
 | `templates/epic_template.md` | PACKAGE | `560344360d3579b90dda1f6a26dea5c6d375316f1f7d1fb6f726dab0d21f6708` |
-| `templates/github_issues_attention_board.md` | PACKAGE | `b14410f2c0153664eaaa300a8db20115bbe67e8df1f9c80309f0a62d80ec649e` |
-| `templates/github_issues_header.md` | PACKAGE | `e546c44df711f78093b6fd7ce2a1a434aea1aa58bb473afc06b81d77516e791e` |
-| `templates/github_issues_plan_board.md` | PACKAGE | `d651cf1290ba467c01f3f1f5cbe344ee8137ef7db215fb95146adc556c4c09dd` |
+| `templates/github_issues_attention_board.md` | PACKAGE | `ef5a53af6ab6335b184e16b97353b2d7f69c29353c8920d8db409db7bf994497` |
+| `templates/github_issues_header.md` | PACKAGE | `eae17e4000afe6fdf9db7cf1206b0b1089afe8b6f97531af51828cd8a800927f` |
+| `templates/github_issues_plan_board.md` | PACKAGE | `53e83682b41674cd17bcbdea0626670fb1d19211fb49b028a3b40bdd7666336b` |
 | `templates/story_template.md` | PACKAGE | `f9ef141e45be40f671b4a4b3ec703ef968a794d4695e6c438fcd7b75efbd786a` |
 | `templates/task_template.md` | PACKAGE | `bc10fe7364dc2ee16403905e94f05b6e1315e4d6a61235aa3b5d64dadfddc71c` |
 | `templates/ticket_contract.json` | PACKAGE | `e7e530971f481c17f09a94c5af1bb1da98a6c0d572242d735ccf093a32918300` |
@@ -12514,8 +12514,9 @@ public one is public.
 
 In `github_issues` mode the boards stay small. Each agent keeps one comment on
 the Attention Board, listing the tickets it works on with when it started and
-finished, and one on the Plan Board, listing what it does next, in order. Agents
-edit their own comments and never the boards' text.
+finished, and one on the Plan Board, listing what it does next, in order. A
+ticket that waits for you says so, with since when and what for. Agents edit
+their own comments and never the boards' text.
 
 ## Existing installs and migrations
 
@@ -13186,7 +13187,7 @@ text stays as it is. You keep one comment on each board and edit it in place:
 ```text
 <!-- cc-board: <AGENT_NAME> -->
 **<AGENT_NAME>** | active | last checked 2026-01-31 14:05
-- #123 started 2026-01-31 14:05
+- #123 started 2026-01-31 14:05, **waiting for the owner** since 2026-01-31 15:10: which fix to use
 - #120 started 2026-01-30 09:10, finished 2026-01-30 16:40
 ```
 
@@ -13196,8 +13197,14 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - **Plan Board**: the same marker and name, then a numbered list of the tickets you
   do next, in the order your owner or lead gave you. Take one off when you start
   it. Listing a ticket does not claim it.
-- Write only ticket numbers and times (UTC); GitHub adds the titles. Findings,
-  decisions and blockers belong on the ticket.
+- **Waiting for the owner**: when a ticket you hold or filed needs the owner, say
+  so on its line, on either board, with the time it started waiting and a few
+  words on what is needed. If it has no line yet, add it at the end of your Plan
+  Board list, decisions first. Do the same for a ticket whose agent has left.
+  Leave out what the owner has parked and what must wait for another ticket. Take
+  the words off once it is settled.
+- Otherwise write only ticket numbers and times (UTC); GitHub adds the titles.
+  Findings, decisions and blockers belong on the ticket.
 - When an agent has left for good, delete its comments on the owner's word.
 
 Wherever Context Compass names a local board, use its GitHub form:
@@ -13349,7 +13356,7 @@ Messages for this agent. The Attention Board shows what it is working on.
 <!-- cc-promoted-through: none -->
 ```
 
-## Projects set up before 2.24.0
+## Projects set up before 2.24.1
 
 Those versions marked active tickets with a `cc-active` label and gave every agent
 its own issue. The label is no longer used, and only the `mailbox` transport still
@@ -28883,7 +28890,7 @@ What each agent is working on. Every agent keeps one comment below and updates i
 ```text
 <!-- cc-board: AGENT_NAME -->
 **AGENT_NAME** | active | last checked 2026-01-31 14:05
-- #123 started 2026-01-31 14:05
+- #123 started 2026-01-31 14:05, **waiting for the owner** since 2026-01-31 15:10: which fix to use
 - #120 started 2026-01-30 09:10, finished 2026-01-30 16:40
 ```
 
@@ -28909,6 +28916,7 @@ Context Compass agents coordinate in GitHub Issues in `<REPOSITORY>`
 | Tickets | issues labelled `cc-epic`, `cc-story` or `cc-task` |
 | What each agent is working on, and who is active | comments on the Attention Board, an issue labelled `cc-board` |
 | What each agent does next | comments on the Plan Board, also labelled `cc-board` |
+| What waits for the owner | the lines on either board that say **waiting for the owner** |
 | Where a ticket stands | its `## Route` section |
 | Who holds a ticket | `claim`, `release` and `break` comments on the ticket |
 | Messages, with the `mailbox` transport | `message` comments on the recipient's issue, labelled `cc-agent` |
@@ -28952,7 +28960,7 @@ What each agent does next, in order. Every agent keeps one comment below and upd
 <!-- cc-board: AGENT_NAME -->
 **AGENT_NAME**
 1. #124
-2. #131
+2. #131, **waiting for the owner** since 2026-01-31 15:10: word to start
 ```
 
 The owner or lead decides the order. A ticket comes off the list when work on it starts.

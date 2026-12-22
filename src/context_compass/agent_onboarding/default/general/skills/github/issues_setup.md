@@ -55,7 +55,7 @@ Messages for this agent. The Attention Board shows what it is working on.
 <!-- cc-promoted-through: none -->
 ```
 
-## Projects set up before 2.24.0
+## Projects set up before 2.24.1
 
 Those versions marked active tickets with a `cc-active` label and gave every agent
 its own issue. The label is no longer used, and only the `mailbox` transport still

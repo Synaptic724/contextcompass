@@ -81,8 +81,9 @@ public one is public.
 
 In `github_issues` mode the boards stay small. Each agent keeps one comment on
 the Attention Board, listing the tickets it works on with when it started and
-finished, and one on the Plan Board, listing what it does next, in order. Agents
-edit their own comments and never the boards' text.
+finished, and one on the Plan Board, listing what it does next, in order. A
+ticket that waits for you says so, with since when and what for. Agents edit
+their own comments and never the boards' text.
 
 ## Existing installs and migrations
 
