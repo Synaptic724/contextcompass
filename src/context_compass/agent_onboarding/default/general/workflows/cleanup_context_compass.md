@@ -92,9 +92,9 @@ Resolve YAML before collecting candidates. Preserve the same `my assets` versus
 means all current active board candidates; `all` means that reviewed set, not
 every Issue in the remote repository. In plugin mode, fetch candidate bodies,
 verify `issue_board.md` claims, and preserve Notes while closing selected Issues
-through the plugin. In `github_issues`, read claims from each ticket's events and
-close selected Issues with your GitHub tools, removing `cc-active`. GitHub
-assignees do not replace the `agent_name` scope filter.
+through the plugin. In `github_issues`, read claims from each ticket's events,
+close selected Issues with your GitHub tools and update your own Attention Board
+comment. GitHub assignees do not replace the `agent_name` scope filter.
 Local mode uses the inherited local closure skill. Every backend retains acceptance,
 artifact disposition, and attention detail/anchor synchronization gates.
 

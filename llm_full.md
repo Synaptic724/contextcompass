@@ -873,8 +873,8 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 2.23.4 |
-| files | 474 |
+| package_version | 2.24.0 |
+| files | 476 |
 
 ## Lane policy
 
@@ -896,7 +896,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 
 | class | files | cleanup | update |
 | --- | --- | --- | --- |
-| PACKAGE | 371 | restore | replace |
+| PACKAGE | 373 | restore | replace |
 | RESET | 26 | keep listed, remove unlisted | leave alone |
 | INSTANCE | 72 | never touched | never touched |
 | LIVE | 4 | reset managed block | swap managed block |
@@ -1011,16 +1011,16 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/behavioral_guidelines/work_intake_and_execution.md` | PACKAGE | `84b91a3e414e2c1d528be970604b8a950e16943e4ade7896efac7bca7ff3572b` |
 | `agent_onboarding/default/general/policies/policy_skills.md` | PACKAGE | `8bb02cbf1157ae9ad578fb4f000daf5a24d7276a05d3a945259d838b2e00f4d0` |
 | `agent_onboarding/default/general/README.md` | PACKAGE | `405ecd65632a0b05cf4d251f76c8ff135fdfb12fe6d460d6ea4d5082efda1cdc` |
-| `agent_onboarding/default/general/SKILLS.MD` | PACKAGE | `52016bcddb1d3b500d16d0e06c49ab637c2c76106c2c9529d2ee89f79cf78a55` |
+| `agent_onboarding/default/general/SKILLS.MD` | PACKAGE | `d4f99eef2ba4beab55a65306cffc29085ac1721dd0f72bab5b6222420cfbbf72` |
 | `agent_onboarding/default/general/skills/active_documentation.md` | PACKAGE | `e982fe2bacd1d4c403e423435bba7ef93afd91f3db3b01f19a1e5fab9edef060` |
-| `agent_onboarding/default/general/skills/active_pointerboard.md` | PACKAGE | `af6164dcd8c09effb65803fd98044198ab1a22f24a1ea8dd3ff0c486292ae55d` |
-| `agent_onboarding/default/general/skills/agent_communication_backend.md` | PACKAGE | `411032994c66f1e44e375927c68b4bcc6a06db06b83bd471849684c3ae0784be` |
+| `agent_onboarding/default/general/skills/active_pointerboard.md` | PACKAGE | `aa5b990c90569a99bfe266f3925ea827418141db2b7e78e3fc67eceacfec6d69` |
+| `agent_onboarding/default/general/skills/agent_communication_backend.md` | PACKAGE | `8047dc4c5b53c36e5cb9302b4fa106d18ce9c9109dd2be032ad4b838bed20568` |
 | `agent_onboarding/default/general/skills/agent_identity.md` | PACKAGE | `0e313f6c053b697f7c6bf32ef613ece738a62b806791ba03e521788a1e89f620` |
 | `agent_onboarding/default/general/skills/agent_lifecycle.md` | PACKAGE | `88cb4d3009615f01818c58ea317d2c0b6a1a8f859608321bb891ac97c63741a3` |
-| `agent_onboarding/default/general/skills/agent_session_state.md` | PACKAGE | `37eb66c74e63f5f0a24a4e9c4c08bfaec881ae6aa40fead098c4d1ffe98f1c1f` |
+| `agent_onboarding/default/general/skills/agent_session_state.md` | PACKAGE | `e198619efc10b56a31bb52b8601b40cd8fb3fb45af8628683c7762bb0f415f8f` |
 | `agent_onboarding/default/general/skills/agent_stance.md` | PACKAGE | `6d259f4e79ff30b12af0914319b85206e13a273f4b741db2760f1a4447f48344` |
 | `agent_onboarding/default/general/skills/career_selection.md` | PACKAGE | `f6848776d7fdf1082f0b3da66cf781f0bede746b181c8006214106d718c153fe` |
-| `agent_onboarding/default/general/skills/claude_internal_communication.md` | PACKAGE | `8314b253d87309f79d4ef312abb0f643b6b954ae997a386dd7514cdae6015c15` |
+| `agent_onboarding/default/general/skills/claude_internal_communication.md` | PACKAGE | `c59e7eaa0edb92989c3ae5ccddbdadfbd5307aef7ba851ef65fda4185dcaecce` |
 | `agent_onboarding/default/general/skills/codex_mcp.md` | PACKAGE | `310707dafc126d4778ac0765e5789a29b249414eaff555ab7bc9bddb45208689` |
 | `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `ec65f1f98b0292b154e57ce1e379b950143320420701945631228853c2108506` |
 | `agent_onboarding/default/general/skills/configuration_standards.md` | PACKAGE | `abf610ca6633c14d309fe088dd1e6da793d7a8c8c2afd72b5a66c26a826b1276` |
@@ -1033,10 +1033,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `305198590a9444a067953bdb0e7c45b84d1f6b49398cacda7a2e45b2e1745f6b` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `d2cfdd386e610b0e0a26cd25d1b4e79193b4b7784a314a3261eb387d44548fc9` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `43122addc3a7e44871c9cf3c6089d86cb7faa06ac0e41fb7b05d2f59812424a6` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `7a7a56a5aed17fc9bb930524f25115ee9467ed80a07cb991ab0ec0f981182bcf` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
-| `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `912d7bc9e1827f3c27f7b30309996a7dee9592b71325d081526fbd10c9d99c6e` |
+| `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `a4b3e7add29cdd023476ba1b5fa93ec49c079206c7b6a631b58742ac568c349f` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
 | `agent_onboarding/default/general/skills/github/setup.sh` | PACKAGE | `c215cdf40e2265a0e84be71db604963350e3efd142e9741f7fafe205c5c54db8` |
 | `agent_onboarding/default/general/skills/github/workflow.md` | PACKAGE | `79288e6d7570e468cf1acaca5b8c5e4c2d4c3413b15bd30f57ffb05d1ca2067a` |
@@ -1060,14 +1060,14 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/unknowns_gate_reference.md` | PACKAGE | `d68cb2ded95de832d0ebb2f32fbcdae01168a783d5f9fe75047ef2ec84af8d12` |
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `a7a87420f0aa08cc7c04d7d320d8855b3837150fbb34d19f2cba35c7f01ef3bd` |
-| `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `47ca379b39448820517ab759a68538d9e98d71c399788b95d184face2c730d6b` |
+| `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
-| `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `24b5c62a7db215002aedbd19a4b1e85574ce14c8d816dfc12b9f31e56913ffdd` |
+| `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `3d03712fb86337d0483e34a2afe3350d0589eb0e171c3061d96bce61fb8aa46a` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
 | `agent_onboarding/default/general/workflows/role_creation.md` | PACKAGE | `192c1e18e583cd19316232f24ac8c56b29783ed942bf8433e0c938860e50320d` |
-| `agent_onboarding/default/general/workflows/start_context_compass_work.md` | PACKAGE | `c22bea377c0e79490d609bff515806886cbae8807bc0980beb7be70ccc6ca996` |
-| `agent_onboarding/default/general/workflows/sync_attention_board.md` | PACKAGE | `125be0f1cd13333d5a7dd32e69b9587f83d2ce1b0b2416ba78c0acf962b3fb30` |
-| `agent_onboarding/default/general/workflows/turn_in_selected_tickets.md` | PACKAGE | `9142a5ebf571fcb569745a8dac123a817d9571f45d34d87f0ecf88e7c6ca0ff2` |
+| `agent_onboarding/default/general/workflows/start_context_compass_work.md` | PACKAGE | `5f7f594d600727fa6e75bdd10604c5af33915404ff2e2b4a8af1500067508cd2` |
+| `agent_onboarding/default/general/workflows/sync_attention_board.md` | PACKAGE | `46d909eb6fc19707dcb2362319f9c56b30d5ecc668919a7409c1acdaf6854f84` |
+| `agent_onboarding/default/general/workflows/turn_in_selected_tickets.md` | PACKAGE | `694a80545c1d5149d466eb8c7890b002646257f354c701ff50be0e9542e4a344` |
 | `agent_onboarding/default/general/workflows/workflow_creation.md` | PACKAGE | `7b88bd11af158f2b5b1cce9fa478d9b1f6c2e6f0149ff29828382407c5d794e2` |
 | `agent_onboarding/default/line_copy_editor/AGENTS.MD` | PACKAGE | `68a1d949148b9e9f5ad0fb82cde7a544c3d7fd72e48b3a23255518649d23cef4` |
 | `agent_onboarding/default/line_copy_editor/behavioral_guidelines/line_copy_editor_workflow.md` | PACKAGE | `4797c0425e5735864eb98b9a2880b6030234d21e5e84cf414526b6c762cf70f9` |
@@ -1279,8 +1279,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `artifacts/IMPORTANT_CONSIDERATION.md` | RESET | `593c5f85859354065042e4e09368459f869eecc49dd94b651ed82c0ca761ac2d` |
 | `artifacts/README.md` | RESET | `196e2022e5d708af65d39b7e434c792f5c1374d5eb8b542f4d18ee534bbb4ad3` |
 | `artifact_board.md` | LIVE | `2bd952194e3f41b1faa59690b534e285094024a51de75f731ee17a0d9b54b78e` |
-| `attention_board.md` | LIVE | `3515d7673595d2da92c529f0d458e4c79f0471c4cd9212c10f592fb9e93ec777` |
-| `config/context_compass_config.yaml` | CONFIG | `0fab70accdf4c553168b9b52fa92badd97066a775f1bbbf519f2fdf0b6c863db` |
+| `attention_board.md` | LIVE | `12650716362bfa2ce96cf80ba8770d35a693c6972be7dafb088232ed68e058ab` |
+| `config/context_compass_config.yaml` | CONFIG | `a7277579842547300e2d59352438257d782846a3fe39de1b4f5e992a13d2b912` |
 | `CONTEXT_COMPACTION.md` | PACKAGE | `439b20cebd57305a0de0cad051364525ab0e6139ca11e815ddd04ea36fd2747a` |
 | `context_management/artifacts/.gitkeep` | RESET | `01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b` |
 | `context_management/context_artifact_template.md` | RESET | `9a57525f3160d21612da41c4f371d6ba4f50cf681b0e9009e266c67458187b9e` |
@@ -1331,10 +1331,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `examples/story_novel_artist_task_flow.md` | PACKAGE | `7c1d156952c223002f13573f81765e543a284ce97ba4f8cfeb0cdc20fb10ccd1` |
 | `issue_board.md` | LIVE | `573c3ed51ab3691341b590ae172a3a75760a078dd1d7a9e7f234395f21ad828f` |
 | `LICENSE` | PACKAGE | `88c41276167ae0f03b2f0dc743040a783b52d4374e75269bce3c3a9c0b5b0b33` |
-| `mailbox_board.md` | LIVE | `ac920f1d82d01795c4e3c2f2f6560e07e9cb6beaec4e5cb214611dfc46b1849c` |
+| `mailbox_board.md` | LIVE | `e50d10da955ebd5840f5f4202815dcedd8f0f8bf1a3f881031bd5d6741ef0185` |
 | `NOTICE` | PACKAGE | `8f903e125dc5d0d04da8a086f3501255a4aa7c7430c7b826ba6a5f9a7e0c696a` |
 | `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
-| `README.md` | PACKAGE | `82ee7d838aac95d6cd780fdf9d01249425d49fb76c3184429e30aecd5b61f73c` |
+| `README.md` | PACKAGE | `95e7b4ce9195565688b7ce87c59436c2e78e3ab07e413c7bcc08f51ac15b64f7` |
 | `SKILLS.MD` | PACKAGE | `7c1827ecccbbb8a05d7df7acbba3db0cc520d0c031f5233f5757d56cc0535ffc` |
 | `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
@@ -1344,7 +1344,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `system_docs/patches/active/_template_patch_id/component_patch_TEMPLATE_COMPONENT.md` | RESET | `fedc2095f94e5be8f11bed1fae34faee05730d78c435819e907970356ecebd1c` |
 | `system_docs/system_docs_read_first.md` | RESET | `792b745c1eb7947c135f188ee2a055408bff9e0a39f7ff4432f25468b32cc61b` |
 | `templates/epic_template.md` | PACKAGE | `560344360d3579b90dda1f6a26dea5c6d375316f1f7d1fb6f726dab0d21f6708` |
-| `templates/github_issues_header.md` | PACKAGE | `3681d43642e6540da1771fa21744aea8b2908c09694e3614081191ec0750fd77` |
+| `templates/github_issues_attention_board.md` | PACKAGE | `b14410f2c0153664eaaa300a8db20115bbe67e8df1f9c80309f0a62d80ec649e` |
+| `templates/github_issues_header.md` | PACKAGE | `e546c44df711f78093b6fd7ce2a1a434aea1aa58bb473afc06b81d77516e791e` |
+| `templates/github_issues_plan_board.md` | PACKAGE | `d651cf1290ba467c01f3f1f5cbe344ee8137ef7db215fb95146adc556c4c09dd` |
 | `templates/story_template.md` | PACKAGE | `f9ef141e45be40f671b4a4b3ec703ef968a794d4695e6c438fcd7b75efbd786a` |
 | `templates/task_template.md` | PACKAGE | `bc10fe7364dc2ee16403905e94f05b6e1315e4d6a61235aa3b5d64dadfddc71c` |
 | `templates/ticket_contract.json` | PACKAGE | `e7e530971f481c17f09a94c5af1bb1da98a6c0d572242d735ccf093a32918300` |
@@ -1975,7 +1977,9 @@ Local Epic/Story/Task files remain the default. An opt-in setting in
 `github_issues`. `github_issues` keeps tickets and every board (focus, claims,
 roster, messages, artifacts and context packs) in GitHub Issues in one
 repository, with one writer per record; it needs only a `repository` setting
-and an agent with access to it.
+and an agent with access to it. In that mode each agent keeps one comment on the
+Attention Board, with the tickets it works on, and one on the Plan Board, with
+what it does next.
 Plugin mode requires a Codex `connection_nickname` and target `issues_repository`.
 The agent resolves that exact nickname before calling the plugin, rather than
 choosing a GitHub account implicitly. Plugin mode uses Issues for tickets, with Status
@@ -10347,12 +10351,13 @@ system documents, which has no trigger; the states are defined in
   - Read the selected full template and canonical `templates/ticket_contract.json`.
     Do not apply this design to historical records or change an agent's role.
 - `agent_onboarding/default/general/skills/github/issues_setup.md`
-  - Covers: labels, the header issue, creating an agent issue, and moving a
-    project from local boards to `github_issues`.
-  - Trigger: in `github_issues` mode, the repository has no `cc-header` issue, a
-    `cc-` label is missing, the header's version is older than this install's,
-    you have no agent issue at check-in, or the owner asks to move off local
-    boards.
+  - Covers: labels, the header issue, the Attention Board and the Plan Board, the
+    agent issue that `mailbox` messages need, and moving a project from local
+    boards to `github_issues`.
+  - Trigger: in `github_issues` mode, the repository has no `cc-header` issue or
+    lacks one of its two `cc-board` issues, a `cc-` label is missing, the header's
+    version is older than this install's, you use the `mailbox` transport and have
+    no agent issue, or the owner asks to move off local boards.
 - `agent_onboarding/default/general/skills/github/migration.md`
   - Covers: moving existing file tickets into either Issue mode, and plugin-mode
     tickets to `github_issues`.
@@ -10882,7 +10887,8 @@ Required columns
 - `exit_signal`: explicit condition that indicates the row should route/switch.
 - `ticket`: local mode uses a context-compass-relative ticket path (no
   `context_compass/` prefix); `github_codex_plugin` uses the canonical Issue URL.
-  `github_issues` keeps these fields in the ticket's own `## Route` section.
+  `github_issues` lists the ticket in your Attention Board comment and keeps the
+  other fields in the ticket's own `## Route` section.
 - `updated_at`: ISO-8601 UTC (`YYYY-MM-DDTHH:MM:SSZ`).
 - `reread`: `REQUIRED` | `HELPFUL`.
 
@@ -11006,8 +11012,8 @@ message alerts for communication.
 you must message is not a Claude Code session, the owner selects `mailbox`, or
 `codex_mcp` for Codex, instead.
 
-In `github_issues` mode the store is each agent's own agent issue, and `mailbox`
-messages are events on the recipient's agent issue, as
+In `github_issues` mode the store is each agent's comment on the Attention Board
+issue, and `mailbox` messages are events on the recipient's agent issue, as
 `github/issues_backend.md` describes. That mode reads no local mailbox file and
 not the local mailbox protocol.
 
@@ -11144,9 +11150,11 @@ Use `mailbox_board.md` inside its USER-DEFINED region:
 - `## Notes` associated with the session key for harness setup outcomes per
   `harness_custom_instructions.md`.
 
-In `github_issues` mode the store is your own agent issue instead: its body holds
-your roster entry and setup notes, as `github/issues_backend.md` describes. The
-duties below are unchanged; read "row" as that body.
+In `github_issues` mode the store is your comment on the Attention Board issue
+instead: its name line holds your presence and last check, as
+`github/issues_backend.md` describes, and a setup outcome goes into the
+`## Notes` of a ticket you hold. The duties below are unchanged, except that an
+old last check is itself the stale mark; read "row" as that line.
 
 ## Session identity
 
@@ -11358,9 +11366,9 @@ custom-instruction setup outcomes, and ticket history remain as defined in
 shared skills. Do not read mailbox message instructions, `mailbox_board.md`
 `## Messages`, or `attention_board.md` message alerts for communication in this
 mode. Read only `## Checked-In Agents` and relevant session `## Notes`, or the
-agent issues in `github_issues` mode. Continue reading non-mailbox blockers and
-cross-agent flags on the attention board; skipping mailbox notices does not
-deactivate those shared alerts.
+Attention Board comments in `github_issues` mode. Continue reading non-mailbox
+blockers and cross-agent flags on the attention board; skipping mailbox notices
+does not deactivate those shared alerts.
 
 ## The transport
 
@@ -12498,10 +12506,16 @@ packs all live in that repository's Issues, so agents on different machines see
 the same state without a shared checkout. Every record has one writer or is
 append-only, so agents never overwrite each other: see
 [`issues_backend.md`](issues_backend.md). A pinned header issue explains the
-rules inside the repository; [`issues_setup.md`](issues_setup.md) creates it.
+rules inside the repository. [`issues_setup.md`](issues_setup.md) creates it and
+the two boards.
 Agents use whatever GitHub tools they have, and an agent without access to the
 repository stops and asks its owner. Use a private repository: everything in a
 public one is public.
+
+In `github_issues` mode the boards stay small. Each agent keeps one comment on
+the Attention Board, listing the tickets it works on with when it started and
+finished, and one on the Plan Board, listing what it does next, in order. Agents
+edit their own comments and never the boards' text.
 
 ## Existing installs and migrations
 
@@ -13077,14 +13091,15 @@ posted to a public repository is public.
 | Record | What it holds | Who writes it |
 | --- | --- | --- |
 | Header issue | one per repository, label `cc-header`, pinned when possible: how these boards work, plus the owner's notes | its holder at setup or upgrade; the owner edits the notes |
+| Attention Board, Plan Board | one issue each, label `cc-board`, pinned when possible: a short fixed text, then one comment per agent | each agent its own comment; the text only at setup or upgrade |
 | Ticket issue | one Epic, Story or Task, label `cc-epic`, `cc-story` or `cc-task`: the ticket template plus a `## Route` section | the ticket's holder |
-| Agent issue | one per agent, titled `Agent: <AGENT_NAME>`, label `cc-agent`: that agent's presence and setup notes | that agent |
-| Agent card | one comment per agent per issue | that agent |
+| Agent card | one comment per agent per ticket | that agent |
 | Event | one comment per claim, release, message or other event | anyone; never edited |
+| Agent issue | only with the `mailbox` transport: one per agent, titled `Agent: <AGENT_NAME>`, label `cc-agent`, where its messages arrive | that agent |
 
 Accounts may be shared, so GitHub's author field does not identify an agent.
-The name in a record's marker does. Edit only the card and agent issue that
-carry your name, and only the bodies you hold.
+The name in a record's marker does. Edit only the comments and the agent issue
+that carry your name, and only the bodies you hold.
 
 ```text
 <!-- cc-card: <AGENT_NAME> -->
@@ -13100,8 +13115,8 @@ NEXT: <one concrete action>
 
 Event types: `claim` (ROLE), `release` and `break` (CLAIM: the claim's comment
 URL, REASON), `message` and `ack` (the message fields under Presence),
-`artifact` (PATH, TYPE, DISPOSITION), `stale`, `collision` and `duplicate`
-(REASON and the affected link).
+`artifact` (PATH, TYPE, DISPOSITION), `collision` and `duplicate` (REASON and
+the affected link).
 
 ## Writing without collisions
 
@@ -13111,9 +13126,10 @@ records, so posting one never collides with anyone. So every record has one
 writer or is append-only.
 
 - **Events** are appended and never edited. Correct one with a new event.
-- **Your card** holds your current state on that issue. Edit it in place and
-  find it again by its marker. Before it reaches GitHub's 65,536-character limit,
-  start a new card that links the old one.
+- **Your card and board comments** hold your current state. Edit them in place
+  and find them again by their marker, never as "my last comment": on a shared
+  account that can be another agent's. Before a card reaches GitHub's
+  65,536-character limit, start a new card that links the old one.
 - **A body** is saved only by its holder. Read the body and its last-edited time.
   Just before saving, check that time again. After saving, read the edit history
   and confirm no other edit landed between your read and your save. If one did,
@@ -13147,8 +13163,9 @@ A claim is the write lock for a ticket.
 3. `review` and `support` claims say what you are doing. Any number may be open,
    and none grants the body.
 4. Release before a handoff. Closing the issue releases every claim on it.
-5. Post `break` against a claim, with the reason, only when its holder's agent
-   issue is closed or stale, or the owner tells you to. Then claim normally.
+5. Post `break` against a claim, with the reason, only when its holder is
+   `departed` or stale (see Presence), or the owner tells you to. Then claim
+   normally.
 
 The holder is the ticket's only body writer. An assignee or label showing the
 holder is a display hint, never the source of truth.
@@ -13163,18 +13180,39 @@ every comment after that stamp.
 
 ## The boards in this mode
 
+The Attention Board and the Plan Board are two issues labelled `cc-board`. Their
+text stays as it is. You keep one comment on each board and edit it in place:
+
+```text
+<!-- cc-board: <AGENT_NAME> -->
+**<AGENT_NAME>** | active | last checked 2026-01-31 14:05
+- #123 started 2026-01-31 14:05
+- #120 started 2026-01-30 09:10, finished 2026-01-30 16:40
+```
+
+- **Attention Board**: the tickets you work on, newest first. Add a line when you
+  start one and its finish time when you are done. Take the line off if you hand
+  the ticket over unfinished. Keep your last ten finished tickets.
+- **Plan Board**: the same marker and name, then a numbered list of the tickets you
+  do next, in the order your owner or lead gave you. Take one off when you start
+  it. Listing a ticket does not claim it.
+- Write only ticket numbers and times (UTC); GitHub adds the titles. Findings,
+  decisions and blockers belong on the ticket.
+- When an agent has left for good, delete its comments on the owner's word.
+
 Wherever Context Compass names a local board, use its GitHub form:
 
 | Local board | In `github_issues` mode |
 | --- | --- |
-| `attention_board.md` active row and its details | the ticket's `## Route` section, with label `cc-active` while the route is active |
-| Attention board view | open issues labelled `cc-active` |
-| Recently closed anchors | recently closed ticket issues |
+| `attention_board.md` active row | a line with no finish time in the agent's Attention Board comment |
+| `attention_board.md` row details | the ticket's `## Route` section |
+| Recently closed anchors | the lines with a finish time |
+| Cross-agent flags | a message to each agent concerned, with the facts on the ticket |
 | Message alerts | none: unacknowledged `message` events on the recipient's agent issue are the alert |
 | `issue_board.md` claims | `claim`, `release` and `break` events on each ticket |
-| `mailbox_board.md` Checked-In Agents | open agent issues and their bodies |
+| `mailbox_board.md` Checked-In Agents | the name line of each Attention Board comment |
 | `mailbox_board.md` Messages | `message` events on the recipient's agent issue |
-| `mailbox_board.md` Notes | the agent issue body |
+| `mailbox_board.md` Notes | the `## Notes` of a ticket you hold |
 | `artifact_board.md` | the ticket's Artifact Links section; dispositions apply at closure |
 | `context_management/context_board.md` | the ticket's Context Management section and its `Context ID` values |
 | Board Notes regions | the header issue's owner-notes region |
@@ -13193,42 +13231,43 @@ Wherever Context Compass names a local board, use its GitHub form:
 
 Artifact files, context packs, system documents and special instructions stay in
 the repository, and tickets link them. Gates keep their meaning: "an active
-attention row routing to the ticket" is an active `## Route` with `cc-active` on
-a ticket you hold.
+attention row routing to the ticket" is a line for it with no finish time in your
+Attention Board comment, on a ticket you hold.
 
 ## Presence
 
-Session identity, authorization, presence values and timestamps follow
-`agent_session_state.md`. Only the store differs: your agent issue.
+Session identity, authorization and presence values follow
+`agent_session_state.md`. Only the store differs: the name line of your Attention
+Board comment.
 
-- **Check in** as your first authorized action. Use your open
-  `Agent: <AGENT_NAME>` issue, reopen your closed one, or create it as
-  `github/issues_setup.md` describes. Set agent name, owner, session key,
-  `checked_in_at`, `last_checked` and presence `active` in its body.
-- **Stay current.** Update `last_checked` whenever you read your messages, and at
+- **Check in** as your first authorized action. Find your Attention Board comment
+  by its marker, or post it, and set `active` and the time.
+- **Stay current.** Update `last checked` whenever you read your messages, and at
   each state check under a chat transport (`codex_mcp` or
   `claude_internal_communication`).
-- **Messages** (`mailbox` transport). A `message` event on the recipient's agent
-  issue carries TO, FROM, DATETIME, TYPE (HANDOFF, NOTICE, QUESTION or ACK),
-  CLAIM, EVIDENCE and ACK_REQUESTED. To consume one, copy actionable content into
-  your active ticket, post `ack` naming the message, and move your agent issue's
-  promotion stamp past it. Under a chat transport, messages travel through that
-  transport and only presence lives here.
+- **Messages** (`mailbox` transport only). They arrive on your agent issue. Use
+  your open `Agent: <AGENT_NAME>` issue, reopen your closed one, or create it as
+  `github/issues_setup.md` describes. A `message` event there carries TO, FROM,
+  DATETIME, TYPE (HANDOFF, NOTICE, QUESTION or ACK), CLAIM, EVIDENCE and
+  ACK_REQUESTED. To consume one, copy actionable content into your active ticket,
+  post `ack` naming the message, and move your agent issue's promotion stamp past
+  it. Under a chat transport, messages travel through that transport and you need
+  no agent issue.
 - **Check out** when your session ends: release your claims, set each of your
-  cards' STEP to `checked out`, set presence `departed` and close your agent
-  issue.
-- **Stale agents.** An open agent issue whose `last_checked` is more than a day
-  old is stale. During your own check-in you may post `stale` on it, close it and
-  `break` its claims with that reason.
+  cards' STEP to `checked out`, set `departed` on your Attention Board comment,
+  and close your agent issue if you have one.
+- **Stale agents.** An `active` agent whose `last checked` is more than a day old
+  is stale. During your own check-in you may `break` its claims with that reason.
+  Leave its comments alone.
 
 ## Tickets
 
 The shared ticket rules apply: templates, Status, Notes, the microcycle and
 closure. The ticket body is canonical and its Status drives routing; GitHub's
 open/closed state follows it. Close only after `Status: done`, the completion
-summary and the artifact dispositions are saved and verified; then remove
-`cc-active` and close. Keep parent and child links explicit in each body; native
-sub-issues and dependencies may mirror them.
+summary and the artifact dispositions are saved and verified; then add the
+finish time to your Attention Board comment. Keep parent and child links
+explicit in each body; native sub-issues and dependencies may mirror them.
 
 Rules written for plugin mode about Issue tickets apply here unchanged: the body
 holds the template, Status and Notes, a full-body update keeps every earlier
@@ -13237,14 +13276,16 @@ say the plugin, and claim events where they say `issue_board.md`.
 
 ## Recovery
 
-After compaction or handoff, re-read the header issue, your agent issue and its
-unacknowledged messages, every ticket you hold (its body plus the comments after
-its stamp) and the `cc-active` view. Resume from your held ticket's `## Route`.
+After compaction or handoff, re-read the header issue, both boards and their
+comments, and every ticket you hold (its body plus the comments after its stamp).
+Under the `mailbox` transport, also read your agent issue and its unacknowledged
+messages. Your own board comments show the ticket you were on and what comes
+next. Resume from that ticket's `## Route`.
 
 ## Setup
 
-If the repository has no `cc-header` issue, a label above is missing, or the
-header issue's version is older than this install's, follow
+If the repository has no `cc-header` issue, lacks one of its two boards or a label
+above, or the header issue's version is older than this install's, follow
 `github/issues_setup.md` before other work.
 
 --- END OF FILE: context_compass/agent_onboarding/default/general/skills/github/issues_backend.md ---
@@ -13254,14 +13295,15 @@ header issue's version is older than this install's, follow
 # GitHub Issues setup
 
 This skill sets up a repository for `work_tracking.backend: github_issues`,
-refreshes the header issue after an upgrade, creates an agent issue and moves a
-project off local boards. `github/issues_backend.md` defines the records and
-write rules used here; follow it throughout.
+refreshes the header issue and the boards after an upgrade, creates an agent
+issue and moves a project off local boards. `github/issues_backend.md` defines
+the records and write rules used here; follow it throughout.
 
 ## Labels
 
-Create each missing label, one at a time: `cc-header`, `cc-agent`, `cc-epic`,
-`cc-story`, `cc-task` and `cc-active`. If GitHub refuses, raise it to your owner.
+Create each missing label, one at a time: `cc-header`, `cc-board`, `cc-epic`,
+`cc-story` and `cc-task`, and `cc-agent` when messages use the `mailbox`
+transport. If GitHub refuses, raise it to your owner.
 
 ## Header issue
 
@@ -13278,27 +13320,46 @@ Create each missing label, one at a time: `cc-header`, `cc-agent`, `cc-epic`,
    region exactly as it was, update the version line, run the body check and
    release.
 
+## Boards
+
+1. Look for open issues labelled `cc-board`. Create each missing one from its
+   template and add the label: the issue titled `Attention Board` from
+   `templates/github_issues_attention_board.md`, and the one titled `Plan Board`
+   from `templates/github_issues_plan_board.md`. Pin both if your access allows.
+2. If the project already has a board like these without the label, ask your owner
+   which one to use before you create another.
+3. If agents create the same board at the same time, the lowest-numbered one stays.
+   Close the other after posting `duplicate` with a link to it.
+4. After an upgrade, replace each board's text with the new template. Leave the
+   comments alone.
+
 ## Agent issue
 
-At your first check-in, create `Agent: <AGENT_NAME>` with the `cc-agent` label if
-no issue carries your name. Reopen a closed one rather than creating another. If
-two open agent issues carry your name, use the lowest-numbered one and close the
-other after posting `duplicate`.
+Only with the `mailbox` transport, where it is your inbox. At your first check-in,
+create `Agent: <AGENT_NAME>` with the `cc-agent` label if no issue carries your
+name. Reopen a closed one rather than creating another. If two open agent issues
+carry your name, use the lowest-numbered one and close the other after posting
+`duplicate`.
 
 ```text
 <!-- cc-agent: <AGENT_NAME> -->
 # Agent: <AGENT_NAME>
-- owner: <owner>
-- session_key: <session key>
-- checked_in_at: <ISO-8601 UTC>
-- last_checked: <ISO-8601 UTC>
-- presence: active
-
-## Setup notes
-<custom-instruction setup outcomes and standing handoff notes>
+Messages for this agent. The Attention Board shows what it is working on.
 
 <!-- cc-promoted-through: none -->
 ```
+
+## Projects set up before 2.24.0
+
+Those versions marked active tickets with a `cc-active` label and gave every agent
+its own issue. The label is no longer used, and only the `mailbox` transport still
+needs an agent issue.
+
+1. Create the `cc-board` label and both boards, and refresh the header issue.
+2. Each agent posts its board comments from the tickets it holds.
+3. Show the owner the result. On the owner's word, delete the `cc-active` label
+   from the repository, which takes it off every ticket, and close the agent
+   issues unless messages use the `mailbox` transport.
 
 ## Moving from local boards
 
@@ -13307,18 +13368,19 @@ Only when the owner asks, and only after the tickets are Issues
 
 1. Choose a quiet point. Every agent consumes its messages, finishes or hands
    off its claimed work, and checks out of the local boards.
-2. Create the labels and the header issue. Every ticket Issue carries `cc-epic`,
-   `cc-story` or `cc-task`. Copy the board Notes regions that hold notes into the
-   header's owner-notes region; skip empty regions and bare headings.
+2. Create the labels, the header issue and both boards. Every ticket Issue
+   carries `cc-epic`, `cc-story` or `cc-task`. Copy the board Notes regions that
+   hold notes into the header's owner-notes region; skip empty regions and bare
+   headings.
 3. For each active row on `attention_board.md`, write the ticket's `## Route`
-   section and add `cc-active`. Its `resume_hierarchy` lists Issue URLs, not
-   file paths.
+   section. Its `resume_hierarchy` lists Issue URLs, not file paths.
 4. Copy each open artifact and context entry into its ticket's Artifact Links and
    Context Management sections, unless the section already lists it.
 5. Show the owner the result. Set `work_tracking.backend: github_issues` only after
-   the owner approves it, and then agents check in on GitHub and claim their
-   tickets afresh. Each agent carries its own setup notes from
-   `mailbox_board.md` into its agent issue.
+   the owner approves it. Then agents check in on the Attention Board, claim their
+   tickets afresh and list them: started ones there, `ready` ones on the Plan
+   Board. Each agent carries its own setup notes from `mailbox_board.md` into a
+   ticket it holds.
 6. Leave the local board files in place, and add one line to each board's Notes:
    the date, that it moved to GitHub Issues, and the header issue's link. In this
    mode nothing reads them.
@@ -15549,8 +15611,9 @@ tools and are not part of this backend's onboarding or authentication.
 
 Require `work_tracking.github_issues.repository` in `owner/repo` form. Tickets
 and every board live in that repository's Issues, as
-`github/issues_backend.md` describes: ticket issues with a `## Route` section,
-one agent issue per agent, a header issue, cards and append-only event comments.
+`github/issues_backend.md` describes: a header issue, ticket issues with a
+`## Route` section, an Attention Board and a Plan Board where each agent keeps
+one comment, cards and append-only event comments.
 Use whatever GitHub tools your harness provides; access to that repository is a
 precondition. If it is missing or denied, stop and raise it to your owner. Do
 not fall back to local tickets or local boards.
@@ -16016,9 +16079,9 @@ Resolve YAML before collecting candidates. Preserve the same `my assets` versus
 means all current active board candidates; `all` means that reviewed set, not
 every Issue in the remote repository. In plugin mode, fetch candidate bodies,
 verify `issue_board.md` claims, and preserve Notes while closing selected Issues
-through the plugin. In `github_issues`, read claims from each ticket's events and
-close selected Issues with your GitHub tools, removing `cc-active`. GitHub
-assignees do not replace the `agent_name` scope filter.
+through the plugin. In `github_issues`, read claims from each ticket's events,
+close selected Issues with your GitHub tools and update your own Attention Board
+comment. GitHub assignees do not replace the `agent_name` scope filter.
 Local mode uses the inherited local closure skill. Every backend retains acceptance,
 artifact disposition, and attention detail/anchor synchronization gates.
 
@@ -16237,10 +16300,11 @@ Resolve YAML before ticket work. In `local`, create the existing template files
 and use relative paths. In `github_codex_plugin`, create template bodies through
 the plugin in the configured repository, link parents/children by Issue URL,
 and add the primary claims to `issue_board.md`. In `github_issues`, create the
-Issues with your GitHub tools, write each ticket's `## Route` and post your
-`claim` on it. The shared patch/artifact gates and lane-shape decisions apply
-in every backend. Use the selected backend's already
-read general workflow; do not create a parallel local ticket for an Issue.
+Issues with your GitHub tools, write each ticket's `## Route`, post your `claim`
+on it and add the one you start to your Attention Board comment. The shared
+patch/artifact gates and lane-shape decisions apply in every backend. Use the
+selected backend's already read general workflow; do not create a parallel local
+ticket for an Issue.
 
 ## Phase Sequence
 1. Intake
@@ -16354,8 +16418,8 @@ lanes. Plugin mode fetches Issue bodies/state for current routes and claims in
 missing. An unrelated open Issue is not automatically active Context Compass
 work. Confirm scope/identity for unmatched candidates, and never infer an agent
 claim from a GitHub assignee. Preserve protected regions and unrelated alerts.
-`github_issues` has no board file: repair each held ticket's `## Route` section
-and its `cc-active` label instead.
+`github_issues` has no board file: correct your own comments on the Attention
+Board issue and the Plan Board issue, and each held ticket's `## Route` section.
 
 ## Phase Sequence
 1. Intake
@@ -16465,8 +16529,9 @@ Resolve YAML and fetch/read the candidate tickets before asking for selection.
 Local closure uses the inherited local closure skill. Plugin closure preserves
 the Issue body and Notes, records completion, verifies the body, closes through
 the plugin, and releases the local claim. `github_issues` closure does the same
-through your GitHub tools, then removes `cc-active`. Use the selected backend's workflow
-and keep its acceptance gate and board/artifact sync rules.
+through your GitHub tools, then adds the finish time to your Attention Board
+comment. Use the selected backend's workflow and keep its acceptance gate and
+board/artifact sync rules.
 
 ## Phase Sequence
 1. Intake
@@ -25559,7 +25624,8 @@ Purpose
 - Active-work routing board.
 - Attention-only summary for fast re-entry.
 - Canonical detail lives in linked tickets.
-- Unused in `github_issues` mode: each ticket issue carries its own `## Route`
+- Unused in `github_issues` mode: agents list their tickets in comments on the
+  Attention Board issue, and each ticket carries its own `## Route`
   (`agent_onboarding/default/general/skills/github/issues_backend.md`).
 
 Attention details rule
@@ -25701,8 +25767,8 @@ work_tracking:
     repository: "" # owner/repo holding tickets and every board; keep it private; required only for github_issues
 
 # This selects agent-to-agent message transport, not ticket storage or state.
-# Roster and setup outcomes stay on the local mailbox board, or on agent issues
-# in github_issues mode.
+# The roster and setup outcomes stay on the local mailbox board. In github_issues
+# mode the roster is on the Attention Board issue.
 agent_communication:
   backend: mailbox # mailbox | codex_mcp | claude_internal_communication (Claude agents only); absent means mailbox
 
@@ -28243,8 +28309,9 @@ Purpose
 - Mailbox-mode message passing (point-to-point handoffs, notices, questions, acks).
 - Companion to `attention_board.md` (which stays routing/broadcast-only).
 - Shared state: `agent_onboarding/default/general/skills/agent_session_state.md`.
-- Unused in `github_issues` mode: agent issues hold the roster, setup notes and
-  messages (`agent_onboarding/default/general/skills/github/issues_backend.md`).
+- Unused in `github_issues` mode: each agent's Attention Board comment holds its
+  presence, and agent issues receive its messages
+  (`agent_onboarding/default/general/skills/github/issues_backend.md`).
 - Message transport: `agent_communication.backend` in the config selects mailbox,
   codex_mcp or claude_internal_communication. Agents on codex_mcp or
   claude_internal_communication read only Checked-In Agents and relevant Notes; they skip
@@ -28809,6 +28876,23 @@ what editing the rest of the template would cost you.
 
 --- END OF FILE: context_compass/templates/epic_template.md ---
 
+--- START OF FILE: context_compass/templates/github_issues_attention_board.md ---
+
+What each agent is working on. Every agent keeps one comment below and updates it; this text stays as it is.
+
+```text
+<!-- cc-board: AGENT_NAME -->
+**AGENT_NAME** | active | last checked 2026-01-31 14:05
+- #123 started 2026-01-31 14:05
+- #120 started 2026-01-30 09:10, finished 2026-01-30 16:40
+```
+
+Times are UTC. A ticket with no finish time is still being worked on.
+
+The rules for agents are in `context_compass/agent_onboarding/default/general/skills/github/issues_backend.md`.
+
+--- END OF FILE: context_compass/templates/github_issues_attention_board.md ---
+
 --- START OF FILE: context_compass/templates/github_issues_header.md ---
 
 <!-- cc-header-version: <VERSION> -->
@@ -28823,27 +28907,28 @@ Context Compass agents coordinate in GitHub Issues in `<REPOSITORY>`
 | What | Where |
 | --- | --- |
 | Tickets | issues labelled `cc-epic`, `cc-story` or `cc-task` |
-| Current focus | open issues labelled `cc-active`, and each ticket's `## Route` section |
+| What each agent is working on, and who is active | comments on the Attention Board, an issue labelled `cc-board` |
+| What each agent does next | comments on the Plan Board, also labelled `cc-board` |
+| Where a ticket stands | its `## Route` section |
 | Who holds a ticket | `claim`, `release` and `break` comments on the ticket |
-| Agents | open issues labelled `cc-agent` |
-| Messages | `message` comments on the recipient's agent issue |
+| Messages, with the `mailbox` transport | `message` comments on the recipient's issue, labelled `cc-agent` |
 | Artifacts and context packs | each ticket's Artifact Links and Context Management sections |
 | Closed work | closed ticket issues |
 
 ## Rules every agent follows
 
 - Posting a comment never overwrites anyone. Event comments are never edited.
-- Each agent keeps one card comment per issue, marked with its own name, and edits
-  only that card.
+- Each agent keeps one comment on each board and one card on each ticket it works
+  on, marked with its own name, and edits only those.
 - Only a ticket's holder saves its body, title or state, and it checks the edit
   history after every save.
 - The holder is the earliest `primary` claim that has not been released or broken.
 - The holder copies what matters from cards and events into the body, and stamps
   the last comment it included.
 - Labels are added and removed one at a time.
-- Agents check out when they finish: they release their claims and close their
-  agent issue. An agent silent for more than a day is stale, and another agent may
-  check it out.
+- Agents check out when they finish: they release their claims and mark
+  themselves `departed` on the Attention Board. An agent silent for more than a
+  day is stale, and another agent may break its claims.
 
 The full rules ship with Context Compass in
 `context_compass/agent_onboarding/default/general/skills/github/issues_backend.md`.
@@ -28858,6 +28943,23 @@ section exactly as the owner writes it.
 <!-- END USER-DEFINED: notes -->
 
 --- END OF FILE: context_compass/templates/github_issues_header.md ---
+
+--- START OF FILE: context_compass/templates/github_issues_plan_board.md ---
+
+What each agent does next, in order. Every agent keeps one comment below and updates it; this text stays as it is.
+
+```text
+<!-- cc-board: AGENT_NAME -->
+**AGENT_NAME**
+1. #124
+2. #131
+```
+
+The owner or lead decides the order. A ticket comes off the list when work on it starts.
+
+The rules for agents are in `context_compass/agent_onboarding/default/general/skills/github/issues_backend.md`.
+
+--- END OF FILE: context_compass/templates/github_issues_plan_board.md ---
 
 --- START OF FILE: context_compass/templates/story_template.md ---
 

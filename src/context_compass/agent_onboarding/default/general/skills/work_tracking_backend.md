@@ -57,8 +57,9 @@ tools and are not part of this backend's onboarding or authentication.
 
 Require `work_tracking.github_issues.repository` in `owner/repo` form. Tickets
 and every board live in that repository's Issues, as
-`github/issues_backend.md` describes: ticket issues with a `## Route` section,
-one agent issue per agent, a header issue, cards and append-only event comments.
+`github/issues_backend.md` describes: a header issue, ticket issues with a
+`## Route` section, an Attention Board and a Plan Board where each agent keeps
+one comment, cards and append-only event comments.
 Use whatever GitHub tools your harness provides; access to that repository is a
 precondition. If it is missing or denied, stop and raise it to your owner. Do
 not fall back to local tickets or local boards.

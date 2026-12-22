@@ -14,9 +14,11 @@ Use `mailbox_board.md` inside its USER-DEFINED region:
 - `## Notes` associated with the session key for harness setup outcomes per
   `harness_custom_instructions.md`.
 
-In `github_issues` mode the store is your own agent issue instead: its body holds
-your roster entry and setup notes, as `github/issues_backend.md` describes. The
-duties below are unchanged; read "row" as that body.
+In `github_issues` mode the store is your comment on the Attention Board issue
+instead: its name line holds your presence and last check, as
+`github/issues_backend.md` describes, and a setup outcome goes into the
+`## Notes` of a ticket you hold. The duties below are unchanged, except that an
+old last check is itself the stale mark; read "row" as that line.
 
 ## Session identity
 

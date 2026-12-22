@@ -20,6 +20,8 @@ GENERAL = "agent_onboarding/default/general/"
 BACKEND_SKILL = GENERAL + "skills/github/issues_backend.md"
 SETUP_SKILL = GENERAL + "skills/github/issues_setup.md"
 HEADER = "templates/github_issues_header.md"
+ATTENTION = "templates/github_issues_attention_board.md"
+PLAN = "templates/github_issues_plan_board.md"
 MIGRATION = GENERAL + "skills/github/migration.md"
 LOCAL_BOARD_READS = {
     "attention_board.md", "mailbox_board.md", "issue_board.md",
@@ -30,6 +32,19 @@ LOCAL_BOARD_READS = {
 
 def read(path):
     return (PKG_ROOT / path).read_text(encoding="utf-8")
+
+
+def section(path, heading):
+    """One '## ' section of a shipped document, with its line breaks flattened."""
+    return " ".join(read(path).split(f"\n## {heading}\n", 1)[1].split("\n## ", 1)[0].split())
+
+
+def shipped_text():
+    """Every shipped instruction or setting file and its text, without the generated manifest."""
+    for path in sorted(PKG_ROOT.rglob("*")):
+        rel = path.relative_to(PKG_ROOT).as_posix()
+        if path.suffix.lower() in (".md", ".yaml") and rel != "MANIFEST.md":
+            yield rel, path.read_text(encoding="utf-8")
 
 
 def route(role, ticket, communication, event="onboard"):
@@ -84,7 +99,7 @@ def test_setup_is_a_lazy_entry_with_its_own_trigger():
     assert SETUP_SKILL in lazy and SETUP_SKILL not in eager
     index = read(GENERAL + "SKILLS.MD")
     entry = index.split(f"- `{SETUP_SKILL}`", 1)[1].split("\n- `", 1)[0]
-    assert "Covers:" in entry and "Trigger:" in entry and "cc-header" in entry
+    assert "Covers:" in entry and "Trigger:" in entry and "cc-header" in entry and "cc-board" in entry
 
 
 def test_configured_backends_reads_the_new_value(tmp_path):
@@ -113,7 +128,7 @@ def test_backend_skill_describes_mechanics_not_tools():
     for phrase in ("raise the gap to your owner", "no write lock", "last-edited time",
                    "edit history", "one at a time", "65,536", "80 a minute",
                    "earliest `primary` claim", "cc-promoted-through", "<!-- cc-card: <AGENT_NAME> -->",
-                   "<!-- cc-event: <type> <AGENT_NAME> -->", "Check out", "stale", "`cc-active`",
+                   "<!-- cc-event: <type> <AGENT_NAME> -->", "Check out", "stale", "`cc-board`",
                    "agent_session_state.md", "github/issues_setup.md"):
         assert phrase in flat, phrase
     assert not re.search(r"\bgh\b|github_update_issue|github_create_issue|curl|GraphQL|REST", text)
@@ -128,6 +143,93 @@ def test_every_local_board_has_a_github_form(board):
         assert "active only when `work_tracking.backend: github_codex_plugin`" in read(board)
     else:
         assert "Unused in `github_issues` mode" in read(board)
+
+
+def test_each_agent_keeps_one_comment_on_each_board():
+    rules = section(BACKEND_SKILL, "The boards in this mode")
+    for phrase in ("labelled `cc-board`", "one comment on each", "edit it in place",
+                   "<!-- cc-board: <AGENT_NAME> -->", "- **Attention Board**", "- **Plan Board**",
+                   "last ten finished", "Listing a ticket does not claim it", "belong on the ticket"):
+        assert phrase in rules, phrase
+    assert "- #123 started 2026-01-31 14:05 - #120 started 2026-01-30 09:10, finished 2026-01-30 16:40" in rules
+
+
+def test_agents_find_their_comments_by_marker_not_as_the_last_one():
+    """Agents share an account, so "my last comment" can be another agent's."""
+    rules = section(BACKEND_SKILL, "Writing without collisions")
+    card = rules.split("**Your card and board comments**", 1)[1].split(" - **", 1)[0]
+    assert "by their marker" in card and 'never as "my last comment"' in card
+
+
+def test_an_unfinished_line_is_the_active_row_that_allows_work():
+    rules = section(BACKEND_SKILL, "The boards in this mode")
+    assert "| `attention_board.md` active row | a line with no finish time" in rules
+    whole = " ".join(read(BACKEND_SKILL).split())  # the section holds a "## Route" example
+    gate = whole.split('"an active attention row routing to the ticket" is ', 1)[1]
+    assert gate.startswith("a line for it with no finish time in your Attention Board comment")
+    assert "finish time" in section(BACKEND_SKILL, "Tickets")
+    assert "both boards" in section(BACKEND_SKILL, "Recovery")
+
+
+def test_presence_is_on_the_attention_board_and_an_agent_issue_is_only_an_inbox():
+    presence = section(BACKEND_SKILL, "Presence")
+    assert "the name line of your Attention Board comment" in presence
+    assert "**Messages** (`mailbox` transport only)" in presence and "need no agent issue" in presence
+    stale = presence.split("**Stale agents.**", 1)[1]
+    assert "`break` its claims" in stale and "Leave its comments alone" in stale
+    inbox = section(SETUP_SKILL, "Agent issue")
+    assert inbox.startswith("Only with the `mailbox` transport")
+    assert not re.search(r"session_key|checked_in_at|last_checked|presence:", inbox)
+    assert "`cc-agent` when messages use the `mailbox` transport" in section(SETUP_SKILL, "Labels")
+    state = " ".join(read(GENERAL + "skills/agent_session_state.md").split())
+    assert "In `github_issues` mode the store is your comment on the Attention Board" in state
+
+
+@pytest.mark.parametrize("path, purpose", [(ATTENTION, "What each agent is working on"),
+                                           (PLAN, "What each agent does next, in order")])
+def test_board_templates_are_short_and_show_the_comment(path, purpose):
+    text = read(path)
+    flat = " ".join(text.split())
+    assert flat.startswith(purpose) and "this text stays as it is" in flat
+    assert "<!-- cc-board: AGENT_NAME -->\n**AGENT_NAME**" in text
+    assert BACKEND_SKILL in text and len(text) < 900
+    if path == ATTENTION:
+        example = text.split("```text\n", 1)[1].split("```", 1)[0].replace("AGENT_NAME", "<AGENT_NAME>")
+        assert example in read(BACKEND_SKILL), "the board and the rules show different comments"
+
+
+def test_setup_creates_both_boards_but_asks_before_adding_a_second_one():
+    boards = section(SETUP_SKILL, "Boards")
+    for phrase in (f"`{ATTENTION}`", f"`{PLAN}`", "`cc-board`", "Pin", "ask your owner which one to use",
+                   "`duplicate`", "Leave the comments alone"):
+        assert phrase in boards, phrase
+    header = " ".join(read(HEADER).split())
+    assert "the Attention Board" in header and "the Plan Board" in header
+    moving = section(SETUP_SKILL, "Moving from local boards")
+    assert "both boards" in moving and "`ready`" in moving
+
+
+def test_the_old_active_label_is_only_named_where_a_project_drops_it():
+    assert [rel for rel, text in shipped_text() if "cc-active" in text] == [SETUP_SKILL]
+    dropping = section(SETUP_SKILL, "Projects set up before 2.24.0")
+    assert dropping.count("cc-active") == read(SETUP_SKILL).count("cc-active")
+    assert "On the owner's word" in dropping
+
+
+def test_the_comment_boards_exist_only_in_github_issues_mode():
+    """Local boards and the plugin mode keep working as before."""
+    own = {BACKEND_SKILL, SETUP_SKILL, HEADER, ATTENTION, PLAN}
+    named = []
+    for rel, text in shipped_text():
+        for passage in re.split(r"\n\s*\n|\n(?=[-*] |\d+[.)] |\|)", text) if rel not in own else ():
+            if re.search(r"cc-board|Plan Board|Attention Board (?:comment|issue)|on the Attention Board", passage):
+                assert "github_issues" in passage, (rel, passage)
+                named.append(rel)
+    assert named, "no shared document points at the boards, so this checked nothing"
+    for role in sorted(registry(PKG_ROOT)):
+        for ticket in ("local", "github_codex_plugin"):
+            _, eager, _ = route(role, ticket, "claude_internal_communication")
+            assert not eager & own, (role, ticket)
 
 
 def test_header_template_keeps_managed_rules_and_owner_notes_apart():

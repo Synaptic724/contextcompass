@@ -39,8 +39,8 @@ message alerts for communication.
 you must message is not a Claude Code session, the owner selects `mailbox`, or
 `codex_mcp` for Codex, instead.
 
-In `github_issues` mode the store is each agent's own agent issue, and `mailbox`
-messages are events on the recipient's agent issue, as
+In `github_issues` mode the store is each agent's comment on the Attention Board
+issue, and `mailbox` messages are events on the recipient's agent issue, as
 `github/issues_backend.md` describes. That mode reads no local mailbox file and
 not the local mailbox protocol.
 

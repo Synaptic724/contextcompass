@@ -10,9 +10,9 @@ custom-instruction setup outcomes, and ticket history remain as defined in
 shared skills. Do not read mailbox message instructions, `mailbox_board.md`
 `## Messages`, or `attention_board.md` message alerts for communication in this
 mode. Read only `## Checked-In Agents` and relevant session `## Notes`, or the
-agent issues in `github_issues` mode. Continue reading non-mailbox blockers and
-cross-agent flags on the attention board; skipping mailbox notices does not
-deactivate those shared alerts.
+Attention Board comments in `github_issues` mode. Continue reading non-mailbox
+blockers and cross-agent flags on the attention board; skipping mailbox notices
+does not deactivate those shared alerts.
 
 ## The transport
 
