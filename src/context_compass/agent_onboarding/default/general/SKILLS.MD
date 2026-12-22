@@ -169,12 +169,13 @@ system documents, which has no trigger; the states are defined in
   - Read the selected full template and canonical `templates/ticket_contract.json`.
     Do not apply this design to historical records or change an agent's role.
 - `agent_onboarding/default/general/skills/github/issues_setup.md`
-  - Covers: labels, the header issue, creating an agent issue, and moving a
-    project from local boards to `github_issues`.
-  - Trigger: in `github_issues` mode, the repository has no `cc-header` issue, a
-    `cc-` label is missing, the header's version is older than this install's,
-    you have no agent issue at check-in, or the owner asks to move off local
-    boards.
+  - Covers: labels, the header issue, the Attention Board and the Plan Board, the
+    agent issue that `mailbox` messages need, and moving a project from local
+    boards to `github_issues`.
+  - Trigger: in `github_issues` mode, the repository has no `cc-header` issue or
+    lacks one of its two `cc-board` issues, a `cc-` label is missing, the header's
+    version is older than this install's, you use the `mailbox` transport and have
+    no agent issue, or the owner asks to move off local boards.
 - `agent_onboarding/default/general/skills/github/migration.md`
   - Covers: moving existing file tickets into either Issue mode, and plugin-mode
     tickets to `github_issues`.

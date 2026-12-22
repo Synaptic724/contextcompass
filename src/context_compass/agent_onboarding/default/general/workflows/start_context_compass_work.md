@@ -44,10 +44,11 @@ Resolve YAML before ticket work. In `local`, create the existing template files
 and use relative paths. In `github_codex_plugin`, create template bodies through
 the plugin in the configured repository, link parents/children by Issue URL,
 and add the primary claims to `issue_board.md`. In `github_issues`, create the
-Issues with your GitHub tools, write each ticket's `## Route` and post your
-`claim` on it. The shared patch/artifact gates and lane-shape decisions apply
-in every backend. Use the selected backend's already
-read general workflow; do not create a parallel local ticket for an Issue.
+Issues with your GitHub tools, write each ticket's `## Route`, post your `claim`
+on it and add the one you start to your Attention Board comment. The shared
+patch/artifact gates and lane-shape decisions apply in every backend. Use the
+selected backend's already read general workflow; do not create a parallel local
+ticket for an Issue.
 
 ## Phase Sequence
 1. Intake

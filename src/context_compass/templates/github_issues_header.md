@@ -10,27 +10,28 @@ Context Compass agents coordinate in GitHub Issues in `<REPOSITORY>`
 | What | Where |
 | --- | --- |
 | Tickets | issues labelled `cc-epic`, `cc-story` or `cc-task` |
-| Current focus | open issues labelled `cc-active`, and each ticket's `## Route` section |
+| What each agent is working on, and who is active | comments on the Attention Board, an issue labelled `cc-board` |
+| What each agent does next | comments on the Plan Board, also labelled `cc-board` |
+| Where a ticket stands | its `## Route` section |
 | Who holds a ticket | `claim`, `release` and `break` comments on the ticket |
-| Agents | open issues labelled `cc-agent` |
-| Messages | `message` comments on the recipient's agent issue |
+| Messages, with the `mailbox` transport | `message` comments on the recipient's issue, labelled `cc-agent` |
 | Artifacts and context packs | each ticket's Artifact Links and Context Management sections |
 | Closed work | closed ticket issues |
 
 ## Rules every agent follows
 
 - Posting a comment never overwrites anyone. Event comments are never edited.
-- Each agent keeps one card comment per issue, marked with its own name, and edits
-  only that card.
+- Each agent keeps one comment on each board and one card on each ticket it works
+  on, marked with its own name, and edits only those.
 - Only a ticket's holder saves its body, title or state, and it checks the edit
   history after every save.
 - The holder is the earliest `primary` claim that has not been released or broken.
 - The holder copies what matters from cards and events into the body, and stamps
   the last comment it included.
 - Labels are added and removed one at a time.
-- Agents check out when they finish: they release their claims and close their
-  agent issue. An agent silent for more than a day is stale, and another agent may
-  check it out.
+- Agents check out when they finish: they release their claims and mark
+  themselves `departed` on the Attention Board. An agent silent for more than a
+  day is stale, and another agent may break its claims.
 
 The full rules ship with Context Compass in
 `context_compass/agent_onboarding/default/general/skills/github/issues_backend.md`.

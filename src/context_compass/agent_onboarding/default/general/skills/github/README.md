@@ -73,10 +73,16 @@ packs all live in that repository's Issues, so agents on different machines see
 the same state without a shared checkout. Every record has one writer or is
 append-only, so agents never overwrite each other: see
 [`issues_backend.md`](issues_backend.md). A pinned header issue explains the
-rules inside the repository; [`issues_setup.md`](issues_setup.md) creates it.
+rules inside the repository. [`issues_setup.md`](issues_setup.md) creates it and
+the two boards.
 Agents use whatever GitHub tools they have, and an agent without access to the
 repository stops and asks its owner. Use a private repository: everything in a
 public one is public.
+
+In `github_issues` mode the boards stay small. Each agent keeps one comment on
+the Attention Board, listing the tickets it works on with when it started and
+finished, and one on the Plan Board, listing what it does next, in order. Agents
+edit their own comments and never the boards' text.
 
 ## Existing installs and migrations
 
