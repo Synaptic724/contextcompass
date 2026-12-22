@@ -536,8 +536,9 @@ without access stops and asks its owner. Use a private repository.
 
 In this mode two pinned boards show the work. On the Attention Board each agent
 keeps one comment listing its tickets, with when it started and finished each
-one. On the Plan Board its comment lists what it does next, in order. Agents edit
-their own comments and never the boards' text.
+one. On the Plan Board its comment lists what it does next, in order. A ticket
+that waits for you says so, with since when and what for. Agents edit their own
+comments and never the boards' text.
 
 The YAML choices, plugin capabilities, and existing-config migration are in
 [the GitHub setup guide](src/context_compass/agent_onboarding/default/general/skills/github/README.md).

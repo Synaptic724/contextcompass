@@ -151,7 +151,21 @@ def test_each_agent_keeps_one_comment_on_each_board():
                    "<!-- cc-board: <AGENT_NAME> -->", "- **Attention Board**", "- **Plan Board**",
                    "last ten finished", "Listing a ticket does not claim it", "belong on the ticket"):
         assert phrase in rules, phrase
-    assert "- #123 started 2026-01-31 14:05 - #120 started 2026-01-30 09:10, finished 2026-01-30 16:40" in rules
+    assert "- #120 started 2026-01-30 09:10, finished 2026-01-30 16:40" in rules
+
+
+def test_a_ticket_that_waits_for_the_owner_says_so_on_either_board():
+    """The owner sees what needs them, since when and what for, without opening each ticket."""
+    mark = "**waiting for the owner** since 2026-01-31 15:10: "
+    rules = section(BACKEND_SKILL, "The boards in this mode")
+    assert "- #123 started 2026-01-31 14:05, " + mark in rules
+    rule = rules.split("- **Waiting for the owner**", 1)[1].split(" - ", 1)[0]
+    for phrase in ("you hold or filed", "on either board", "the time it started waiting", "what is needed",
+                   "has no line yet, add it", "whose agent has left", "Leave out what the owner has parked",
+                   "once it is settled"):
+        assert phrase in rule, phrase
+    assert mark in read(ATTENTION) and mark in read(PLAN)
+    assert "| What waits for the owner |" in read(HEADER)
 
 
 def test_agents_find_their_comments_by_marker_not_as_the_last_one():
@@ -211,7 +225,7 @@ def test_setup_creates_both_boards_but_asks_before_adding_a_second_one():
 
 def test_the_old_active_label_is_only_named_where_a_project_drops_it():
     assert [rel for rel, text in shipped_text() if "cc-active" in text] == [SETUP_SKILL]
-    dropping = section(SETUP_SKILL, "Projects set up before 2.24.0")
+    dropping = section(SETUP_SKILL, "Projects set up before 2.24.1")
     assert dropping.count("cc-active") == read(SETUP_SKILL).count("cc-active")
     assert "On the owner's word" in dropping
 

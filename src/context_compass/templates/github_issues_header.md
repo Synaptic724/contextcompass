@@ -12,6 +12,7 @@ Context Compass agents coordinate in GitHub Issues in `<REPOSITORY>`
 | Tickets | issues labelled `cc-epic`, `cc-story` or `cc-task` |
 | What each agent is working on, and who is active | comments on the Attention Board, an issue labelled `cc-board` |
 | What each agent does next | comments on the Plan Board, also labelled `cc-board` |
+| What waits for the owner | the lines on either board that say **waiting for the owner** |
 | Where a ticket stands | its `## Route` section |
 | Who holds a ticket | `claim`, `release` and `break` comments on the ticket |
 | Messages, with the `mailbox` transport | `message` comments on the recipient's issue, labelled `cc-agent` |

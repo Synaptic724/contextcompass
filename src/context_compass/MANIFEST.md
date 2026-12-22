@@ -6,7 +6,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 2.24.0 |
+| package_version | 2.24.1 |
 | files | 476 |
 
 ## Lane policy
@@ -166,10 +166,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `43122addc3a7e44871c9cf3c6089d86cb7faa06ac0e41fb7b05d2f59812424a6` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `7a7a56a5aed17fc9bb930524f25115ee9467ed80a07cb991ab0ec0f981182bcf` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `bc28a8b9676d1fd0779a32ef23d22f10d3ed8c34035419f346794320517b9fa9` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `017380b0f6959a937b2997d69b61910891e79d4c97a24b31ca9663f25c669c45` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
-| `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `a4b3e7add29cdd023476ba1b5fa93ec49c079206c7b6a631b58742ac568c349f` |
+| `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
 | `agent_onboarding/default/general/skills/github/setup.sh` | PACKAGE | `c215cdf40e2265a0e84be71db604963350e3efd142e9741f7fafe205c5c54db8` |
 | `agent_onboarding/default/general/skills/github/workflow.md` | PACKAGE | `79288e6d7570e468cf1acaca5b8c5e4c2d4c3413b15bd30f57ffb05d1ca2067a` |
@@ -477,9 +477,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `system_docs/patches/active/_template_patch_id/component_patch_TEMPLATE_COMPONENT.md` | RESET | `fedc2095f94e5be8f11bed1fae34faee05730d78c435819e907970356ecebd1c` |
 | `system_docs/system_docs_read_first.md` | RESET | `792b745c1eb7947c135f188ee2a055408bff9e0a39f7ff4432f25468b32cc61b` |
 | `templates/epic_template.md` | PACKAGE | `560344360d3579b90dda1f6a26dea5c6d375316f1f7d1fb6f726dab0d21f6708` |
-| `templates/github_issues_attention_board.md` | PACKAGE | `b14410f2c0153664eaaa300a8db20115bbe67e8df1f9c80309f0a62d80ec649e` |
-| `templates/github_issues_header.md` | PACKAGE | `e546c44df711f78093b6fd7ce2a1a434aea1aa58bb473afc06b81d77516e791e` |
-| `templates/github_issues_plan_board.md` | PACKAGE | `d651cf1290ba467c01f3f1f5cbe344ee8137ef7db215fb95146adc556c4c09dd` |
+| `templates/github_issues_attention_board.md` | PACKAGE | `ef5a53af6ab6335b184e16b97353b2d7f69c29353c8920d8db409db7bf994497` |
+| `templates/github_issues_header.md` | PACKAGE | `eae17e4000afe6fdf9db7cf1206b0b1089afe8b6f97531af51828cd8a800927f` |
+| `templates/github_issues_plan_board.md` | PACKAGE | `53e83682b41674cd17bcbdea0626670fb1d19211fb49b028a3b40bdd7666336b` |
 | `templates/story_template.md` | PACKAGE | `f9ef141e45be40f671b4a4b3ec703ef968a794d4695e6c438fcd7b75efbd786a` |
 | `templates/task_template.md` | PACKAGE | `bc10fe7364dc2ee16403905e94f05b6e1315e4d6a61235aa3b5d64dadfddc71c` |
 | `templates/ticket_contract.json` | PACKAGE | `e7e530971f481c17f09a94c5af1bb1da98a6c0d572242d735ccf093a32918300` |

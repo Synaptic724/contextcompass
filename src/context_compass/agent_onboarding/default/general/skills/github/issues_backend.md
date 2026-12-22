@@ -113,7 +113,7 @@ text stays as it is. You keep one comment on each board and edit it in place:
 ```text
 <!-- cc-board: <AGENT_NAME> -->
 **<AGENT_NAME>** | active | last checked 2026-01-31 14:05
-- #123 started 2026-01-31 14:05
+- #123 started 2026-01-31 14:05, **waiting for the owner** since 2026-01-31 15:10: which fix to use
 - #120 started 2026-01-30 09:10, finished 2026-01-30 16:40
 ```
 
@@ -123,8 +123,14 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - **Plan Board**: the same marker and name, then a numbered list of the tickets you
   do next, in the order your owner or lead gave you. Take one off when you start
   it. Listing a ticket does not claim it.
-- Write only ticket numbers and times (UTC); GitHub adds the titles. Findings,
-  decisions and blockers belong on the ticket.
+- **Waiting for the owner**: when a ticket you hold or filed needs the owner, say
+  so on its line, on either board, with the time it started waiting and a few
+  words on what is needed. If it has no line yet, add it at the end of your Plan
+  Board list, decisions first. Do the same for a ticket whose agent has left.
+  Leave out what the owner has parked and what must wait for another ticket. Take
+  the words off once it is settled.
+- Otherwise write only ticket numbers and times (UTC); GitHub adds the titles.
+  Findings, decisions and blockers belong on the ticket.
 - When an agent has left for good, delete its comments on the owner's word.
 
 Wherever Context Compass names a local board, use its GitHub form:
