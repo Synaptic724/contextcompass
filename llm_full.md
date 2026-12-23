@@ -891,7 +891,7 @@ from the files themselves, which is the only reason it can be trusted.
 | --- | --- |
 | manifest_version | 1.0.0 |
 | package_version | 3.0.0 |
-| files | 1228 |
+| files | 1230 |
 
 ## Lane policy
 
@@ -913,7 +913,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 
 | class | files | cleanup | update |
 | --- | --- | --- | --- |
-| PACKAGE | 1125 | restore | replace |
+| PACKAGE | 1127 | restore | replace |
 | RESET | 26 | keep listed, remove unlisted | leave alone |
 | INSTANCE | 72 | never touched | never touched |
 | LIVE | 4 | reset managed block | swap managed block |
@@ -927,7 +927,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `AGENTS.MD` | PACKAGE | `c2f078eaf32a86adea27f359b2dbcb80f9e5ed385f6df59a7c3989c3095da9c9` |
 | `agent_onboarding/default/architect/AGENTS.MD` | PACKAGE | `9a47d1c218db3e92f907738ebef4c1b19587bb88046e2b331f063a84252d25a6` |
 | `agent_onboarding/default/architect/README.md` | PACKAGE | `24457dd401160d98074242be5b698a8e23b4eafbf9c2f80f7644f7b165996107` |
-| `agent_onboarding/default/architect/SKILLS.MD` | PACKAGE | `244382dc7cd11b01e3fbd137f1ad820d8bb15479fd6381a98a96ed13a4948cf2` |
+| `agent_onboarding/default/architect/SKILLS.MD` | PACKAGE | `a7f784b68ba0cfcd8ee131722d4acbe4ced32700609d365ae2d1330d7c30f398` |
 | `agent_onboarding/default/architect/skills/cache/access/INDEX.md` | PACKAGE | `b1ec5fe07642e01ccc1248f253303ee882bbb7379a7ddee5885136db92df780d` |
 | `agent_onboarding/default/architect/skills/cache/access/logins_and_sessions.md` | PACKAGE | `5fc9c04c3be81798477f5169dc662ce1140c918291603852d9908ab9e5570d77` |
 | `agent_onboarding/default/architect/skills/cache/access/many_customers_in_one_system.md` | PACKAGE | `1983847c3fa159cc0eb9243f8714696a6dd83d36fb10a408c74d9f9c4c5cb0d3` |
@@ -948,12 +948,13 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/cache/construction/INDEX.md` | PACKAGE | `16161a1fc2f3a3359f3b301c2423d96562704787dc812c0c343a6d1dc91576a8` |
 | `agent_onboarding/default/architect/skills/cache/construction/pattern_language.md` | PACKAGE | `a7c6cb3d4e9db09b80df933b189098f0b28589b6187dddb84842beaa1d6e0f1f` |
 | `agent_onboarding/default/architect/skills/cache/construction/test_driven.md` | PACKAGE | `4d1cc81595e724b2d573796655c757d00df4f8431a63582fce2fa7d698e30208` |
-| `agent_onboarding/default/architect/skills/cache/contracts/api_design.md` | PACKAGE | `ca969492085ec69382375021f2e9b87ed8bce1eef5f2973eb6cb463e646ca0fb` |
+| `agent_onboarding/default/architect/skills/cache/contracts/api_design.md` | PACKAGE | `9bdedf0d149523baf05e11cd5f25c7aecd3cba0a29f0d6dcffba1822f746a349` |
 | `agent_onboarding/default/architect/skills/cache/contracts/aspect_oriented.md` | PACKAGE | `45770016a4aedd1cbc73df3c8757fadf68d4a7274e3e285970eabead8396702b` |
-| `agent_onboarding/default/architect/skills/cache/contracts/component_based.md` | PACKAGE | `24fccdf93a51900b1309a1885041066fe277e43f68a1df7935862416c20c964b` |
+| `agent_onboarding/default/architect/skills/cache/contracts/a_package_for_others.md` | PACKAGE | `adcfc742519d999e91935540ff6767d576b4bd11fa18148bfb1d495b841970a2` |
+| `agent_onboarding/default/architect/skills/cache/contracts/component_based.md` | PACKAGE | `b755497fbb65fc182ffa7b0c87e53c16baea541680bcd584b5d74bb4f5cddea6` |
 | `agent_onboarding/default/architect/skills/cache/contracts/contract_first.md` | PACKAGE | `0cc8bb84e1a1e1a431d53f1bca7fca53d9ae39289d353107d20c6d9d631f7948` |
 | `agent_onboarding/default/architect/skills/cache/contracts/event_driven.md` | PACKAGE | `bd77ec1a7fb59d1d8329d9fdcba6cf6613c4b7832e4fba12b134fc6335e3b984` |
-| `agent_onboarding/default/architect/skills/cache/contracts/INDEX.md` | PACKAGE | `0c9b21751c33fb166ff55069076ad87a230298611216c271cd2dc4c05c17e169` |
+| `agent_onboarding/default/architect/skills/cache/contracts/INDEX.md` | PACKAGE | `082d67e5db7132b49999e4ded47bc4950d62c97e6672796d4f11fe149053bd0e` |
 | `agent_onboarding/default/architect/skills/cache/contracts/service_oriented.md` | PACKAGE | `3785849caad6f2da30ffd8524eb4645dea5a9a90decd3b27b347d2fad5529162` |
 | `agent_onboarding/default/architect/skills/cache/data/copies_that_meet_again.md` | PACKAGE | `bb02798ea64cc584476fb453662b37a2bacbde916f5dbff75db32298fdfd5f54` |
 | `agent_onboarding/default/architect/skills/cache/data/data_centered.md` | PACKAGE | `577c0bfcc1128c4e5dce33a2f6e908521b528a994979b36b734647a5f7db16fe` |
@@ -990,8 +991,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/cache/domain/object_oriented.md` | PACKAGE | `940e14e1081e81540c4c000f9fad11dde86e308563cf9a32cb8ab0747be13c4b` |
 | `agent_onboarding/default/architect/skills/cache/domain/responsibility_driven.md` | PACKAGE | `547d2a8adee005cec0a5df483d3b9fce9461ef201c951bf631f62b076f50917e` |
 | `agent_onboarding/default/architect/skills/cache/existing/INDEX.md` | PACKAGE | `e15e5e7a9f076d97cf10545484bb18f806e92e2eb4344e85e7ea08cae7e2cfe1` |
-| `agent_onboarding/default/architect/skills/cache/extension/INDEX.md` | PACKAGE | `94d7061f598cd724238a3d4875ee3c79b9545f3ca7ff622aa0722cd0800eba4f` |
-| `agent_onboarding/default/architect/skills/cache/extension/microkernel.md` | PACKAGE | `3b2b6cfc4dc763571ca85818f6b4ae21659200a620c370e007dcdc1a0db9902e` |
+| `agent_onboarding/default/architect/skills/cache/extension/INDEX.md` | PACKAGE | `34cfb5253b879459234070280a1a6645886c294546c4644ee7b5ee602f71fdd9` |
+| `agent_onboarding/default/architect/skills/cache/extension/microkernel.md` | PACKAGE | `48cf82504597abe03c52681908f907943c59af5f65faf05f6bf54469e20cf5d7` |
 | `agent_onboarding/default/architect/skills/cache/failure/INDEX.md` | PACKAGE | `c5205a8de721cd6b0a3d9eb3bf2437a67a2b06b635d08095d0e549a10706aa57` |
 | `agent_onboarding/default/architect/skills/cache/failure/integration.md` | PACKAGE | `0c64bf2df3497b151c105e4be5f714c51ed6204b3f93f03b594e18c61e104c50` |
 | `agent_onboarding/default/architect/skills/cache/failure/resilience.md` | PACKAGE | `c89204ef9ed47b7b957e32c3a100f0f62940162dee8dc661ff13f26128bcdcf9` |
@@ -1064,14 +1065,14 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/subjects/contracts_between_parts.md` | PACKAGE | `6782f8f953cbff285a565041b13939704e35afea2f72316f8418e70a7d43c4a3` |
 | `agent_onboarding/default/architect/skills/subjects/data.md` | PACKAGE | `3683908c35875ba08e54e229a2a5b1c04835d4d47926e06cc8246f78400580df` |
 | `agent_onboarding/default/architect/skills/subjects/draw_the_views_that_matter.md` | PACKAGE | `17b408721be6b092181eced9330332b7fe9b6d63954d2dd1aab5ffbaceee931c` |
-| `agent_onboarding/default/architect/skills/subjects/find_out_what_people_need.md` | PACKAGE | `d8681c04439f9daa80439c0515fe119cae12eb358ad0be36a3728d4b87e2bca5` |
+| `agent_onboarding/default/architect/skills/subjects/find_out_what_people_need.md` | PACKAGE | `56097fd248125aa4fbd1f4a95d161e712dca46ea04515cb6444e138a8c6bd964` |
 | `agent_onboarding/default/architect/skills/subjects/goals_that_can_be_checked.md` | PACKAGE | `7ec33e89dfa697ad2056753be83fb988a707b8f0f1b499839cec1b4dc950ecf0` |
 | `agent_onboarding/default/architect/skills/subjects/keep_a_design_alive.md` | PACKAGE | `59903d58e09f35ea34271a8aa87d859833dc44c6008341bb76b4372d078ec27f` |
 | `agent_onboarding/default/architect/skills/subjects/parts_and_boundaries.md` | PACKAGE | `fab24b7e4992db47046e74a3edfa72ff1d5bd57e4582b3f8469ea250fac43ed0` |
 | `agent_onboarding/default/architect/skills/subjects/patterns.md` | PACKAGE | `61b05130273ae652686dc878db3f74c842c2d2e3f6885c6c8c55b90f128cd231` |
 | `agent_onboarding/default/architect/skills/subjects/record_a_decision.md` | PACKAGE | `145cdeb8cd2cdeea9e92b893f71224a4088260f253de805d8d4d88fc024662a7` |
 | `agent_onboarding/default/architect/skills/subjects/rules_that_must_never_break.md` | PACKAGE | `6b79eaca56cd82e427e4224e71cefedd84ea33a8ff965503b77b18eaa21211cb` |
-| `agent_onboarding/default/architect/skills/subjects/running_it.md` | PACKAGE | `bbdb9de973fbd8337e07fd53533c940364a62faa35857abc52e03484bf286e46` |
+| `agent_onboarding/default/architect/skills/subjects/running_it.md` | PACKAGE | `25ce76b8052a8db6aebad6512fb3eeac8493eae4741f47513f4e2f240ccfc787` |
 | `agent_onboarding/default/architect/skills/subjects/security.md` | PACKAGE | `be79016ca560eb81a7db32ad4785d1b6a9ac7544632251f1d8e43c1454fd372a` |
 | `agent_onboarding/default/architect/skills/subjects/testing.md` | PACKAGE | `4b722fad3f82f0adec221a7fd2d5ea2f009d1b539a6c7c88a10622e337dec8d4` |
 | `agent_onboarding/default/architect/skills/subjects/test_a_design.md` | PACKAGE | `26710211dccbc3b292f60bd4dfc2e6b1199ad996adbc8585078a66981d39fb36` |
@@ -1081,7 +1082,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/working/answer_a_pushback.md` | PACKAGE | `d9c80175d141b6285df36827f4a4752e2137bfb3d0ff5411c425fe0a502a7fb4` |
 | `agent_onboarding/default/architect/skills/working/change_a_design.md` | PACKAGE | `f4e5d04ccedfea23eede43d6394bf6c07c6d3e3ad3a6903673b1d5b9128f8d11` |
 | `agent_onboarding/default/architect/skills/working/check_a_plan.md` | PACKAGE | `be80a03f0e00c057db1be48b193106f5b21d81469c1a136cd3c6f61c1fae1357` |
-| `agent_onboarding/default/architect/skills/working/hold_the_design_conversation.md` | PACKAGE | `b3546b5151cbd367a0bf6f2d44f63a2e7eaee955ec3fd56e1734fd194b76f1ca` |
+| `agent_onboarding/default/architect/skills/working/hold_the_design_conversation.md` | PACKAGE | `7f61df639d8d2ce1e626646985bc6a9e93719ec3abe1f585b4684b635be5cdcd` |
 | `agent_onboarding/default/architect/skills/working/look_for_an_earlier_design.md` | PACKAGE | `922d306d6908882a9a5842989155dd9988c32adff66e83015b12928355292b39` |
 | `agent_onboarding/default/architect/skills/working/recover_a_design.md` | PACKAGE | `fc45be6a346004e0e017461e74be6303bf098b8168b9fe523dab60cbb6b7f764` |
 | `agent_onboarding/default/architect/skills/working/take_in_a_design.md` | PACKAGE | `ec303dc3c004a86a6effc7764b7d9b657d5364b3f023acda3fa4c2e6554b71d1` |
@@ -1138,10 +1139,11 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/cache/construction/test_driven.md` | PACKAGE | `45f67f5f90c7d1a38815f0e58d327ad1c1b1277f929b1ef5e6e597bb520cac27` |
 | `agent_onboarding/default/design_engineer/skills/cache/contracts/api_design.md` | PACKAGE | `a924d30c55d653ae926aaf64e4a992f456ad8218d30dd80bd09cfad53cfa3dab` |
 | `agent_onboarding/default/design_engineer/skills/cache/contracts/aspect_oriented.md` | PACKAGE | `68108a6bbeb883b637fc0a3c1e26cc10cc4adfa276bb88a55bce83b9a5e82213` |
+| `agent_onboarding/default/design_engineer/skills/cache/contracts/a_package_for_others.md` | PACKAGE | `63ef438d28f7e5f4e8f0650d7243d74e495581d877098448a1656ab54ab031e1` |
 | `agent_onboarding/default/design_engineer/skills/cache/contracts/component_based.md` | PACKAGE | `1497ec14ffa9669ac60e83381f6c159767a543cb629ed4078cbd4cd974072025` |
 | `agent_onboarding/default/design_engineer/skills/cache/contracts/contract_first.md` | PACKAGE | `751ae1dd5e84bda0767ec6602f708b9bd528c1b8bc646538f6ce8d955f680b1d` |
 | `agent_onboarding/default/design_engineer/skills/cache/contracts/event_driven.md` | PACKAGE | `7f64ee6f7a5d419f32a7d9553ffe08508b44988fb5ab588d104ba9f76b62182a` |
-| `agent_onboarding/default/design_engineer/skills/cache/contracts/INDEX.md` | PACKAGE | `130ac0264e9d8958461afe32b293897ed88402841cb1e7fdbcf39b493aa943a7` |
+| `agent_onboarding/default/design_engineer/skills/cache/contracts/INDEX.md` | PACKAGE | `030e2af2459e061dbaf5735fcee8ccb14afbd4ff657a35acca612fea9791b576` |
 | `agent_onboarding/default/design_engineer/skills/cache/contracts/service_oriented.md` | PACKAGE | `c524f621eb0ba4d78cd6bb0221c14dcbf72a501589591ca24abe66a54d8c65ab` |
 | `agent_onboarding/default/design_engineer/skills/cache/data/copies_that_meet_again.md` | PACKAGE | `96278dadbdb47f22a6a78f34f27c748b18c2ee68fca6227c481209f0e284707b` |
 | `agent_onboarding/default/design_engineer/skills/cache/data/data_centered.md` | PACKAGE | `722ec159f21bf5f997e49b83d0bb5c60de639350a214cb883dd32b3cfd743b84` |
@@ -1219,7 +1221,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/src_components_instructions.md` | PACKAGE | `ec3b72a523be424cdcc5b0072f2af071fdf40e0742012e01ee0dd451947f957d` |
 | `agent_onboarding/default/design_engineer/skills/subjects/compare_code_with_a_design.md` | PACKAGE | `fd39a061302c48e0647ec8eb3037e83b83082d67e33a67e6144acdd055f1f069` |
 | `agent_onboarding/default/design_engineer/skills/subjects/describe_a_structure.md` | PACKAGE | `f279621315d51f573144b7e8b44dcf435710f66b95b29e3180393c2044f66f7c` |
-| `agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md` | PACKAGE | `2910c88c380ea1a78c7ea2e66930e440a822bb018609a7afc538732bd72df874` |
+| `agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md` | PACKAGE | `e5245d641ef347d961c4cceff14cc2964f6c50ece23d6218692e4e868811a353` |
 | `agent_onboarding/default/design_engineer/skills/subjects/describe_the_tests.md` | PACKAGE | `08f76e28e16e0988fd999db8acec2169d3924003ca00f23879345c08712b2d3b` |
 | `agent_onboarding/default/design_engineer/skills/system_design_method.md` | PACKAGE | `f26ba249567eeeaf4bbd9791901fc6ca76c3755b7093cd8405b416f7cf5e61a1` |
 | `agent_onboarding/default/design_engineer/skills/team_design_engineer.md` | PACKAGE | `8a92e829d2bb618406b82072dce606b71c93e9810dd616b323f355d49a45f834` |
@@ -1234,7 +1236,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md` | PACKAGE | `939b6ece3ba00d4418757b725537c718e503208a1d5caa3870d6e8ea6ef2ddb0` |
 | `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md` | PACKAGE | `35af6ae5642211c35b6788cadae1b47f6657e9993f3f96a2721d8c1407d7b309` |
 | `agent_onboarding/default/design_engineer/skills/working/write_the_first_docs.md` | PACKAGE | `67631fe224358ad346059ddf9d5973c73a474468f8d454fd8ec391e5a20b3132` |
-| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | PACKAGE | `bd4f6a35ee7bdd59f9e59a995c541fb4b7de08c249b800a14de2c1dc9325c57b` |
+| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | PACKAGE | `eebdaa95516fe6963906811338536d4cfa01193c6ac23d1deceab13a30ad4010` |
 | `agent_onboarding/default/design_engineer/WORKFLOWS.MD` | PACKAGE | `b05c817b49933c7b71cf0f4c7d6e32a3dfd109cd69109d83c1ffe9111563218f` |
 | `agent_onboarding/default/design_engineer/workflows/README.md` | PACKAGE | `6bcd77f00c6b1254c2ca6fe2cd5a50e9b251e5c4dd97d5b19a3040d75e485dd3` |
 | `agent_onboarding/default/developmental_editor/AGENTS.MD` | PACKAGE | `10248c89d24b1eadb95e0ca8ea6d037c4b96bf759931eb27334662003260ffba` |
@@ -1302,12 +1304,12 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/construction/test_driven.md` | PACKAGE | `97533fc5bd762a2438e166f0683ba4100f09fc789cd63ae89a35c32abaa37dcd` |
 | `agent_onboarding/default/engineer/skills/cache/contracts/api_design.md` | PACKAGE | `2a44c60df370c335ab9c5bb8d821e2ac63b8e4e55391fd6ecbab452f0eb06e66` |
 | `agent_onboarding/default/engineer/skills/cache/contracts/aspect_oriented.md` | PACKAGE | `d1265fd426deb48a812a86dd6817951af45d1b8b9d66b555a83a349638b57d43` |
-| `agent_onboarding/default/engineer/skills/cache/contracts/a_package_for_others.md` | PACKAGE | `e829cbbf765de6ae7cb8a1b8d4d0e655c5ed732011912d9cff9dde5460a93287` |
+| `agent_onboarding/default/engineer/skills/cache/contracts/a_package_for_others.md` | PACKAGE | `297cb57f6fce16a0cfb8b0485cea46b37502a4262a52ce51398b2b8e6342503d` |
 | `agent_onboarding/default/engineer/skills/cache/contracts/component_based.md` | PACKAGE | `ea7e0f3df560ae49480f6776d57e6ce285351686688d4d62f4ee888f7d395ed6` |
 | `agent_onboarding/default/engineer/skills/cache/contracts/connect_to_another_system.md` | PACKAGE | `1a9956fad67226e51e2c66ca2b039c95324d0a8d300562d62d969093e56dc9e7` |
 | `agent_onboarding/default/engineer/skills/cache/contracts/contract_first.md` | PACKAGE | `68ab76624b34a4e01ea55712d87003c42a341b0a0240a6ce8ff3b9ee7fcf35ed` |
 | `agent_onboarding/default/engineer/skills/cache/contracts/event_driven.md` | PACKAGE | `580ba170152d013585a152fbac236b5e99613600508b63d35c1f14f0f79368bd` |
-| `agent_onboarding/default/engineer/skills/cache/contracts/INDEX.md` | PACKAGE | `c6f7dd77c971e170474f0edb3280989166c554cd9a4c35d6cc2ef5577dc84616` |
+| `agent_onboarding/default/engineer/skills/cache/contracts/INDEX.md` | PACKAGE | `f4ea5e14bd6fbe23787536d2e6e865fd2640af2dfe8b696a98473ed44f239491` |
 | `agent_onboarding/default/engineer/skills/cache/contracts/service_oriented.md` | PACKAGE | `bc4eb1e8e07c7a9c6bc82c2c2edb68f5878396e49105ff32aa4d3cd2986c9919` |
 | `agent_onboarding/default/engineer/skills/cache/data/copies_that_meet_again.md` | PACKAGE | `b87b39e0a53e0b006d91ad7f396c4c67bff650e5b6a71237484b21ac39a40c6e` |
 | `agent_onboarding/default/engineer/skills/cache/data/data_centered.md` | PACKAGE | `d6fc38ed1c011e6bff854f74cc031cb6dd3491220af602e874e2822e1b3d3fe1` |
@@ -1340,7 +1342,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/domain/object_oriented.md` | PACKAGE | `0767be70ee723ab3d4f3f7cea85632d906d1e464e04fee433854aca377481331` |
 | `agent_onboarding/default/engineer/skills/cache/domain/responsibility_driven.md` | PACKAGE | `6f49ea0081547f6f1d98c4e454089bf4d66a51309b83ed57e05a5e6b64a500a5` |
 | `agent_onboarding/default/engineer/skills/cache/existing/INDEX.md` | PACKAGE | `95b3118ec63bbc8ebd7aab3650cd3469c7d8a3ada6acde7f8da909e64147efef` |
-| `agent_onboarding/default/engineer/skills/cache/extension/INDEX.md` | PACKAGE | `b1f93968432a12b78b7f9213a5a76e2aaf5b8f441fd0a1396f965bec74180b4a` |
+| `agent_onboarding/default/engineer/skills/cache/extension/INDEX.md` | PACKAGE | `0a4fd4c1f7a4ca3b836a879166b816058287e36c30c040d3bd6708e57fa78e62` |
 | `agent_onboarding/default/engineer/skills/cache/extension/microkernel.md` | PACKAGE | `2288e0ab2f946a07b0743e06037fd45a2b83c5253687be78dddb290ebaa7e7f8` |
 | `agent_onboarding/default/engineer/skills/cache/failure/bulkheads.md` | PACKAGE | `0040ab0c82236bed0e1dd6d06dc474e96722e33d39d1e8a57fd24e715462a252` |
 | `agent_onboarding/default/engineer/skills/cache/failure/choreographed_sagas.md` | PACKAGE | `387bbbc56ab3188f3cf2c0351e7a3373e600074410fa0cace125d5fac6e68b59` |
@@ -1563,7 +1565,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/cache/existing/which_one_fits_choosing_a_technology.md` | PACKAGE | `cde60bf6eac42181a57b22bb0f38032ee6ce2a47158b03e0025620bae66b050a` |
 | `agent_onboarding/default/general/skills/cache/existing/which_one_fits_make_buy_or_reuse.md` | PACKAGE | `4b87cbb328a1141b9038015af3f5590f7045a968ca635477758f0a61307177a5` |
 | `agent_onboarding/default/general/skills/cache/existing/which_one_fits_rewrite_repair_or_replace.md` | PACKAGE | `88325ae2d6708b2df9ae0e07b6188e230d6625a6dbca29dc204de8e2ac91b8fd` |
-| `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` | PACKAGE | `403a57e1d103de4b4b4b9a2785579af4460d88de4af6a3e187e28252c39a7e39` |
+| `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` | PACKAGE | `16ea5260cd390395160dc3496f89535b48fb868e436dfc3c9298482b3bdb4715` |
 | `agent_onboarding/default/general/skills/cache/incidents/which_one_fits_how_far_a_change_should_reach.md` | PACKAGE | `cec6d5010b8ab2219da88289193db8cd68756f64eb8ab30d234e3b8680cf8730` |
 | `agent_onboarding/default/general/skills/cache/judging/which_one_fits_checking_design_conformance.md` | PACKAGE | `9b077e6aff6b86490c740ae14a26d6aec1598e48eab898f8479e0d554cb53427` |
 | `agent_onboarding/default/general/skills/cache/judging/which_one_fits_evaluating_an_architecture.md` | PACKAGE | `ddffc3aa1c32998cf04ffebd22590411c9417a518e900b664256c1b269cce50f` |
@@ -2095,7 +2097,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `templates/github_issues_attention_board.md` | PACKAGE | `ef5a53af6ab6335b184e16b97353b2d7f69c29353c8920d8db409db7bf994497` |
 | `templates/github_issues_header.md` | PACKAGE | `e650d2a6dfe125a7b5de48fc96da8520b87f8cd7dd55fa2da1a6d1d713ead126` |
 | `templates/github_issues_plan_board.md` | PACKAGE | `4be49848fc484dc8043c1a821c689ebb789ca23bb87049bd5fee7664889fe4af` |
-| `templates/hld_template.md` | PACKAGE | `d7d70b04e8bf2dd20edd4fed434547df8c900b6e5cbc03350fb3fb1802ddf0f5` |
+| `templates/hld_template.md` | PACKAGE | `da68615ef9378db98e1cf0c6770d8be44816171f86638dd17082a5cab7b48388` |
 | `templates/issues/architect-design-change.md` | PACKAGE | `85c665dbace965cc607cdec9c8facfd39b3501aea9313e40dee45097b38ccb4d` |
 | `templates/issues/architect-design-session.md` | PACKAGE | `57740530870f9a75b3dfe187f1ef8e7fabb8dd055152ce3d102dbb7f8dac6f9d` |
 | `templates/issues/architect-recover-design.md` | PACKAGE | `674e26bfa2e44d4b863a699ad1077ad7441d1bd4ee8aa7f8b91c215552c566b8` |
@@ -3408,10 +3410,11 @@ you open everything that was chosen. An entry without a trigger opens only by a 
     themselves take part.
   - Covers: 4 "Which one fits?", agent_oriented, domain_driven, object_oriented, responsibility_driven.
 - `agent_onboarding/default/architect/skills/cache/contracts/INDEX.md`
-  - Trigger: an interface for others, an OpenAPI file, long lists, old apps that still call, or the same
-    step in many places.
-  - Covers: 3 "Which one fits?", api_design, aspect_oriented, component_based, contract_first, event_driven,
-    service_oriented, a_package_for_others (developer), connect_to_another_system (developer).
+  - Trigger: an interface for others, a library or framework that others install or extend, what goes into a
+    package or an extra, an OpenAPI file, long lists, old apps that still call, or the same step in many
+    places.
+  - Covers: 3 "Which one fits?", a_package_for_others, api_design, aspect_oriented, component_based,
+    contract_first, event_driven, service_oriented, connect_to_another_system (developer).
 - `agent_onboarding/default/architect/skills/cache/data/INDEX.md`
   - Trigger: an appointment next year, every Monday at nine, a second currency, an odd cent, who makes the
     invoices, a company that refuses our PDF, an invoice with a mistake, a new shape for data in use, two
@@ -3760,13 +3763,16 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `api_design.md` (9,046 tokens): API design: design version
+- `a_package_for_others.md` (6,363 tokens): A package for others: design version
+  - Design a library or a framework that other people install, call and extend, so that you can still change it once they have it.
+  - Open it when: "Other people will build on this." They install it, call it, replace a piece of it, or hook their own code into it; or you ask where it runs and what that costs each month, and the answer is "in their programs"; or somebody outside wants to write their own version of a part, and you will never see that code; or nobody can say what belongs in the main package, and what in an extra.
+- `api_design.md` (9,090 tokens): API design: design version
   - Helps you decide what programs that you don't control may ask for, what they get back, and how that can change without breaking them.
   - Open it when: A program that isn't released together with the system will call it over a network: web pages, phone apps, partners, another service; or an existing API gets a new operation, field or value, or has to lose one; or you have to choose between HTTP resources, gRPC and GraphQL; or replies can get lost, lists can grow, or private data crosses the interface.
 - `aspect_oriented.md` (9,089 tokens): Aspect-oriented design: design version
   - Give a policy that cuts across many parts a design of its own: what counts as one, which routes it covers, in which order it runs and what happens when it fails.
   - Open it when: A change to one policy, such as timing, logging, tracing or a check, means edits in several parts that have other jobs; or callers share a helper, and each one still decides where it starts, what ends it and what a failure is; or two routes do the same work and report different numbers; or a policy has to reach code that no wrapper and no host can reach.
-- `component_based.md` (12,257 tokens): Component-based design: design version
+- `component_based.md` (12,291 tokens): Component-based design: design version
   - Divide a system into components that state what they offer and what they need, so that each one can be assembled, checked and replaced without touching the rest.
   - Open it when: A part will change or fail on its own schedule, such as a bought service or a provider that needs a backup, and the rest has to keep working; or a rule has to hold in one place and be tested there, such as "every access is logged"; or somebody asks whether one part can replace another, and nobody can answer without reading code; or a part has to be replaced while it still holds unfinished work.
 - `contract_first.md` (9,944 tokens): Contract-first design: design version
@@ -3781,7 +3787,7 @@ When something is open that the plain way doesn't settle.
 
 ## What only the developer has
 
-`a_package_for_others`, `connect_to_another_system`.
+`connect_to_another_system`.
 
 The developer chooses among these. When a promise depends on one, name it in the design entry, with the promise it keeps. The developer then opens the skill for it.
 
@@ -4034,13 +4040,13 @@ For the architect. Open one of these, not all of them. While you work out a desi
 
 When something is open that the plain way doesn't settle.
 
-- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` (5,305 tokens)
+- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` (5,364 tokens)
   - Choose how people add or select a variation, and pay only for the independence that the product needs.
   - Open it when: A provider, a format or a feature has to vary, and nobody has decided between settings, adapters and plug-ins; or the project's `extension` setting is `open` or `choose`, and the part has something that varies; or someone asks for "extensible", "pluggable" or "let customers add their own"; or one part crashes or starves the rest, and someone proposes plug-ins as the cure; or a settings file is growing expressions, permissions or code from outside; or there is a plug-in system, but every plug-in ships with the application.
 
 ## Then: how it's done
 
-- `microkernel.md` (11,959 tokens): Microkernel: design version
+- `microkernel.md` (12,040 tokens): Microkernel: design version
   - Decide what the core does on its own, what may plug into it, and what every plug-in has to promise.
   - Open it when: People outside the core team will write optional features, or release them on their own schedule; or each user, customer or site needs a different set of optional features; or the optional features change much more often than the core, and the core's rules are settled; or the project's settings, a design entry or a design ticket names a microkernel or plug-ins; or existing code shows two or three of these together: a registry, manifests, a plug-in API, lifecycle hooks such as `activate`. One alone isn't enough to tell.
 
@@ -5520,6 +5526,7 @@ Rules
 - Describe a group of users by goal, by what they know, and by the conditions they work in. Add a trait only when it changes a decision. A persona made of guesses helps you decide whom to ask, and nothing more.
 - For every event, ask what happens when it doesn't come. That's how you find the offer that nobody answers.
 - When you can't learn something in time, write it down as open, and commit only to a step that's easy to undo.
+- When there's no last time, because it's a library that nobody uses yet, `cache/contracts/a_package_for_others.md` says what to ask instead.
 
 Steps
 1. Name the decision that the answers will change. Agree which result would make the owner stop, cut or change the plan.
@@ -6323,6 +6330,7 @@ Use it when
 
 Don't use it when
 - Only the people who build it use it, and it can't reach real people or real money. Where it runs, what it costs and who can get in is enough.
+- It's a library or a framework. It runs in other people's programs, so most of this page doesn't apply. Two questions stay: who answers, and whose account publishes it? For the rest, open `cache/contracts/a_package_for_others.md`.
 - It does harm right now. That's `team/incident_loop.md`.
 
 Ask first
@@ -7316,7 +7324,7 @@ The eight steps, where each answer goes in the HLD, and what helps you. Open a h
 4. What is fixed: What the config allows or locks, and any limits and dates. What is solving this worth to the owner, at most, in time, money and AI budget? What has to be in it on the first day? When everything is important: which result would they want if only one came this month? Design for that one, and the rest stays an idea. Goes in: section 2. Helps: `agent_onboarding/default/general/skills/team/settings.md`.
 5. The options: Look wide first. For each question that is open here, open the category's `INDEX.md`, and then its "Which one fits?". Then offer two or three that could really work, and leaving things as they are. One of them is a finished product, if there is one. For each: what it gives, what it costs and what it rules out. The cost of building it is a range, with the AI budget and the owner's own hours. Ask the project manager for it. Then a recommendation, and what would reverse it. Goes in: section 4, Alternatives and decisions. Helps: `subjects/choose_an_approach.md`, `subjects/choose_a_structure.md`, `cache/existing/which_one_fits_make_buy_or_reuse.md`.
 6. The shape: First open the whole design version of everything that the owner has chosen, also when that's more than three, and go on by their rules. Then the main parts, what each one owns, and who may use what. One normal path, and one that fails. Goes in: section 3, Context and structure, and section 5, Runtime behavior and information. Helps: `subjects/parts_and_boundaries.md`, `subjects/rules_that_must_never_break.md`, `subjects/what_happens_when_it_fails.md`, `subjects/data.md`.
-7. Running it: What is it built with, and where does it run? What does that cost each month? Who looks after it, and when can they be reached? How long may it be down, and how much may be lost? When does the old way stop? Goes in: section 6, Delivery and operation. Helps: `subjects/running_it.md`, `cache/deployment/which_one_fits_what_runs_it.md`. When the language or the framework is open: `cache/existing/which_one_fits_choosing_a_technology.md`. Where there is code, the code answers. In a new project a developer proposes, you decide, and the owner hears what it costs, who looks after it, and what is hard to change later.
+7. Running it: What is it built with, and where does it run? What does that cost each month? Who looks after it, and when can they be reached? How long may it be down, and how much may be lost? When does the old way stop? For a library that others install, ask instead what it runs on, what nobody should have to install for it, and how long something written for today's version has to work (`cache/contracts/a_package_for_others.md`). Goes in: section 6, Delivery and operation. Helps: `subjects/running_it.md`, `cache/deployment/which_one_fits_what_runs_it.md`. When the language or the framework is open: `cache/existing/which_one_fits_choosing_a_technology.md`. Where there is code, the code answers. In a new project a developer proposes, you decide, and the owner hears what it costs, who looks after it, and what is hard to change later.
 8. Agreement: Only what has changed since the owner last read it. Goes at the top: the version, who agreed, and when.
 
 When the owner can't picture it, show it before it's built
@@ -8390,9 +8398,11 @@ only by a name.
   - Covers: agent_oriented, domain_driven, object_oriented, responsibility_driven.
 - `agent_onboarding/default/design_engineer/skills/cache/contracts/INDEX.md`
   - Trigger: a patch changes what another program relies on, such as a web address or a message. When the
-    design entry names no method, `api_design.md` is the one to open. For a call inside one program,
-    `describe_how_to_use_a_part.md` is enough.
-  - Covers: api_design, aspect_oriented, component_based, contract_first, event_driven, service_oriented.
+    design entry names no method, `api_design.md` is the one to open. When people outside install or extend
+    the part, it's `a_package_for_others.md`. For a call inside one program, `describe_how_to_use_a_part.md`
+    is enough.
+  - Covers: a_package_for_others, api_design, aspect_oriented, component_based, contract_first,
+    event_driven, service_oriented.
 - `agent_onboarding/default/design_engineer/skills/cache/data/INDEX.md`
   - Trigger: a patch touches stored data.
   - Covers: copies_that_meet_again, data_centered, data_modeling, data_oriented, deleting_personal_data,
@@ -9251,6 +9261,9 @@ For the design engineer. Open one of these, not all of them.
 
 ## What it changes for you
 
+- `a_package_for_others.md` (714 tokens): A package for others: docs version
+  - Keep it in writing what people outside may rely on, because you never see their code.
+  - Open it when: A design entry says who outside calls or extends a part, or a change touches a public name.
 - `api_design.md` (641 tokens): API design: docs version
   - Helps you describe what an API really does, and notice when the code and the contract have come apart.
   - Open it when: A design entry says that the part uses API design, and you write a patch or compare that part with the code.
@@ -11168,6 +11181,7 @@ Then open
 - `working/turn_a_plan_into_a_patch.md` when a plan changes what others call.
 - `subjects/describe_the_tests.md` to say what the test behind a promise shows.
 - `cache/contracts/api_design.md` when the callers are other programs.
+- `cache/contracts/a_package_for_others.md` when people outside install the part, and call or extend it.
 - `cache/concurrency/python_without_the_gil.md` when several threads call it.
 
 --- END OF FILE: context_compass/agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md ---
@@ -14969,7 +14983,7 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `a_package_for_others.md` (3,091 tokens): A package for others: coding version
+- `a_package_for_others.md` (3,483 tokens): A package for others: coding version
   - Change a package that other people install, without breaking their code by surprise.
   - Open it when: People outside this repository install the package, and you change, rename or remove something in it; or you have to say which number the next version gets; or you want to "just clean up" something that others can call or extend.
 - `api_design.md` (9,226 tokens): API design: coding version
@@ -15222,7 +15236,7 @@ For the developer. Open one of these, not all of them. In a team, the architect 
 
 When something is open that the plain way doesn't settle.
 
-- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` (5,305 tokens)
+- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` (5,364 tokens)
   - Choose how people add or select a variation, and pay only for the independence that the product needs.
   - Open it when: A provider, a format or a feature has to vary, and nobody has decided between settings, adapters and plug-ins; or the project's `extension` setting is `open` or `choose`, and the part has something that varies; or someone asks for "extensible", "pluggable" or "let customers add their own"; or one part crashes or starves the rest, and someone proposes plug-ins as the cure; or a settings file is growing expressions, permissions or code from outside; or there is a plug-in system, but every plug-in ships with the application.
 
@@ -44601,6 +44615,8 @@ The rules for agents are in `context_compass/agent_onboarding/default/general/sk
 ## 6. Delivery and operation
 
 {{What is it built with, and where does it run? What does that cost each month? Who looks after it, and when can they be reached? How long may it be down, and how much may be lost? What has to be in it on the first day, and when does the old way stop?}}
+
+{{For a library that others install, write this instead: What does it run on, and what does everybody have to install for it? How long does an old form stay, and who answers when somebody's extension breaks?}}
 
 {{Explain coexistence with existing users, clients, data and work already in progress. Show migration order, verification signals and who can authorize exposure. Distinguish stopping new work, handling in-flight work and reversing a change. Name the operator, dependencies and recovery limits.}}
 

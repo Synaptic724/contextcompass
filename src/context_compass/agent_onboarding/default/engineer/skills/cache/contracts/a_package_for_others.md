@@ -36,7 +36,7 @@ def gross(cents: int, percent: int) -> int:
 | A fix, so that it does what was promised | Nobody | 1.4.3 |
 | A new function, or an optional argument that keeps the old behavior | No caller | 1.5.0 |
 | An old name is marked as going away, and still works | Nobody | 1.5.0 |
-| A new method, or a new argument, on something that others implement, such as a base class for plug-ins | Those who extend it | 2.0.0 |
+| A new method, or a new argument, on something that others implement, such as a base class for plug-ins | Those who extend it | 2.0.0. If the package asks for it only where it's there, 1.5.0 |
 | A rename, a removal, a new required argument, another default, type or format | Those who call it | 2.0.0 |
 | The same signature with a weaker promise: another error, another order, a return before the work is done | Those who call it, and nothing warns them | 2.0.0 |
 | It accepts what the docs promised to refuse | Those who rely on the refusal | 2.0.0 |
@@ -63,6 +63,11 @@ Rules
 6. **Published isn't installed.** Say in the notes who needs the new version. Ask for the version before you look into a report.
    - Why: a fix helps only those who install it, and old versions stay in use.
    - What breaks: a fault counts as fixed, and people still have it.
+7. **Every rule for an extension says who notices when it's broken:** the package on each call, the package when it's plugged in, the tests that you ship for its author, or nobody.
+   - Why: otherwise its author hears it from their users.
+   - What breaks: Python lets it through. An abstract class refuses only a missing method, and not wrong arguments or results. `isinstance` with a protocol looks only for names.
+8. **What exists only once in a program belongs to the program.** Start no main loop, add no log handler except `NullHandler`, and set no signal handler by yourself.
+   - Why: two libraries that both set it break each other.
 
 | Who uses the old form | What shows that it can go |
 | --- | --- |
@@ -81,6 +86,7 @@ Tests that prove it
 - The contract tests of the last version, unchanged, on the new code. Each one that fails is a promise that you're about to break.
 - The old and the new name give the same answer, and the old one warns.
 - A plug-in that was written for the last version still works.
+- A sample plug-in outside the package, written from the docs alone, passes the tests that you ship. Did you have to look into the code? Then the docs have a hole.
 
 When to push back
 - **The design wants a break under a small number.** Show the old test that fails on the new code. It's fine only while your own team writes every user of the package, and moves them first. Write that exception down. It ends with the first user from outside.

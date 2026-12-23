@@ -99,4 +99,5 @@ Then open
 - `working/turn_a_plan_into_a_patch.md` when a plan changes what others call.
 - `subjects/describe_the_tests.md` to say what the test behind a promise shows.
 - `cache/contracts/api_design.md` when the callers are other programs.
+- `cache/contracts/a_package_for_others.md` when people outside install the part, and call or extend it.
 - `cache/concurrency/python_without_the_gil.md` when several threads call it.

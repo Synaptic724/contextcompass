@@ -277,5 +277,6 @@ No plug-in may change these rules: a parcel leaves only when it is paid, stock n
 - `subjects/contracts_between_parts.md`: work out what a contract promises.
 - `cache/failure/resilience.md`: decide about time limits, trying again and the outcome "unknown".
 - `cache/risk/threat_modelling.md`: code that nobody on the team has read will run here.
+- `cache/contracts/a_package_for_others.md`: the core is a library that others install, or strangers write plug-ins that you never see, and somebody has to run the contract tests.
 - `cache/describing/decision_records.md`: write down the decision and what would reverse it.
 - `cache/describing/design_models_and_patches.md`: change a contract that is already agreed.

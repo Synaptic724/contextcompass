@@ -72,6 +72,8 @@
 
 {{What is it built with, and where does it run? What does that cost each month? Who looks after it, and when can they be reached? How long may it be down, and how much may be lost? What has to be in it on the first day, and when does the old way stop?}}
 
+{{For a library that others install, write this instead: What does it run on, and what does everybody have to install for it? How long does an old form stay, and who answers when somebody's extension breaks?}}
+
 {{Explain coexistence with existing users, clients, data and work already in progress. Show migration order, verification signals and who can authorize exposure. Distinguish stopping new work, handling in-flight work and reversing a change. Name the operator, dependencies and recovery limits.}}
 
 | Risk or dependency | How to tell | Response and owner | Residual uncertainty |

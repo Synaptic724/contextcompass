@@ -10,6 +10,7 @@ Use it when
 
 Don't use it when
 - Only the people who build it use it, and it can't reach real people or real money. Where it runs, what it costs and who can get in is enough.
+- It's a library or a framework. It runs in other people's programs, so most of this page doesn't apply. Two questions stay: who answers, and whose account publishes it? For the rest, open `cache/contracts/a_package_for_others.md`.
 - It does harm right now. That's `team/incident_loop.md`.
 
 Ask first

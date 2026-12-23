@@ -6,7 +6,7 @@ For the developer. Open one of these, not all of them. In a team, the architect 
 
 When something is open that the plain way doesn't settle.
 
-- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` (5,305 tokens)
+- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md` (5,364 tokens)
   - Choose how people add or select a variation, and pay only for the independence that the product needs.
   - Open it when: A provider, a format or a feature has to vary, and nobody has decided between settings, adapters and plug-ins; or the project's `extension` setting is `open` or `choose`, and the part has something that varies; or someone asks for "extensible", "pluggable" or "let customers add their own"; or one part crashes or starves the rest, and someone proposes plug-ins as the cure; or a settings file is growing expressions, permissions or code from outside; or there is a plug-in system, but every plug-in ships with the application.
 

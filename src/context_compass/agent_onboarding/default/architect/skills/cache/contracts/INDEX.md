@@ -18,13 +18,16 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `api_design.md` (9,046 tokens): API design: design version
+- `a_package_for_others.md` (6,363 tokens): A package for others: design version
+  - Design a library or a framework that other people install, call and extend, so that you can still change it once they have it.
+  - Open it when: "Other people will build on this." They install it, call it, replace a piece of it, or hook their own code into it; or you ask where it runs and what that costs each month, and the answer is "in their programs"; or somebody outside wants to write their own version of a part, and you will never see that code; or nobody can say what belongs in the main package, and what in an extra.
+- `api_design.md` (9,090 tokens): API design: design version
   - Helps you decide what programs that you don't control may ask for, what they get back, and how that can change without breaking them.
   - Open it when: A program that isn't released together with the system will call it over a network: web pages, phone apps, partners, another service; or an existing API gets a new operation, field or value, or has to lose one; or you have to choose between HTTP resources, gRPC and GraphQL; or replies can get lost, lists can grow, or private data crosses the interface.
 - `aspect_oriented.md` (9,089 tokens): Aspect-oriented design: design version
   - Give a policy that cuts across many parts a design of its own: what counts as one, which routes it covers, in which order it runs and what happens when it fails.
   - Open it when: A change to one policy, such as timing, logging, tracing or a check, means edits in several parts that have other jobs; or callers share a helper, and each one still decides where it starts, what ends it and what a failure is; or two routes do the same work and report different numbers; or a policy has to reach code that no wrapper and no host can reach.
-- `component_based.md` (12,257 tokens): Component-based design: design version
+- `component_based.md` (12,291 tokens): Component-based design: design version
   - Divide a system into components that state what they offer and what they need, so that each one can be assembled, checked and replaced without touching the rest.
   - Open it when: A part will change or fail on its own schedule, such as a bought service or a provider that needs a backup, and the rest has to keep working; or a rule has to hold in one place and be tested there, such as "every access is logged"; or somebody asks whether one part can replace another, and nobody can answer without reading code; or a part has to be replaced while it still holds unfinished work.
 - `contract_first.md` (9,944 tokens): Contract-first design: design version
@@ -39,6 +42,6 @@ When something is open that the plain way doesn't settle.
 
 ## What only the developer has
 
-`a_package_for_others`, `connect_to_another_system`.
+`connect_to_another_system`.
 
 The developer chooses among these. When a promise depends on one, name it in the design entry, with the promise it keeps. The developer then opens the skill for it.

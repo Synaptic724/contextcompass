@@ -18,7 +18,7 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `a_package_for_others.md` (3,091 tokens): A package for others: coding version
+- `a_package_for_others.md` (3,483 tokens): A package for others: coding version
   - Change a package that other people install, without breaking their code by surprise.
   - Open it when: People outside this repository install the package, and you change, rename or remove something in it; or you have to say which number the next version gets; or you want to "just clean up" something that others can call or extend.
 - `api_design.md` (9,226 tokens): API design: coding version

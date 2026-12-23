@@ -91,3 +91,4 @@ Then open
 - `cache/dependencies/hexagonal.md`: built-in adapters behind an interface.
 - `cache/deployment/modular_monolith.md`: a supervised worker from the same release.
 - `cache/extension/microkernel.md`: plug-ins.
+- `cache/contracts/a_package_for_others.md`: it's a library that others install, and strangers write their own version of a part.

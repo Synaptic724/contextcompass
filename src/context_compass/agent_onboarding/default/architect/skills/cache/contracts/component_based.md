@@ -32,7 +32,7 @@ Ask the owner, in plain words:
 | Is there a quiet time, or does a swap have to happen in the middle of work? | With a quiet time, a part can simply be swapped. Without one, it has to be able to finish its work first |
 | When we can't tell whether something was sent or charged, which is worse: twice, or not at all? | The rule for uncertain work. Only the owner can decide it |
 | Which rules must hold, whoever is calling? | Promises that one component enforces and a test proves |
-| Will another system use this part, or another team release it? | Whether the part needs its own package and its own version history |
+| Will another system use this part, or another team release it? | Whether the part needs its own package and its own version history. When people outside install it: `cache/contracts/a_package_for_others.md` |
 
 Ask the owner about promises and policies. Which component owns a rule is your decision, so don't hand that one over.
 

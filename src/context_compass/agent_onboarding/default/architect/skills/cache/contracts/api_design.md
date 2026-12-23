@@ -10,7 +10,7 @@ Use it when
 - Replies can get lost, lists can grow, or private data crosses the interface.
 
 ## Don't use it when
-- The parts call each other inside one program. That is an ordinary interface.
+- The parts call each other inside one program. That is an ordinary interface. When others install one of them and build on it, open `cache/contracts/a_package_for_others.md`.
 - Somebody else decides the shape, such as a supplier that sends you its own messages. Read their contract, and write down what you rely on.
 - One team writes the only caller, both go out together, and the data isn't sensitive. Then use the light version.
 

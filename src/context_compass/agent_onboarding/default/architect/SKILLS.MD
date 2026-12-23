@@ -140,10 +140,11 @@ you open everything that was chosen. An entry without a trigger opens only by a 
     themselves take part.
   - Covers: 4 "Which one fits?", agent_oriented, domain_driven, object_oriented, responsibility_driven.
 - `agent_onboarding/default/architect/skills/cache/contracts/INDEX.md`
-  - Trigger: an interface for others, an OpenAPI file, long lists, old apps that still call, or the same
-    step in many places.
-  - Covers: 3 "Which one fits?", api_design, aspect_oriented, component_based, contract_first, event_driven,
-    service_oriented, a_package_for_others (developer), connect_to_another_system (developer).
+  - Trigger: an interface for others, a library or framework that others install or extend, what goes into a
+    package or an extra, an OpenAPI file, long lists, old apps that still call, or the same step in many
+    places.
+  - Covers: 3 "Which one fits?", a_package_for_others, api_design, aspect_oriented, component_based,
+    contract_first, event_driven, service_oriented, connect_to_another_system (developer).
 - `agent_onboarding/default/architect/skills/cache/data/INDEX.md`
   - Trigger: an appointment next year, every Monday at nine, a second currency, an odd cent, who makes the
     invoices, a company that refuses our PDF, an invoice with a mistake, a new shape for data in use, two

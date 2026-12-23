@@ -4,6 +4,9 @@ For the design engineer. Open one of these, not all of them.
 
 ## What it changes for you
 
+- `a_package_for_others.md` (714 tokens): A package for others: docs version
+  - Keep it in writing what people outside may rely on, because you never see their code.
+  - Open it when: A design entry says who outside calls or extends a part, or a change touches a public name.
 - `api_design.md` (641 tokens): API design: docs version
   - Helps you describe what an API really does, and notice when the code and the contract have come apart.
   - Open it when: A design entry says that the part uses API design, and you write a patch or compare that part with the code.

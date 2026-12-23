@@ -55,6 +55,7 @@ Rules
 - Describe a group of users by goal, by what they know, and by the conditions they work in. Add a trait only when it changes a decision. A persona made of guesses helps you decide whom to ask, and nothing more.
 - For every event, ask what happens when it doesn't come. That's how you find the offer that nobody answers.
 - When you can't learn something in time, write it down as open, and commit only to a step that's easy to undo.
+- When there's no last time, because it's a library that nobody uses yet, `cache/contracts/a_package_for_others.md` says what to ask instead.
 
 Steps
 1. Name the decision that the answers will change. Agree which result would make the owner stop, cut or change the plan.

@@ -153,9 +153,11 @@ only by a name.
   - Covers: agent_oriented, domain_driven, object_oriented, responsibility_driven.
 - `agent_onboarding/default/design_engineer/skills/cache/contracts/INDEX.md`
   - Trigger: a patch changes what another program relies on, such as a web address or a message. When the
-    design entry names no method, `api_design.md` is the one to open. For a call inside one program,
-    `describe_how_to_use_a_part.md` is enough.
-  - Covers: api_design, aspect_oriented, component_based, contract_first, event_driven, service_oriented.
+    design entry names no method, `api_design.md` is the one to open. When people outside install or extend
+    the part, it's `a_package_for_others.md`. For a call inside one program, `describe_how_to_use_a_part.md`
+    is enough.
+  - Covers: a_package_for_others, api_design, aspect_oriented, component_based, contract_first,
+    event_driven, service_oriented.
 - `agent_onboarding/default/design_engineer/skills/cache/data/INDEX.md`
   - Trigger: a patch touches stored data.
   - Covers: copies_that_meet_again, data_centered, data_modeling, data_oriented, deleting_personal_data,
