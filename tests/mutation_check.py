@@ -405,6 +405,18 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
 ]
 
 
+def renew_manifest(pkg: pathlib.Path) -> None:
+    """List a planted defect like any other change, so that only what the code does fails a test.
+
+    Some tests compare the package with its own list of files. Without this, they fail on
+    every changed byte, also in a comment, and each defect counts as caught.
+    """
+    rows = (pkg / "MANIFEST.md").read_text(encoding="utf-8").splitlines()
+    version = next(row.split("|")[2].strip() for row in rows if row.startswith("| package_version"))
+    subprocess.run([sys.executable, "-B", str(REPO / "src/context_compass/tools/package_manifest.py"),
+                    "--root", str(pkg), "--version", version], check=True, capture_output=True)
+
+
 def run_suite(root: pathlib.Path) -> tuple[bool, str]:
     proc = subprocess.run(
         [sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=no"],
@@ -451,6 +463,18 @@ def main() -> int:
         shutil.rmtree(scratch, ignore_errors=True)
         return 2
 
+    harmless = pkg / "tools" / "update_context_compass.py"
+    original = harmless.read_bytes()
+    harmless.write_bytes(original + b"\n# A comment, which no test should notice.\n")
+    renew_manifest(pkg)
+    ok, line = run_suite(work)
+    harmless.write_bytes(original)
+    print(f"harmless comment: {'PASS' if ok else 'FAIL'}  {line}")
+    if not ok:
+        print("ERROR: a test fails on any change, so it would catch every mutation. Nothing was tested.")
+        shutil.rmtree(scratch, ignore_errors=True)
+        return 2
+
     caught, survived, skipped = 0, [], []
     print(f"\napplying {len(batch)} mutations "
           f"[{args.start}..{args.start + len(batch) - 1}]\n")
@@ -462,6 +486,7 @@ def main() -> int:
             print(f"  SKIP     {label}\n           (anchor not found in {rel})")
             continue
         target.write_text(original.replace(find, replace, 1), encoding="utf-8")
+        renew_manifest(pkg)
         try:
             passed, summary = run_suite(work)
         finally:

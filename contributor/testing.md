@@ -74,8 +74,8 @@ away from the payload: that would stop it testing the failure it exists to catch
 ## Mutation Checks
 
 The mutation runner changes a scratch copy, never the working tree. It first
-requires the unmodified suite to pass, then checks that each deliberate defect
-causes a failure:
+requires the suite to pass unmodified, and again with a harmless comment added.
+Then it checks that each deliberate defect causes a failure:
 
 ```sh
 uv run python -B tests/mutation_check.py --list
