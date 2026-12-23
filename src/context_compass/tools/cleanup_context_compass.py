@@ -100,7 +100,7 @@ from collections.abc import Collection
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from package_manifest import (  # noqa: E402
-    MANIFEST_NAME, SKIP_DIRS, parse, check_manifest_compatible,
+    MANIFEST_NAME, SKIP_DIRS, parse, check_manifest_compatible, check_manifest_whole,
     sha_bytes, detect_eol, apply_eol, team_files_left_out,
 )
 
@@ -389,7 +389,8 @@ def main() -> int:
         return 2
 
     manifest_text = man_path.read_text(encoding="utf-8")
-    problem = check_manifest_compatible(manifest_text, str(man_path))
+    problem = (check_manifest_compatible(manifest_text, str(man_path))
+               or check_manifest_whole(manifest_text, str(man_path)))
     if problem:
         print(f"ERROR: {problem}")
         return 2
@@ -564,7 +565,7 @@ def main() -> int:
         p = target / rel
         new, _ = swap_managed(p.read_text(encoding="utf-8"),
                               (reference / rel).read_text(encoding="utf-8"))
-        p.write_bytes(new.encode("utf-8"))
+        p.write_bytes(apply_eol(new.encode("utf-8"), detect_eol(p)))
 
     # Prune only where this run actually removed something, and never fail the
     # whole operation on one undeletable directory.

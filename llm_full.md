@@ -1190,7 +1190,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/working/take_a_hand_over.md` | TEAM | `62eac3ad95491f64f8e0e8e585aa2f09daadb8355259aad4ec64e60af6002d4b` |
 | `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md` | TEAM | `d33a93ae96b26394c6b4ad795b88f9517551d02f3022521cff80a78c65ac86c0` |
 | `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md` | TEAM | `68fcfe0a8f62a98c91e0bcc618ee7a577da2588cc6ca2f846eb83888f01637bd` |
-| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | TEAM | `0e0361f2828c669314a4c7a945bb483182594105cdfaa1ec81a7351a58c5b396` |
+| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | TEAM | `7d9fa4392e011c8dbd698b5a03d96688fc6319ae3bd163c3800bab9cdf754cb5` |
 | `agent_onboarding/default/design_engineer/WORKFLOWS.MD` | PACKAGE | `b05c817b49933c7b71cf0f4c7d6e32a3dfd109cd69109d83c1ffe9111563218f` |
 | `agent_onboarding/default/design_engineer/workflows/README.md` | PACKAGE | `6bcd77f00c6b1254c2ca6fe2cd5a50e9b251e5c4dd97d5b19a3040d75e485dd3` |
 | `agent_onboarding/default/developmental_editor/AGENTS.MD` | PACKAGE | `10248c89d24b1eadb95e0ca8ea6d037c4b96bf759931eb27334662003260ffba` |
@@ -1392,7 +1392,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/context_protocol.md` | PACKAGE | `bdb8bc75935e9d48c429cb0082436a418bef8ab32526fd3ba796a912cd87423f` |
 | `agent_onboarding/default/engineer/skills/documentation_standards.md` | PACKAGE | `bdc4e7076c69789fcb3e701742e1bd4d82128cd1792697df38aa0fd3c3f1b711` |
 | `agent_onboarding/default/engineer/skills/engineer_execution.md` | PACKAGE | `37e08eb3e5067e2a548b71fbb626278bdceed2bf64f1894d9456044599a798c1` |
-| `agent_onboarding/default/engineer/skills/package_maintenance.md` | PACKAGE | `4d8b14a77946e7e1ff3ffd371dca3f73608d381c93425860b9d60fc2cc56b7d1` |
+| `agent_onboarding/default/engineer/skills/package_maintenance.md` | PACKAGE | `6da1c8dab7b1f8e6d2127966e7bd2650c689245cd4c453e668c82b40352ce137` |
 | `agent_onboarding/default/engineer/skills/patch_artifact_consumption.md` | PACKAGE | `ef21a63c7d632ab30ed07777c664a8221ca8ef02566212e85f68bdf683fd349d` |
 | `agent_onboarding/default/engineer/skills/patch_framework_gating.md` | PACKAGE | `087ba842ecd75fe29bb66d75366882f688f2cb3f2e3596a5f24a397d9414fc5a` |
 | `agent_onboarding/default/engineer/skills/src_graph_generation.md` | PACKAGE | `d1cea78b0ad7ffa50141661dca4deb695ae27c12b491d9c5797fc9c0ba980d9b` |
@@ -1427,7 +1427,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md` | TEAM | `ed25b10e0d1a19d6f89e5afd20d6c9b4b1f768e724e2b4a6aa63d76bea79f9fe` |
 | `agent_onboarding/default/engineer/skills/working/stop_or_pause_a_plan.md` | TEAM | `c1b685ff944b0b2cbbc39dec38163c1a572dfc18f1270128dd1e31ccfadbdf1e` |
 | `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | TEAM | `ef9f1d3697c988cb33e5304772f80eac9627780616de8d7d98103522afbffd81` |
-| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | TEAM | `26fb1cf5f2ad8634fb138438c6d0c2942ea84f01161e9652a9564543fd964525` |
+| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | TEAM | `94419b59a374a45e699abaa80f75f4f1dd75c2e52000ac3ac88768675f9e2759` |
 | `agent_onboarding/default/engineer/WORKFLOWS.MD` | PACKAGE | `2804d7032d8a718304193ad9fc237e75537e3f778360703b34a3f0383d5c2599` |
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
 | `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `b8ef7b2ec81f2d99acfb1444eda1a571a8249149bdd3f53390e3161ab37ab65b` |
@@ -1513,7 +1513,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `f9ef1dfb9686c3e549aa2c75e215f67f3689553902d73c815d4d489cac5eae90` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `73328bf30c8471da3bdf9c7060b629b8c42980a71d899a769c16c5964e48f7ae` |
 | `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `255d0a17b0c30233637ec82f32999dc636fd2adb3ce4a8ae6ed86d50cc8f379f` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
@@ -1526,7 +1526,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/mailbox_protocol.md` | PACKAGE | `406089bb9b28e38d83546f674011736a3c4a46f992b2e9b1273921a3f8373500` |
 | `agent_onboarding/default/general/skills/memory_management.md` | PACKAGE | `4ab1a61f18aef3db56e730cfdabbd6dbc2b714b9c484ca8cacd822a46e362e44` |
 | `agent_onboarding/default/general/skills/mrp_policy.md` | PACKAGE | `edce5c8dc9ffaeaf6f47cb61fc56757280e47f62459d533537c8f242dc163174` |
-| `agent_onboarding/default/general/skills/package_upgrade.md` | PACKAGE | `176235fb543e74e3530e6627dbce320ac276adca388c150459a0b3fee02921a2` |
+| `agent_onboarding/default/general/skills/package_upgrade.md` | PACKAGE | `c1a8d8f2f2a129ba6e6bf10c86d9409315ce86c1ef7a6101688d77475bf3302b` |
 | `agent_onboarding/default/general/skills/reactive_documentation.md` | PACKAGE | `f0a7eb63ffe980fcc535284950f8962e170a443ca868492ac9b5ddd217fadb14` |
 | `agent_onboarding/default/general/skills/repo_topology.md` | PACKAGE | `72921b765339dfd1a2fb570e5c72679330414a59562061cdc5ec098ad4962f21` |
 | `agent_onboarding/default/general/skills/role_local_workflows.md` | PACKAGE | `16522921503b15518dbf98e4525b18f73bbaf01ed355aa3905a94287aa8dff8b` |
@@ -1553,7 +1553,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `c4769e2f8b87ad677975144d6209cc3e5e05a8f99630a361b34fdda6334e676c` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `21d19c4cd402afec485dcb1703925d79691128733c84ebac6c1bd1e0f146543a` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -1946,7 +1946,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `NOTICE` | PACKAGE | `8f903e125dc5d0d04da8a086f3501255a4aa7c7430c7b826ba6a5f9a7e0c696a` |
 | `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
 | `README.md` | PACKAGE | `556cc45bb210585a0d9def34a3595af9261a1627e633eb16fb85167b9fb00325` |
-| `SKILLS.MD` | PACKAGE | `49672ca60288232e20dbaf7f94356d2672d55110e91d3ac8b749328829c39aab` |
+| `SKILLS.MD` | PACKAGE | `e89119303739bb9ec4c034bc3f887a891372c940c4041b10e25eb953395cbc48` |
 | `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `system_docs/patches/active/README.md` | RESET | `f0d1e1f0716475bb4e14ad38ae0f8fbb2dcd5a4b4c00d3e366bb38d961dc383b` |
@@ -2001,9 +2001,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tickets/tasks/completed/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `tickets/tasks/README.md` | RESET | `05f35c092fde41fe576f9e716f9965d7b60b1ec44090f0e7003976d7088e6e3a` |
 | `tools/build_llm_full.py` | PACKAGE | `09156b3945b826b625ecb5ba7bc0f7168cb74c83d8da6032af88aa19b3b7faa8` |
-| `tools/cleanup_context_compass.py` | PACKAGE | `fec21132acb6dd88f439094a0968a2f77ac3bed639c72d4550a28c804233c726` |
-| `tools/migrate_boards.py` | PACKAGE | `14ff0166908e20fc6768fcb42e77ec81048ff34afecedc93fb729bb9487f06fa` |
-| `tools/package_manifest.py` | PACKAGE | `416fa8a4bf9b5016a7369b585cb88719137e9c18d1b35b035b3d4474a0a674d0` |
+| `tools/cleanup_context_compass.py` | PACKAGE | `c85251249922f64d08cc9e349ca0362c805fafb5d1a76848c9a1b4df58034792` |
+| `tools/migrate_boards.py` | PACKAGE | `09dc7aedce7c108932e57bd70aa13830598d04885c91a23192cd7a7646ce40af` |
+| `tools/package_manifest.py` | PACKAGE | `3e2302197a04d95c3efe3ba09218631e30a339b6208030556d617b5dc98a04ff` |
 | `tools/reading_routes.py` | PACKAGE | `8f1ee6f95187aaa70bc390f256845afb256c9934c74757e2285763d9a95599ba` |
 | `tools/system_documents/index_document.py` | PACKAGE | `b17bcea2f4cb527fe5daf23b1e022099210ebdc9ca5c665bd09f21f94bb75753` |
 | `tools/system_documents/python/assemble_graph.py` | PACKAGE | `3edd275ed237f458cf6802e2e5e93227b146fad9607b0db52eb8680575fb5ea4` |
@@ -2016,7 +2016,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/ticket_design.py` | PACKAGE | `314a1fffeec0a8bd826f2a6fa662dfa7e54e35f8b3401e3666f59e165cd203dd` |
 | `tools/TOKEN_REPORT.md` | PACKAGE | `676b54e1cae76b54876a78ce53830717202ac9df91d5fbf5b8154a581b93e924` |
 | `tools/token_report.py` | PACKAGE | `0afa44eb03f0aee0feec66f15f83eac5af011ee34ce55f7d21002bba6d8b2934` |
-| `tools/update_context_compass.py` | PACKAGE | `165f8bcf1caafdbee7ef8b88bd06354eb9ecc8a35fadac8b541d3be21e67420a` |
+| `tools/update_context_compass.py` | PACKAGE | `2a74d10e6990c9d4ba558c8eb61b0801e389a5e6acc814bc44ed9dfdd689bdd1` |
 | `user_defined/README.md` | INSTANCE | `f58639058dabcaafed2f3b589ca12b7eb94ddd45dd356a807b39f2304b90ab33` |
 
 --- END OF FILE: context_compass/MANIFEST.md ---
@@ -2871,11 +2871,6 @@ Purpose
 | `synaptic_python_developer` | `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
 
-`architect` and `project_manager` come with a team. Their files are there only when
-`team.enabled` is `true`. Without a team, don't offer them. If your project has a role
-of its own under one of these names, that one counts. If `team.enabled` is `true` and
-the files are missing, the upgrade has to run once more.
-
 ### Your project's roles
 
 Register the roles you add here, between the markers, not in the table above. An
@@ -2914,8 +2909,6 @@ not only the question to the user; they do not create unregistered roles.
    subject to any project role-prompt replacement resolved in the Project
    Instructions Bootstrap (`context_compass/AGENTS.MD`).
 3. Resolve the selected role to its `SKILLS.MD` path from the table.
-   With a team on (`team.enabled: true`), `TEAM_SKILLS.MD` in the same folder takes its
-   place when there is one, for every role in the chain.
 4. Read that `SKILLS.MD`, then walk `INHERITS_SKILLS_FROM` upward and read the
    whole chain **parent-first**.
 5. Treat the resolved chain as the routing manifest:
@@ -2967,8 +2960,7 @@ readset*: read in full at onboarding and at recovery. Its On-demand sections are
 its *lazy readset*, written as an index the agent holds from onboarding. Each
 lazy entry is the usual path line followed by two indented sub-items: `Covers:`
 (what the file is for, in one line) and `Trigger:` (the request, state or action
-that loads it). Sub-items never change the entry line itself. In a team's lists,
-`Covers:` is left out when the file's name says it. When a trigger
+that loads it). Sub-items never change the entry line itself. When a trigger
 fires, read that whole file before acting in its scope. Self-directed reads
 belong to neither set: they have no trigger and are read when the work needs them.
 `reading.mode` in config chooses how the lazy readset loads: `lean`, the default,
@@ -7741,7 +7733,8 @@ Skill classes (non-negotiable)
   adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
-  For a small fix, that is only the skill that the broken line comes from.
+  For a small fix, that is only the skill that the broken line comes from. A fix isn't small any
+  more once a part promises something new, or others build on what you change.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them.
 - **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
@@ -7756,6 +7749,7 @@ Rules
   you describe an implementation, read it in full.
 - A document tells you which code to read. Only the code tells you what it does. Where they
   disagree, the code is right, and the document is what you put right.
+- The forms for patches count with the parts that apply. Leave out a section in which nothing changes.
 
 Required baseline skills
 - `agent_onboarding/default/design_engineer/skills/team_design_engineer.md`
@@ -7787,24 +7781,23 @@ Every system document that you don't read at the start, such as:
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_architecture.md`.
-  - Trigger: you create, update or review `src_architecture.md`.
+  - Trigger: you write `src_architecture.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/skills/src_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_components.md`.
-  - Trigger: you create, update or review `src_components.md`.
+  - Trigger: you write `src_components.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_architecture.md`.
-  - Trigger: you create, update or review `tests_architecture.md`.
+  - Trigger: you write `tests_architecture.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/skills/tests_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_components.md`.
-  - Trigger: you create, update or review `tests_components.md`.
+  - Trigger: you write `tests_components.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/policies/system_document_quality_rubric.md`
   - Covers: scoring the four system documents on whether they say anything useful.
   - Trigger: a health check, or one of those four documents is new.
-- `agent_onboarding/default/design_engineer/skills/patch_framework_design.md`
-  - Covers: building and maintaining patch-framework contracts for system-impacting
-    design changes.
-  - Trigger: a design change is system-impacting, or you author or review a patch
-    under `system_docs/patches/`.
 - `agent_onboarding/default/design_engineer/skills/architecture_patch_contracts.md`
   - Covers: the authoring contract for architecture patches.
   - Trigger: you author or review an architecture patch.
@@ -13157,7 +13150,8 @@ Skill classes (non-negotiable)
   adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
-  For a small fix, that is only the skill that the broken line comes from.
+  For a small fix, that is only the skill that the broken line comes from. A fix isn't small any
+  more once a part promises something new, or others build on what you change.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them.
 - **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
@@ -15330,37 +15324,40 @@ The decision is made from three hashes, not one:
 | same | changed | replace |
 | same | same | skip |
 | changed | same | keep the local edit |
-| changed | changed | **conflict** - reported, not touched |
+| changed | changed | **conform** - the new version replaces the edit |
 
 One hash tells you a file changed. It cannot tell you who changed it, and that is
-the only thing that decides whether overwriting is safe. Without the shipped hash
-from the install's own manifest, rows three and four are indistinguishable from
-row one, so you either clobber local edits or never update anything.
+the only thing that decides what to do with it. Without the shipped hash from the
+install's own manifest, rows three and four are indistinguishable from row one.
 
-Conflicts are never merged automatically. A merge is a guess, and a wrong guess
-destroys work quietly. Resolve them by hand, or pass `--force-conflicts` to take
-the new version and lose the local edit knowingly.
+**In the last row, the local edit is gone after `--apply`.** The package owns these
+files, so its version wins, and `--check` names every one of them. Move what has to
+stay into `user_defined/` first. `--preserve-local` leaves them as they are instead,
+and they come up again whenever the package changes them. Nothing is merged: a merge
+is a guess, and a wrong guess destroys work quietly.
 
 ### Upgrading an install that predates the manifest
 
 An older install has no `MANIFEST.md`, so there are no shipped hashes and a local
-edit is indistinguishable from an upstream change. The tool does not guess. It
-reports **every** differing file as a conflict, still skips files that match, and
-still adds new ones:
+edit is indistinguishable from an upstream change. So **every** package file that
+differs is conformed to the new version, and named. Files that match are skipped,
+and new ones are added:
 
 ```
-NOTE: <install> has no MANIFEST.md, so this is its first manifest-aware upgrade.
-  replace   0
-  skip    331   already current
-  conflict  3   BOTH changed - not touched
+NOTE: <install> has no MANIFEST.md, so this is its first
+      manifest-aware upgrade.
+  replace      0  package changed, install untouched
+  skip       331  already current
+  conform      3  package file you edited - will be conformed
 ```
 
-Review the conflicts, then re-run with `--force-conflicts` to take the package
-version wholesale. Either way the upgrade writes the new manifest, so the next
-upgrade is a normal three-hash comparison and this only happens once.
+Read that list under `--check`, and save what has to stay, before you apply.
+`--preserve-local` leaves the differing files alone. Either way the upgrade writes the
+new manifest, so the next upgrade is a normal three-hash comparison and this only
+happens once.
 
 Project-owned lanes are untouched throughout: `system_docs/`, `tickets/`,
-`artifacts/` and `user_defined/` survive a forced upgrade intact.
+`artifacts/` and `user_defined/` survive it intact.
 
 ## Live files and managed blocks
 
@@ -15394,7 +15391,7 @@ leaving a key unmerged and saying so.
 - Comparing paths instead of content. A path-only diff reports a tree as correct
   while another project's boards and system documents sit at package paths.
 - Hand-editing `MANIFEST.md`.
-- Treating a conflict as something to resolve by picking the newer file.
+- Applying an upgrade without reading which edited files it will replace.
 - Upgrading without regenerating the manifest afterwards, which leaves the
   install claiming a version it is not.
 
@@ -20332,13 +20329,14 @@ Orders that don't count in a team
 | `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
-| `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role at the start of what you write, the config, and `team/documents.md` |
+| `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |
 
 Rules that count everywhere
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
 - **After a compaction, what you remember doesn't count.** Open it again.
+- **After an upgrade of Context Compass,** read what changed in the files on your lists before you go on.
 - **No claim about speed without a measurement.**
 - **Follow the project's own conventions, and invent none.** Before you change a folder, read its own `AGENTS.MD` or `AGENTS.override.md`, if there is one.
 - **Read a function or a class to its end** before you say what it does.
@@ -23249,7 +23247,7 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - With a team on, your role stands after your name, as in
   `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Only the project
   manager keeps a comment on the Plan Board. The forms are in `templates/boards/`.
-  A ticket stays on your line for as long as you still have a step in it.
+  When you hand a ticket on, take it off your line. It comes back with your next turn.
 
 Wherever Context Compass names a local board, use its GitHub form:
 
@@ -24498,13 +24496,16 @@ Three hashes, four outcomes:
 | same | changed | replace - the package moved, you did not |
 | same | same | skip - already current |
 | changed | same | **keep yours** - you moved, the package did not |
-| changed | changed | **conflict** - reported, not touched |
+| changed | changed | **conform** - the package's version replaces yours |
 
 One hash tells you a file changed. It cannot tell you WHO changed it, and that
-is the only question that decides whether overwriting is safe. Conflicts are
-never merged automatically; a merge is a guess and a wrong guess destroys work
-silently. Resolve by hand, or pass `--force-conflicts` to take the package
-version and lose the local edit knowingly.
+is the only question that decides what to do with it.
+
+**In the last row, your edit is gone after `--apply`.** The package owns these files,
+so its version wins, and `--check` names every one of them. To keep an edit, move it
+into `user_defined/` first. `--preserve-local` leaves these files as they are instead,
+and they come up again whenever the package changes them. Nothing is merged: a merge
+is a guess, and a wrong guess destroys work silently.
 
 ## What is never touched
 
@@ -24538,10 +24539,11 @@ like any other.
 ## First upgrade of an older install
 
 An install predating the manifest has no shipped hashes, so a local edit and an
-upstream change are indistinguishable. The tool does not guess: it reports
-**every** differing file as a conflict, still skips identical files, and still
-adds new ones. Review, then `--force-conflicts` if you want the package version.
-Either way it writes the manifest, so this happens exactly once.
+upstream change are indistinguishable. So **every** package file that differs is
+replaced by the new version, and named. Identical files are skipped, and new ones are
+added. Read that list under `--check`, and save what you want to keep, before you
+apply. `--preserve-local` leaves the differing files alone. Either way it writes the
+manifest, so this happens exactly once.
 
 ## If Python is not available
 
@@ -24561,7 +24563,7 @@ What a port must do:
    files are left out unless `team.enabled` is `true` or the install already has
    some of them. Then treat them like `PACKAGE`.
 3. **For every `PACKAGE` file**, hash the install's copy and apply the table
-   above. Report conflicts; do not resolve them.
+   above. Name every file of the last row before anything is replaced. Do not merge.
 4. **Copy new files** the install does not have.
 5. **Report files dropped upstream** that are still present locally. Do not
    delete them - the package no longer ships it, which is not the same as the
@@ -24586,8 +24588,8 @@ Then implement the table. It is a dozen lines of branching, not a project.
 
 **Verify the port before trusting it** by constructing the four cases
 deliberately: a file only the package changed, a file only you changed, a file
-both changed, and an identical file. If your port does not keep the second and
-refuse the third, it is not finished.
+both changed, and an identical file. If your port does not keep the second, and name
+the third before it replaces it, it is not finished.
 
 ## Anti-patterns
 
@@ -24595,7 +24597,7 @@ refuse the third, it is not finished.
 - Comparing current against new only, with no shipped hash. That is the
   single-hash trap: it cannot see the difference between your edit and an
   upstream change, so it either clobbers you or never updates.
-- Auto-resolving conflicts by taking the newer file.
+- Replacing a file that both sides changed without naming it first.
 - Upgrading `--new` by accident. It is the source, not the target.
 - Forgetting the release step: a package published without running
   `tools/package_manifest.py` has no manifest, and nothing can upgrade from it.
@@ -45045,7 +45047,7 @@ from collections.abc import Collection
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from package_manifest import (  # noqa: E402
-    MANIFEST_NAME, SKIP_DIRS, parse, check_manifest_compatible,
+    MANIFEST_NAME, SKIP_DIRS, parse, check_manifest_compatible, check_manifest_whole,
     sha_bytes, detect_eol, apply_eol, team_files_left_out,
 )
 
@@ -45334,7 +45336,8 @@ def main() -> int:
         return 2
 
     manifest_text = man_path.read_text(encoding="utf-8")
-    problem = check_manifest_compatible(manifest_text, str(man_path))
+    problem = (check_manifest_compatible(manifest_text, str(man_path))
+               or check_manifest_whole(manifest_text, str(man_path)))
     if problem:
         print(f"ERROR: {problem}")
         return 2
@@ -45509,7 +45512,7 @@ def main() -> int:
         p = target / rel
         new, _ = swap_managed(p.read_text(encoding="utf-8"),
                               (reference / rel).read_text(encoding="utf-8"))
-        p.write_bytes(new.encode("utf-8"))
+        p.write_bytes(apply_eol(new.encode("utf-8"), detect_eol(p)))
 
     # Prune only where this run actually removed something, and never fail the
     # whole operation on one undeletable directory.
@@ -45619,7 +45622,9 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from package_manifest import MANIFEST_NAME, parse, check_manifest_compatible  # noqa: E402
+from package_manifest import (  # noqa: E402
+    MANIFEST_NAME, parse, check_manifest_compatible, detect_eol, apply_eol,
+)
 from cleanup_context_compass import user_regions, managed_blocks  # noqa: E402
 
 HEADING = re.compile(r"^##\s+(.+?)\s*$")
@@ -45779,7 +45784,7 @@ def main() -> int:
                 print(f"    {line}")
 
         if args.apply:
-            cur_path.write_bytes(migrated.encode("utf-8"))
+            cur_path.write_bytes(apply_eol(migrated.encode("utf-8"), detect_eol(cur_path)))
             changed += 1
 
     print()
@@ -45873,6 +45878,10 @@ MANIFEST_VERSION = "1.0.0"
 # reads an old manifest fine; an old tool cannot be taught a format that did not
 # exist when it shipped. So bumping this major is a breaking change for every
 # install still on an older package, and the error says exactly that.
+#
+# One column more, one less or another order is a new major, even if it looks
+# compatible. Tools up to 2.24.1 skip every row that does not have three cells, so
+# they would see an empty list and sweep the whole install.
 SUPPORTED_MANIFEST_MAJORS = frozenset({"1"})
 
 
@@ -46160,6 +46169,24 @@ def parse(text: str) -> dict[str, tuple[str, str]]:
         if len(cells) == 3 and len(cells[2]) == 64:
             entries[cells[0]] = (cells[1], cells[2])
     return entries
+
+
+def check_manifest_whole(text: str, source: str) -> str | None:
+    """None if every file this manifest counts can be read, else a message.
+
+    For a manifest that decides what gets deleted. Whatever is not on it is swept,
+    so a row that `parse` skips is not a small gap: it is a file that disappears.
+    """
+    counted = next((line.split("|")[2].strip() for line in text.splitlines()
+                    if line.startswith("| files |")), None)
+    read = len(parse(text))
+    if read and counted in (None, str(read)):
+        return None
+    return (f"the list of files in {source} cannot be read whole: it counts "
+            f"{counted or 'no'} files, and these tools can read {read}.\n"
+            f"  Every file that is not on the list would be deleted, so nothing was "
+            f"changed. The manifest\n  is damaged, or newer than these tools. Get the "
+            f"package again, or use the tools that came with it.")
 
 
 def main() -> int:
@@ -50593,7 +50620,7 @@ from collections.abc import Collection
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from package_manifest import (  # noqa: E402
-    MANIFEST_NAME, parse, is_permissive, check_manifest_compatible,
+    MANIFEST_NAME, parse, is_permissive, check_manifest_compatible, check_manifest_whole,
     sha_bytes, detect_eol, apply_eol, team_files_left_out,
 )
 from cleanup_context_compass import (  # noqa: E402
@@ -50723,7 +50750,8 @@ def main() -> int:
         return 2
 
     incoming_text = (new / MANIFEST_NAME).read_text(encoding="utf-8")
-    problem = check_manifest_compatible(incoming_text, f"--new {new}")
+    problem = (check_manifest_compatible(incoming_text, f"--new {new}")
+               or check_manifest_whole(incoming_text, f"--new {new}"))
     if problem:
         print(f"ERROR: {problem}")
         return 2
@@ -50953,9 +50981,9 @@ def main() -> int:
     if would_orphan:
         print(f"  ORPHAN   {len(would_orphan):>5}  user regions this version no longer offers "
               f"- NOT carried")
-        for rel, names in would_orphan[:8]:
+        for rel, names in would_orphan:
             print(f"    orphan   {rel}: {', '.join(names)}")
-    for rel in conflict[:15]:
+    for rel in conflict:                       # all of them: each one loses its edit
         print(f"    conform  {rel}")
     for rel in keep[:10]:
         print(f"    keep     {rel}")
@@ -51005,7 +51033,7 @@ def main() -> int:
         p = install / rel
         merged, _ = swap_managed(p.read_text(encoding="utf-8"),
                                  (new / rel).read_text(encoding="utf-8"))
-        p.write_bytes(merged.encode("utf-8"))
+        p.write_bytes(apply_eol(merged.encode("utf-8"), detect_eol(p)))
 
     swept = 0
     if not args.keep_retired:
@@ -51029,9 +51057,11 @@ def main() -> int:
     if cfg:
         rel, merged, a, _ = cfg
         if a:
-            (install / rel).write_bytes(merged.encode("utf-8"))
+            p = install / rel
+            p.write_bytes(apply_eol(merged.encode("utf-8"), detect_eol(p)))
 
-    (install / MANIFEST_NAME).write_bytes((new / MANIFEST_NAME).read_bytes())
+    p = install / MANIFEST_NAME
+    p.write_bytes(apply_eol((new / MANIFEST_NAME).read_bytes(), detect_eol(p)))
 
     print()
     print(f"APPLIED: replaced {len(replace)}, added {len(added)}, "
@@ -51051,7 +51081,7 @@ def main() -> int:
         print(f"         {len(orphan_report)} file(s) hold a user region this version no")
         print("         longer offers. NOT carried, and the old file is gone - recover from")
         print("         version control if you need it:")
-        for rel, names in orphan_report[:10]:
+        for rel, names in orphan_report:
             print(f"           {rel}: {', '.join(names)}")
     if conflict and not conform:
         print("         Edited package files were NOT changed (--preserve-local).")

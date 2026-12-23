@@ -45,11 +45,6 @@ Purpose
 | `synaptic_python_developer` | `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
 
-`architect` and `project_manager` come with a team. Their files are there only when
-`team.enabled` is `true`. Without a team, don't offer them. If your project has a role
-of its own under one of these names, that one counts. If `team.enabled` is `true` and
-the files are missing, the upgrade has to run once more.
-
 ### Your project's roles
 
 Register the roles you add here, between the markers, not in the table above. An
@@ -88,8 +83,6 @@ not only the question to the user; they do not create unregistered roles.
    subject to any project role-prompt replacement resolved in the Project
    Instructions Bootstrap (`context_compass/AGENTS.MD`).
 3. Resolve the selected role to its `SKILLS.MD` path from the table.
-   With a team on (`team.enabled: true`), `TEAM_SKILLS.MD` in the same folder takes its
-   place when there is one, for every role in the chain.
 4. Read that `SKILLS.MD`, then walk `INHERITS_SKILLS_FROM` upward and read the
    whole chain **parent-first**.
 5. Treat the resolved chain as the routing manifest:
@@ -141,8 +134,7 @@ readset*: read in full at onboarding and at recovery. Its On-demand sections are
 its *lazy readset*, written as an index the agent holds from onboarding. Each
 lazy entry is the usual path line followed by two indented sub-items: `Covers:`
 (what the file is for, in one line) and `Trigger:` (the request, state or action
-that loads it). Sub-items never change the entry line itself. In a team's lists,
-`Covers:` is left out when the file's name says it. When a trigger
+that loads it). Sub-items never change the entry line itself. When a trigger
 fires, read that whole file before acting in its scope. Self-directed reads
 belong to neither set: they have no trigger and are read when the work needs them.
 `reading.mode` in config chooses how the lazy readset loads: `lean`, the default,

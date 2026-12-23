@@ -74,7 +74,7 @@ from collections.abc import Collection
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from package_manifest import (  # noqa: E402
-    MANIFEST_NAME, parse, is_permissive, check_manifest_compatible,
+    MANIFEST_NAME, parse, is_permissive, check_manifest_compatible, check_manifest_whole,
     sha_bytes, detect_eol, apply_eol, team_files_left_out,
 )
 from cleanup_context_compass import (  # noqa: E402
@@ -204,7 +204,8 @@ def main() -> int:
         return 2
 
     incoming_text = (new / MANIFEST_NAME).read_text(encoding="utf-8")
-    problem = check_manifest_compatible(incoming_text, f"--new {new}")
+    problem = (check_manifest_compatible(incoming_text, f"--new {new}")
+               or check_manifest_whole(incoming_text, f"--new {new}"))
     if problem:
         print(f"ERROR: {problem}")
         return 2
@@ -434,9 +435,9 @@ def main() -> int:
     if would_orphan:
         print(f"  ORPHAN   {len(would_orphan):>5}  user regions this version no longer offers "
               f"- NOT carried")
-        for rel, names in would_orphan[:8]:
+        for rel, names in would_orphan:
             print(f"    orphan   {rel}: {', '.join(names)}")
-    for rel in conflict[:15]:
+    for rel in conflict:                       # all of them: each one loses its edit
         print(f"    conform  {rel}")
     for rel in keep[:10]:
         print(f"    keep     {rel}")
@@ -486,7 +487,7 @@ def main() -> int:
         p = install / rel
         merged, _ = swap_managed(p.read_text(encoding="utf-8"),
                                  (new / rel).read_text(encoding="utf-8"))
-        p.write_bytes(merged.encode("utf-8"))
+        p.write_bytes(apply_eol(merged.encode("utf-8"), detect_eol(p)))
 
     swept = 0
     if not args.keep_retired:
@@ -510,9 +511,11 @@ def main() -> int:
     if cfg:
         rel, merged, a, _ = cfg
         if a:
-            (install / rel).write_bytes(merged.encode("utf-8"))
+            p = install / rel
+            p.write_bytes(apply_eol(merged.encode("utf-8"), detect_eol(p)))
 
-    (install / MANIFEST_NAME).write_bytes((new / MANIFEST_NAME).read_bytes())
+    p = install / MANIFEST_NAME
+    p.write_bytes(apply_eol((new / MANIFEST_NAME).read_bytes(), detect_eol(p)))
 
     print()
     print(f"APPLIED: replaced {len(replace)}, added {len(added)}, "
@@ -532,7 +535,7 @@ def main() -> int:
         print(f"         {len(orphan_report)} file(s) hold a user region this version no")
         print("         longer offers. NOT carried, and the old file is gone - recover from")
         print("         version control if you need it:")
-        for rel, names in orphan_report[:10]:
+        for rel, names in orphan_report:
             print(f"           {rel}: {', '.join(names)}")
     if conflict and not conform:
         print("         Edited package files were NOT changed (--preserve-local).")

@@ -48,7 +48,7 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "manifest: hash the path instead of the contents",
         "tools/package_manifest.py",
-        "    return hashlib.sha256(path.read_bytes()).hexdigest()",
+        "    return sha_bytes(path.read_bytes())",
         "    return hashlib.sha256(str(path).encode()).hexdigest()",
     ),
     (
@@ -125,9 +125,9 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "        if False:\n            case_twins.append(rel)\n            continue",
     ),
     (
-        "update: RESET and INSTANCE lanes are no longer skipped",
+        "update: RESET lanes are no longer skipped",
         "tools/update_context_compass.py",
-        '        if cls in ("RESET", "INSTANCE"):\n            continue',
+        '        if cls == "RESET":\n            continue',
         "        if False:\n            continue",
     ),
     (
@@ -182,7 +182,7 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "registry: a role the project added loses its registration",
         "tools/cleanup_context_compass.py",
-        "    merged, roles = keep_added_roles(merged, current, root)",
+        "    merged, roles = keep_added_roles(merged, current, root, left_out)",
         "    roles = []",
     ),
     (
@@ -213,13 +213,13 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "instance: seeding resurrects a file the user deliberately deleted",
         "tools/update_context_compass.py",
-        "            if not p.exists() and rel not in shipped:",
+        "            if not p.exists() and (rel not in shipped or args.seed_instance):",
         "            if not p.exists():",
     ),
     (
         "instance: a new lane never arrives (the original bug)",
         "tools/update_context_compass.py",
-        "            if not p.exists() and rel not in shipped:\n                added.append(rel)",
+        "            if not p.exists() and (rel not in shipped or args.seed_instance):\n                added.append(rel)",
         "            if False:\n                added.append(rel)",
     ),
     (
@@ -371,6 +371,24 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "tools/reading_routes.py",
         "        if team == \"on\" and (root / for_a_team).is_file():",
         "        if (root / for_a_team).is_file():",
+    ),
+    (
+        "update: a list of files that cannot be read whole no longer stops it",
+        "tools/package_manifest.py",
+        "    if read and counted in (None, str(read)):",
+        "    if True:",
+    ),
+    (
+        "update: the plan names only the first edited files",
+        "tools/update_context_compass.py",
+        "    for rel in conflict:                       # all of them: each one loses its edit",
+        "    for rel in conflict[:15]:",
+    ),
+    (
+        "update: the config comes back with other line ends",
+        "tools/update_context_compass.py",
+        "            p = install / rel\n            p.write_bytes(apply_eol(merged.encode(\"utf-8\"), detect_eol(p)))",
+        "            p = install / rel\n            p.write_bytes(merged.encode(\"utf-8\"))",
     ),
 ]
 

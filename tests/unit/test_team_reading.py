@@ -89,7 +89,9 @@ def test_with_a_team_the_design_engineer_keeps_the_documents_and_does_not_design
     order, eager, lazy = lists("design_engineer", "on")
     assert order == ["general", "design_engineer"], "built on `engineer`, it would read the developer's rules"
     today = DEFAULT + "design_engineer/SKILLS.MD"
-    assert entries(today, "on_demand") <= lazy, "the guides for the documents and patches count with a team too"
+    # The guides for the documents and the forms for patches count with a team too. Only the page that says
+    # how patches work without one is left out: turn_a_plan_into_a_patch.md takes its place.
+    assert entries(today, "on_demand") - lazy == {DEFAULT + "design_engineer/skills/patch_framework_design.md"}
     assert not entries(today, "baseline") & (eager | lazy)
     assert not {DEFAULT + "engineer/AGENTS.MD", DEFAULT + "engineer/skills/team_developer.md"} & (eager | lazy)
 

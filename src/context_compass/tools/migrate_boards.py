@@ -42,7 +42,9 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from package_manifest import MANIFEST_NAME, parse, check_manifest_compatible  # noqa: E402
+from package_manifest import (  # noqa: E402
+    MANIFEST_NAME, parse, check_manifest_compatible, detect_eol, apply_eol,
+)
 from cleanup_context_compass import user_regions, managed_blocks  # noqa: E402
 
 HEADING = re.compile(r"^##\s+(.+?)\s*$")
@@ -202,7 +204,7 @@ def main() -> int:
                 print(f"    {line}")
 
         if args.apply:
-            cur_path.write_bytes(migrated.encode("utf-8"))
+            cur_path.write_bytes(apply_eol(migrated.encode("utf-8"), detect_eol(cur_path)))
             changed += 1
 
     print()

@@ -44,6 +44,18 @@ class TestRefusals:
         assert res.returncode == 2
         assert "no MANIFEST.md" in res.stdout
 
+    def test_refuses_a_list_of_files_that_it_cannot_read_whole(self, install_and_reference):
+        """A reset removes what is not on the list, so a row that it skips is a file it deletes."""
+        install, reference = install_and_reference
+        manifest = reference / "MANIFEST.md"
+        manifest.write_bytes(manifest.read_bytes().replace(b"| PACKAGE | `", b"| PACKAGE | more | `"))
+        before = {p: p.read_bytes() for p in install.rglob("*") if p.is_file()}
+
+        res = run_tool(CLEANUP, "--target", install, "--reference", reference, "--mode", "reset", "--apply")
+        assert res.returncode == 2, res.stdout
+        assert "cannot be read whole" in res.stdout
+        assert {p: p.read_bytes() for p in install.rglob("*") if p.is_file()} == before
+
     def test_refuses_to_restore_from_itself(self, install_and_reference):
         """If files are altered and the reference IS the target, there is
         nothing to restore them from. Proceeding would report success over a
@@ -154,6 +166,19 @@ class TestContentDetection:
 
 
 class TestManagedBlocks:
+    @pytest.mark.parametrize("eol", [b"\n", b"\r\n"])
+    def test_a_swapped_block_keeps_the_line_ends_of_its_board(self, manifested, tmp_path, eol):
+        reference = tmp_path / "reference"
+        shutil.copytree(manifested, reference)
+        board = manifested / "attention_board.md"
+        board.write_bytes(board.read_bytes().replace(b"Read SKILLS.MD", b"STALE").replace(b"\n", eol))
+
+        res = run_tool(CLEANUP, "--target", manifested, "--reference", reference, "--mode", "repair", "--apply")
+        assert res.returncode == 0, res.stdout
+        after = board.read_bytes()
+        assert b"STALE" not in after, "the block was not swapped, so this shows nothing"
+        assert after == after.replace(b"\r\n", b"\n").replace(b"\n", eol)
+
     def test_repair_swaps_the_block_and_keeps_the_rows(self, manifested, tmp_path):
         reference = tmp_path / "reference"
         shutil.copytree(manifested, reference)

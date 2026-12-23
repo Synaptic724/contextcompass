@@ -25,13 +25,14 @@ Orders that don't count in a team
 | `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
-| `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role at the start of what you write, the config, and `team/documents.md` |
+| `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |
 
 Rules that count everywhere
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
 - **After a compaction, what you remember doesn't count.** Open it again.
+- **After an upgrade of Context Compass,** read what changed in the files on your lists before you go on.
 - **No claim about speed without a measurement.**
 - **Follow the project's own conventions, and invent none.** Before you change a folder, read its own `AGENTS.MD` or `AGENTS.override.md`, if there is one.
 - **Read a function or a class to its end** before you say what it does.

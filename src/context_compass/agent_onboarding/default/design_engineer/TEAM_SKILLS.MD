@@ -12,7 +12,8 @@ Skill classes (non-negotiable)
   adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
-  For a small fix, that is only the skill that the broken line comes from.
+  For a small fix, that is only the skill that the broken line comes from. A fix isn't small any
+  more once a part promises something new, or others build on what you change.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them.
 - **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
@@ -27,6 +28,7 @@ Rules
   you describe an implementation, read it in full.
 - A document tells you which code to read. Only the code tells you what it does. Where they
   disagree, the code is right, and the document is what you put right.
+- The forms for patches count with the parts that apply. Leave out a section in which nothing changes.
 
 Required baseline skills
 - `agent_onboarding/default/design_engineer/skills/team_design_engineer.md`
@@ -58,24 +60,23 @@ Every system document that you don't read at the start, such as:
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_architecture.md`.
-  - Trigger: you create, update or review `src_architecture.md`.
+  - Trigger: you write `src_architecture.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/skills/src_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_components.md`.
-  - Trigger: you create, update or review `src_components.md`.
+  - Trigger: you write `src_components.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_architecture.md`.
-  - Trigger: you create, update or review `tests_architecture.md`.
+  - Trigger: you write `tests_architecture.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/skills/tests_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_components.md`.
-  - Trigger: you create, update or review `tests_components.md`.
+  - Trigger: you write `tests_components.md` for the first time, or rebuild it. For a change of a
+    few lines, the entries that stand there show the form.
 - `agent_onboarding/default/design_engineer/policies/system_document_quality_rubric.md`
   - Covers: scoring the four system documents on whether they say anything useful.
   - Trigger: a health check, or one of those four documents is new.
-- `agent_onboarding/default/design_engineer/skills/patch_framework_design.md`
-  - Covers: building and maintaining patch-framework contracts for system-impacting
-    design changes.
-  - Trigger: a design change is system-impacting, or you author or review a patch
-    under `system_docs/patches/`.
 - `agent_onboarding/default/design_engineer/skills/architecture_patch_contracts.md`
   - Covers: the authoring contract for architecture patches.
   - Trigger: you author or review an architecture patch.
