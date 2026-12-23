@@ -338,7 +338,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md` | PACKAGE | `2910c88c380ea1a78c7ea2e66930e440a822bb018609a7afc538732bd72df874` |
 | `agent_onboarding/default/design_engineer/skills/subjects/describe_the_tests.md` | PACKAGE | `08f76e28e16e0988fd999db8acec2169d3924003ca00f23879345c08712b2d3b` |
 | `agent_onboarding/default/design_engineer/skills/system_design_method.md` | PACKAGE | `f26ba249567eeeaf4bbd9791901fc6ca76c3755b7093cd8405b416f7cf5e61a1` |
-| `agent_onboarding/default/design_engineer/skills/team_design_engineer.md` | PACKAGE | `b4a7b1bcabf82110cbe26ac86de0e7c4c8f76c4087219a929212948d789d8809` |
+| `agent_onboarding/default/design_engineer/skills/team_design_engineer.md` | PACKAGE | `8a92e829d2bb618406b82072dce606b71c93e9810dd616b323f355d49a45f834` |
 | `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md` | PACKAGE | `dd70b92b19ef49b2e55660a644c4df715c477ca5bac8cb4ef3abe059cde0d3ca` |
 | `agent_onboarding/default/design_engineer/skills/tests_components_instructions.md` | PACKAGE | `81c1a0009e3866201af937c4a4f3ce593a8e8939925147c1be65a4e494b0b50e` |
 | `agent_onboarding/default/design_engineer/skills/working/check_a_claim_against_the_code.md` | PACKAGE | `76ad0eb01db54e4f3499613581e188cb03e82dfa4cbf950fa4f9e20e47896c8a` |
@@ -761,7 +761,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/team/several_methods.md` | PACKAGE | `7c688633ba2bf43a14b261ab0662f94830963f11cf0211b0fbd70f8d56574228` |
 | `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | PACKAGE | `4ca751b249475bfe5a663bf5b61da920da82df1ecf83d53c2ddddf74d040a72d` |
 | `agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | PACKAGE | `6e9998665c48c7e2fac01f1ef3c8f2091d2846f7fba21e5acf63a5f453cf4ad0` |
-| `agent_onboarding/default/general/skills/team/team_rules.md` | PACKAGE | `d4c55e791c781c4258f8326a372bd5dfea3adf2814cb91ba398e05c81420d6dd` |
+| `agent_onboarding/default/general/skills/team/team_rules.md` | PACKAGE | `8d967f21fc5b773bde784b522262b638101df2eb038cc3eda069d5832d69480a` |
 | `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `0c71c385160d4dfaea42f040d8489a5f206745647c7c1b5b24ebab0c4f3daef5` |
 | `agent_onboarding/default/general/skills/ticketing_skill_contract.md` | PACKAGE | `86154f6068b36af47999b50300a7760c628dfb1ea670a1bd8b78e774b20e309b` |
 | `agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | PACKAGE | `001ebf4aa2c927421c94beb93eb84d4d07878d3d1ab121c66b6a4671268d6937` |
@@ -771,7 +771,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `e71946476bfda6cc765fe2393c6f025e041c046660897f5a23cb3569363c87a6` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `3b8b2c486d54cb2a478b9842c196dbd5e7d337c4b10209fecc5183e8b0603bf9` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -967,7 +967,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/working/start_an_agent.md` | PACKAGE | `6f38d4b59e693fa576491ff2f90b950715f80cb3b69b6af259c8820f16bfb9b9` |
 | `agent_onboarding/default/project_manager/skills/working/stop_or_pause_a_plan.md` | PACKAGE | `2e279a2d5d3dc6ee21422eacf46dd47232f6b5c01507ef40e6e2eef84f10de83` |
 | `agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md` | PACKAGE | `fb93226f3e05ce57a6bb00d62efb2fbdba06727d9ff76af1a33f7ff8ebdd1454` |
-| `agent_onboarding/default/project_manager/skills/working/take_over_a_project.md` | PACKAGE | `1f5df94302724c29f43faa6f27f49a6771468753998e97ecab1446b63987025b` |
+| `agent_onboarding/default/project_manager/skills/working/take_over_a_project.md` | PACKAGE | `6c9f2f94597af82e172623f653a7e79ae8085cc94813deed3b5078b32db8a96f` |
 | `agent_onboarding/default/project_manager/skills/working/turn_a_design_into_tickets.md` | PACKAGE | `8a394e5a9632fe119460eda4d0d8402a7dcc68afb86b2675716542b39b39a258` |
 | `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md` | PACKAGE | `968e1d2e7252e29eed67911d78705f83a39e3289389740bd400584194ebaae82` |
 | `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md` | PACKAGE | `980fbc22b675eaf7dbd16a57fda709c6bd5fadbe7ac6c973afecb16402d24f74` |

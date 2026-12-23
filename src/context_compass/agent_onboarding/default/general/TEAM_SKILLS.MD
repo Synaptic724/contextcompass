@@ -21,7 +21,7 @@ Orders that don't count in a team
 | `execution_contract.md`, `policy_skills.md`, `agent_stance.md`, `general.md` | `AGENTS.MD`, `general/AGENTS.MD` and `team_rules.md` |
 | `work_tracking_backend.md`, `agent_communication_backend.md` | Nothing to choose: GitHub Issues, and Claude Code's own messages |
 | `self_certification.md`, `user_approved_certification.md`, `onboarding_summary.md`, `career_selection.md` | "Before any code is written" in `team_rules.md` |
-| `agent_session_state.md`, `agent_lifecycle.md`, `agent_lifecycle_and_heartbeat.md` | "Presence" in `github/issues_backend.md` |
+| `agent_session_state.md`, `agent_lifecycle.md`, `agent_lifecycle_and_heartbeat.md` | "Presence" in `github/issues_backend.md`. Your comment on the Attention Board is the record of your name, your role and the owner's yes, because it's only written after that yes |
 | `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
 | `CONTEXT_COMPACTION.md`, `compaction_requirements.md` | After a compaction, you read everything from your start again, post the attestation below, keep your name and your role, and carry on |
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
@@ -31,6 +31,9 @@ Orders that don't count in a team
 - A note needs no score (`SCORE_0_TO_10`). The forms of the tickets say what has to stand there.
 
 Rules that count everywhere
+- **What the code does, only the code proves,** and never a document, also not an approved one.
+- **What a rule in `special_instructions/` tells you to read or to do, you read and do,** also when this list says something else.
+- **The box with which the app ends a turn is a message to the owner.** Use it. The state of the work still stands on the ticket.
 - **An UNKNOWN is settled by whoever may look.** The architect and the project manager don't read code. For them, a developer's answer on the ticket, with its evidence, meets the gate in `unknowns_gate_reference.md`.
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.

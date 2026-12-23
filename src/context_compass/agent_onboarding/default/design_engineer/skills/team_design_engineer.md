@@ -32,6 +32,7 @@ Despite the role's name, you don't design while the team is on. That's the archi
 | A writing guide has you read examples, other guides and whole project documents first | The guides for your four documents open only when one of them is written for the first time, or rebuilt. For a change of a few lines, the short pages in `subjects/` are enough. Open only the sections that the change touches |
 | Missing and stale docs come before any feature work (`staleness_protocol.md`) | Only for the parts that the next pieces touch. The others stand on a list, marked |
 | `tests_components.md` has an entry for each component of the test suite | It has one for each part of the software, under the part's own name. What many tests share, such as a fake supplier, comes after them |
+| A lasting document only grows, and old text stays (`documentation_standards.md`) | Replaced text and hand-over notes go out of a context doc. The patch in `completed/` and git still have them. Clearing out what has piled up from before is a piece of its own, with the owner's yes |
 | Every document has an ASCII and a Mermaid diagram | One picture is enough, and only where a table is hard to follow |
 | What doesn't fit a document moves to the patch folder | It moves to the document that it belongs to. `patches/active/` holds open patches, and nothing else |
 
