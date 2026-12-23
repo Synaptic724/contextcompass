@@ -111,6 +111,15 @@ def conform_text(new_bytes: bytes, install_path: pathlib.Path,
 # means, which is the one thing the three-hash rule cannot survive.
 
 
+def can_be_written(path: pathlib.Path) -> bool:
+    """False while another program holds the file, or when it is write-protected."""
+    try:
+        with path.open("r+b"):
+            return True
+    except OSError:
+        return False
+
+
 def top_level_keys(yaml_text: str) -> dict[str, tuple[int, int]]:
     """Map each top-level YAML key to its (start_line, end_line_exclusive).
 
@@ -125,10 +134,9 @@ def top_level_keys(yaml_text: str) -> dict[str, tuple[int, int]]:
     out: dict[str, tuple[int, int]] = {}
     for idx, (i, key) in enumerate(starts):
         end = starts[idx + 1][0] if idx + 1 < len(starts) else len(lines)
-        # The comment right above the next key explains that one, so it isn't part of this block.
-        while idx + 1 < len(starts) and end > i + 1 and lines[end - 1].startswith("#"):
-            end -= 1
-        while end > i + 1 and lines[end - 1].strip() == "":
+        # What stands between two blocks explains the lower one, so it isn't part of this block.
+        while end > i + 1 and (lines[end - 1].strip() == ""
+                               or idx + 1 < len(starts) and lines[end - 1].startswith("#")):
             end -= 1
         out[key] = (i, end)
     return out
@@ -145,14 +153,12 @@ def merge_config(current: str, new: str) -> tuple[str, list[str], list[str]]:
     for key, (s, e) in new_keys.items():
         if key not in cur_keys:
             block = "\n".join(new_lines[s:e])
-            # carry the comment block immediately above the key
+            # carry everything between the block above and the key, as it stands there
             lead = s
             while lead > 0 and (new_lines[lead - 1].startswith("#")
                                 or new_lines[lead - 1].strip() == ""):
                 lead -= 1
-                if new_lines[lead].strip() == "" and lead < s - 1:
-                    break
-            comment = "\n".join(new_lines[lead:s]).strip("\n")
+            comment = "\n".join(new_lines[lead:s]).lstrip("\n")
             additions.append((comment + "\n" + block) if comment else block)
             added.append(key)
     for key in cur_keys:
@@ -320,7 +326,8 @@ def main() -> int:
             except (UnicodeDecodeError, ValueError):
                 migrated = False
             if migrated:
-                (live_conform if cur_sha != new_sha else skip).append(rel)
+                conformed = conform_text((new / rel).read_bytes(), p, yielding)[0]
+                (skip if sha_bytes(conformed) == cur_sha else live_conform).append(rel)
                 continue
             _, ch = swap_managed(p.read_text(encoding="utf-8"),
                                  (new / rel).read_text(encoding="utf-8"))
@@ -459,6 +466,20 @@ def main() -> int:
         return 0
 
     conform = not args.preserve_local
+
+    # Try every file first. An upgrade that stops in the middle leaves a mixture behind.
+    written = replace + live_conform + (conflict if conform else []) + [rel for rel, _ in blocks]
+    written += [cfg[0]] if cfg and cfg[2] else []
+    held = [rel for rel in [*written, MANIFEST_NAME]
+            if (install / rel).is_file() and not can_be_written(install / rel)]
+    if held:
+        print()
+        print(f"ERROR: {len(held)} file(s) cannot be written, so nothing was changed. Another program may hold")
+        print("       them, such as an editor or a running agent. Run this again once they are free:")
+        for rel in held:
+            print(f"    held     {rel}")
+        return 2
+
     carried_report: list[tuple[str, list[str]]] = []
     orphan_report: list[tuple[str, list[str]]] = []
     for rel in replace + added + live_conform + (conflict if conform else []):
@@ -537,4 +558,10 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except OSError as exc:               # a file that was free a moment ago, or a full disk
+        print(f"ERROR: {exc.filename or 'the disk'}: {exc.strerror or exc}")
+        print("       The upgrade may have stopped in the middle. Nothing of yours is lost: run the")
+        print("       same upgrade again once that is settled, and it goes on from there.")
+        raise SystemExit(1) from None

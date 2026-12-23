@@ -1613,7 +1613,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
 | `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `466d44e970bdc8a2d66f26254637ee485a3537f7e2285f0cee0a4a0ead25bfc3` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `1fc9a063f606453cf52de1dc91a814614bc27e2d38ddc642857e797399da5159` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `2f2d443bb6db03a4553e65f867c41b74c843c0b55274a8d1b893fc0bc9803e08` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
@@ -1655,7 +1655,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `21f956ce911efc77469501dea07e44e8b5b472e8c852d1ffc7d57bb043b0ceb1` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `e71946476bfda6cc765fe2393c6f025e041c046660897f5a23cb3569363c87a6` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -2149,7 +2149,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/ticket_design.py` | PACKAGE | `314a1fffeec0a8bd826f2a6fa662dfa7e54e35f8b3401e3666f59e165cd203dd` |
 | `tools/TOKEN_REPORT.md` | PACKAGE | `7c0fe8051deb3c5ea47f16612ba44f13c26d194e56091a7bf033b28e613c62cf` |
 | `tools/token_report.py` | PACKAGE | `de22a4e0b2b2473f098f1784ea4de13ec0704b88a65b780bce1e52f0844c7a1f` |
-| `tools/update_context_compass.py` | PACKAGE | `df96e41101de1a3d5b788c557739aa59335ab8e4ddbb890f1e1d81d5b35c51cd` |
+| `tools/update_context_compass.py` | PACKAGE | `cd8d23c94f52198b5c47823da8193e968c501b18cf737258e86f8d3dda623483` |
 | `user_defined/README.md` | INSTANCE | `f58639058dabcaafed2f3b589ca12b7eb94ddd45dd356a807b39f2304b90ab33` |
 
 --- END OF FILE: context_compass/MANIFEST.md ---
@@ -21340,7 +21340,7 @@ Skill classes (non-negotiable)
 - You MUST NOT claim that a file was read unless it was actually read.
 
 Orders that don't count in a team
-- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain. The chain is what `INHERITS_SKILLS_FROM` in these lists says, and not the table in `SKILLS.MD`. So a design engineer doesn't read the developer's list.
+- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain. The chain is what `INHERITS_SKILLS_FROM` in these lists says, and not the table in `SKILLS.MD`. So a design engineer doesn't read the developer's list. Where a list names `general/SKILLS.MD`, this one here takes its place.
 - Other pages, such as `AGENTS.MD`, still tell you to read files that aren't on this list. In a team, don't open them for that. This is what counts in their place:
 
 | Files | What counts in a team |
@@ -21358,6 +21358,7 @@ Orders that don't count in a team
 - A note needs no score (`SCORE_0_TO_10`). The forms of the tickets say what has to stand there.
 
 Rules that count everywhere
+- **An UNKNOWN is settled by whoever may look.** The architect and the project manager don't read code. For them, a developer's answer on the ticket, with its evidence, meets the gate in `unknowns_gate_reference.md`.
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
@@ -24426,6 +24427,8 @@ transport. If GitHub refuses, raise it to your owner.
    boards. While it isn't awake, the first agent that sees the old version does, and
    claims the header issue before that. Nobody changes the text of a board at any
    other time.
+4. When a team is switched on in a project that is already running, each agent takes its
+   own comment off the Plan Board, as soon as the project manager's stands there.
 
 ## Agent issue
 
@@ -52639,6 +52642,15 @@ def conform_text(new_bytes: bytes, install_path: pathlib.Path,
 # means, which is the one thing the three-hash rule cannot survive.
 
 
+def can_be_written(path: pathlib.Path) -> bool:
+    """False while another program holds the file, or when it is write-protected."""
+    try:
+        with path.open("r+b"):
+            return True
+    except OSError:
+        return False
+
+
 def top_level_keys(yaml_text: str) -> dict[str, tuple[int, int]]:
     """Map each top-level YAML key to its (start_line, end_line_exclusive).
 
@@ -52653,10 +52665,9 @@ def top_level_keys(yaml_text: str) -> dict[str, tuple[int, int]]:
     out: dict[str, tuple[int, int]] = {}
     for idx, (i, key) in enumerate(starts):
         end = starts[idx + 1][0] if idx + 1 < len(starts) else len(lines)
-        # The comment right above the next key explains that one, so it isn't part of this block.
-        while idx + 1 < len(starts) and end > i + 1 and lines[end - 1].startswith("#"):
-            end -= 1
-        while end > i + 1 and lines[end - 1].strip() == "":
+        # What stands between two blocks explains the lower one, so it isn't part of this block.
+        while end > i + 1 and (lines[end - 1].strip() == ""
+                               or idx + 1 < len(starts) and lines[end - 1].startswith("#")):
             end -= 1
         out[key] = (i, end)
     return out
@@ -52673,14 +52684,12 @@ def merge_config(current: str, new: str) -> tuple[str, list[str], list[str]]:
     for key, (s, e) in new_keys.items():
         if key not in cur_keys:
             block = "\n".join(new_lines[s:e])
-            # carry the comment block immediately above the key
+            # carry everything between the block above and the key, as it stands there
             lead = s
             while lead > 0 and (new_lines[lead - 1].startswith("#")
                                 or new_lines[lead - 1].strip() == ""):
                 lead -= 1
-                if new_lines[lead].strip() == "" and lead < s - 1:
-                    break
-            comment = "\n".join(new_lines[lead:s]).strip("\n")
+            comment = "\n".join(new_lines[lead:s]).lstrip("\n")
             additions.append((comment + "\n" + block) if comment else block)
             added.append(key)
     for key in cur_keys:
@@ -52848,7 +52857,8 @@ def main() -> int:
             except (UnicodeDecodeError, ValueError):
                 migrated = False
             if migrated:
-                (live_conform if cur_sha != new_sha else skip).append(rel)
+                conformed = conform_text((new / rel).read_bytes(), p, yielding)[0]
+                (skip if sha_bytes(conformed) == cur_sha else live_conform).append(rel)
                 continue
             _, ch = swap_managed(p.read_text(encoding="utf-8"),
                                  (new / rel).read_text(encoding="utf-8"))
@@ -52987,6 +52997,20 @@ def main() -> int:
         return 0
 
     conform = not args.preserve_local
+
+    # Try every file first. An upgrade that stops in the middle leaves a mixture behind.
+    written = replace + live_conform + (conflict if conform else []) + [rel for rel, _ in blocks]
+    written += [cfg[0]] if cfg and cfg[2] else []
+    held = [rel for rel in [*written, MANIFEST_NAME]
+            if (install / rel).is_file() and not can_be_written(install / rel)]
+    if held:
+        print()
+        print(f"ERROR: {len(held)} file(s) cannot be written, so nothing was changed. Another program may hold")
+        print("       them, such as an editor or a running agent. Run this again once they are free:")
+        for rel in held:
+            print(f"    held     {rel}")
+        return 2
+
     carried_report: list[tuple[str, list[str]]] = []
     orphan_report: list[tuple[str, list[str]]] = []
     for rel in replace + added + live_conform + (conflict if conform else []):
@@ -53065,7 +53089,13 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except OSError as exc:               # a file that was free a moment ago, or a full disk
+        print(f"ERROR: {exc.filename or 'the disk'}: {exc.strerror or exc}")
+        print("       The upgrade may have stopped in the middle. Nothing of yours is lost: run the")
+        print("       same upgrade again once that is settled, and it goes on from there.")
+        raise SystemExit(1) from None
 
 --- END OF FILE: context_compass/tools/update_context_compass.py ---
 

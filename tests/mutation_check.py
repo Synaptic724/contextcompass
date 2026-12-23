@@ -379,6 +379,12 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "    if True:",
     ),
     (
+        "update: a file that somebody holds stops it in the middle",
+        "tools/update_context_compass.py",
+        "    if held:\n        print()",
+        "    if False:\n        print()",
+    ),
+    (
         "update: the plan names only the first edited files",
         "tools/update_context_compass.py",
         "    for rel in conflict:                       # all of them: each one loses its edit",
@@ -387,8 +393,8 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "update: a new setting brings the comment of the next one along",
         "tools/update_context_compass.py",
-        "        while idx + 1 < len(starts) and end > i + 1 and lines[end - 1].startswith(\"#\"):",
-        "        while False:",
+        "                               or idx + 1 < len(starts) and lines[end - 1].startswith(\"#\")):",
+        "                               ):",
     ),
     (
         "update: the config comes back with other line ends",

@@ -8,6 +8,7 @@ the table gets its own test.
 from __future__ import annotations
 
 import shutil
+import stat
 
 import pytest
 
@@ -275,6 +276,33 @@ class TestContract:
         assert res.returncode == 2, res.stdout
         assert "cannot be read whole" in res.stdout
         assert {p: p.read_bytes() for p in install.rglob("*") if p.is_file()} == before
+
+    def test_a_file_that_somebody_holds_stops_it_before_anything_is_written(self, install, newpkg):
+        """With several agents at work, a file can be open elsewhere. An upgrade that stops in
+        the middle leaves a mixture of two versions behind."""
+        (newpkg / "AGENTS.MD").write_bytes(b"# AGENTS v2\n")
+        (newpkg / "tools" / "thing.py").write_bytes(b"print('v2')\n")
+        remanifest(newpkg, "2.0.0")
+        held = install / "tools" / "thing.py"
+        before = {p: p.read_bytes() for p in install.rglob("*") if p.is_file()}
+        held.chmod(stat.S_IREAD)
+        try:
+            res = run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply")
+        finally:
+            held.chmod(stat.S_IREAD | stat.S_IWRITE)
+        assert res.returncode == 2 and "tools/thing.py" in res.stdout, res.stdout + res.stderr
+        assert "Traceback" not in res.stderr
+        assert {p: p.read_bytes() for p in install.rglob("*") if p.is_file()} == before
+        assert run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply").returncode == 0
+
+    def test_a_board_with_rows_of_its_own_is_not_announced_when_nothing_changes(self, install, newpkg):
+        board = "<!-- BEGIN USER-DEFINED: rows -->\n{}<!-- END USER-DEFINED: rows -->\n"
+        write(newpkg / "attention_board.md", board.format(""))
+        remanifest(newpkg, "2.0.0")
+        write(install / "attention_board.md", board.format("| T-1 | mark |\n"))
+        assert run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply").returncode == 0
+        assert "| T-1 | mark |" in (install / "attention_board.md").read_text()
+        assert "boards" not in run_tool(UPDATER, "--install", install, "--new", newpkg, "--check").stdout
 
     def test_refuses_a_non_package_root(self, install, tmp_path):
         res = run_tool(UPDATER, "--install", install, "--new", tmp_path, "--check")

@@ -729,7 +729,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
 | `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `466d44e970bdc8a2d66f26254637ee485a3537f7e2285f0cee0a4a0ead25bfc3` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `1fc9a063f606453cf52de1dc91a814614bc27e2d38ddc642857e797399da5159` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `2f2d443bb6db03a4553e65f867c41b74c843c0b55274a8d1b893fc0bc9803e08` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
@@ -771,7 +771,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `21f956ce911efc77469501dea07e44e8b5b472e8c852d1ffc7d57bb043b0ceb1` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `e71946476bfda6cc765fe2393c6f025e041c046660897f5a23cb3569363c87a6` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -1265,5 +1265,5 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/ticket_design.py` | PACKAGE | `314a1fffeec0a8bd826f2a6fa662dfa7e54e35f8b3401e3666f59e165cd203dd` |
 | `tools/TOKEN_REPORT.md` | PACKAGE | `7c0fe8051deb3c5ea47f16612ba44f13c26d194e56091a7bf033b28e613c62cf` |
 | `tools/token_report.py` | PACKAGE | `de22a4e0b2b2473f098f1784ea4de13ec0704b88a65b780bce1e52f0844c7a1f` |
-| `tools/update_context_compass.py` | PACKAGE | `df96e41101de1a3d5b788c557739aa59335ab8e4ddbb890f1e1d81d5b35c51cd` |
+| `tools/update_context_compass.py` | PACKAGE | `cd8d23c94f52198b5c47823da8193e968c501b18cf737258e86f8d3dda623483` |
 | `user_defined/README.md` | INSTANCE | `f58639058dabcaafed2f3b589ca12b7eb94ddd45dd356a807b39f2304b90ab33` |

@@ -53,6 +53,8 @@ transport. If GitHub refuses, raise it to your owner.
    boards. While it isn't awake, the first agent that sees the old version does, and
    claims the header issue before that. Nobody changes the text of a board at any
    other time.
+4. When a team is switched on in a project that is already running, each agent takes its
+   own comment off the Plan Board, as soon as the project manager's stands there.
 
 ## Agent issue
 

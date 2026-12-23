@@ -13,7 +13,7 @@ Skill classes (non-negotiable)
 - You MUST NOT claim that a file was read unless it was actually read.
 
 Orders that don't count in a team
-- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain. The chain is what `INHERITS_SKILLS_FROM` in these lists says, and not the table in `SKILLS.MD`. So a design engineer doesn't read the developer's list.
+- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain. The chain is what `INHERITS_SKILLS_FROM` in these lists says, and not the table in `SKILLS.MD`. So a design engineer doesn't read the developer's list. Where a list names `general/SKILLS.MD`, this one here takes its place.
 - Other pages, such as `AGENTS.MD`, still tell you to read files that aren't on this list. In a team, don't open them for that. This is what counts in their place:
 
 | Files | What counts in a team |
@@ -31,6 +31,7 @@ Orders that don't count in a team
 - A note needs no score (`SCORE_0_TO_10`). The forms of the tickets say what has to stand there.
 
 Rules that count everywhere
+- **An UNKNOWN is settled by whoever may look.** The architect and the project manager don't read code. For them, a developer's answer on the ticket, with its evidence, meets the gate in `unknowns_gate_reference.md`.
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
