@@ -385,6 +385,12 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "    for rel in conflict[:15]:",
     ),
     (
+        "update: a new setting brings the comment of the next one along",
+        "tools/update_context_compass.py",
+        "        while idx + 1 < len(starts) and end > i + 1 and lines[end - 1].startswith(\"#\"):",
+        "        while False:",
+    ),
+    (
         "update: the config comes back with other line ends",
         "tools/update_context_compass.py",
         "            p = install / rel\n            p.write_bytes(apply_eol(merged.encode(\"utf-8\"), detect_eol(p)))",

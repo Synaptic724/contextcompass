@@ -1266,5 +1266,5 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/ticket_design.py` | PACKAGE | `314a1fffeec0a8bd826f2a6fa662dfa7e54e35f8b3401e3666f59e165cd203dd` |
 | `tools/TOKEN_REPORT.md` | PACKAGE | `676b54e1cae76b54876a78ce53830717202ac9df91d5fbf5b8154a581b93e924` |
 | `tools/token_report.py` | PACKAGE | `0afa44eb03f0aee0feec66f15f83eac5af011ee34ce55f7d21002bba6d8b2934` |
-| `tools/update_context_compass.py` | PACKAGE | `2a74d10e6990c9d4ba558c8eb61b0801e389a5e6acc814bc44ed9dfdd689bdd1` |
+| `tools/update_context_compass.py` | PACKAGE | `3ac3ce2b033134202ee4d856d86cf7e50b56b0e4667c9fc9e7dbcebf41eada45` |
 | `user_defined/README.md` | INSTANCE | `f58639058dabcaafed2f3b589ca12b7eb94ddd45dd356a807b39f2304b90ab33` |

@@ -129,6 +129,9 @@ def top_level_keys(yaml_text: str) -> dict[str, tuple[int, int]]:
     out: dict[str, tuple[int, int]] = {}
     for idx, (i, key) in enumerate(starts):
         end = starts[idx + 1][0] if idx + 1 < len(starts) else len(lines)
+        # The comment right above the next key explains that one, so it isn't part of this block.
+        while idx + 1 < len(starts) and end > i + 1 and lines[end - 1].startswith("#"):
+            end -= 1
         while end > i + 1 and lines[end - 1].strip() == "":
             end -= 1
         out[key] = (i, end)

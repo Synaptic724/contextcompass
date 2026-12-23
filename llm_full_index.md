@@ -13,10 +13,10 @@ Line numbers are 1-based and inclusive on both ends, matching
 | --- | --- |
 | document | `llm_full.md` |
 | index_version | 1.0.0 |
-| generated_at | 2026-12-23T20:49:37Z |
-| line_count | 53194 |
+| generated_at | 2026-12-23T21:28:34Z |
+| line_count | 53197 |
 | line_ending | lf |
-| content_sha256 | `828458bff26b82ca042ced7f2fdd35b01039971560131ef84aa17e06684569e5` |
+| content_sha256 | `af6f1386fc193722d354dc18040e39375c426bdcbc4dbb9a491881095e46f621` |
 | files | 742 |
 
 Recompute `line_count` and `content_sha256` before slicing. On any
@@ -776,5 +776,5 @@ python tools/build_llm_full.py --root . --out llm_full.md --slice AGENTS.MD
 | 51544-51671 | `context_compass/tools/ticket_backend.py` | 128 | 4771 |
 | 51673-52195 | `context_compass/tools/ticket_design.py` | 523 | 27540 |
 | 52197-52583 | `context_compass/tools/token_report.py` | 387 | 23377 |
-| 52585-53139 | `context_compass/tools/update_context_compass.py` | 555 | 27010 |
-| 53141-53193 | `context_compass/user_defined/README.md` | 53 | 2065 |
+| 52585-53142 | `context_compass/tools/update_context_compass.py` | 558 | 27217 |
+| 53144-53196 | `context_compass/user_defined/README.md` | 53 | 2065 |
