@@ -16,9 +16,10 @@ Steps
 4. Cut it into pieces that each give a result somebody can use or check, also when that touches more than one part.
 5. Work out what each piece needs first. Pieces can run side by side when they change different rules and different files, and don't wait for each other.
 6. Write down what was promised: what, to whom, by when, what you expect today, how late is fine, and who may change it. Write down who puts it live, and when.
-7. Show the owner the order.
-8. Put every piece on the plan ticket and in your comment on the Plan Board, and open tickets for the first few only. The rest will change. Until a piece has a ticket of its own, it points to the plan ticket.
-9. Ideas from the design session that the owner didn't agree to go on the plan ticket, under "Not in this plan". That ticket stays open, and the design session closes.
+7. Before the first pieces start, ask the owner two questions, and write the answers on the plan ticket. Who puts it live, and under which rules? The rules belong in `special_instructions/live_system.md`. When that file isn't there yet, draft it, and let the owner agree to it. And what is the number today that this plan should change? Have it counted now, and write down how. Once people use the new version, nobody can count how it was before.
+8. Show the owner the order.
+9. Put every piece on the plan ticket and in your comment on the Plan Board, and open tickets for the first few only. The rest will change. Until a piece has a ticket of its own, it points to the plan ticket.
+10. Ideas from the design session that the owner didn't agree to go on the plan ticket, under "Not in this plan". That ticket stays open, and the design session closes.
 
 Settings that clash
 - `scrum`, `xp`, `shape_up` or `evolutionary` with `required_before_code: whole`. The design would be fixed before anybody has seen a result.

@@ -20,6 +20,7 @@ labels: ["cc-design-ticket"]
 - **Cycle:** <its name, or the plain list>
 - **The part uses:** <from its design entry: each method and structure with its category, such as `data/schema_evolution`, and any fixed pattern. Or the plain way>
 - **Agreed cases:** <where they are, or none>
+- **A second developer reads it:** <who, or nobody>
 - **Built against:** <the versions of the design and the contracts, when it matters which ones>
 
 ## 2. The plan
@@ -27,6 +28,7 @@ labels: ["cc-design-ticket"]
 - **Started:** <the day a developer took it>
 - **What will change, and in which files:**
 - **What must stay true:**
+- **What it uses from other parts:** <each part, and what the plan relies on there. Or nothing>
 - **What the context docs will have to say differently:** <which statements, what is new, or nothing>
 - **How we'll know it works:**
 - **What the design doesn't say:** <and what waits for the answer>
@@ -54,6 +56,7 @@ labels: ["cc-design-ticket"]
 - **What came out differently from the plan or the patch:**
 - **Anything surprising:**
 - **Still open, or not shown by any test:**
+- **What the second developer found:** <only when somebody was named>
 
 ## 7. Docs updated
 

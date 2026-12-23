@@ -25,7 +25,7 @@ For the developer. Open one of these, not all of them.
 - `idempotency_keys.md` (2,625 tokens): Idempotency keys: coding version
   - Let a caller repeat a risky request and get the first answer back, without a second effect.
   - Open it when: A write can arrive twice, because a reply got lost, a person pressed twice, or a message came again; or the design entry or the design ticket names a request key, or says that an effect happens once; or you call a provider that moves money or sends something, and the call may have to be repeated; or you handle notifications that the sender may deliver again.
-- `load_shedding.md` (2,137 tokens): Load shedding: coding version
+- `load_shedding.md` (2,524 tokens): Load shedding: coding version
   - Keep the important work finishing when there is more work than the system can do.
   - Open it when: Under load, everything gets slower for everybody; or the design entry or the design ticket says what may be left out or refused under pressure; or requests wait in a line that has no limit; or a slow dependency fills the service, although no more requests come in than usual.
 - `messages_and_channels.md` (3,080 tokens): Messages and channels: coding version

@@ -4,14 +4,14 @@ Purpose
 - Carry one piece of work from a ticket to code that works and docs that are true.
 
 Use it when
-- A piece is next in the plan. Every piece of work goes through this loop, also a small fix
+- A piece is next in the plan. Every change goes through this loop, also a small fix. Only what is doing harm right now goes through `incident_loop.md` first
 
 It ends when the developer has confirmed the updated context docs, and the design entry no longer calls the piece "not built yet".
 
 | Step | Whose turn | What happens | What the ticket says afterward |
 | --- | --- | --- | --- |
 | 1. Ready | Project manager | Checks that the part has the design that the config asks for, that every role is running, that no other open ticket changes the same rule or the same files, and that whoever has to check the piece has room for it | What is wanted, by when, which design entries it touches, and what the part uses |
-| 2. Plan | Developer | Finds the part in the indexes. Reads its design entry and what that points to, then its context docs, then the code. Lists the files it will change, and looks for open tickets that list the same ones | What will change and in which files, what must stay true, how we'll know it works, and what the design doesn't say |
+| 2. Plan | Developer | Finds the part in the indexes. Reads its design entry and what that points to, for what must stay true. Then the context docs of this part, and of every part that it wants to use, for what is there. Then the code that it will change. Looks for open tickets that list the same files, or that change a part it uses | What will change and in which files, what it uses from other parts, what must stay true, how we'll know it works, and what the design doesn't say |
 | 3. Check | Architect | Holds the plan against the design, and talks it through with the developer | For each part of the plan: it fits, it doesn't, the design doesn't say, or there is no design and none is needed. Always with the reason |
 | 4. Patch | Design engineer | Writes the patch from the plan, if the context docs will have to say something else, or something more | The patch's id, or "none needed" |
 | 5. Build | Developer | Reads the patch, then writes tests and code | What was tested, and what else was in the shared folder at the time |
@@ -22,7 +22,9 @@ It ends when the developer has confirmed the updated context docs, and the desig
 - **The last turn.** When the design entry says "not built yet" or names a known difference, and this piece took care of it, the architect takes the mark off. Then the ticket closes.
 - **A small fix takes the same steps, a line each.** When the plan says that the context docs stay as they are, step 4 is only the words "none needed". The architect writes them with its answer and gives the turn straight back to the developer. At step 7 the design engineer sees whether that was right.
 - **The tests at the hand-over, and the graph, use a clean copy of the last commit,** not the shared folder. That folder also holds other developers' half-written code. It can make a test pass or fail for the wrong reason, and it would end up in the docs.
-- **Finished isn't live.** Putting a piece where people can use it is a step of its own. The plan ticket says who does it, and when.
+- **What was changed in a hurry comes here afterward.** The code is there already. So the plan says what was done and why, the architect holds it against the design, and it goes on at step 6.
+- **A second developer reads the change** when a mistake would be expensive or hard to take back: money, stored data, who may see what, or a rule that must never break. The project manager names the reader at step 1. With only one developer, it's the architect, who reads code and never writes it. The reader has the turn after step 6, with `subjects/read_a_change.md` from the developer's folder. What it finds goes back to step 5. The owner may want this for every piece, or for none. The plan ticket says so.
+- **Finished isn't live.** A piece gets to people with a release (`release_loop.md`).
 
 ## When the design doesn't say something
 

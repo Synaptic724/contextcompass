@@ -102,6 +102,27 @@ The table leaves out the smells that need no special check: Large Class, Tempora
     - Migrate: callers move to the new form. When people will see something new, that needs a decision first.
     - Contract: remove the old form once evidence shows that nobody uses it. For links, every old one has expired. For callers, the logs show no call in the old form for an agreed time. For an installed app, the oldest supported version uses the new form. A date alone isn't evidence.
 
+## What has to stay
+
+This is for taking something out, such as a layer, a wrapper or an interface. The code gets shorter, and what it did for its callers stays.
+
+- **Judge a piece by what its callers would lose, and not by its length.** Follow a real call through it, with its wiring, from every way in: pages, jobs, exports, scripts, old versions of the app. Then follow one that gets refused, and one that comes in twice. Why: a method of one line can hold the only permission check on that path. Without it, the check goes along with the class, and the tests of what is allowed stay green.
+- **Give every duty a new home before the piece goes.** Why: every way in still has to keep these promises, from the first call on.
+
+| What it may carry | What happens when it goes along |
+| --- | --- |
+| The permission check | Somebody reads or changes what isn't theirs |
+| The log | Nobody can say afterward who saw it |
+| The choice of fields | A private field reaches a page or an export |
+| The guard: a version check or a lock at the write | Two people get the last one |
+| The request keys, which make a repeat safe | A double click, or a retry on the next day, does it twice |
+| The order of effects: save first, then tell others | A message goes out, and nothing was saved |
+| What an answer means, such as "refused", "not available" or "as of 8:30" | A failure looks like an empty list |
+| What is still open: stored records, waiting messages, links that are sent | Yesterday's link leads nowhere |
+| The facts behind a past decision | Nobody can say why a refund was refused last spring |
+
+- **Take it to the architect when the design names the piece, or when a promise would change.** Why: then it isn't a simplification. Others may have built on it, and you can't see all of them.
+
 ## Steps
 
 **Plan, on the design ticket**

@@ -13,7 +13,7 @@ Open first
 Steps
 1. For a new design, begin with the two docs about the whole system, `src_architecture_design.md` and `tests_architecture_design.md`: the main parts, who may use what, what holds everywhere, and which kind of promise is proven how. A goal that belongs to no single part would be lost otherwise.
 2. Then write the entries: for the parts that the first pieces touch, or for every part when the whole system has to be designed first.
-3. Use exactly the name that the part has in the context docs. For a new part, choose the name that the code will use.
+3. Use exactly the name that the part has already. The design engineer gives it to you. For a new part, choose the name that the code will use.
 4. Write what must stay true (the list below), and nothing else. No files, classes or lines.
 5. Mark what isn't built yet, also under "What holds everywhere", and any known difference with its ticket. Take the mark off when it's done.
 6. Name what the part uses. The project manager copies it to the design ticket, and that opens the other roles' skills.

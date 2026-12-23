@@ -123,7 +123,7 @@ Watch for
 - A free place in a queue means "taken", not "done". Five places and two workers make seven open items, plus the one that the sender holds.
 - Order per key: if the latest state is enough, write only a newer version. If every change counts, send each key to one worker.
 - Cleanup runs after the timeout, so the caller waits longer than it says.
-- A run can last longer than the time to the next one. Start a run only after the last one has ended.
+- A run can last longer than the time to the next one, and two copies of the program can start the same run. So a run starts with a claim on the job: one conditional update in the database, which works only when nobody holds it. A lock in memory counts in one copy only. The claim has an end, and every later write checks that it's still its own (`cache/failure/transactional_outbox.md`).
 - An empty queue and a finished group say nothing about the other system. Report from the saved outcomes.
 - The place for rejected items can fail too. Then stop the run, or the item vanishes.
 - Error records leak personal data. Save an id, the field and the rule, not the value.

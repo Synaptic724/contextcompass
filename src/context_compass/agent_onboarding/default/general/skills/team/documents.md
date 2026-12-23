@@ -13,7 +13,7 @@ Use it when
 | --- | --- | --- | --- |
 | **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. Others open the sections that a design entry names |
 | **Design docs** | What must each part do? | The architect, from the HLD and SDD | Developers and the design engineer |
-| **Context docs** | What does the code do now? | The design engineer | Everyone |
+| **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer |
 | **Patches** | What will the context docs say once this change is in? | The design engineer | The developer who builds it, and the architect |
 
 | Kind | Where |
@@ -22,7 +22,7 @@ Use it when
 | Decisions with a record of their own | `system_docs/design/decisions/`, with an `INDEX.md`. Until there are several, they stand in the HLD |
 | Context docs | `system_docs/` |
 | Patches | `system_docs/patches/active/<patch_id>/`, and `system_docs/patches/completed/` afterward. A ticket names a patch by its id, so nothing breaks when it moves |
-| What the project manager writes, such as promises, gates, limits and the rules of a cycle | The plan ticket. No document of its own |
+| What the project manager writes, such as promises, gates, limits and the rules of a cycle | The plan ticket, and the service ticket once people use the software. No document of its own |
 
 ## Design docs and context docs come in pairs
 
@@ -52,10 +52,24 @@ An entry fits on a page. A method often adds more: a contract with its outcomes,
 ## Patches
 
 - **A patch is written before the code.** It says what will be true afterward: which parts change, how they behaved before, how they behave after, and what must hold. The developer's plan is something else: it says what the developer is going to do. A change to the design itself is a design change, and belongs to the architect.
-- **It's needed when the context docs will have to say something else, or something more.** Line numbers, indexes and the graph are brought up to date without one.
+- **It's needed when the context docs will have to say something else, or something more.** Line numbers, indexes and the graph are brought up to date without one. So is a new test for a promise that is already there.
 - **It holds only the parts that apply.** A change inside one component needs that component's patch and nothing else.
 - **It says why,** who decided, and what else was considered. In a small patch that is a line each.
 - **When the code lands,** the design engineer corrects whatever came out differently, merges it into the context docs, and moves it to `completed/`. It stays there as the record of what changed and why.
+
+## Once people use it
+
+| What | Where | Who keeps it |
+| --- | --- | --- |
+| Who answers for the software, what people were promised, what is live, the suppliers, and what is due when | The service ticket (`project-manager-service.md`) | Project manager |
+| Who agrees to which change of the live system, and what the team may do without asking | `special_instructions/live_system.md`. The form is `templates/live_system_template.md` | The owner. An agent may draft it |
+| How to start it, stop it, see whether it's healthy, go back a version and restore the data. Each alarm with its first steps, and each known fault with a safe way around | `src_architecture.md`, in a section of its own: "Running It" | Design engineer, from the hand-over |
+| Where it runs, what that costs, how long it may be down, and how much may be lost | HLD, section 6 | Owner and architect |
+| One release, one incident, or a fault that keeps coming back | Its own ticket | Whoever has the turn |
+
+**"Running It" is also for whoever looks after the software,** such as the project manager or the owner.
+
+**Which version is live** gets read from the running system. The context docs describe the last commit, and that can be another one.
 
 ## What never goes in a document
 
@@ -69,5 +83,6 @@ Documents say structure: "the billing database", never its address. This goes fo
 
 - **Each private detail has a name,** such as `billing-db`. Documents use the name, and the private folder says what it stands for. For a secret, it only says where to find it.
 - **Look a name up only when a task needs it,** and never copy the value into any of these.
+- **In a public repository, a fault that somebody could use** stays in the private folder until it's repaired. The ticket only says that there is one.
 - **If that folder turns out to be inside a git repository,** stop, say so, and write nothing there.
 - **If a secret gets out, tell the owner at once.** Only they can replace it. Deleting isn't enough, because git keeps it in the history and in every clone.

@@ -23,6 +23,10 @@ labels: ["cc-recover-design"]
 
 <Everything, outside the repository too: jobs on a server, imports, somebody by hand>
 
+## What the part does today
+
+<The developer, from the context docs, the code and the tests: what it does, what its callers count on, and what happens when something fails>
+
 ## What it seems to promise
 
 | Promise | Proof in the code or tests | Today's records that break it | The owner says: meant, accident or unknown | What it's for. For an accident: fix it, or leave it |

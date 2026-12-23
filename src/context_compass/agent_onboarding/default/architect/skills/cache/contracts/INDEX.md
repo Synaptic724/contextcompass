@@ -36,3 +36,9 @@ When something is open that the plain way doesn't settle.
 - `service_oriented.md` (6,150 tokens): Service-oriented design: design version
   - Decide what the system offers, to whom and on what terms, and which part answers for each promise.
   - Open it when: Several consumers need the same capability, or a capability belongs to somebody else, such as an outside provider; or a rule must hold whichever screen, job or partner acts; or two places in the code decide the same thing; or sensitive data needs one way in, with one policy and one log; or another company's software will call this system; or the owner says "services" or "SOA"; or you work out the design of an existing system. If it has more than one consumer, or depends on somebody else, it has services already, whether or not anyone designed them.
+
+## What only the developer has
+
+`a_package_for_others`.
+
+The developer chooses among these. When a promise depends on one, name it in the design entry, with the promise it keeps. The developer then opens the skill for it.

@@ -18,7 +18,7 @@ When something is open that the plain way doesn't settle.
 - `information_hiding.md` (6,348 tokens): Information hiding: coding version
   - Write parts that can change inside without breaking the code that uses them.
   - Open it when: You are about to return, send or save something that shows how a part works inside; or the design entry or the design ticket names information hiding; or you write or change an interface that other code calls; or the same sum, format or constant shows up in a second place; or you call a database or an outside provider; or you want to build an identifier, a link or a file name out of parts that mean something; or a small change keeps forcing edits in the same other files.
-- `refactoring.md` (5,944 tokens): Refactoring: coding version
+- `refactoring.md` (6,391 tokens): Refactoring: coding version
   - Change the structure of code in small, safe steps, without changing what it does.
   - Open it when: A change is coming, and the shape of the code makes it hard; or you have to change code that you can't follow; or the same rule stands in two places, or one new case means edits in several; or a feature works, and its code could be clearer for the next reader; or a ticket says "clean up", "tidy", "simplify" or "restructure".
 - `solid.md` (7,161 tokens): SOLID: coding version

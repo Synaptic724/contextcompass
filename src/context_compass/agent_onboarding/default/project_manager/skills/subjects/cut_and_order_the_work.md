@@ -7,6 +7,7 @@ Use it when
 - You turn an agreed design into tickets.
 - Tickets are named after parts, such as "database", "rules" and "screens".
 - Several tickets are closed, and nobody can do anything new yet.
+- A comparison with the code found many differences, and somebody asks where to start.
 
 Don't use it when
 - The whole change is one small result that can be built and checked in one go. One ticket is enough.
@@ -14,12 +15,13 @@ Don't use it when
 Ask first
 - The owner: What do you need to be able to do first? What would make you accept it, and what stays outside?
 - The owner: How big should a piece be? Say what each size costs. Small pieces show mistakes earlier, but each one goes through the whole round of plan, check, patch, build and docs. Big pieces save rounds, but they're harder to check, and one late failure holds up everything in them.
+- The owner, when everything is urgent: What happens, and to whom, if this comes a month later? Harm that grows while you wait goes first. Pressure isn't harm. Whenever something new takes the first place, show what it pushes out.
 - The developer and the architect: What could sink this plan? Which join have we never seen working? Owners don't always see what is hard, and developers don't always see what is worth most. Ask both.
 
 The rules that make it what it is
 1. **Start from results, not from tasks or parts.** Write who can do what afterward, and what would make it acceptable. The design tells you what belongs to the result. It doesn't tell you the order. And a list of coding tasks forgets what nobody codes, such as a supplier's answer or a person who can take over.
 2. **Cut through all the parts.** Each piece is a vertical slice. It goes from the screen to the stored result, and somebody can do something new with it. Cutting by part may lead to the same code, but you find out late that it's wrong.
-3. **Make the first piece thin and real** (a skeletal subset). It touches what everything else depends on, handles one ordinary case and does a real job. Leave the special cases out. Don't polish it, because later pieces will change it.
+3. **Make the first piece thin and real** (a skeletal subset). It touches what everything else depends on, handles one ordinary case and does a real job. Leave the special cases out. Don't polish it, because later pieces will change it. Install it where the real thing will run, and check it there. Otherwise access, settings, mail and payments all turn up in the last week. When it can reach real people or move real money there, it takes the owner's yes first (`team/release_loop.md`).
 4. **Narrow a piece in width, not in depth.** Cut one thing at a time: who uses it, which cases, which channel, which place, which extras. Keep the real outside systems in the path.
 5. **Stay between two limits on size, and let the owner choose inside them.** Too big: nobody can check it as one complete change. Too thin: nobody could do a real job with it. Inside a big piece, build the riskiest join first, so that a wrong guess still shows early.
 6. **Put the biggest risk into the first pieces, as long as the answer can still change the plan.** If everything is already decided, an early test buys nothing. Mix in what the owner needs most. Risk isn't only technical. Perhaps nobody will want to use it. When the easy pieces go first, progress looks good while the danger waits.
@@ -53,6 +55,15 @@ When a piece gives nobody anything new, say what it is, and don't report it as a
 - **Enabling work** prepares a later piece, such as moving old data.
 - **Part of a result that is only safe as a whole.** A shop can't sell gift cards that no checkout accepts. Plan steps that each end in an answer, and release them together.
 - **One service's share of a result.** Services are released on their own. So a feature that crosses services becomes one piece for each service, built against the agreed contract, and one that joins them on the real path, as early as it can. The last one switches the result on (`cache/deployment/microservices.md`).
+
+When the code differs from the design in many places, repair in this order, and not the easy ones first:
+1. **What hurts somebody now.** When it does harm today, it's an incident, and it doesn't wait for a plan.
+2. **What the words mean.** When two parts mean different things by the same word, settle that before anybody repairs either one.
+3. **Each rule in one place, with a test.** While another way in can still go around the rule, it isn't repaired.
+4. **No new ones.** Add a check that stops the next difference.
+5. **The shape last,** such as folders and layers.
+
+Follow the differences by name, and not by count. The count can fall while customers still pay twice for one parcel. Keep a list of the old ones that only gets shorter.
 
 How to run it with this team
 - **Plan.**

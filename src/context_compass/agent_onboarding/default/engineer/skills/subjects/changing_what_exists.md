@@ -35,6 +35,7 @@ def changed(old: Callable[[str], object], new: Callable[[str], object], cases: l
 ```
 
 - An empty list means that nothing changed for these cases. It says nothing about a path that no case reaches.
+- Every difference between the old and the new gets a kind. The new code is wrong: correct it. The comparison wasn't fair, with other data or another moment: compare again. Or the behavior changes: that's the owner's decision, even when the old one was wrong.
 - A form that others use changes over several releases. Here a depot's number replaces its name, because two depots now share a name:
 
 | Release | First, to the data | Writes | Reads | Way back |
@@ -109,6 +110,7 @@ Watch for
 - A defect filed as "needs refactoring". Reshape first if that helps, then fix it under a failing test of its own.
 - A red check on one of the design's rules. Fix the code, or ask for a change to the design. Never loosen the check, and never add to its list of old violations.
 - A rename that looks internal. A link, a message format or a file layout has users that you can't see.
+- A line that nobody can explain. Find the commit that brought it (`git blame`, `git log`), its message and its ticket, and write a test for the case that it was for. Without an answer it stays, as long as it does no harm, with a date to look again.
 
 Done when
 - No reshaping commit changed an expected value.

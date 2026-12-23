@@ -55,6 +55,23 @@ On-demand skills (lazy readset index)
   - Covers: giving a part that was built without a design one that the owner confirmed.
   - Trigger: a recovery ticket gives you the turn, or work is about to touch a part that has no design and
     needs one.
+- `agent_onboarding/default/general/skills/team/release_loop.md`
+  - Covers: getting finished pieces to the people who use them, and seeing that they work there.
+  - Trigger: a release ticket gives you the turn, confirmed pieces are ready, or the first go-live is
+    planned.
+- `agent_onboarding/default/general/skills/team/incident_loop.md`
+  - Covers: stopping the harm, getting people working again, and putting right what went wrong.
+  - Trigger: something that people use is broken now or does harm, an alarm goes off, or an incident ticket
+    gives you the turn.
+- `agent_onboarding/default/general/skills/team/running_loop.md`
+  - Covers: looking after software that people use: what comes in, what is due, and the next version.
+  - Trigger: people use what the team has built, something comes in from outside, or something on a service
+    ticket is due.
+- `agent_onboarding/default/general/skills/team/several_methods.md`
+  - Covers: which method counts for what when a part uses more than one, and how little of them you have to
+    open.
+  - Trigger: a ticket, a design entry or the config names more than one method, or two skills want different
+    things.
 - `agent_onboarding/default/general/skills/team/settings.md`
   - Covers: what the `team`, `design` and `dev_cycle` settings allow, the names in them, and which ones
     clash.
@@ -110,6 +127,13 @@ On-demand skills (lazy readset index)
     you're about to write a number that nobody has agreed to; or two goals pull against each other, such as
     logging every read and answering fast; or something must never go wrong; or an incident showed a case
     that no goal covered.
+- `agent_onboarding/default/architect/skills/subjects/keep_a_design_alive.md`
+  - Covers: Notice when a reason in the design is gone, before others keep building on it.
+  - Trigger: A "Revisit if" has come true, or somebody asks whether the design is still right; or an
+    incident is over, a release is out, or a plan is finished; or a supplier, a law or a contract has
+    changed something; or somebody new answers for the software, or nobody answers for a part any more; or
+    an exception has reached its day; or a large change is coming to a part that nobody has looked at for a
+    long time.
 - `agent_onboarding/default/architect/skills/subjects/patterns.md`
   - Covers: Choose a pattern only for a promise the plain way can't keep, and say what it costs from then
     on.
@@ -122,6 +146,12 @@ On-demand skills (lazy readset index)
   - Trigger: Something was chosen, refused or put off, and others will build on it; or a new choice takes
     over from an old one, for everything or for some cases; or the code does something that a decision rules
     out; or the same question about a reason keeps coming back.
+- `agent_onboarding/default/architect/skills/subjects/running_it.md`
+  - Covers: Settle who answers for the software, what happens when it fails, and what that costs, before
+    anybody depends on it.
+  - Trigger: Step 7 of the design conversation is next, or its answer is "It's in the cloud, and I look
+    after it"; or people will use it in hours in which nobody works; or a change brings a new supplier, a
+    new promise, or a job that runs by itself.
 - `agent_onboarding/default/architect/skills/subjects/security.md`
   - Covers: Find what's exposed and who could be harmed, and write each protection as a promise that can be
     checked.
@@ -153,35 +183,40 @@ On-demand cache (lazy readset index)
 - `agent_onboarding/default/architect/skills/cache/domain/INDEX.md`
   - Covers: Which words, rules and responsibilities belong together. 4 "Which one fits?" skills and 4 on
     single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as one word with two meanings, or where a rule belongs; or
-    a ticket or a design entry names one of these: `agent_oriented`, `domain_driven`, `object_oriented`,
-    `responsibility_driven`. Or the config does, and the conversation has reached that question.
+  - Trigger: a question about this comes up, such as one word with two meanings, where a rule belongs, or an
+    AI model that takes part in the work; or a ticket or a design entry names one of these:
+    `agent_oriented`, `domain_driven`, `object_oriented`, `responsibility_driven`. Or the config does, and
+    the conversation has reached that question.
 - `agent_onboarding/default/architect/skills/cache/contracts/INDEX.md`
   - Covers: What the other side may count on. 3 "Which one fits?" skills and 6 on single methods, styles or
     patterns.
-  - Trigger: a question about this comes up, such as an OpenAPI file, long lists, or old apps that still
-    call; or a ticket or a design entry names one of these: `api_design`, `aspect_oriented`,
-    `component_based`, `contract_first`, `event_driven`, `service_oriented`. Or the config does, and the
-    conversation has reached that question.
+  - Trigger: a question about this comes up, such as an OpenAPI file, long lists, old apps that still call,
+    or a package that others install; or a ticket or a design entry names one of these: `api_design`,
+    `aspect_oriented`, `component_based`, `contract_first`, `event_driven`, `service_oriented`. Or the
+    config does, and the conversation has reached that question; or the owner or a plan names one that only
+    the developer has: `a_package_for_others`.
 - `agent_onboarding/default/architect/skills/cache/data/INDEX.md`
-  - Covers: Which form keeps the result right, and how it may change. 1 "Which one fits?" skill and 6 on
+  - Covers: Which form keeps the result right, and how it may change. 1 "Which one fits?" skill and 8 on
     single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as rounding, currencies, or a new column in a table that
-    is in use; or a ticket or a design entry names one of these: `data_centered`, `data_modeling`,
-    `data_oriented`, `functional`, `schema_evolution`, `structured_analysis`. Or the config does, and the
-    conversation has reached that question.
+  - Trigger: a question about this comes up, such as rounding, a new column in a table that is in use,
+    something that has to be faster, two numbers that disagree, or a person who wants their data deleted; or
+    a ticket or a design entry names one of these: `data_centered`, `data_modeling`, `data_oriented`,
+    `deleting_personal_data`, `functional`, `numbers_that_disagree`, `schema_evolution`,
+    `structured_analysis`. Or the config does, and the conversation has reached that question.
 - `agent_onboarding/default/architect/skills/cache/people/INDEX.md`
   - Covers: Whose outcome changes, and how anyone will know. 1 "Which one fits?" skill and 3 on single
     methods, styles or patterns.
-  - Trigger: a question about this comes up, such as what somebody really needs, or examples that both sides
-    agree on; or a ticket or a design entry names one of these: `behavior_driven`, `use_case_driven`,
-    `user_centered`. Or the config does, and the conversation has reached that question.
+  - Trigger: a question about this comes up, such as what somebody really needs, examples that both sides
+    agree on, or a screen that everybody can use; or a ticket or a design entry names one of these:
+    `behavior_driven`, `use_case_driven`, `user_centered`. Or the config does, and the conversation has
+    reached that question.
 - `agent_onboarding/default/architect/skills/cache/risk/INDEX.md`
   - Covers: Which claim has to hold, and which doubt has to be settled next. 3 "Which one fits?" skills and
-    6 on single methods, styles or patterns.
+    7 on single methods, styles or patterns.
   - Trigger: a question about this comes up, such as STRIDE, an attack tree, an unknown that could rule the
-    design out, or a file that says it's generated; or a ticket or a design entry names one of these:
-    `attribute_driven`, `constraint_based`, `formal_specification`, `model_driven`, `risk_driven`,
+    design out, a rule from a law or a certifier, a roster that the software makes by itself, or a file that
+    says it's generated; or a ticket or a design entry names one of these: `attribute_driven`,
+    `constraint_based`, `formal_specification`, `model_driven`, `outside_rules`, `risk_driven`,
     `threat_modelling`. Or the config does, and the conversation has reached that question.
 - `agent_onboarding/default/architect/skills/cache/construction/INDEX.md`
   - Covers: Which small step should shape the design next. 1 "Which one fits?" skill and 2 on single
@@ -190,11 +225,11 @@ On-demand cache (lazy readset index)
     design entry names one of these: `pattern_language`, `test_driven`. Or the config does, and the
     conversation has reached that question.
 - `agent_onboarding/default/architect/skills/cache/deployment/INDEX.md`
-  - Covers: What gets released, and what runs it. 1 "Which one fits?" skill and 4 on single methods, styles
+  - Covers: What gets released, and what runs it. 2 "Which one fits?" skills and 4 on single methods, styles
     or patterns.
-  - Trigger: a question about this comes up, such as one program or several; or a ticket or a design entry
-    names one of these: `micro_frontends`, `microservices`, `modular_monolith`, `serverless`. Or the config
-    does, and the conversation has reached that question.
+  - Trigger: a question about this comes up, such as one program or several, or where it runs and what that
+    costs; or a ticket or a design entry names one of these: `micro_frontends`, `microservices`,
+    `modular_monolith`, `serverless`. Or the config does, and the conversation has reached that question.
 - `agent_onboarding/default/architect/skills/cache/code/INDEX.md`
   - Covers: Where a feature's code lives. 1 "Which one fits?" skill and 2 on single methods, styles or
     patterns.
@@ -229,11 +264,12 @@ On-demand cache (lazy readset index)
     ticket or a design entry names one of these: `atam`, `conformance`, `evolutionary_architecture`,
     `quality_scenarios`.
 - `agent_onboarding/default/architect/skills/cache/describing/INDEX.md`
-  - Covers: How to write a design down. 2 "Which one fits?" skills and 6 on single methods, styles or
+  - Covers: How to write a design down. 3 "Which one fits?" skills and 6 on single methods, styles or
     patterns.
-  - Trigger: a question about this comes up, such as C4, UML, an ADR, or a table of states; or a ticket or a
-    design entry names one of these: `architecture_description`, `c4`, `decision_records`,
-    `design_models_and_patches`, `state_machines`, `structural_and_behavioral_views`.
+  - Trigger: a question about this comes up, such as C4, UML, an ADR, a table of states, or code whose
+    structure nobody has named; or a ticket or a design entry names one of these:
+    `architecture_description`, `c4`, `decision_records`, `design_models_and_patches`, `state_machines`,
+    `structural_and_behavioral_views`.
 - `agent_onboarding/default/architect/skills/cache/objects/INDEX.md`
   - Covers: How objects are created, joined and varied. 3 "Which one fits?" skills and 3 on single methods,
     styles or patterns.
@@ -254,29 +290,32 @@ On-demand cache (lazy readset index)
 - `agent_onboarding/default/architect/skills/cache/failure/INDEX.md`
   - Covers: What happens when something is slow, silent or down. 2 on single methods, styles or patterns.
   - Trigger: a question about this comes up, such as a supplier that is slow or silent, a request that came
-    twice, or half a result; or a ticket or a design entry names one of these: `integration`, `resilience`;
-    or the owner or a plan names one that only the developer has: `bulkheads`, `choreographed_sagas`,
-    `circuit_breakers`, `commands_documents_events`, `dead_letters`, `endpoints`, `idempotency_keys`,
-    `load_shedding`, `messages_and_channels`, `orchestrated_sagas`, `publish_and_subscribe`,
-    `rate_limiting`, `request_and_reply`, `retries`, `routing`, `timeouts`, `transactional_outbox`,
-    `transformation`, `watching_and_changing`.
+    twice, half a result, or a queue that only grows; or a ticket or a design entry names one of these:
+    `integration`, `resilience`; or the owner or a plan names one that only the developer has: `bulkheads`,
+    `choreographed_sagas`, `circuit_breakers`, `commands_documents_events`, `dead_letters`, `endpoints`,
+    `idempotency_keys`, `load_shedding`, `messages_and_channels`, `orchestrated_sagas`,
+    `publish_and_subscribe`, `rate_limiting`, `request_and_reply`, `retries`, `routing`, `timeouts`,
+    `transactional_outbox`, `transformation`, `watching_and_changing`.
 - `agent_onboarding/default/architect/skills/cache/concurrency/INDEX.md`
   - Covers: Work that runs side by side. 1 "Which one fits?" skill and 1 on one method, style or pattern.
-  - Trigger: a question about this comes up, such as calls that overlap, or work that has to stop; or a
-    ticket or a design entry names `structured_concurrency`; or the owner or a plan names one that only the
-    developer has: `bounded_queues`, `cancellation_and_timeouts`, `task_scopes`.
+  - Trigger: a question about this comes up, such as calls that overlap, threads that change the same value,
+    or work that has to stop; or a ticket or a design entry names `structured_concurrency`; or the owner or
+    a plan names one that only the developer has: `bounded_queues`, `cancellation_and_timeouts`,
+    `shared_state_in_threads`, `task_scopes`.
 - `agent_onboarding/default/architect/skills/cache/screens/INDEX.md`
   - Covers: How a screen is kept apart from its data. 1 "Which one fits?" skill and 1 on one method, style
     or pattern.
-  - Trigger: a question about this comes up, such as typed input that must not get lost, or two displays
-    that disagree; or a ticket or a design entry names `screen_patterns`; or the owner or a plan names one
-    that only the developer has: `mvc`, `mvp`, `mvvm`.
+  - Trigger: a question about this comes up, such as typed input that must not get lost, two displays that
+    disagree, or a page that has to work without a mouse; or a ticket or a design entry names
+    `screen_patterns`; or the owner or a plan names one that only the developer has: `mvc`, `mvp`, `mvvm`,
+    `usable_by_everybody`.
 - `agent_onboarding/default/architect/skills/cache/principles/INDEX.md`
   - Covers: Which part does which job, what a part hides, duplication, and cleaning up. 1 "Which one fits?"
-    skill and 2 on single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as copied code, or a class that does several jobs; or a
-    ticket or a design entry names one of these: `grasp`, `information_hiding`; or the owner or a plan names
-    one that only the developer has: `refactoring`, `solid`.
+    skill and 3 on single methods, styles or patterns.
+  - Trigger: a question about this comes up, such as copied code, a class that does several jobs, or a
+    structure that is more than it needs to be; or a ticket or a design entry names one of these: `grasp`,
+    `information_hiding`, `take_structure_out`; or the owner or a plan names one that only the developer
+    has: `refactoring`, `solid`.
 - `agent_onboarding/default/architect/skills/cache/agile/INDEX.md`
   - Covers: Short rounds, with room to change. 4 short notes.
   - Trigger: the ticket or the config names one of these: `kanban`, `scrum`, `shape_up`, `xp`. Or the whole
@@ -286,6 +325,30 @@ On-demand cache (lazy readset index)
   - Trigger: the ticket or the config names one of these: `hybrid`, `v_model`, `waterfall`. Or the whole
     kind, `phased`.
 - `agent_onboarding/default/architect/skills/cache/practices/INDEX.md`
-  - Covers: How code is joined, checked, protected and released, in any cycle. 2 "Which one fits?" skills.
-  - Trigger: a question about this comes up, such as a release that went wrong, a check that passes only
+  - Covers: How code is joined, checked, protected and released, in any cycle. 4 "Which one fits?" skills.
+  - Trigger: a question about this comes up, such as getting a version to people, who agrees to a change, a
+    library to update, a script that somebody runs by hand, a feature flag, a check that passes only
     sometimes, or proof that a protection holds.
+- `agent_onboarding/default/architect/skills/cache/running/INDEX.md`
+  - Covers: Who looks after it once people use it, and what keeps it that way. 1 "Which one fits?" skill and
+    3 on single methods, styles or patterns.
+  - Trigger: a question about this comes up, such as the first go-live, noticing a fault before the
+    customers do, a backup that nobody has put back, a customer's request, handing it over, or switching it
+    off; or a ticket or a design entry names one of these: `monitoring`, `recovery`, `switch_off`; or the
+    owner or a plan names one that only the developer has: `hand_it_over`, `open_for_the_first_time`,
+    `requests`.
+- `agent_onboarding/default/architect/skills/cache/incidents/INDEX.md`
+  - Covers: What is hurting people now, and what keeps it from coming back. 1 "Which one fits?" skill.
+  - Trigger: a question about this comes up, such as wrong data that has to be put right, somebody who got
+    in, a fault that keeps coming back, or whether the code or the design has to change; or the owner or a
+    plan names one that only the developer has: `repair_wrong_data`, `security_incident`.
+- `agent_onboarding/default/architect/skills/cache/promises/INDEX.md`
+  - Covers: What people may count on, and what follows when it falls short. 2 "Which one fits?" skills and 2
+    on single methods, styles or patterns.
+  - Trigger: a question about this comes up, such as 99.9% in a contract, a supplier that fails, raises its
+    price or has to deliver something, or a customer who asks for a certificate; or a ticket or a design
+    entry names one of these: `service_levels`, `suppliers`.
+- `agent_onboarding/default/architect/skills/cache/existing/INDEX.md`
+  - Covers: What to do with what is already there, or with what could be bought. 3 "Which one fits?" skills.
+  - Trigger: a question about this comes up, such as a rewrite, an old system that nobody dares to touch, or
+    a product that does the same.

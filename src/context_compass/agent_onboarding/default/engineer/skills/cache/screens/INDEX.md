@@ -21,3 +21,6 @@ When something is open that the plain way doesn't settle.
 - `mvvm.md` (3,791 tokens): MVVM: coding version
   - Hold a screen's state and actions in a ViewModel that the view binds to, and catch the binding mistakes that raise no error.
   - Open it when: The design ticket says MVVM, and the UI toolkit supplies data binding that you can depend on; or the screen changes while the user works. Lists depend on earlier choices, buttons turn on and off, and every attempt leaves a message; or a third screen repeats handlers that copy values into controls; or a new field means an edit in the layout, in the handler that fills it and in the handler that reads it; or several layouts share one behavior.
+- `usable_by_everybody.md` (804 tokens): Usable by everybody: coding version
+  - Build a screen that also works for somebody who has no mouse, or can't see it.
+  - Open it when: You build or change a screen that people use, even a plain page with one form; or somebody says "I can't use it without a mouse", or asks whether everybody can use it; or a list reloads, or an item disappears, while somebody is choosing from it.

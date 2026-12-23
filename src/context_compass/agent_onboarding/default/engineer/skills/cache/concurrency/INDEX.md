@@ -18,6 +18,9 @@ When something is open that the plain way doesn't settle.
 - `cancellation_and_timeouts.md` (2,877 tokens): Cancellation and timeouts: coding version
   - Helps you stop work at a deadline, or because something else failed, so that it cleans up after itself and nobody reads "stopped" as "didn't happen".
   - Open it when: You call anything outside the process, such as a provider, a service or another system. It can hang; or the design entry or the ticket names a deadline; or a scope or a caller can stop your code halfway; or you see `except asyncio.CancelledError`, or a handler for a timeout that sends again; or a run hung, or one slow call held up everything behind it.
+- `shared_state_in_threads.md` (2,385 tokens): Shared state in threads: coding version
+  - Keep a value in memory right while several threads read and change it.
+  - Open it when: Two or more threads use the same value in memory, and at least one of them changes it; or a count is sometimes one too low, or the last item gets sold twice, and nobody can make it happen again; or you turn off the GIL (the lock that Python itself puts around running code), or somebody says that the GIL protects a value; or you're about to write `self.count += 1` or `if key not in self.cache:` in an object that threads share.
 - `task_scopes.md` (2,950 tokens): Task scopes: coding version
   - Helps you run work side by side so that nothing is still running, and no error is lost, when your code moves on.
   - Open it when: You start two or more tasks that wait for files, networks or providers, and something has to happen after all of them have ended; or the design entry or the ticket names a task scope, a task group or a nursery; or you see `asyncio.create_task(...)` on a line of its own, or a list of tasks that gets canceled by hand in an `except` block; or somebody reports a job that "finished" and kept running, or an error that nobody knew about until they read a log.

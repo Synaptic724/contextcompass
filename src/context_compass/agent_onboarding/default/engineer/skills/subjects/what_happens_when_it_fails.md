@@ -74,6 +74,7 @@ The architect has these in the same words:
 - **One place retries an operation, up to a limit.** Layers multiply: three layers that each try twice make eight attempts.
 - **Repeat only when a repeat can't do the work twice.** Either the receiver is known to recognize the same key. Or the first attempt did nothing, can't still arrive, and nobody else is sending.
 - **Save a change and the work that it owes in one transaction.** Do the work after that. A crash between two saves loses the work, or starts work for a change that was never saved.
+- **When a record changes, taking back what was set up outside for it, such as a payment link, is owed work.** "Canceled here" isn't "closed there" yet.
 - **A late answer never overwrites a newer one.** Messages and stopped workers come back in any order. A message is a reason to act, not the current state. Ask the part that owns the fact, or compare versions in the same write.
 - **Promised work stays visible until it is settled.** Work that came too late to be useful is closed with a reason. Under pressure, refuse new work, not promised work.
 - **Undo with a new change, never by putting the old value back.** Others have used or changed it since.
@@ -85,6 +86,7 @@ For the code:
 - **Acknowledge a message after its receipt and effect are saved.** Acknowledge first, and a crash loses it. Save the two apart, and a crash does the work twice or never.
 - **Match a reply by the request, not by the person.** One customer can have two requests open.
 - **Hold no transaction during a call, and no worker between attempts.** Save the next time to try. Others need the room.
+- **Save what was set up outside with the version that it belongs to.** A late result for an old version is only taken back. Otherwise the old link replaces the new one.
 
 Steps
 1. Plan: list every call that leaves the process, and every message that comes in.
@@ -98,6 +100,7 @@ Tests that prove it
 - Lose the request on the way in. Then lose the reply after the work was done. Your code sees the same silence. Read the other side's own records: no effect, then one. Repeat with the same key: one effect each.
 - Stop the worker between the call and the save. Start it again: still one effect.
 - Deliver a message twice, and then an older one: nothing changes.
+- Change a record while its link is still being made. The late link gets taken back.
 - Run two workers on one item, against the real store. A fake can't show this race.
 - Lose a reply on purpose in a contract test with the provider. A fake only proves your side.
 - Block every slow call: what has to go on still finishes in time.

@@ -131,6 +131,7 @@ Watch for
 - A number without its unit. A weight of 500 passes as grams and as pounds. Check it where it's shown.
 - A free choice turned into a promise. The test at the edge demands one result where the design accepts two.
 - Many stand-ins for one test. Look at how the parts are cut before you add another one.
+- A suite so slow that nobody runs it. Measure the wait for a machine apart from the tests. If the wait is most of it, cutting tests barely helps. Move what tests a rule below the web and the database. Keep the slow ones for what only the real thing can show, such as two requests at once. They run in a later stage, on the same commit, and still have to pass.
 
 Done when
 - You saw each new test fail, or you know the wrong version that it catches.
@@ -144,3 +145,4 @@ Then open
 - `subjects/changing_what_exists.md` when the code has no tests or no design
 - `cache/construction/test_driven.md` when tests should also shape the design
 - `cache/practices/ci_cd.md` when a pass on your commit breaks after it joins the others
+- `cache/screens/usable_by_everybody.md` when the piece has a screen

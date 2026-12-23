@@ -11,7 +11,7 @@ Steps
 2. Go through the pieces and ask of each one: would its result still be right?
 3. Hold only the pieces where the answer is no.
 4. Work out the new order. If it delays something that the owner has promised, or was promised, that's a decision for the owner (`working/put_a_decision_to_the_owner.md`). Until they answer, the old promise stands.
-5. A piece that the owner drops is closed, with the reason at its top.
+5. A piece that the owner drops is closed, with the reason at its top. Before that, see that it leaves no wrong documents behind. The developer says what is already in the code, and whether it stays. The design engineer moves the patch to `completed/`, marked "dropped", with the reason. The architect takes the promise out of the design entry.
 6. Tell every agent it touches what to do now.
 
 Write down

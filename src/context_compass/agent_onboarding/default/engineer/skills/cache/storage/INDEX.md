@@ -21,7 +21,7 @@ When something is open that the plain way doesn't settle.
 - `active_record.md` (1,849 tokens): Active Record: coding version
   - Keep the rules about one row and the storage of that row together, in one small object.
   - Open it when: An object matches one row of a table or view, and its rules need only that row; or the design entry or the design ticket names Active Record for this part; or several procedures repeat the same check on the same kind of row.
-- `audit_log.md` (1,999 tokens): Audit log beside current state: coding version
+- `audit_log.md` (2,021 tokens): Audit log beside current state: coding version
   - Save every change together with who made it, when, why, and what the row looked like before and after, while the current rows stay the truth.
   - Open it when: The design entry or the design ticket names an audit log for this part; or somebody will ask who changed a record, when, and from what to what; or you add a job, an import, an admin screen or a repair script that changes data with an audit log; or a log of changes exists, and some changes are missing from it.
 - `cqrs.md` (7,365 tokens): CQRS: coding version

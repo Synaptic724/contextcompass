@@ -18,6 +18,6 @@ When something is open that the plain way doesn't settle.
 
 ## What only the developer has
 
-`mvc`, `mvp`, `mvvm`.
+`mvc`, `mvp`, `mvvm`, `usable_by_everybody`.
 
 The developer chooses among these. When a promise depends on one, name it in the design entry, with the promise it keeps. The developer then opens the skill for it.

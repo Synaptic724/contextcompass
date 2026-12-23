@@ -29,6 +29,12 @@ The rules that make it what it is
 6. **A returned piece keeps its first start date.** Otherwise each new attempt hides how long it has taken.
 7. **Look at the old pieces, not only at the blocked ones.** A piece can get old without anybody calling it blocked. Agree on an age at which you look at any open piece, early enough to still help.
 8. **Write a rule for urgent work before you need it.** It says what counts as urgent, what waits for it, who agrees and when the exception ends. Urgent work still counts, and its checks stay. Ask first whether an earlier start means an earlier finish. The only checker may be busy anyway.
+9. **Agree beforehand after how many bad cases repairs go first.** Settle it with the owner in a calm week. In a bad one, whoever wants something new argues with whoever is tired of repairs.
+   - The number: whole cases in a period, such as 20 lost orders in 28 days. While nobody can tell, it counts as reached.
+   - What waits: new features, and every risky change to that part. What never waits: repairs, and fixes for harm or security.
+   - When it doesn't apply: the fault was a supplier's alone, and nothing on your side could have softened it.
+   - What ends it: the count is back under the number. Or the cause is fixed, somebody has seen the fix work, and the owner agrees. Without that second way, one bad day stops new work for weeks after its repair.
+   - Who decides when two people read the number differently.
 
 Example for rule 2: the owner has two hours this week and keeps 20 minutes back. The refund screen needs 60 minutes with rework, and the new label needs 30. Both fit, so two may be open. With 90 minutes, only the refund screen may.
 

@@ -19,7 +19,7 @@ It ends when the work that was held goes on.
 | 6. Go on | Whoever raised it | Carries on, and closes the pushback. A changed plan goes back to the architect first. Then the design engineer corrects the patch, if one is open. When the plan only got smaller, a line on the ticket is enough. Work that is needed in another part becomes a piece of its own, and the project manager plans it |
 
 - **Who settles it** is in `team_rules.md`, next to this file, under "Who settles what".
-- **When something is doing harm now,** that comes first. The project manager opens a design ticket for it at once, and gives it to a developer. The design is settled afterward. If stopping it needs the owner, that question goes out on the same day.
+- **When something is doing harm now,** that comes first, as an incident (`incident_loop.md`). The design is settled afterward.
 - **When there is no HLD yet,** as after a recovery, the ticket with the owner's answer is the record, and the design entry points to it.
 - **When the answer changes a line that is there,** stay in this loop. When it asks for something that no line is about, that's a design loop of its own, and the held work doesn't wait for it.
 - **A larger change to the design** gets its own ticket, `architect-design-change.md`. A small one fits on the pushback.

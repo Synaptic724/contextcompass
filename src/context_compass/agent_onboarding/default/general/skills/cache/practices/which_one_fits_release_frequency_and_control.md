@@ -26,6 +26,9 @@ Ask first
 
 Settle what is binding first: an approval, a promise about availability, a safety rule. Then answer these from the last few real changes.
 
+- **What does the window bind, and who set it?**
+  - A supplier, a contract or the owner set it: ask whether it binds the installation, the opening, the interruption, or all three. Keep the window for exactly that. Build and check earlier, and let the rest follow its own needs.
+  - It's a habit, or nobody knows: ask whether people could be there at other times too. Then compare what the wait costs with a release on demand.
 - **Where did the last finished fix wait?**
   - It wasn't on the shared line yet: make changes smaller, and review them sooner. The release rhythm can stay.
   - The package or its checks weren't finished: run the checks earlier, and keep the checked package. A weekly decision can stay.
@@ -45,6 +48,9 @@ Settle what is binding first: an approval, a promise about availability, a safet
 - **What has to be put right when it fails?**
   - Switching it off or going back is enough, and you can check that it worked: an automatic stop may be worth its cost.
   - Messages are out, money has moved or records have changed: plan who checks, who contacts people and who repairs the records. The stop itself can still be automatic.
+- **Does this part already fail more than was agreed?**
+  - Yes: risky changes to it wait, however free the window is. The repair goes out, and so does a change that shares nothing with this part.
+  - No: that alone is no reason to go. The other answers still decide.
 - **Who can respond when the evidence disagrees?**
   - A named person can act before real harm is done: more kinds of change can be automatic.
   - Someone is there only at certain hours: those hours set the window. Keep the automatic class narrow.
@@ -109,7 +115,8 @@ What would change the answer
 - **To see whether a change helped,** take one service. Measure the time to qualify, the wait after that, the installation, the first real use, and the work that is still open after a stop. More deployments can leave users waiting as long as before.
 
 Then open
-- `cache/practices/ci_cd.md` (project manager, developer): for each of the three. It covers landing, checking, going live and recovering.
+- `cache/practices/ci_cd.md` (project manager, developer): for each of the three. It covers landing and checking.
+- `cache/practices/release.md` (project manager, developer): for each of the three too. It covers going live and recovering.
 - `cache/practices/trunk_based.md` (project manager, developer): when changes wait to land, or when code has to go in before people may use it.
 - `cache/data/schema_evolution.md`: when old and new versions meet the same stored data.
 - `cache/phased/which_one_fits_regulated_or_fixed_scope_delivery.md`: when an outside approval or a fixed date decides.

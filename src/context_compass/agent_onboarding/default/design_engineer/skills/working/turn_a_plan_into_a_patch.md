@@ -10,11 +10,12 @@ Open first
 - The plan, and the sections of the context docs that it touches. When another open patch touches the same section, start from what that one says.
 
 Steps
-1. Ask of every statement in those sections: will it still be true afterward? And what is new, that none of them says yet? If they all stay true and nothing is new, write "none needed" and pass it on.
-2. For each one that won't, and for what is new, write what it says now, what it will say, and what must hold.
-3. Add why, who decided, and what else was considered, in a line each.
-4. Add an architecture patch only when a boundary between parts moves. Add a code description only when the flow is hard to follow.
-5. Hold it against the design entry.
+1. Read the sections as they are today. When one isn't true now, put it right first, in a commit of its own. Otherwise the patch mixes a correction with a change.
+2. Ask of every statement in those sections: will it still be true afterward? And what is new, that none of them says yet? If they all stay true and nothing is new, write "none needed" and pass it on.
+3. For each one that won't, and for what is new, write what it says now, what it will say, and what must hold.
+4. Add why, who decided, and what else was considered, in a line each.
+5. Add an architecture patch only when a boundary between parts moves. Add a code description only when the flow is hard to follow.
+6. Hold it against the design entry.
 
 How small a patch can be
 - A change inside one component needs that component's patch and nothing else: what the doc says now, what it will say, what must hold, and why.

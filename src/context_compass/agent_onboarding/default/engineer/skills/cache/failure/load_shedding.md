@@ -95,6 +95,21 @@ Build
 Hand over
 8. Tell the design engineer the order of importance, the values, and what callers get in each case.
 
+## On the evening itself
+It's slow right now, and somebody asks for a bigger server. When people can't do what they were promised, open `team/incident_loop.md` first. Then find out whether it's a shortage or a jam. Count how many come in a minute and how many get finished, and look at how old the oldest waiting one is.
+
+| What you see | What it is | What helps |
+| --- | --- | --- |
+| More come in than usual, and as many get finished as always | **A shortage.** There is more work than the system can do | Refuse or pause what is optional. More capacity helps too, once it really serves |
+| As many come in as usual, and fewer get finished | **A jam.** Something behind is slow or full, such as the database or a provider | Look there first. More workers would only wait in front of it, and make it worse |
+| The line is empty, and results still don't arrive | The work is stuck further on | Look at the provider before you pay for another worker |
+
+- **Work out when the line is gone.** 50 orders a minute come in, and 40 get finished: after 20 minutes, 200 are waiting. When only 30 come in again, that takes another 20 minutes. Give the owner this time, next to the time until a bigger server really serves.
+- **Count repeated tries apart.** They keep the workers busy, and finish nothing new.
+- **Look at who gets the work next.** More workers can move the jam to the people who check orders by hand.
+
+Pausing something or adding a server changes the live system. It takes the owner's yes, or a line in `special_instructions/live_system.md`.
+
 ## Tests that prove it
 - Push the load over the limit. The important work still finishes inside its target. A test that only shows a refusal proves little.
 - Look at a refused request: no connection, no query, no write.

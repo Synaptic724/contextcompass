@@ -10,7 +10,7 @@ It ends when the owner has agreed to a design, and the work is in the plan.
 
 | Step | Whose turn | What happens | What is written down |
 | --- | --- | --- | --- |
-| 1. Look first | Whoever hears the wish, then the architect | Whoever hears it opens a design session (`architect-design-session.md`) with the owner's sentence in it, and gives it to the architect. The architect searches closed tickets, finished patches and old documents for a design that already exists | What was found, or where it looked |
+| 1. Look first | Project manager, then architect | Whoever hears a wish passes it to the project manager. That one opens a design session (`architect-design-session.md`) with the owner's sentence in it, and gives it to the architect. The architect searches closed tickets, finished patches and old documents for a design that already exists | What was found, or where it looked |
 | 2. Talk | Owner and architect | The conversation: what it's for, what exists, how good is good enough, the options, the shape, and what it runs on | Each answer, when it's given. Ideas are kept apart from decisions |
 | 3. Write | Architect | The HLD, and an SDD for any part where the owner wants one. Tries the design out on paper before anybody agrees to it | A draft, marked as a draft |
 | 4. Agree | Owner | Reads the first page and what has changed since last time. Agrees, or sends it back | The version, who agreed, and when |

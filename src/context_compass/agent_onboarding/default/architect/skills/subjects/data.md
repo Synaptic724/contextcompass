@@ -22,10 +22,12 @@ Ask first
 | What is still the same thing after it moves, is renamed or changes hands? | What identifies it |
 | Can there be none? How would you notice that you don't know? | Whether an empty list may mean "none" |
 | What will somebody ask about the past? | Which facts keep history. What wasn't saved is gone |
+| Whose local time counts? When the clocks change, does "24 hours before" mean 24 hours, or the same time the day before? | Which moment is meant |
 | How long is it kept, and what has to be deleted one day? | What happens to everything that points at it |
 | Which broken rule would do real harm? Is it about two rows, a range of time or a count? | Which rules need more than a check on one row |
 | Is every combination allowed, or only some? | Whether a fact about three things can be split into pairs. "Ali teaches math" and "Ali teaches ninth grade" don't say that Ali teaches math in ninth grade |
 | Who is right when two answers differ? | The authority for each fact. It can be another system |
+| Is each line rounded, or only the total? Which way does half a cent go? | Which total is right |
 
 What it costs
 - Time from somebody who knows what the facts mean, before the first screen works.
@@ -112,6 +114,8 @@ Then open
 - `cache/data/data_modeling.md` when many kinds of facts are related, or the rules span several rows.
 - `cache/data/which_one_fits_designing_around_data.md` when the hard part is a slow read or an awkward file.
 - `cache/storage/which_one_fits_history_or_current_state.md` when most facts need their past.
+- `cache/data/deleting_personal_data.md` when a person has to go from every copy.
+- `cache/data/numbers_that_disagree.md` when a number has two meanings.
 - `subjects/business_rules_and_words.md` when one word means two things.
 - `subjects/rules_that_must_never_break.md` when two writers can break a rule together.
 - `subjects/changing_what_exists.md` when the data already exists.

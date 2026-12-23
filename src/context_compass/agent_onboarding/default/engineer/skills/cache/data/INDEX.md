@@ -21,9 +21,15 @@ When something is open that the plain way doesn't settle.
 - `data_oriented.md` (4,942 tokens): Data-oriented design: coding version
   - Build steps over many rows that read little, can run again and prove their answers, and change a layout only when a measurement asks for it.
   - Open it when: You build a report, an import, a batch job or a screen that reads many rows; or a design entry names a transform, a derived table, a packed table, or a target for time or memory; or you are about to add a cache, a summary table, an in-memory index or a "done" flag; or someone asks you to make something faster.
+- `deleting_personal_data.md` (2,312 tokens): Deleting personal data: coding version
+  - Build one operation that takes a person out of every copy, leaves what has to stay, and still holds after a backup was put back.
+  - Open it when: The design asks for a way to delete a person, or gives data about people an end date; or you add a field, a message, a log line, an export or a supplier that carries something about a person; or you are about to write `ON DELETE CASCADE` or a `deleted` flag for a person; or you write the steps that put a backup back.
 - `functional.md` (6,977 tokens): Functional design: coding version
   - Write rules that can be tested with plain values, and keep reading, writing and sending in thin code around them.
   - Open it when: A whole part is mostly rules, and they have to be tested and replayed without a store. The design entry or the design ticket then names functional design. One pure rule with a shell around it is `cache/storage/functional_core.md`; or a rule that you have to change can't be tested without a database or a fake clock; or several places need the same rule, or somebody has to find out later why it answered as it did; or you add a state or a result, and have to find every place that handles it.
+- `numbers_that_disagree.md` (1,849 tokens): Numbers that disagree: coding version
+  - Find out why two places show different numbers, and repair what is wrong without bending what is right.
+  - Open it when: "The dashboard says 214 orders, and the list says 209."; or a report, an export or a supplier's statement doesn't match the screen; or you are about to write a query for a number that already stands somewhere else.
 - `schema_evolution.md` (6,133 tokens): Schema evolution: coding version
   - Change stored data in steps that no running program notices, with a way back at every step and proof that no row was lost or changed its meaning.
   - Open it when: You are about to write a migration or a backfill, or code that reads or writes a column that is being replaced; or a piece renames, drops, splits, retypes or requires something that is already stored; or a file or message that another system makes or reads changes its shape; or the contents of a document or a JSON field change. A store without a schema still has one, in the code that reads it; or a migration failed, stalled the application or left rows behind.

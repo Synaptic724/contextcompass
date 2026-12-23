@@ -89,8 +89,9 @@ Rules
    - Why: two requests can both pass the check before either one saves. Care inside one request can't fix that. A version, a lock or a constraint can, if it covers every fact that the rule reads.
 5. When a rule may catch up (eventual consistency), say how late, and who notices when it's later.
    - Why: less is saved at once, so unrelated saves don't block each other. Save the follow-up task together with the change, or a crash loses it. Expect it to arrive twice.
-6. When a decision has several cases, or has to be explained later, hand it its facts, including the time. When the next fact depends on an earlier answer, make two decisions.
+6. When a decision has several cases, or has to be explained later, hand it its facts, including the time. When the next fact depends on an earlier answer, make two decisions. When several conditions decide together, give each combination exactly one result (a decision table).
    - Why: you test it with plain values, and explain an old answer from the facts you kept. A clock passed in as a function isn't enough. The same call can still give two answers. Hand over only what the rule needs. A big bundle gets old, and spreads private data.
+   - Keep a decision table as data, and test every combination: exactly one row fits. In a chain of ifs, the case that nobody thought of gets some price from the last `else`.
 7. Give a refusal its own name when it leads to a different next step. When two refusals can apply, the order of the checks is part of the rule.
    - Why: the screen has to say what to do next. Swap two checks, and a person hears another reason, although no check changed.
 8. Take the smallest home that keeps the rule. Move to a bigger one when a question about meaning has no single place for its answer, not because the code got long.
@@ -161,5 +162,6 @@ Then open
 - `cache/storage/which_one_fits_keeping_logic_pure.md`, when you don't know how far to split reading from deciding.
 - `cache/storage/transaction_script.md`, when one procedure is enough.
 - `cache/storage/domain_model.md`, when the same rules come back in several operations.
+- `cache/data/structured_analysis.md`, for a large decision table.
 - `cache/domain/domain_driven.md`, when the design uses bounded contexts and aggregates.
 - `subjects/changing_what_exists.md`, when the rule is already spread over old code.

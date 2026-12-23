@@ -292,7 +292,8 @@ Bring the proof to the architect, or to the project manager when it is about the
 
 ## Then open
 
-- `cache/practices/ci_cd.md`: for the package, the release checks, going live and recovering.
+- `cache/practices/ci_cd.md`: for the package and the release checks.
+- `cache/practices/release.md`: for going live and recovering.
 - `subjects/changing_what_exists.md`: when others depend on what you change.
 - `cache/principles/refactoring.md`: when a slice changes the structure and keeps the behavior.
 - `cache/data/schema_evolution.md`: when stored records change their form.

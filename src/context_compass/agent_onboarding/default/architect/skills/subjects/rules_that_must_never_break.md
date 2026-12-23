@@ -45,6 +45,7 @@ How it shapes the parts
 - When no part can see everything, there are three ways: a wider guard, one transaction for both parts if they share a database, or settling clashes afterward. The last one needs an owner who accepts the delay.
 - A move takes the new place before it gives up the old one. A refused move leaves the old one alone.
 - An outside service, such as payments, is beyond your guard. Find out if it recognizes a repeat, for how long, and what its lookup proves. "Nothing found" doesn't rule out a request that's still on its way. If it can't tell, let a person settle the unclear cases. If the owner can't live with that, hold the feature back.
+- A place without a connection can't reach the guard either. Ask the owner who may really decide there, and on which facts. Everybody else only proposes, and people see "pending", unless the right to decide was handed out before, such as two slots for each driver. Show how old the facts are. Say how the place catches up, and try that on the real connection.
 
 Rules
 - The developer has these rules in the same words.

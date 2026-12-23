@@ -13,6 +13,6 @@ For the developer. Open one of these, not all of them.
 - `shape_up.md` (293 tokens): Shape Up: coding version
   - Helps you finish a bet inside its limit, by finding your own tasks and cutting the right things.
   - Open it when: Your ticket holds a bet: a shaped idea (the pitch) with a time limit, and no task list.
-- `xp.md` (286 tokens): Extreme Programming (XP): coding version
+- `xp.md` (334 tokens): Extreme Programming (XP): coding version
   - Helps you turn a story into small, checked changes that join the shared code quickly.
   - Open it when: The project runs on XP, and you have a story to build.

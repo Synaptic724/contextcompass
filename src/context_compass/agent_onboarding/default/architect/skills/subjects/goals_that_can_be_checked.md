@@ -20,6 +20,8 @@ Ask first
 - "Never, almost always, or usually?" *Never* needs a limit on every case. *Almost always* needs a share of good cases, such as 99%. *Usually* needs a percentile, such as 95% within 2 seconds.
 - "What do you expect to change, and what may that touch?" Write "without new code" or "only these two parts". The code itself can show that. A limit on effort is weaker, because the work is done once and nobody can repeat it.
 - "Which cases don't count?" Agree on it now. Once the results are in, every bad case looks like an exception.
+- "How long do we wait for a missing answer?" After that time, an unknown case counts as bad. Otherwise the result never closes. Report how many there were.
+- "What do we count where nothing happens, as on a screen with today's prices?" Count good minutes out of all minutes in the agreed hours, and say what makes one bad. Where there are real cases, count those. A quiet minute weighs as much as a busy one.
 - "If this failed in the first month, would you stop using the system, or be in legal, safety or money trouble?" Yes means High importance. "Fix it in the next release or two" means Medium. "I'd live with it" means Low.
 - "Who haven't we asked?" Write down whose needs you're guessing.
 
@@ -111,3 +113,4 @@ Then open
 - `subjects/record_a_decision.md` for a clash that the owner has settled.
 - `cache/judging/quality_scenarios.md` when many people have a say, or the ranking is hard.
 - `cache/risk/attribute_driven.md` when the goals should drive the structure step by step.
+- `cache/promises/which_one_fits_slas_and_slos.md` when a customer wants the number as a promise.

@@ -9,6 +9,9 @@ When something is open that the plain way doesn't settle.
 - `agent_onboarding/default/general/skills/cache/deployment/which_one_fits_modular_monolith_or_microservices.md` (3,190 tokens)
   - Decide how many separately released programs the system needs, so that it keeps its promises at the lowest cost to build and run.
   - Open it when: A system needs a shape, and nobody has settled whether it ships as one application or as several; or the shared release holds one part back, one part is overloaded, or one part keeps stopping the rest; or a law, a contract or a security policy says that some data or some function must be kept apart; or someone asks for microservices, or the services that exist always ship together; or the team grows, or a second team takes over a business area.
+- `agent_onboarding/default/general/skills/cache/deployment/which_one_fits_what_runs_it.md` (2,943 tokens)
+  - Settle what the software is built with and where it runs by what it has to keep, and tell the owner what that costs each month.
+  - Open it when: Step 7 of the design conversation: "What do we build it with, where does it run, and what does that cost each month?"; or a developer proposes a platform, a framework or a database, and the architect has to decide; or something needs a place to run, such as a nightly import or sending messages; or somebody says "serverless", "cluster" or "it scales", and nobody has named the goal that needs it; or the bill is higher than what the owner heard.
 
 ## Then: how it's done
 

@@ -46,7 +46,7 @@ Only the first of these rules out all of it. The others rule out a special layou
 | What does it run on? | A language that controls memory gets speed from a layout. Python gets memory from it, and speed only from work on whole columns or in the database |
 | Who measures again, and when? | Nobody: choose the plain design |
 
-The owner answers the first, the peaks and the protected fields. Logs, the context docs or a developer give the counts.
+The owner answers the first, the peaks and the protected fields. Logs or a developer give the counts.
 
 **When the config locks this method,** every part has its list of operations and its fields by group, with the figures, and the ten rules hold. A special layout isn't part of the lock. "None is needed" is still an answer, with the figures that show it. Where a part is mostly rules about one row at a time, say once that the method fits badly, with the reason, and let the owner decide.
 

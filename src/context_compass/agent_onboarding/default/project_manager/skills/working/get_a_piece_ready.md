@@ -14,7 +14,8 @@ Steps
 5. Does everybody who has to check it have room (`subjects/keep_work_flowing.md`)?
 6. If all five are fine, write what is wanted in a sentence or two, with links to the lines of the design entries that it changes, and to the agreed cases if there are any. Write by when it's needed, and why. Don't say how to build it.
 7. Copy from the design entry what the part uses: the methods, the structure and any fixed pattern, each with its category. Name the plan's cycle too, if it has one. These names open the other roles' skills. Your own note on a method may ask for another line.
-8. Give it to a developer by name. When the cycle is `scrum` or `kanban`, leave it ready instead, and let a free developer take it.
+8. Would a mistake be expensive or hard to take back: money, stored data, who may see what, or a rule that must never break? Then name a second developer on the ticket, who has room and reads the change after the hand-over. With only one developer, it's the architect. The owner may want this for every piece, or for none. The plan ticket says so.
+9. Give it to a developer by name. When the cycle is `scrum` or `kanban`, leave it ready instead, and let a free developer take it.
 
 Write down
 - Part 1 of the design ticket.

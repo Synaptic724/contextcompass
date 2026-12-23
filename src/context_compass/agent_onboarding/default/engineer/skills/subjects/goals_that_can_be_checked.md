@@ -53,6 +53,8 @@ def percentile_verdict(seconds: list[float], unfinished: int, percent: int, limi
 ```
 
 - For "never", one broken case is a fail. If there is none, a single case that wasn't checked makes it "can't tell".
+- After the agreed time, an unknown case counts as bad. Otherwise the result never closes. Report how many there were. If no time was agreed, ask the architect before you count.
+- Where nothing happens, as on a screen with today's prices, count good minutes out of all minutes in the agreed hours, and say what makes one bad. Where there are real cases, count those. A quiet minute weighs as much as a busy one.
 
 Rules
 The architect works by the same rules in the same words.

@@ -54,10 +54,14 @@ The skills are in `agent_onboarding/default/design_engineer/skills/`. The loops 
 | --- | --- | --- | --- |
 | **A change is planned** | The architect says that a plan fits, or that no design is needed | `working/turn_a_plan_into_a_patch.md`, if the context docs will have to say something else, or something more | The developer has a patch to build from, or the ticket says "none needed" |
 | **A change has landed** | The developer's hand-over | `working/take_a_hand_over.md`: read the changed code, merge the patch corrected to what was really built, update the indexes and the graph. Then `working/compare_a_pair.md` | The developer confirms that the update is true |
+| **A piece is dropped** | The project manager says so | Move its patch to `completed/`, marked "dropped", with the reason. When some of it is in the code already, the context docs say so | No patch says what will never be true |
 | **Something is wrong or missing** | A docs request, from any role | `working/check_a_claim_against_the_code.md`, then fix it | Whoever asked gets the answer |
 | **The design has changed** | The architect changes what a part promises, not only a mark such as "not built yet" | `working/compare_a_pair.md`, and list what in the code no longer matches. An open patch that it touches gets corrected after the plan | The list goes to the project manager, as work to plan |
 | **A part gets its design back** | A recovery ticket gives you the turn | Steps 2 and 6 of `recovery_loop.md`. List everything that changes the part's data, outside the repository too | The architect can rely on the docs, and the pair matches |
 | **Nothing is documented yet** | A project with code and no docs, or a part with no entry | Build the docs from the code, by the guide for each one. Mark what you couldn't confirm, and say where to look | The docs are scored, and good enough to work from |
+| **The docs are old** | Nobody has touched them for a long time, or several places say different things | `working/revive_old_documents.md` | One place counts for each fact, and what couldn't be checked is marked |
+| **Somebody new comes** | A person or a team has to find their way | `working/write_a_way_in.md` | They have made one real change with it |
+| **How it's run has changed** | A hand-over, a release or an incident says so | Bring "Running It" in `src_architecture.md` up to date: how to start it, stop it, see whether it's healthy, go back and restore the data. Each alarm with its first steps, and each known fault with its way around | Somebody who wasn't there gets through with it |
 | **Health check** | The project manager's schedule, or a release coming up | `working/check_a_claim_against_the_code.md` on a sample of claims. Score the docs, and check the indexes and the graph | A ticket for each thing that is wrong |
 
 ## Who you work with

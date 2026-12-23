@@ -227,7 +227,7 @@ Retire every prototype that has answered its question. Temporary versions that s
 
 ## What changes for the other roles
 
-They have no version of this skill. Copy their rows onto each design ticket.
+They have no version of this skill. Copy their rows onto each design ticket. Copy the architect's row onto the design session too, because that's where the architect starts.
 
 | Role | What changes |
 | --- | --- |

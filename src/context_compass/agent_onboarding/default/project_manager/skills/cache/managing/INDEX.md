@@ -6,6 +6,9 @@ For the project manager. Open one of these, not all of them.
 
 When something is open that the plain way doesn't settle.
 
+- `agent_onboarding/default/general/skills/cache/managing/which_one_fits_going_on_or_stopping.md` (2,348 tokens)
+  - Give the owner a fair choice about work that is under way, so that nobody goes on only because it has begun.
+  - Open it when: Somebody asks "Should we go on with this at all?"; or it has been built for months, and nobody uses it; or somebody says "But we've already paid for half of it."; or the forecast is far past the limit, or something has come up that the plan can't get around.
 - `agent_onboarding/default/general/skills/cache/managing/which_one_fits_project_coordination.md` (3,137 tokens)
   - Choose who follows each promise until the receiver can act on it: the ones doing the work, a duty that rotates, or a project manager.
   - Open it when: A dependency has no owner: every part is finished, and nobody takes the result to the one who needs it next; or the owner asks whether the project needs a coordinator, or whether it still needs the one it has; or the same handoff failed more than once, or two records give different dates for the same result; or promises to a supplier, another site or another team now move together, so that one new date upsets the others; or the project is ending, and somebody has to take over what is still open.

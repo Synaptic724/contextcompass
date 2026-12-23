@@ -13,6 +13,9 @@ For the design engineer. Open one of these, not all of them.
 - `data_oriented.md` (507 tokens): Data-oriented design: docs version
   - Record what each step reads, which tables are copies and which load the design was made for, and notice when the code or the load has moved away.
   - Open it when: A design entry names transforms, derived tables, packed tables, or a target for time or memory; or a patch adds a cache, a summary or an index that the application keeps, or lets a batch job read a new column.
+- `deleting_personal_data.md` (350 tokens): Deleting personal data: docs version
+  - Keep a true list of every place that holds something about a person.
+  - Open it when: The software stores something about people, and a change adds a field, a message, a log line, an export or a supplier; or the way to delete a person changes, or the way to put a backup back.
 - `functional.md` (393 tokens): Functional design: docs version
   - Keep it clear in the docs which code decides and which code acts, and catch code that mixes the two.
   - Open it when: The design entry or the design ticket says that the part uses functional design.

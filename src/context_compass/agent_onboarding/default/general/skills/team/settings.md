@@ -59,6 +59,7 @@ Every category of methods and structures has its own mode, and so does the devel
 - **The config says what is allowed. The ticket says what is used.** What the owner chose goes in the HLD with the reason, and the cycle goes on the plan ticket. Every design ticket then names the cycle and what its part uses, and that opens the skills for them.
 - **An offer starts with what nobody knows yet.** Where the plain way settles it, nobody offers more. Where something stays open, the architect starts with the "Which one fits?" skill of that category, so that the owner hears where each one works best and what it costs. For the cycle, the project manager starts with the plain list.
 - **When something outside the list would fit better,** say what, why, and what the smallest exception would be. Go on with what the list allows until the owner answers.
+- **When the owner names a way of working that has no skill,** say so once. Ask which version of it they follow, and what they expect to see. What they answer is what was agreed, and the team's own loops go on underneath.
 - **When a locked one fits badly,** say so once, with the reason. The owner can keep it, make an exception for one part, or change it. An exception goes in the HLD.
 
 ## The names

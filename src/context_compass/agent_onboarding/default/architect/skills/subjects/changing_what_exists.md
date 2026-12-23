@@ -62,6 +62,8 @@ Steps
 | Switch | The new one | A normal request and a repeated one end right, and a late write by the old one is refused. Nobody uses the old form | Fence again, and move the new history back first. If the old one can't hold it, repair forward |
 | Contract | The new one | | None. End it on purpose |
 
+- Every difference between the old and the new gets a kind. The new code is wrong: correct it. The comparison wasn't fair, with other data or another moment: compare again. Or the behavior changes: that's the owner's decision, even when the old one was wrong.
+
 5. Tell the owner where going back gets expensive. That's the first thing the new writer saves, even a refusal. And nothing recalls a message that has gone out.
 6. Move one clearly bounded group first, then compare the result with the need. You may stop where it's good enough.
 
@@ -69,6 +71,7 @@ What to write in the design
 - Now, afterward, why, the options, and what stays the same.
 - Why one step or several, and what would change that answer: a second program that writes, more frequent releases, or more data.
 - What happens to old records, and which readers have to move.
+- What is still owed after the switch. An order that was paid in the old system can come back weeks later, even when nothing is open today. Say who settles it, which way, and how long the old access stays.
 - Each step with its writer, its proof and its way back. Name the proof before the work starts.
 - Open transitions, as in the example. The change is closed when this list is empty, not when the new form works.
 - Places where the code breaks a rule today, each by name (a baseline). The build fails on new ones only, and the list only shrinks. Compare names, not counts, because one fixed and one new still make two. Never leave a whole part out of the check.

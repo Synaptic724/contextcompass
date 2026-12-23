@@ -42,7 +42,7 @@ Keep rule 4 even then. It delays each removal by one release, and the way back s
 | How large are the tables, and how fast do they grow? | Size decides about batches and windows. It makes nothing safe: a migration that waits for a lock stalls a table with one row too |
 | Which database is it? | PostgreSQL and SQLite can undo a failed migration as a whole. MySQL and Oracle leave it half done, and someone repairs it by hand |
 
-The owner answers the first five. The context docs or a developer answer the last three. Reports and spreadsheets often don't show in the code, so ask the owner which ones exist.
+The owner answers the first five. A developer answers the last three. Reports and spreadsheets often don't show in the code, so ask the owner which ones exist.
 
 ## What it costs
 

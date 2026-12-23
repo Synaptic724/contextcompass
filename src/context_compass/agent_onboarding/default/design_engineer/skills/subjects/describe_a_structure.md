@@ -16,7 +16,7 @@ What to write down
   - A database that another company hosts is yours when you own its tables. A service that you only call is an outside system.
 - **The parts** (the components). A part is related behavior behind an interface of its own. For each one: its job in one line, the code that belongs to it, its public interface, the data it owns, and every program it runs in. This map from code to parts belongs in the context docs, because a design entry names no files.
 - **Which folders aren't parts.** `utils` has no interface of its own, so it's shared code. `models` is sorted by technology, so its contents belong to the parts that use them. One part can also span several folders.
-- **Five lists.** Each one shows what the others can't.
+- **Six lists.** Each one shows what the others can't.
 
 | List | Each line says | Take it from | What it can't show |
 | --- | --- | --- | --- |
@@ -25,11 +25,12 @@ What to write down
 | What starts by itself (entry points) | The job, worker, plug-in or script, what starts it, and its part | The settings of the scheduler and the deployment | Scripts that somebody runs by hand. Ask for them |
 | Who reacts to which event (subscriptions) | The event, who publishes it, and who subscribes | The code, or the settings of the message broker | Topic names built from settings |
 | What goes through which channel, such as a queue, a callback or a file (channels) | Who sends, who receives, what it carries, and where failures go | The code at both ends, and the settings of the message broker | The end that is in somebody else's system |
+| What it takes to run it (operations) | The program or job, how to start and stop it, how to see that it's healthy, how many copies may run, and its alarms with their first steps | The settings of the deployment, the scripts, and whoever runs it | Whether the steps still work. Somebody has to try them |
 
 - **Paths through data or events.** Two programs that share a database don't call each other, so the lists show both ends and not the way between them. When the order carries a promise, write the path in numbered steps, and say which writes are saved together.
 - **Copies.** Say how many copies of a program run in each environment, when that changes an answer. A lock in one program's memory protects nothing once a second copy runs.
 - **What it's based on.** The revision, what you left out and why, and what the lists can't show. Whatever you leave out can hide something, such as a business rule in a shared folder. Say whether each list is complete, or nobody knows what a missing line means.
-- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. Each part's own entry goes in `src_components`, and so does the list of who writes which data.
+- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, and so does the list of who writes which data.
 - **No more than that.** For a small system, all of this fits on one page. Draw a picture only when the relationships are hard to follow in a table.
 
 In which words
@@ -61,16 +62,17 @@ Not shown: tariff rules, loaded by name from settings
 ```
 
 How to compare it with the code
-1. Fix the revision. Every line is true for that revision only.
+1. Fix the revision. Every line is true for that revision only. When something is live, read from the running system which one it is. It can be another one.
 2. Start from what runs, not from the folder tree. Read what the deployment starts. Then look for apps in a browser or on a phone, which no deployment setting starts.
 3. Settle the parts and the map from code to parts. A wrong map gives confident, wrong lines, so have a developer check it.
 4. Make each list from the code and the settings, not from memory, the old doc or the patch. The patch says what was expected. After a build, read the code that changed, and report where it differs from the patch.
-5. On an update, go through all five lists for the parts that changed. A change can add a job, a writer or a subscriber without one new import.
+5. On an update, go through all six lists for the parts that changed. A change can add a job, a writer or a subscriber without one new import.
 6. Check the lists against each other:
    - every name is a part or a program that you listed, spelled the same way
    - every outside system that the code calls is in the doc, with the right program calling it, in the right direction
    - every step of a path follows a line in one of the lists
    - every job and script belongs to a part
+   - everything that runs is on a list, and everything on a list runs. Look from both sides
 
 What a break looks like
 - The doc names a part that the code no longer has, or the code has one that the doc never mentions.
@@ -101,4 +103,5 @@ Then open
 - `cache/describing/c4.md` when the doc uses C4, or when you can't tell a running program from a part.
 - `cache/describing/structural_and_behavioral_views.md` when a path needs its order written out.
 - `cache/describing/design_models_and_patches.md` to write the patch before the next change.
+- `cache/describing/which_one_fits_an_unknown_structure.md` when nobody has named the structure, or only a folder's name suggests one.
 - The pattern's own skill, such as `cache/deployment/modular_monolith.md`, before you write its name.

@@ -184,7 +184,8 @@ To see whether a new way of working helps, note a few things for each slice on i
 
 ## Then open
 
-- `cache/practices/ci_cd.md`: for building, checking, going live and recovering.
+- `cache/practices/ci_cd.md`: for building and checking.
+- `cache/practices/release.md`: for going live and recovering.
 - `subjects/cut_and_order_the_work.md`: when you cut the slices.
 - `cache/agile/kanban.md`: when reviews pile up, and you want a limit on what is open.
 - `cache/agile/which_one_fits_one_person_and_several_agents.md`: when several agents write for one reviewer.

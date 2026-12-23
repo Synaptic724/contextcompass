@@ -16,6 +16,9 @@ For the design engineer. Open one of these, not all of them.
 - `model_driven.md` (534 tokens): Model-driven design: docs version
   - Keep it clear what is modeled, what is derived and what is written by hand, so that nobody edits the wrong file and a lost rule shows.
   - Open it when: A design entry or a design ticket names model-driven design; or the code has generated files, a generator in the build, or a small language of its own.
+- `outside_rules.md` (412 tokens): Rules from outside: docs version
+  - Keep the trail from each outside rule to its proof, so that a stranger can follow it without asking.
+  - Open it when: The HLD or a design entry names a law, a contract or a standard; or an auditor or a customer wants to see where a rule is met; or a release touches a part that keeps such a rule, or the rule changes.
 - `risk_driven.md` (491 tokens): Risk-driven design: docs version
   - Write down what each judgment about a risk depends on, and flag the change that breaks it.
   - Open it when: A part has a "holds while" in its design (what a judgment about a risk depends on), and a change is about to touch that part; or one part has a deep design, its neighbor has one sentence, and you wonder what is missing; or the design calls a risk "reduced" or "accepted".

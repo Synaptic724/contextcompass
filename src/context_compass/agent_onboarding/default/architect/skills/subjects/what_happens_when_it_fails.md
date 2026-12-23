@@ -24,6 +24,7 @@ Ask first
 | Which is worse: missing it, or doing it twice? | What happens to one that stays unknown |
 | Until when is it still useful? | When it expires, and who is told |
 | Can it be undone, and what stays behind? | Which effect goes first |
+| What is set up elsewhere for it, and who ends that? | What a change owes |
 | When does a person step in, and what may they do? | The way out when nothing else settles it |
 
 Look these up in the other system's contract. Don't assume them:
@@ -54,6 +55,7 @@ The developer has these in the same words:
 - **One place retries an operation, up to a limit.** Layers multiply: three layers that each try twice make eight attempts.
 - **Repeat only when a repeat can't do the work twice.** Either the receiver is known to recognize the same key. Or the first attempt did nothing, can't still arrive, and nobody else is sending.
 - **Save a change and the work that it owes in one transaction.** Do the work after that. A crash between two saves loses the work, or starts work for a change that was never saved.
+- **When a record changes, taking back what was set up outside for it, such as a payment link, is owed work.** "Canceled here" isn't "closed there" yet.
 - **A late answer never overwrites a newer one.** Messages and stopped workers come back in any order. A message is a reason to act, not the current state. Ask the part that owns the fact, or compare versions in the same write.
 - **Promised work stays visible until it is settled.** Work that came too late to be useful is closed with a reason. Under pressure, refuse new work, not promised work.
 - **Undo with a new change, never by putting the old value back.** Others have used or changed it since.
@@ -63,6 +65,7 @@ The developer has these in the same words:
 For the design:
 - **Every state between belongs to one part, and has words that people see and a way out.** Others see it and act on it while it's open.
 - **Every deadline names its clock, and the part that decides.** The payment, the news of it and the decision happen at three different times.
+- **Work by hand never becomes a second list.** People take requests, and confirm nothing.
 
 Steps
 1. Mark every step on the good path that can be slow, silent or down. Include messages that come in, and work that is done later.

@@ -7,10 +7,11 @@ Use it when
 - Work is about to touch a part that has no design, and `design.required_before_code` asks for one. Also when the owner wants one.
 
 Open first
-- The context docs for the part, once the design engineer has said they are true. Then its tests, and the design engineer's list of everything that changes its data.
+- The ticket. It has what the developer wrote about the part: what it does, what its callers count on, and what happens when something fails. It also has the design engineer's list of everything that changes its data.
+- `cache/describing/which_one_fits_an_unknown_structure.md` when nobody has named the structure, or only a folder's name suggests one. A developer or the design engineer looks into the code.
 
 Steps
-1. List what the part seems to promise. Look at who uses it, what its tests check, what it does when it fails, and what else changes its data. One line each, with the proof.
+1. List what the part seems to promise, from what stands on the ticket: who uses it, what its tests check, what it does when it fails, and what else changes its data. One line each, with the proof.
 2. Mark every line "recovered". None of it is a design yet.
 3. Where something looks odd, ask a developer what it really does. For each line with "never" or "always", have the developer count how many of today's records break it.
 4. Ask the owner about each line: was this meant, or is it an accident? What is it for? For an accident: fix it, or leave it? Start with the lines that the waiting work depends on.

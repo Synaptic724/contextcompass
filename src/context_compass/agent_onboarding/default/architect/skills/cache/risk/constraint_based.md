@@ -9,13 +9,13 @@ Use it when
 - It would be expensive to build a combination that can't work.
 - The limits seem to contradict each other, and nobody can say which ones.
 - The rules around one shared thing keep changing, and each change touches the others.
+- The software itself has to make a plan, such as a roster, a timetable or routes.
 - The owner names the method, or the config locks it.
 
 ## Don't use it when
 - The decision is small and stable, one design is credible, and its guarantee is clear. Write the rule down, put the change behind one guarded operation (it checks the rule as part of the save), and test it. This plain way can keep the same promises.
 - You're missing a fact, not a choice. If nobody knows how the store behaves, a small trial tells you more than a longer search.
 - A limit comes from a law or a capacity that the team can't judge. Get it settled first by someone who can verify it.
-- The software has to solve constraints while it runs, such as planning routes. That's an algorithm inside a part. This method comes a step earlier and decides the parts.
 - Nobody will keep the record up to date. With an old assumption, it gives a precise answer to the wrong question.
 
 A large or regulated system makes a mistake more serious. That alone doesn't mean that you need this method.
@@ -125,6 +125,29 @@ The developer works with the same ten rules, in the same words.
 - If it may change, say what notices the situation, how the switch goes, and what happens if both situations come together.
 - For a limit on time or age, say from which moment to which moment you measure, and whether it's a maximum or a share of the cases.
 - A calculated worst case above the limit leaves the question open. One real case above it proves a miss.
+
+## When the software itself makes the plan
+
+This is for a roster, a timetable, routes, or who gets which room. In the rest of this skill, you choose a design once. Here, the software chooses a plan every time it runs. A must is a hard constraint, and a wish is a preference.
+
+Settle this before anybody picks a tool:
+
+| Ask the owner | What the answer gives you |
+| --- | --- |
+| "Nobody works two shifts at once" is a must. "Kim would like Fridays off" is a wish. What is each of the others? | Both lists. A wish that counts as a must ends in "no plan", and nobody can say why |
+| Who may trade one wish for another, and who may loosen a must? | Whose yes a repair needs. The software only proposes it |
+| Two plans keep every must. Which one is better? | What "best" means: one measure after the other, or weights that the owner has agreed to |
+| How long may it search, and what do people see then? | When it stops, and the words for a plan that works and isn't proven best |
+| What do people hear when nothing fits? | Which musts can't hold together, and who may loosen each one |
+
+The developer has these rules in the same words:
+
+- **Drop every plan that breaks a must, and rank only the rest by the wishes.** In one score, enough wishes would buy off a must.
+- **Say how the search ended.** The best plan after ten seconds isn't the best there is, and "nothing found" isn't "impossible".
+- **When nothing fits, name the musts that can't hold together.** "No solution" tells nobody what to change.
+- **Check every must again when the plan is saved.** The facts may have changed while it was being made.
+
+In the design, write the musts with their owners, the wishes in their order, the longest search, and the words for each way that a search can end. A change that somebody makes to the plan by hand goes through the same check.
 
 ## What to write in the design
 

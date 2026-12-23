@@ -129,6 +129,7 @@ TEAM_PATHS: tuple[str, ...] = (
     "templates/design_docs_template.md",
     "templates/design_entry_template.md",
     "templates/hld_template.md",
+    "templates/live_system_template.md",
     "templates/sdd_template.md",
 )
 

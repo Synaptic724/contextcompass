@@ -100,14 +100,32 @@ On-demand team skills (lazy readset index)
   - Covers: giving a part that was built without a design one that the owner confirmed.
   - Trigger: a recovery ticket gives you the turn, or work is about to touch a part that has no design and
     needs one.
+- `agent_onboarding/default/general/skills/team/release_loop.md`
+  - Covers: getting finished pieces to the people who use them, and seeing that they work there.
+  - Trigger: a release ticket gives you the turn, confirmed pieces are ready, or the first go-live is
+    planned.
+- `agent_onboarding/default/general/skills/team/several_methods.md`
+  - Covers: which method counts for what when a part uses more than one, and how little of them you have to
+    open.
+  - Trigger: a ticket, a design entry or the config names more than one method, or two skills want different
+    things.
 - `agent_onboarding/default/design_engineer/skills/working/compare_a_pair.md`
   - Covers: Find where a design doc and its context doc differ, and what kind of difference it is.
   - Trigger: A context doc has been updated, or the design has changed what a part promises. When only a
     mark such as "not built yet" was taken off, there is nothing to compare.
+- `agent_onboarding/default/design_engineer/skills/working/revive_old_documents.md`
+  - Covers: Make old documents true again, and keep what only they know.
+  - Trigger: The documents are far behind the code, or the wiki, the README, the tickets and the code each
+    say something else.
 - `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md`
   - Covers: Show what the context docs will say after a change, before there is any code.
   - Trigger: The architect has said that the plan fits, or that no design is needed. Also when a pushback,
     or an answer from the owner, changes an open patch.
+- `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md`
+  - Covers: Give somebody new one page that leads from what they want to change to the place where it
+    stands.
+  - Trigger: Somebody new starts on Monday, or has read everything and still asks where to change the
+    invoice.
 - `agent_onboarding/default/design_engineer/skills/subjects/compare_code_with_a_design.md`
   - Covers: Find where the code has left the design, even where no import shows it, and say which kind of
     difference each one is.
@@ -150,18 +168,19 @@ On-demand cache (lazy readset index)
     `api_design`, `aspect_oriented`, `component_based`, `contract_first`, `event_driven`,
     `service_oriented`.
 - `agent_onboarding/default/design_engineer/skills/cache/data/INDEX.md`
-  - Covers: Which form keeps the result right, and how it may change. 6 short notes.
+  - Covers: Which form keeps the result right, and how it may change. 7 short notes.
   - Trigger: a patch touches stored data; or a ticket or a design entry names one of these: `data_centered`,
-    `data_modeling`, `data_oriented`, `functional`, `schema_evolution`, `structured_analysis`.
+    `data_modeling`, `data_oriented`, `deleting_personal_data`, `functional`, `schema_evolution`,
+    `structured_analysis`.
 - `agent_onboarding/default/design_engineer/skills/cache/people/INDEX.md`
   - Covers: Whose outcome changes, and how anyone will know. 3 short notes.
   - Trigger: a ticket or a design entry names one of these: `behavior_driven`, `use_case_driven`,
     `user_centered`.
 - `agent_onboarding/default/design_engineer/skills/cache/risk/INDEX.md`
-  - Covers: Which claim has to hold, and which doubt has to be settled next. 6 short notes.
+  - Covers: Which claim has to hold, and which doubt has to be settled next. 7 short notes.
   - Trigger: a document has to show a check, a protection or generated files; or a ticket or a design entry
     names one of these: `attribute_driven`, `constraint_based`, `formal_specification`, `model_driven`,
-    `risk_driven`, `threat_modelling`.
+    `outside_rules`, `risk_driven`, `threat_modelling`.
 - `agent_onboarding/default/design_engineer/skills/cache/construction/INDEX.md`
   - Covers: Which small step should shape the design next. 2 short notes.
   - Trigger: a ticket or a design entry names one of these: `pattern_language`, `test_driven`.
@@ -190,11 +209,11 @@ On-demand cache (lazy readset index)
   - Trigger: a question about this comes up, such as a review of the design, or a check on imports; or a
     ticket or a design entry names `conformance`.
 - `agent_onboarding/default/design_engineer/skills/cache/describing/INDEX.md`
-  - Covers: How to write a design down. 2 "Which one fits?" skills and 4 on single methods, styles or
+  - Covers: How to write a design down. 3 "Which one fits?" skills and 4 on single methods, styles or
     patterns.
-  - Trigger: a question about this comes up, such as C4, UML, an ADR, or a table of states; or a ticket or a
-    design entry names one of these: `architecture_description`, `c4`, `design_models_and_patches`,
-    `structural_and_behavioral_views`.
+  - Trigger: a question about this comes up, such as C4, UML, an ADR, a table of states, or code whose
+    structure nobody has named; or a ticket or a design entry names one of these:
+    `architecture_description`, `c4`, `design_models_and_patches`, `structural_and_behavioral_views`.
 - `agent_onboarding/default/design_engineer/skills/cache/storage/INDEX.md`
   - Covers: Where rules live, and how data is saved and read. 3 short notes.
   - Trigger: a ticket or a design entry names one of these: `cqrs`, `event_sourcing`, `functional_core`.
@@ -206,3 +225,6 @@ On-demand cache (lazy readset index)
   - Covers: Fixed phases, or a few fixed things. 3 short notes.
   - Trigger: the ticket or the config names one of these: `hybrid`, `v_model`, `waterfall`. Or the whole
     kind, `phased`.
+- `agent_onboarding/default/design_engineer/skills/cache/running/INDEX.md`
+  - Covers: Who looks after it once people use it, and what keeps it that way. 1 short note.
+  - Trigger: somebody else runs it from now on; or a ticket or a design entry names `hand_it_over`.

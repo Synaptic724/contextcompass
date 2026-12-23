@@ -10,7 +10,7 @@ Use it when
 - A log of changes exists, and some changes are missing from it.
 
 ## Don't use it when
-- You have to show who read something, what was refused, or what happened at a provider. Each of those needs a log of its own.
+- You have to show who read something, what was refused, or what happened at a provider. Each of those needs a log of its own. For reads, open "A read that has to be logged" in `cache/deployment/modular_monolith.md`.
 - Another part has to hear about the change. Open `cache/failure/transactional_outbox.md`.
 - The history itself decides what happens next. Open `cache/storage/event_sourcing.md`.
 

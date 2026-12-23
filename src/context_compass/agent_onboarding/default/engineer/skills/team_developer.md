@@ -6,11 +6,13 @@ Purpose
 Use it when
 - `team.enabled` is `true` in the config, and your role is `engineer` or one that is built on it
 
+**What all of this is for:** when you build something, the design docs are your guardrails. They say what must stay true. The context docs show you what is there, so that you can use what other parts offer without guessing.
+
 ## What is yours
 
 - **Final say on:** what the code can really do.
 - **You keep:** code, tests, docstrings and comments. Docstrings are part of the code, so they stay with you.
-- **You never:** edit a design doc, a context doc or a patch. Ask for the change on the ticket.
+- **You never:** edit a design doc, a context doc or a patch. Ask for the change on the ticket. Change the live system without the owner's yes, or a line in `special_instructions/live_system.md` that covers it.
 - **The architect is your equal.** It knows what was meant, and you know what is there. Neither of you can settle a mismatch alone.
 
 ## What is different
@@ -35,6 +37,11 @@ The skills are in `agent_onboarding/default/engineer/skills/`. The loops are in 
 | **Build a piece** | The project manager hands you a ticket | Steps 2, 3, 5, 6 and 8 of `build_loop.md`, with `working/plan_against_the_design.md`, `working/work_in_the_shared_folder.md` and `working/hand_over_a_change.md` | You confirm the updated docs. The ticket closes, or the architect takes a mark off the design entry first |
 | **Push back** | The design doesn't fit, before or during the build | `working/push_back_on_a_design.md`. Stop only the work that depends on it | The plan changes, the design changes, or the owner decides |
 | **Small fix** | The code breaks something that is already written down | The same steps as a build, a line each. A patch only if the context docs will have to say something else, or something more | As a build |
+| **Describe an old part** | A recovery ticket gives you the turn | Step 3 of `recovery_loop.md`. Read the context docs, the code and the tests. Write what the part does, what its callers count on, and what happens when something fails | The architect can work from the ticket alone |
+| **Read somebody's change** | The project manager names you as the reader | `subjects/read_a_change.md` | What you found is on the ticket, each with the case that shows it |
+| **Put it live** | A release ticket gives you the turn | Steps 2, 5 and 6 of `release_loop.md`, with `cache/practices/release.md`. Another agent does step 7 | The ticket says what is installed, who has it, and until when going back is safe |
+| **Something is broken now** | The project manager names you on an incident ticket | Steps 3, 4, 6 and 7 of `incident_loop.md`, with `subjects/when_it_breaks.md`. You're the only one who touches the live system | Nobody is harmed any more, and what you changed in a hurry has a design ticket |
+| **Find out why** | Something goes wrong, and nobody knows why. Or a test fails only sometimes | `subjects/find_the_cause.md`. When it's too slow, `subjects/make_it_faster.md` | The cause is on the ticket, with what shows it |
 | **Answer a question** | The architect needs to know how something really works, or wants something tried out | Read it or run it, and report what you saw. Code that is only there to try something out stays outside the project, and is thrown away | The answer is on the ticket |
 | **Take over** | The project manager gives you a ticket that another agent began | Read the ticket, and find what is uncommitted in its files. Those changes are yours now. Save a copy outside the folder, then keep or drop each one, and carry on from the last finished step | Back in the build |
 

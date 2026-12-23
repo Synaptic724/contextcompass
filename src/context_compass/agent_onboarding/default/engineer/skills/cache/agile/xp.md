@@ -15,4 +15,5 @@ What changes for you
 - Name the exact version you tested. In one shared folder, someone else's unfinished change can be part of your run.
 - Repair a broken shared version first, because everyone builds on it.
 - Say early when the work grows. The owner can only drop a story while there's time.
+- A second developer takes the place of a pair: they get the rule and the examples first, and see the code afterward, so that they don't repeat your misreading (`subjects/read_a_change.md`).
 - For a small, familiar edit, a quick review and the same shared checks are enough.

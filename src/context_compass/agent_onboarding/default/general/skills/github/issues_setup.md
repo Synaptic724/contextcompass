@@ -41,11 +41,12 @@ transport. If GitHub refuses, raise it to your owner.
 
 ## With a team
 
-1. Create the labels of the team's ticket forms: `cc-design-session`,
-   `cc-design-change`, `cc-recover-design`, `cc-docs-request`, `cc-health-check`,
-   `cc-map-system`, `cc-design-ticket`, `cc-pushback`, `cc-try-out`, `cc-plan`,
-   `cc-owner-decision`, `cc-replan` and `cc-close-out`. GitHub leaves out a label
-   that doesn't exist.
+1. Create the labels of the team's ticket forms: `cc-design-change`,
+   `cc-design-session`, `cc-recover-design`, `cc-docs-request`,
+   `cc-health-check`, `cc-map-system`, `cc-design-ticket`, `cc-pushback`,
+   `cc-try-out`, `cc-close-out`, `cc-incident`, `cc-owner-decision`, `cc-plan`,
+   `cc-problem`, `cc-release`, `cc-replan` and `cc-service`. GitHub leaves out a
+   label that doesn't exist.
 2. When the owner wants to open such tickets on GitHub themselves, copy the forms
    from `templates/issues/` into `.github/ISSUE_TEMPLATE/`.
 

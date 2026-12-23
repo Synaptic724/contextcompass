@@ -6,6 +6,7 @@ Purpose
 Use it when
 - You're about to close a plan, finished or stopped.
 - The same kind of mistake has come back.
+- A release went wrong, and it works again.
 
 Don't use it when
 - The plan is still running, and one piece is stuck. Open `subjects/keep_work_flowing.md`.
@@ -14,6 +15,11 @@ Ask first
 - Where did the last serious mistakes first show, and where could they have shown earlier?
 - What was the first decision that turned out to be wrong?
 - What is still open, and who has agreed to take it?
+- After a release that went wrong, ask four more:
+  - What reached people, compared with what was planned?
+  - Why did nobody see it sooner? Somebody may have answered the calls one by one, and never seen that they were all the same.
+  - Was the way back still open, and did anybody notice when it closed?
+  - Which rule let it through? Change that one. The new check has to fail on the version that went wrong.
 
 The rules that make it what it is
 1. **Keep two questions apart.** Is the result good? And did the work go well? The owner and the users answer the first. The team answers the second.
@@ -23,6 +29,7 @@ The rules that make it what it is
 5. **After one serious mistake, add the check that would have caught it. When the same kind comes back, change how the work is done.** Try one change on the next similar piece before you make it a rule for everything.
 6. **Take away what changed nothing.** A report, a check or an approval that never led to a different decision only costs time. Keep it when somebody outside requires it.
 7. **Compare fairly.** Count unfinished and dropped pieces too. Don't credit or blame a way of working when the work, the people or a supplier changed at the same time.
+8. **A redesign goes on the same list as everything else, with the failure that it prevents.** That is the list on the service ticket. There, the owner can weigh it against the wishes.
 
 First ask where it showed. That tells you which check comes too late:
 

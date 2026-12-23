@@ -16,6 +16,9 @@ For the project manager. Open one of these, not all of them.
 - `model_driven.md` (201 tokens): Model-driven design: planning version
   - Cut the work by source, so that one change reaches everything that is derived from it.
   - Open it when: A design ticket names model-driven design, or the code has generated files.
+- `outside_rules.md` (245 tokens): Rules from outside: planning version
+  - Have the text, the person who has to look, and the dates in the plan before anybody promises one.
+  - Open it when: A law, a contract or a certifier sets a date, or has to say yes.
 - `risk_driven.md` (182 tokens): Risk-driven design: planning version
   - Get the big risks checked before other work depends on them.
   - Open it when: The design names a risk and a check for it, such as a prototype or a calculation.

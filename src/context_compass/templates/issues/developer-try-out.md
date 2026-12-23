@@ -22,11 +22,15 @@ labels: ["cc-try-out"]
 | | |
 | | |
 
+**What would count as a no:** <filled in before the run, such as one answer that comes too late>
+**What would make the run worthless:** <filled in before the run, such as the hard case missing, or other data for each version>
 **How long it may take:** <and what happens when there is no answer by then>
 
 ## What was tried
 
 <What was run, and with which data. The code stays outside the project>
+
+**For something to click:** <what is real, what is faked and what is missing>
 
 ## What it showed
 

@@ -6,9 +6,7 @@ Purpose
 Use it when
 - Pieces pass on their own and fail when they come together.
 - The shared line is broken, or nobody can say which commit last worked.
-- A ticket says "done", and nobody knows whether the change is live or whether it works.
 - The owner asks for continuous integration, continuous delivery, continuous deployment or "CD".
-- A release went wrong, and there is work to hand out.
 
 ## Don't use it when
 
@@ -23,9 +21,8 @@ Use it when
 2. **Where did the last finished change wait?** It can wait to land, to get ready, for a yes, or for a sign that it works. Each wait has its own cure. See "Look" below.
 3. **Who has to say yes, and what do they know that a check doesn't?** A yes that adds nothing is only a wait.
 4. **What can't be taken back?** Think of messages, payments, and records that other people have already used. Changes that touch these get a path of their own.
-5. **Who looks at the result, until when, and who may stop it?**
-6. **Does a rule ask for an independent review?** Find out who counts as independent, and when they have time.
-7. **How many parts are installed on their own, how many changes are open at once, and what does a failure cost?** These three decide how much control you need. The number of agents alone doesn't. With one part, it is enough to put the landings in order. With several, also plan the order in which their versions go live.
+5. **Does a rule ask for an independent review?** Find out who counts as independent, and when they have time.
+6. **How many parts are installed on their own, how many changes are open at once, and what does a failure cost?** These three decide how much control you need. The number of agents alone doesn't. With one part, it is enough to put the landings in order. With several, also plan the order in which their versions go live.
 
 ## The rules that make it what it is
 
@@ -48,9 +45,8 @@ The developer works by these same rules. This is what each one means for your pl
 4. **Build once. What was checked is what goes live.** A package that is rebuilt on release day needs its checks again. So run the slow checks before that day, and keep the package.
 5. **A missing answer is not a pass.** A check that was skipped, that never ran, or that passed only on the second try is open work.
 6. **Old and new have to work together before anything writes the new form.** Plan at least two landings, with a look at the running system between them. The usual names are two-phase deployment, and expand and contract for stored data.
-7. **Installed, switched on, used and working are four facts.** A ticket names the one that it promises, and closes on that one.
-8. **Stopping, going back and putting things right are three jobs.** After a failure, each one needs an owner. The usual names are containment, rollback and reconciliation.
-9. **Automatic release is for a named class, under a written rule.** The owner agrees to the rule before the first change goes out by it.
+
+From the installation on, the rules are in `cache/practices/release.md`: what counts as live, the way back, putting things right, and automatic release.
 
 ## How to run it with this team
 
@@ -60,7 +56,6 @@ Some habits in this practice exist because people do the work. This is what repl
 | --- | --- |
 | Land at least once a day, so that changes meet while they are small and fresh | Keep that limit. Also land a piece before its agent's conversation ends, because the reasons end with it. When other changes keep landing ahead of a piece, cut it smaller or find out what it waits for |
 | The whole team turns to a broken line | You name one developer for the repair |
-| Someone on duty watches a release | An agent whose conversation has ended watches nothing. Write on the ticket who or what looks, at what, and until when |
 | A colleague reviews | An agent that checks its own work has done a self-review. If a rule asks for an independent person, the piece waits for that person |
 
 **Plan**
@@ -75,7 +70,6 @@ First find out where the project stands. Follow three recent changes from the co
 4. **A piece that isn't usable yet lands switched off.** Plan its check with the feature on and with it off. The removal of the switch is a piece too.
 5. **Sort the pieces by what they can damage.** Wording and layout take the ordinary path. Payments, messages, stored data and access rights take a path with a decision of its own.
 6. **Limit what is open to what can be checked** (a work-in-progress limit). Count a piece from the moment a developer gets it until it has landed, its checks have passed and its ticket is closed. Waiting drafts, repairs and interrupted work count. Two agents on one result are one piece.
-7. **When several parts are installed on their own, keep one list for the release.** It says which version of each part runs where, and what has to be there before the next part may go. The order of the landings isn't enough, because these parts meet in the running system.
 
 **Get ready**
 
@@ -87,12 +81,7 @@ Hand a piece out when its ticket says:
 - who reviews it, if a rule asks for that, with the time reserved
 - what can't be taken back, and which version is the way back
 
-When the piece also goes live, settle these:
-- which step the checks are good for. A pass for an installation with the feature off is not a pass for opening it to everyone
-- who decides to install it, to switch it on, and to show it to more people. These are three decisions, and they can have three owners
-- how long that yes lasts. After that, it takes a new one
-- what stops the rollout at once, and who may go back. That right must not end when the release window closes
-- what gets looked at, and until when. Twenty minutes of watching say nothing about a job that runs once a day
+When the piece also goes live, `cache/practices/release.md` has what to settle first.
 
 Hold these back:
 - a piece that builds on a broken part of the line
@@ -134,22 +123,14 @@ Hold these back:
 - **The line breaks often, or repairs take long.** Look at the shared checks before you start more pieces side by side.
 - **The same kind of failure keeps showing up late.** Plan a piece that moves this check to the earliest stage that can show it reliably. Some checks have to stay late, because they need real conditions.
 - **Finished work waits for a yes.** Bring the owner the choices: leave it as it is, add a window, or write a standing rule for a narrow class. Start with a class that changes no stored data and sends nothing.
-- **The owner wants a standing rule.** Write these on the plan ticket: which changes are in the class, which checks must have passed on this package, the hours, what blocks it, what stops it, who can respond, and who gets the exceptions. When one of these is unknown, the change waits.
-- **Something new arrives: an outside approval, a payment change, a move of stored data.** Take that kind of change off the automatic path. The rest goes on as before.
-- **A release failed.** Plan these as separate pieces, each with an owner:
-  1. Stop the harm, and confirm in the running system that it stopped.
-  2. Go back to a version that can read what is there now. If there is none, repair forward.
-  3. Confirm the recovery with new real use.
-  4. List every effect of the failed version as right, missing, doubled or unknown. Put each one right, or name who will.
-  5. Fix the cause, with a check that would have caught it.
-  6. Trying again is a new decision, with a new package and a new watch.
+- **The owner wants a standing rule.** What it has to say is in `cache/practices/release.md`.
+- **A release failed.** Go to `team/incident_loop.md` first. What you plan after that is in `cache/practices/release.md`.
 
 **Close**
 
 - A piece closes when its last commit has landed, its required checks passed on that commit, and the context docs follow it.
-- A ticket that promised something to users closes on their use, not on the installation.
-- An incident closes when steps 1 to 5 above each have an answer. "The old version is back" only answers step 2. Its record has four times: when the harm stopped, when the old version was serving, when users could work again, and when the last effect was settled.
-- When an agent stops halfway, the ticket names the exact commit, what is running with which settings, every open effect with its original ID, and who decides next. The next agent looks for the effect of an unfinished live request before it repeats the request.
+- An incident closes when nobody is harmed any more, and every case is settled or somebody has taken it. The cause goes on by itself.
+- How a release closes is in `cache/practices/release.md`.
 
 ## What changes for the other roles
 
@@ -162,9 +143,6 @@ Hold these back:
 
 - **Green branches, and one big merge at the end.** Look at when each change really landed. Cut the work, or get reviews done sooner.
 - **An approval that is older than the change or the line.** It was given for something else. Get the affected part looked at again.
-- **A release without errors and without users.** No attempts means no evidence.
-- **"Rollback complete", while an old worker still runs.** Ask for the list of what is really running.
-- **A settings change that is treated as harmless.** It can start code that was installed weeks ago. Plan it like a release.
 - **Deployments go up.** Count how many of them were repairs.
 - **More drafts, and the same number of checked landings.** Checking is the limit, not writing. Start fewer.
 - **An approval step that never said no.** Ask what it adds.
@@ -180,6 +158,7 @@ Hold these back:
 
 ## Then open
 
+- `cache/practices/release.md`: when a piece goes to people, or a release went wrong.
 - `cache/practices/trunk_based.md`: when pieces need flags, or when branches live too long.
 - `cache/practices/which_one_fits_release_frequency_and_control.md`: before you offer the owner another release rhythm.
 - `subjects/cut_and_order_the_work.md`: when you cut the pieces.

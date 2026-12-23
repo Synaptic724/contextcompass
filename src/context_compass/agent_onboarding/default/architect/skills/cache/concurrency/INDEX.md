@@ -18,6 +18,6 @@ When something is open that the plain way doesn't settle.
 
 ## What only the developer has
 
-`bounded_queues`, `cancellation_and_timeouts`, `task_scopes`.
+`bounded_queues`, `cancellation_and_timeouts`, `shared_state_in_threads`, `task_scopes`.
 
 The developer chooses among these. When a promise depends on one, name it in the design entry, with the promise it keeps. The developer then opens the skill for it.

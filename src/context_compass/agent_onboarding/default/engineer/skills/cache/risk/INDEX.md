@@ -21,9 +21,9 @@ When something is open that the plain way doesn't settle.
 - `attribute_driven.md` (4,993 tokens): Attribute-driven design: coding version
   - Build a part so that the goals behind its structure really hold, and push back with the goal that fails.
   - Open it when: The design ticket says attribute-driven design (ADD), or the design entry of your part names goals with measures and ranks; or you want to add a mechanism that the design doesn't name, such as a cache, a queue, a retry, a lock or another service; or a test or a measurement shows that the design can't reach a goal; or you find a mechanism in the code, and nobody can say what it is for.
-- `constraint_based.md` (4,666 tokens): Constraint-based design: coding version
+- `constraint_based.md` (5,131 tokens): Constraint-based design: coding version
   - Build the chosen design so that its hard constraints really hold, and show it with a case when one of them can't.
-  - Open it when: The design entry or the design ticket names constraint-based design, or lists hard constraints that have to hold together; or two writers could break a hard constraint of the design at the same moment; or your change touches a limit, a key, a way to write, or a fact that the design took as given; or you found a case that the design allows and a hard constraint forbids.
+  - Open it when: The design entry or the design ticket names constraint-based design, or lists hard constraints that have to hold together; or two writers could break a hard constraint of the design at the same moment; or your change touches a limit, a key, a way to write, or a fact that the design took as given; or you found a case that the design allows and a hard constraint forbids; or the software itself has to make a plan, such as a roster, a timetable or routes.
 - `formal_specification.md` (4,618 tokens): Formal specification: coding version
   - Write a model that is able to fail, read what it finds, and tie the checked design to the code that runs.
   - Open it when: The design entry or the ticket names a checked property, a check record or a counterexample; or you build or change a step, a lock, a transaction or a retry that an expensive rule depends on; or you fix a race, or something that happens twice; or you find a writer that the model doesn't know; or the architect needs a design checked before it is agreed.

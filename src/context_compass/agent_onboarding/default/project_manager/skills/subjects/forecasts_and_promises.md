@@ -7,6 +7,7 @@ Use it when
 - You no longer expect what was promised: the date, the cost or the content.
 - A promise is in danger, and the owner has to decide.
 - You replan, or somebody asks when it will be finished.
+- Somebody asks what could go wrong, or what you feared has happened.
 
 Don't use it when
 - One answer is missing, and one question would settle it. Ask. If the rest is clear, stop there.
@@ -36,6 +37,14 @@ The rules that make it what it is
 8. **Never save a date by dropping a required check.** Leave out only what was agreed as optional, and only when that really shortens the longest chain.
 9. **Give early estimates as a range.** They can be several times too low or too high. If the owner needs a firm number, finish a few real pieces first, and promise then.
 10. **A warning isn't a change, and neither is your proposal.** The plan stands until the right person approves another one. Being able to write a proposal doesn't give you the right to decide it.
+
+What could go wrong
+- List only the few things that somebody can act on. Start from the risks in the HLD, and keep the list on the plan ticket.
+- Write three things for each: what is true now, what could happen because of it, and what that does to the promise. Nobody can do anything with "the supplier is a risk". This helps: "Our test account needs the supplier's approval. If that comes after the 18th, we miss the release."
+- Add who watches it, the sign that it's coming, and the answer that is ready. Whatever makes it less likely is work, so put it in a piece. A line without work or an answer behind it changes nothing.
+- When nobody knows how likely it is, write "unknown", and plan a piece that finds out. Something unlikely still needs an answer when nobody could accept the damage.
+- Look for one cause behind several lines. One supplier who fails can set off three of them on the same day, and all three answers may need the same agent.
+- When the sign shows, start the answer, and bring the forecast up to date. What can still happen after that stays on the list.
 
 How to run it with this team
 - **Plan.** Write down the promise, the target, the limits and who decides beyond them. An agent that takes over needs all four. Count days for what waits on people and suppliers. Count pieces and tokens for what agents do, because they only work while a session is open.

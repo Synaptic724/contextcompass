@@ -7,15 +7,13 @@ Use it when
 - You are about to commit, and other changes have landed since you started.
 - The shared line is broken.
 - A check failed, was skipped, never ran, or passes only sometimes.
-- You build, install or switch on something for real users.
-- A rollout went wrong, or nobody can say how it went.
+- You build the package that real users will get.
 
 ## Don't use it when
 
 - **There is no repeatable check yet.** Landing often then gives you a line that is always broken. First write a quick build, and a check of the riskiest place where two parts meet.
 - **The product rarely changes.** One shared line, one command that builds and checks, and a release that someone starts are enough. A full pipeline is software that somebody has to maintain.
 - **Only for rule 6: old and new versions never meet.** That rule costs extra landings. Versions meet when copies get replaced one at a time, when jobs wait in a queue, when another part that is installed on its own calls yours, or when you may go back. If none of that is true, change both sides together. You can also do that when everything can stop for one planned move. Rehearse the move, and the repair forward, because going back may not work.
-- **Only for automatic release: the result shows up late, the effect can't be taken back, or several parts have to move as one.** Leave that decision with a person.
 
 ## What it looks like in code
 
@@ -142,24 +140,7 @@ def mark_sent(job: Dict[str, str]) -> Dict[str, str]:
 
 - What breaks: an old worker builds each job again from the fields that it knows. It passes its own tests, and it drops `change_id` from every job that it touches. You find out after you went back.
 
-**7. Installed, switched on, used and working are four facts.**
-- Why: each of them can be true without the next one.
-- Do: list the versions and settings that are really running, in the workers and scheduled jobs too. Then follow a real request to its end: the process that did the last step, and what the recipient got.
-- A settings change can start code that was installed weeks ago. Roll it out and watch it as you would a package.
-- What breaks: the installer reports success, and an old worker goes on sending the wrong messages.
-
-**8. Stopping, going back and putting things right are three jobs.**
-- Why: closing the new path doesn't stop the work that it has already accepted. Going back doesn't recall a message, and doesn't undo a change that someone else relied on.
-- Do: check each of the three by itself. See "When it fails live" below. The usual names are containment, rollback and reconciliation.
-- Don't repeat a request whose result is unknown. Look for its effect first, under its original ID. While it stays unknown, a repeat is safe only when the receiver recognizes the same request, remembers it long enough, and covers everything that follows from it. That is idempotency.
-- A provider's "not delivered" can be wrong. When it contradicts what the recipient has, hold the job and record both.
-- What breaks: the retry gets a new ID, and the customer gets two messages.
-
-**9. Automatic release is for a named class, under a written rule.**
-- Why: a rule that can't see the harm goes on spreading it. It keeps advancing a bad change for as long as nobody has used the new path.
-- Do: write down which changes are in the class, which checks must have passed on this package, the hours, what blocks it, what stops it, who can respond, and who gets the exceptions. The owner agrees to the rule before the first change goes out by it. The rule goes ahead only when nothing is frozen, every running version is known and fits, and the service was healthy before. When one of these is unknown, the change waits.
-- Keep a change out of the class when its result shows up late, its effect can't be taken back, or several parts have to move as one.
-- What breaks: silence gets read as health.
+From the installation on, the rules are in `cache/practices/release.md`: what counts as live, the way back, putting things right, and automatic release.
 
 ## Steps
 
@@ -185,38 +166,7 @@ def mark_sent(job: Dict[str, str]) -> Dict[str, str]:
 4. Say what is switched off, and what is still open and with whom.
 5. Read the updated context docs against that commit, and confirm them.
 
-**Go live** (only with the access and the decision that the project gives you)
-1. Fetch the checked package by its digest. Fetch the one that you would go back to as well.
-2. Compare the live settings, the form of the stored data and the waiting jobs with what was checked. Settle each difference first.
-3. Write down which requests count, how many you need, how soon each must be right, what stops the rollout at once, and until when you watch. Pick the requests by facts that are known when they come in, not by how they end.
-4. Install with the new behavior off. List what is really running, and try the ordinary path.
-5. Switching on is a decision of its own. Check again that nothing blocks it, and that someone can still respond.
-6. Follow real requests to their end. Count each request once, however often it is retried, and keep the late and the unknown ones on the list.
-7. Widen only when the result is complete and meets what you wrote down in step 3. Hold when something is missing. Stop at once when harm is confirmed, however small the sample is.
-- If a tool goes silent halfway, don't start it again. Find the operation by its ID, and look at what is running. If it was refused before it did anything, you may start it again while the approval lasts. If it did a part, first sort the targets into done, not done and unknown.
-
-Decide how to count the results before you look at them:
-
-| What you see | How it counts |
-| --- | --- |
-| The right result in time | Good |
-| The right result, too late | A miss. Note the time |
-| A correct refusal | Good. It leaves success untested |
-| A retry that works in time | Good, and still one request. Look for doubled effects |
-| An error on the screen, and the change was made anyway | A failure. The user has the wrong picture |
-| A right answer from the wrong version or route | Good for the user, and a failure of the rollout |
-| No result, and the record has gaps | Unknown. Hold, and look for the missing part |
-| No result, and the record is complete | A failure |
-
-**When it fails live** (the ticket says who may stop it and go back)
-1. Close the new path, and hold the queued work that came from it. Confirm both in the running system.
-2. Choose a version that can read what is there now, the waiting jobs too. If there is none, keep the path closed and repair forward. If the release was meant to fix a fault, going back brings that fault back.
-3. Go back, and list what is really running. A tool can report "complete" while the last worker still runs the failed version.
-4. Confirm the recovery with new real requests. Decide which ones count before you look at them.
-5. Go through every request that the failed version touched. Mark it right, missing, doubled or unknown. Give each open one an owner, and keep its original ID.
-6. Write a test that shows the failure, with the lost reply or the false status that led to it. Then fix the cause.
-7. Trying again takes a new checked package, a new decision and a new watch.
-- Note four times: when the harm stopped, when the old version was serving, when users could work again, and when the last effect was settled.
+**Go live:** `cache/practices/release.md` has the steps, how to count the results, and what to do when it fails live.
 
 **Trace an odd report**
 1. Find the original request by its ID and its time.
@@ -254,9 +204,6 @@ Before you trust a pass, ask which fault it would have caught.
 | Every branch is green, and older work keeps arriving as a big merge | When each change really landed, and which commit its checks ran on | Cut the work into pieces that fit together |
 | A check or a review is older than the last change to the line | The commit that was reviewed, the one that was checked, and the one that landed | Run the affected checks again. Ask for a new review if the behavior changed |
 | Production has the right version name and behaves like another one | The digest that was checked, and the digest that runs | Fetch the checked package, or check the new one as a new candidate |
-| The release looks perfect, and nobody used the new path | The flag, the route, and the real attempts | Try it with controlled input. Don't widen it yet |
-| The new group and the old group are equally bad | What they share: a queue, a database, a provider | Go by the absolute limit. Hold until you know the cause |
-| "Rollback complete", and odd results go on | The version and settings of each worker, and the jobs that were waiting | Move the last process over. Then go through the effects |
 
 ## When to push back
 
@@ -264,20 +211,13 @@ Bring the proof to the architect, or to the project manager when it is about the
 
 - **The piece can't land alone.** Show the combination that fails. Ask for an order of steps that each leave the system working.
 - **The design lets old and new versions share data, and they can't.** Show a record that the older version misreads or damages.
-- **The way back doesn't work.** Show the failed run of the older version on data that the new one wrote.
 - **The tests can't show the effect that matters,** such as a real delivery. Say which promise stays unchecked, and what would check it.
-- **A ticket asks for automatic release, and the result shows up too late.** Say when it becomes visible, and what can't be taken back by then.
 - **A required check is so slow or so shaky that people work around it.** Show the times, with the wait for a free machine apart from the test. If the wait is the long part, a shorter test won't help.
 - **The pipeline costs more than it saves.** Show how rare the releases are, and how short the checks.
 
 ## Watch for
 
 - A stub that agrees with you. It repeats your picture of the other side.
-- Six correct refusals. They show that refusing works, and leave success untested.
-- Two groups added together. One failure in 20 beside none in 20 is 5% against 0%. Added up it reads 2.5%, and the gap is gone.
-- A watch that is shorter than the slowest job.
-- Two groups that share one queue. A job from one group can end up with a worker of the other.
-- A record that only says when you learned something. Note when it happened as well.
 - Flags and old readers that stay forever. Remove them when no waiting job and no supported version needs them.
 
 ## Done when
@@ -286,11 +226,11 @@ Bring the proof to the architect, or to the project manager when it is about the
 - No check that was skipped, missing or shaky is reported as passed.
 - What goes live is the package that was checked, by digest, with checked settings.
 - The version that you would go back to was fetched, and it ran on what the new one writes.
-- After going live, a real request was followed to its end, or the ticket says that this is still open.
 - The context docs match the commit that landed.
 
 ## Then open
 
+- `cache/practices/release.md`: when it goes to real users, or when that went wrong.
 - `cache/practices/trunk_based.md`: for feature flags, for replacing something in steps, and for urgent fixes to an older version.
 - `subjects/testing.md`: when you decide which tests a piece needs.
 - `cache/data/schema_evolution.md`: when stored data changes its form.

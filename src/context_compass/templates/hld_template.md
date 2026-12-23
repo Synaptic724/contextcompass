@@ -25,6 +25,8 @@
 
 {{Explain the problem in the user's terms. Describe current behavior and its evidence, if any. Distinguish the proposed outcome from what already exists. State scope, exclusions, people affected, disputed terms and assumptions that might reverse the choice.}}
 
+{{What should change, what is the number today, and how does somebody count it the same way later? Say which cases count, over which period, and who counts them. If nobody has counted yet, say when that happens. It has to be before anything changes.}}
+
 | Source or requirement | Who relies on it | Observable outcome or constraint | What remains open and who decides |
 | --- | --- | --- | --- |
 | {{Reference at a revision}} | {{User, operator or dependent team}} | {{Success and a meaningful refusal or limit}} | {{Question, evidence needed and owner}} |
@@ -68,7 +70,7 @@
 
 ## 6. Delivery and operation
 
-{{What is it built with, and where does it run? What does that cost each month, and who looks after it? What has to be in it on the first day, and when does the old way stop?}}
+{{What is it built with, and where does it run? What does that cost each month? Who looks after it, and when can they be reached? How long may it be down, and how much may be lost? What has to be in it on the first day, and when does the old way stop?}}
 
 {{Explain coexistence with existing users, clients, data and work already in progress. Show migration order, verification signals and who can authorize exposure. Distinguish stopping new work, handling in-flight work and reversing a change. Name the operator, dependencies and recovery limits.}}
 

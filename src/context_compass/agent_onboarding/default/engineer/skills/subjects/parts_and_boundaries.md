@@ -41,6 +41,8 @@ Rules
    - Why: a copied rule drifts, and two merged rules move when only one should. Callers must also pass the same kind of input. If one of them drops the time zone, one rule gives two answers.
 8. **Connect everything in one place, when the program starts.** Pass each object what it needs. Only this place reads settings and names the real adapters.
    - Why: otherwise nobody can see what really runs. An adapter picked by something in the request is a path through production that nobody reviews.
+   - A value that is the same everywhere goes into the code. One that differs between test and live is read at the start. One that is switched while it runs is a flag. One that the owner changes is stored, with the day from which it counts. Of a secret, only the name is in the code.
+   - If a needed value is missing, refuse to start. A silent default sends live to the test address, and nobody notices. Show the values in effect, but no secret.
 9. **Every boundary has a check that fails when somebody crosses it.**
    - Why: folders and names enforce nothing.
 

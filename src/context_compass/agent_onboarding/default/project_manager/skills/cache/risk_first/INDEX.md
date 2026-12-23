@@ -15,7 +15,7 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `evolutionary.md` (6,395 tokens): Evolutionary delivery (Evo): planning version
+- `evolutionary.md` (6,419 tokens): Evolutionary delivery (Evo): planning version
   - Deliver in small steps that each improve a measured result for real people, and let what each step achieved choose the next one.
   - Open it when: Nobody knows which features will move the results that people care about, and those results show in real use within weeks; or `dev_cycle` lists it, or the owner wants steps that are chosen and judged by measured value; or real people can take a small step into their real work every week or two; or someone who may decide has a few hours a week for it; or every task on the plan gets done, and nobody can say whether anything got better.
 - `iterative_incremental.md` (6,594 tokens): Iterative and incremental development: planning version
@@ -24,6 +24,6 @@ When something is open that the plain way doesn't settle.
 - `lean_discovery.md` (5,071 tokens): Lean product discovery: planning version
   - Helps you find out, for the least effort, whether something is worth building before the team builds it.
   - Open it when: The owner would stop, shrink or change a costly build after a certain result, and that result can arrive in time; or a request names a feature, and nobody can say what it should change for people; or nobody knows whether people need it, want it or can use it, or whether the staff can keep it running; or a finished solution passes its checks, and people still can't do what they came for; or the owner asks for product discovery, Customer Development or Lean Startup by name.
-- `spiral.md` (6,249 tokens): Spiral: planning version
+- `spiral.md` (6,273 tokens): Spiral: planning version
   - Choose the next work by the risk that could ruin the next big commitment, and commit to one bounded cycle at a time.
   - Open it when: The next commitment is costly to undo, the options rest on different unknowns, and an affordable trial can still change the choice; or `dev_cycle` lists Spiral, or the owner asks for risk-driven cycles; or a surprising rule, an integration or a supplier's terms could prove the design wrong; or a data move, a switch to a new system or a long contract is coming, and each finding changes what is worth paying for; or several parties control the evidence, the money or the operation, and they can say yes or no at set points.

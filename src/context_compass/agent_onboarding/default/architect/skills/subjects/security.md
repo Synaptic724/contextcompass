@@ -105,6 +105,7 @@ Done when
 
 Then open
 - `cache/risk/threat_modelling.md` when the owner names the method, or a flow needs a full pass
+- `cache/risk/outside_rules.md` when a law, a contract or a certifier asks for something
 - `cache/practices/which_one_fits_secure_development_effort.md` when it's unclear how much proof is enough
 - `subjects/rules_that_must_never_break.md` when several people can act at once
 - `subjects/what_happens_when_it_fails.md` when an outside service can be down or late

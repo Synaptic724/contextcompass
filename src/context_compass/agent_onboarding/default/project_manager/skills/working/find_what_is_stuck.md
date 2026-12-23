@@ -14,6 +14,7 @@ Steps
 5. Do the smallest thing that gets it going. Point somebody at the answer, ask the one who has it, or give the turn to the right agent. The table in `moving_loop.md` has a row for most cases.
 6. Count how many wait for the same agent. When it's several, start nothing new, and help finish the first one. If the queue stays, ask the owner for another agent.
 7. When an agent has gone quiet, ask once, and say when you'll look again. Without an answer by then, take the ticket back and give it to somebody else. Its unfinished changes go with the ticket. Write that on it, because nobody else may touch them.
+8. Look at the list "What could go wrong" on the plan ticket (`subjects/forecasts_and_promises.md`). Has one of the signs shown? Then start the answer that is ready for it, and bring the forecast up to date.
 
 Write down
 - A comment on the ticket that you helped.

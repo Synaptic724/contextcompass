@@ -294,6 +294,6 @@ If the last row is true, say it plainly: one build with modules would do the sam
 - `cache/failure/timeouts.md` for the load limit
 - `cache/data/schema_evolution.md` when a contract has to grow and shrink
 - `cache/contracts/api_design.md` when you change the server interface
-- `cache/practices/ci_cd.md` for the release of one part, and the way back
+- `cache/practices/release.md` for the release of one part, and the way back
 - `subjects/security.md` when the page handles sensitive data
 - `subjects/testing.md` when you decide what to test at which level

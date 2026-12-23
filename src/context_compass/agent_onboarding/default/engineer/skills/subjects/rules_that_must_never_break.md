@@ -21,7 +21,7 @@ What it looks like in code
 | A condition in the change: `UPDATE ... WHERE id = ? AND status = 'booked'`, then check the row count | The rule reads only the row that it changes | Every other row |
 | A constraint | The database can express the whole rule | A unique index on van and start time lets 9:00-10:00 and 9:30-10:30 both in |
 | A lock, taken before the read, such as `BEGIN IMMEDIATE` in SQLite | Few save at the same moment, and the decision is quick | Everyone else waits |
-| A version, checked and moved in the save | The rule reads many rows, and clashes are rare | The loser reads and decides again |
+| A version, checked and moved in the save | The rule reads many rows, and clashes are rare. Or a person decides on a page: then use the version that the page showed. It goes out with the form, and comes back with the save | The loser reads and decides again. A version read in the same request misses what changed while the page was open |
 | One lock around the read and the write, or one thread that owns the value | Several threads change a value in memory | A second process. Neither helps there |
 
 - One transaction holds the key, the guard, the change and the message:

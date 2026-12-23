@@ -50,6 +50,8 @@ Rules
 - **A value as it was then is a fact of its own, not a copy.** An order keeps the price it was placed at. Look it up in today's price list, and old orders change.
 - **Give each empty value one documented meaning.** Otherwise code tests for empty and guesses why.
 - **A period includes its start and excludes its end.** Otherwise two lessons that meet at ten overlap.
+- **Refuse a time without a zone, unless the design names one.** Compare moments, show local time, and read the clock once per decision. Test in UTC too.
+- **Money is whole cents or `Decimal`, rounded once, as the owner agreed,** or two totals differ (`cache/data/numbers_that_disagree.md`).
 - **Records that must be kept never disappear with the thing they point at.** A cascading delete takes them silently. Refuse it, and record the end of the thing as a date.
 - **Keep the shape outside apart from the shape inside.** Write down the fields you rely on, and turn the input into your own form where it comes in. Check all of it before you change anything. An import that deletes first and then fails leaves half a schedule. Ignore an unknown field only when it can't change what the others mean: a new "currency" changes every price. Give reports a view, so that the table can change under it.
 - **Every change to the database is a migration,** kept with the code and applied by a tool, in order, once. Never change a database by hand, and never edit a migration that has run anywhere permanent. Otherwise two databases with the same version differ. A migration uses the schema of its own step, never today's classes, because it runs again on empty databases later.
@@ -124,5 +126,7 @@ Then open
 - `cache/data/schema_evolution.md` when a change takes several releases or the table is busy.
 - `cache/data/data_modeling.md` when the ticket names it, or a rule spans several rows.
 - `cache/data/data_centered.md` when a file has groups, or you are about to keep a `previous_key`.
+- `cache/data/deleting_personal_data.md` to delete a person.
+- `cache/incidents/repair_wrong_data.md` for wrong rows.
 - `subjects/rules_that_must_never_break.md` when a rule needs code and a lock.
 - `subjects/contracts_between_parts.md` when another system sends or reads the data.

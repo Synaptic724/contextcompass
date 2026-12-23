@@ -8,10 +8,10 @@ Use it when
 - Two writers could break a hard constraint of the design at the same moment.
 - Your change touches a limit, a key, a way to write, or a fact that the design took as given.
 - You found a case that the design allows and a hard constraint forbids.
+- The software itself has to make a plan, such as a roster, a timetable or routes.
 
 ## Don't use it when
 - The rules are few and stable, and one design is credible. One operation that protects what it checks, and a few named tests, are enough. You don't need a list of options.
-- A feature needs a solver, such as planning routes. That's an algorithm inside one part, not a way to design the parts. The table on how a search ended still helps you read its answer.
 
 ## What it looks like in code
 
@@ -254,6 +254,30 @@ If you run a solver or a search, pass on how it ended:
 | Proven impossible | Nothing works with these fixed facts | Explain the conflict. More searching won't help |
 | Stopped with nothing found | Nothing | Say that it's open. That isn't "impossible" |
 | The model was rejected | The question was never asked | Correct the model |
+
+## When the software itself makes the plan
+
+This is for a roster, a timetable, routes, or who gets which room. A must is a hard constraint, and a wish is a preference. The architect has these rules in the same words:
+
+- **Drop every plan that breaks a must, and rank only the rest by the wishes.** In one score, enough wishes would buy off a must.
+- **Say how the search ended.** The best plan after ten seconds isn't the best there is, and "nothing found" isn't "impossible".
+- **When nothing fits, name the musts that can't hold together.** "No solution" tells nobody what to change.
+- **Check every must again when the plan is saved.** The facts may have changed while it was being made.
+
+For the code:
+
+- Return the plan together with how the search ended, as one of the five lines in the table above. Whoever gets only a plan takes it for the best one.
+- To find the musts that can't hold together, take out one at a time and search again. If the rest still has no plan, leave that one out for good. What remains is the clash. When a search runs out of time, keep that one in, and say that the list may be too long.
+- After a repair, search with all the musts again. There can be a second clash.
+- Save the plan in the transaction that checks the musts, like every other writer. If one no longer holds, save nothing, and make a new plan from the new facts.
+- Keep the inputs, the rules, the time limit and the ending with each plan. Somebody will ask why they got the night shift.
+
+| Test | What should happen |
+| --- | --- |
+| A small case that people have solved by hand | Every must holds, checked by code that the search doesn't use |
+| A case in which three musts can't hold together | The answer names those three, and no fourth |
+| A search that is stopped early | It says "works" or "open", never "best" or "impossible" |
+| A fact that changes between the search and the save | Nothing is saved, and the reply names the must that no longer holds |
 
 ## Done when
 - You can name the place in the save that enforces each hard constraint.

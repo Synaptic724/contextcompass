@@ -52,7 +52,7 @@ Rules
 3. Each rule has one home, and every save goes through it, even one from an import, a job or a script. Two checks are one rule only when they answer the same question from the same facts.
 4. When a rule must hold at every save (an invariant), save its facts as one piece. Let nothing change them between the check and the save.
 5. When a rule may catch up (eventual consistency), say how late, and who notices when it's later.
-6. When a decision has several cases, or has to be explained later, hand it its facts, including the time. When the next fact depends on an earlier answer, make two decisions.
+6. When a decision has several cases, or has to be explained later, hand it its facts, including the time. When the next fact depends on an earlier answer, make two decisions. When several conditions decide together, give each combination exactly one result (a decision table).
 7. Give a refusal its own name when it leads to a different next step. When two refusals can apply, the order of the checks is part of the rule.
 8. Take the smallest home that keeps the rule. Move to a bigger one when a question about meaning has no single place for its answer, not because the code got long.
 
@@ -63,7 +63,7 @@ While you look at what exists:
 1. Collect the last cases and the last exceptions. Write down who said what.
 2. List the words, and split each one that has two meanings. Say the new words to the owner in whole sentences, and let them correct you.
 3. Write each rule as something forbidden: facts that are never saved together, or a step that never follows another.
-4. Keep limits on different things apart. "Within the budget" and "within the stock" are two rules, and keeping one says nothing about the other.
+4. Keep limits on different things apart. "Within the budget" and "within the stock" are two rules, and keeping one says nothing about the other. When member, weekend and age decide a price together, list the values of each. Two, two and three make twelve cases. Take the ones that nobody thought of to the owner.
 
 When you work out the shape:
 
@@ -111,5 +111,6 @@ Then open
 - `subjects/rules_that_must_never_break.md`, when a rule must hold at every save.
 - `cache/domain/which_one_fits_structuring_business_logic.md`, when you can't decide on a rule's home.
 - `cache/domain/which_one_fits_modelling_a_crud_application.md`, when most of the software is forms over records.
+- `cache/data/structured_analysis.md`, for a large decision table.
 - `cache/domain/domain_driven.md`, when you choose a domain model, or the owner asks for one.
 - `cache/people/use_case_driven.md`, when people disagree on what a good ending is, or a reply can get lost.

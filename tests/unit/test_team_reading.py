@@ -90,6 +90,18 @@ def test_with_a_team_the_design_engineer_keeps_the_documents_and_does_not_design
     assert not {DEFAULT + "engineer/AGENTS.MD", DEFAULT + "engineer/skills/team_developer.md"} & (eager | lazy)
 
 
+def test_the_architect_keeps_to_the_design_docs_and_a_developer_reads_both():
+    """The context docs are for developers. The architect answers from the design, and asks a
+    developer about the code, so none of its pages may send it to them."""
+    context_doc = re.compile(r"\b(src|tests)_(architecture|components)(_index)?\.md")
+    for page in (PKG_ROOT / DEFAULT / "architect").rglob("*"):
+        if page.suffix.lower() == ".md":
+            assert not context_doc.search(page.read_text(encoding="utf-8")), page.name
+    assert all("/design/" in path for path in lists("architect", "on")[1] if path.startswith("system_docs/"))
+    assert {"system_docs/src_components_index.md", "system_docs/design/src_components_design_index.md"} <= \
+        lists("engineer", "on")[1]
+
+
 def test_a_role_built_on_engineer_follows_its_list_for_a_team():
     order, eager, _ = lists("synaptic_python_developer", "on")
     assert order == ["general", "engineer", "synaptic_python_developer"]
@@ -135,7 +147,8 @@ def test_the_new_roles_are_built_on_general_and_name_nothing_private():
     team_files = [p for p in PKG_ROOT.rglob("*")
                   if p.is_file() and classify(p.relative_to(PKG_ROOT).as_posix()) == "TEAM"]
     assert len(team_files) > 400
-    private = re.compile(r"[A-Z]:\\|/home/\w|/Users/\w|https?://|[\w.+-]+@[\w-]+\.\w|\b(?:\d{1,3}\.){3}\d{1,3}\b|(?<![\w&])#\d{2,}")
+    private = re.compile(r"[A-Z]:\\|/home/\w|/Users/\w|https?://|[\w.+-]+@[\w-]+\.\w"
+                         r"|\b(?:\d{1,3}\.){3}\d{1,3}\b|(?<![\w&])#\d{2,}")
     assert not [p.name for p in team_files if private.search(p.read_text(encoding="utf-8"))]
 
 
@@ -148,3 +161,13 @@ def test_every_cache_skill_is_reached_through_an_index_a_role_lists():
         assert rel in listed or "/general/" in rel, f"no role lists {rel}"
         unnamed = [p.name for p in index.parent.glob("*.md") if p.name != "INDEX.md" and p.name not in text]
         assert not unnamed, (rel, unnamed)
+
+
+def test_the_setup_guide_names_the_label_of_every_ticket_form():
+    """GitHub leaves out a label that nobody has created, and says nothing."""
+    forms = list((PKG_ROOT / "templates/issues").glob("*.md"))
+    texts = [p.read_text(encoding="utf-8") for p in forms]
+    used = {label for text in texts for label in re.findall(r"(?m)^labels: .*?(cc-[a-z-]+)", text)}
+    guide = (PKG_ROOT / DEFAULT / "general/skills/github/issues_setup.md").read_text(encoding="utf-8")
+    named = set(re.findall(r"`(cc-[a-z-]+)`", guide.split("## With a team", 1)[1].split("\n## ", 1)[0]))
+    assert len(used) == len(forms) and used == named
