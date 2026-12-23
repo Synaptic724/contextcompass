@@ -23,7 +23,7 @@ Orders that don't count in a team
 | `self_certification.md`, `user_approved_certification.md`, `onboarding_summary.md`, `career_selection.md` | "Before any code is written" in `team_rules.md` |
 | `agent_session_state.md`, `agent_lifecycle.md`, `agent_lifecycle_and_heartbeat.md` | "Presence" in `github/issues_backend.md` |
 | `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
-| `compaction_requirements.md` | After a compaction, you read everything from your start again, post the attestation below, keep your name and your role, and carry on |
+| `CONTEXT_COMPACTION.md`, `compaction_requirements.md` | After a compaction, you read everything from your start again, post the attestation below, keep your name and your role, and carry on |
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
 | `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |

@@ -11,9 +11,9 @@ Use it when
 
 | Kind | The question it answers | Written by | Read by |
 | --- | --- | --- | --- |
-| **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. The project manager also reads "For the owner" and section 1, for what was promised. Others open the sections that a design entry names |
+| **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. The project manager also reads "For the owner" and section 1, for what was promised, and the sections that its ticket names. Others open the sections that a design entry names |
 | **Design docs** | What must each part do? | The architect, from the HLD and SDD | Developers and the design engineer |
-| **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer |
+| **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer. The project manager looks up single answers for the owner |
 | **Patches** | What will the context docs say once this change is in? | The design engineer | The developer who builds it, and the architect |
 
 | Kind | Where |

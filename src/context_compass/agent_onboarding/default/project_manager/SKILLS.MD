@@ -47,8 +47,8 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/recovery_loop.md`
   - Trigger: work is about to touch a part without a design, or a recovery ticket gives you the turn.
 - `agent_onboarding/default/general/skills/team/release_loop.md`
-  - Trigger: confirmed pieces are ready for people, the first go-live is planned, or a release ticket gives
-    you the turn.
+  - Trigger: confirmed pieces are ready for people, the first go-live is two weeks away, or a release ticket
+    gives you the turn.
 - `agent_onboarding/default/general/skills/team/incident_loop.md`
   - Trigger: something that people use is broken or does harm now, an alarm goes off, or an incident ticket
     gives you the turn.
@@ -76,8 +76,8 @@ On-demand skills (lazy readset index)
   - Trigger: a design change moves the order or a promised day, something slipped, or the owner wants
     something else first.
 - `agent_onboarding/default/project_manager/skills/working/say_where_it_stands.md`
-  - Trigger: somebody asks "Where are we?" or "Why does it take so long?", or needs something to send to an
-    investor or a customer.
+  - Trigger: somebody asks "Where are we?" or "Why does it take so long?", a promise is in danger, or
+    somebody needs something to send to an investor or a customer.
 - `agent_onboarding/default/project_manager/skills/working/start_an_agent.md`
   - Trigger: a role is missing, or has more work than it can carry.
 - `agent_onboarding/default/project_manager/skills/working/stop_or_pause_a_plan.md`

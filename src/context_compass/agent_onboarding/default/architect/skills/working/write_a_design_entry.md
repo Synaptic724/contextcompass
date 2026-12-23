@@ -18,7 +18,7 @@ Steps
 5. Mark what isn't built yet, also under "What holds everywhere", and any known difference with its ticket. Take the mark off when it's done.
 6. Name what the part uses. The project manager copies it to the design ticket, and that opens the other roles' skills.
 7. Point to the decision behind it, and to the place of the details.
-8. Write how each promise will be proven, with the expected results, in `tests_components_design.md`.
+8. Open `subjects/testing.md`. Then write how each promise will be proven, with the expected results, in `tests_components_design.md`.
 9. Rebuild the index, check it, and commit the design docs. The command is at the top of `templates/design_entry_template.md`.
 
 What an entry says

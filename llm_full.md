@@ -1086,7 +1086,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/working/look_for_an_earlier_design.md` | TEAM | `922d306d6908882a9a5842989155dd9988c32adff66e83015b12928355292b39` |
 | `agent_onboarding/default/architect/skills/working/recover_a_design.md` | TEAM | `fc45be6a346004e0e017461e74be6303bf098b8168b9fe523dab60cbb6b7f764` |
 | `agent_onboarding/default/architect/skills/working/take_in_a_design.md` | TEAM | `ec303dc3c004a86a6effc7764b7d9b657d5364b3f023acda3fa4c2e6554b71d1` |
-| `agent_onboarding/default/architect/skills/working/write_a_design_entry.md` | TEAM | `5ffcff7caf56d02003e54f61b4a52069fe963192a8797c6970eb5ae702b5f998` |
+| `agent_onboarding/default/architect/skills/working/write_a_design_entry.md` | TEAM | `0bc7703a5d84e04bf4b34706173a167e678d87cc0509dc2dbb4f2aee7851ded9` |
 | `agent_onboarding/default/architect/skills/working/write_the_hld_or_an_sdd.md` | TEAM | `128e8cd3995e8e5dfcf3d1d3ccbf133544a74f14f5140cd095beb9cd03933620` |
 | `agent_onboarding/default/architect/WORKFLOWS.MD` | TEAM | `fb527099b6bc65a819ecb3ae543a98ee554d6e5f5531b3344419bd66ad37f16b` |
 | `agent_onboarding/default/architect/workflows/README.md` | TEAM | `c3dcd0108eefa30e9587fa5656566ecf3cf9bb5d6242639ec3149f8a9c38449c` |
@@ -1291,12 +1291,12 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/communication/INDEX.md` | TEAM | `5177877986a09cd954eb64836a6310844adc5f82e00f0f617426c63f78cb1427` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/bounded_queues.md` | TEAM | `09790f17e7683e68573cd7160cd013def76fea1ea0c005e52d2e1aff6f1cb42e` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/cancellation_and_timeouts.md` | TEAM | `b6399474bd9824e0ef59c9b71b14fc7682b4fcfea558adbcbb239f259beab7b7` |
-| `agent_onboarding/default/engineer/skills/cache/concurrency/INDEX.md` | TEAM | `6afc04bc79639b791ceac13215b31ad0392dfe1811a48a7a5e2359f0503d9c98` |
+| `agent_onboarding/default/engineer/skills/cache/concurrency/INDEX.md` | TEAM | `53a91ae5e87e55625a959209d557bba8adf4fa0023e79f4725a7c96d60853536` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/python_without_the_gil.md` | TEAM | `4a1eeaab223c472b016d6df6d49072faba830ee59af9c5f6452f052b0ae41179` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/several_locks.md` | TEAM | `7bb5b2ecd63d38c7e6458a81ae9c210ddf1d09509dd2e5667e0edc3db83f8d5f` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/shared_state_in_threads.md` | TEAM | `b9fdf281f94c14f01f2b3a805297b77a91fc6a28f1708f964a306a41a9ab3b1f` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/task_scopes.md` | TEAM | `49c8132bb09a01801f76d5edf161500273da851d8710f63a2d922f630e49fe22` |
-| `agent_onboarding/default/engineer/skills/cache/concurrency/test_threaded_code.md` | TEAM | `90a75d4aad3e0782d8166d1a7ecee037f6f96f31dd11514fe8eedd73c3eeda67` |
+| `agent_onboarding/default/engineer/skills/cache/concurrency/test_threaded_code.md` | TEAM | `ca7400f0b2b974e711cdde2272ca63625512ef871ebcc1bcad33ba70a9d09eca` |
 | `agent_onboarding/default/engineer/skills/cache/construction/INDEX.md` | TEAM | `5d972eaf8c8d8edc3a6e9b37d4c58b2de9d986e0fe5ac9182df8117f3562d117` |
 | `agent_onboarding/default/engineer/skills/cache/construction/pattern_language.md` | TEAM | `6ec4ce54ba6b74cb4db0ff044f5f5ecccd2e254ac4bc76294b65c6597bcd9a4d` |
 | `agent_onboarding/default/engineer/skills/cache/construction/tests_that_make_up_cases.md` | TEAM | `9faeb086477633ba106673be55b311226228af74dca1c141c63ea3b25388c6ad` |
@@ -1634,19 +1634,19 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/self_certification.md` | PACKAGE | `f52b2d367fdbca0f6eb687be935235ba2e7566b6ebfa9fb6bb1f54995ba31aab` |
 | `agent_onboarding/default/general/skills/team/build_loop.md` | TEAM | `19780490e43e6644afb6edc9c971b8575ec1456e19c3fe101373b628a42a69e5` |
 | `agent_onboarding/default/general/skills/team/design_loop.md` | TEAM | `c072a6344e6110cf378b9581bec0f7ecd21c3e042ae99eba52aedd167500390b` |
-| `agent_onboarding/default/general/skills/team/documents.md` | TEAM | `649e6230c7ee094102b521acb50a5b04e1fe0943cbab4c2d498d81108569e4f5` |
+| `agent_onboarding/default/general/skills/team/documents.md` | TEAM | `02b11c5a30fec92b1717c72bf1d3849f1ae4a5e2c117d7c811bfe9086ce6c099` |
 | `agent_onboarding/default/general/skills/team/help_with_the_app.md` | TEAM | `3fc0e4ca8c41d30d1ee18ab55a00f757cf65c4664c7769a2e14871d11fe3e304` |
 | `agent_onboarding/default/general/skills/team/incident_loop.md` | TEAM | `c7ae206b160ead814421d54f710b6e98132d2beb7950ea67dd053665db6d577e` |
 | `agent_onboarding/default/general/skills/team/moving_loop.md` | TEAM | `dca146505e02419f2b33e6c590f9b13a2ff3935a8b77a1de1558515a198f568d` |
 | `agent_onboarding/default/general/skills/team/pushback_loop.md` | TEAM | `3e5c535f2898562813fc9cf65c34b5091a2af86322127fb375d3dac2ecfedc66` |
 | `agent_onboarding/default/general/skills/team/recovery_loop.md` | TEAM | `e7c060a080934275a0decbc24601c117659238918cb4288f393a57e593341c98` |
-| `agent_onboarding/default/general/skills/team/release_loop.md` | TEAM | `6bfd8d30e5396b68e480a939ce541eb8d324a8fe5c36561ca484c8554ea4fb5e` |
+| `agent_onboarding/default/general/skills/team/release_loop.md` | TEAM | `4f9ae9824e6796cf85b9595f575d68bad0e899cbf106730dbb8ecf43f457bf7e` |
 | `agent_onboarding/default/general/skills/team/running_loop.md` | TEAM | `c253dbec12ad0e7b467379e6c7ec8683f0ede3e8d8eeadde146b88d8bded901a` |
 | `agent_onboarding/default/general/skills/team/settings.md` | PACKAGE | `a399e478acf3d62bb91290010567af2895737a5eeb953215efecb5e88c975193` |
 | `agent_onboarding/default/general/skills/team/several_methods.md` | TEAM | `7c688633ba2bf43a14b261ab0662f94830963f11cf0211b0fbd70f8d56574228` |
 | `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | TEAM | `4ca751b249475bfe5a663bf5b61da920da82df1ecf83d53c2ddddf74d040a72d` |
-| `agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | TEAM | `085996a09c49cd8bdf1fbc03f37000323ff5e205567cc63e5296ff697db0e776` |
-| `agent_onboarding/default/general/skills/team/team_rules.md` | TEAM | `dc08aa9b8bed961a173af30db0c9317383015093e25aa52877bbbfbbd3d187ed` |
+| `agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | TEAM | `6e9998665c48c7e2fac01f1ef3c8f2091d2846f7fba21e5acf63a5f453cf4ad0` |
+| `agent_onboarding/default/general/skills/team/team_rules.md` | TEAM | `d4c55e791c781c4258f8326a372bd5dfea3adf2814cb91ba398e05c81420d6dd` |
 | `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `0c71c385160d4dfaea42f040d8489a5f206745647c7c1b5b24ebab0c4f3daef5` |
 | `agent_onboarding/default/general/skills/ticketing_skill_contract.md` | PACKAGE | `86154f6068b36af47999b50300a7760c628dfb1ea670a1bd8b78e774b20e309b` |
 | `agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | PACKAGE | `001ebf4aa2c927421c94beb93eb84d4d07878d3d1ab121c66b6a4671268d6937` |
@@ -1656,7 +1656,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `4d1f23b822d54da42ec7bb7ffc89ecb643d39809b6b094aa1794627d26716342` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `21f956ce911efc77469501dea07e44e8b5b472e8c852d1ffc7d57bb043b0ceb1` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -1710,9 +1710,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/platform_engineer/skills/platform_security_basics.md` | PACKAGE | `9f0b259af5c58b7cb19df8f11be2bf8ad5d7dcbc52021775835451e5808c296c` |
 | `agent_onboarding/default/platform_engineer/WORKFLOWS.MD` | PACKAGE | `7b23e211bbaba81a5c4faeb7d5fe7ac3693b1705addc2ac1e2838891e0d62df4` |
 | `agent_onboarding/default/platform_engineer/workflows/README.md` | PACKAGE | `b907300dd04cebedb75a0ca4c8751af53111ffc22ed208ab7497e98e8c1da813` |
-| `agent_onboarding/default/project_manager/AGENTS.MD` | TEAM | `7e67fe62f50a0869180bd79bb4f2317d10218654483a8bfe345e3035ec0d669d` |
+| `agent_onboarding/default/project_manager/AGENTS.MD` | TEAM | `1d89a9ccad223e265e4da51b81cf952e6d29bf7fa124dd5a9aea156eb1590410` |
 | `agent_onboarding/default/project_manager/README.md` | TEAM | `dadb5f0af6f1b72c5ab7b181bf8feccc04ae21152d5fb09016db8e86abca4d58` |
-| `agent_onboarding/default/project_manager/SKILLS.MD` | TEAM | `923cc454721451ed30d33041bc79d23d773bf82dd856316f16c39116380fba18` |
+| `agent_onboarding/default/project_manager/SKILLS.MD` | TEAM | `39a6eb79427f27e989130de6e191e592f77c2e6809202e92365e37576eba5c26` |
 | `agent_onboarding/default/project_manager/skills/cache/access/INDEX.md` | TEAM | `013cd79758da726d484a2442eec8368e14f40db2fec398009ae48698eb45fc17` |
 | `agent_onboarding/default/project_manager/skills/cache/access/keys_and_secrets.md` | TEAM | `ad49640acaaf5cd87f065bfc2d7b084ce8d45c10ac633004ed5d10d078d782f4` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/agile.md` | TEAM | `ba43356acf7287d4e26188b807c9628cc2fd6ead297290fe19b8ed37cc49fdad` |
@@ -1839,25 +1839,25 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/subjects/when_two_people_decide.md` | TEAM | `5faf4d36d01f7396ad5fa5d358841eac7bc70570b28316b872f6c910949cd507` |
 | `agent_onboarding/default/project_manager/skills/working/close_a_plan.md` | TEAM | `b2fb521efa538d2ce2599ab7cc6a52d5a7775ecc997845a0430c18951c81a9e9` |
 | `agent_onboarding/default/project_manager/skills/working/find_what_is_stuck.md` | TEAM | `9b0864c4038b8d33b80ad9dfbe111dfdc33ded71fe2cf1d8aacba2a00a15d004` |
-| `agent_onboarding/default/project_manager/skills/working/get_a_piece_ready.md` | TEAM | `fcf20718201f087960d3a65aaefc60e369543bf04bf4276a99d60d64645e6cb7` |
+| `agent_onboarding/default/project_manager/skills/working/get_a_piece_ready.md` | TEAM | `46aef256e1bce29e9313562a5a5154ccbc7bb92d06ff9136f2cdddbb7701be9c` |
 | `agent_onboarding/default/project_manager/skills/working/guide_an_agent.md` | TEAM | `70e676d7c73e67a48906ff847826bcc104f1a1c8f4d44797185a86d8bd5c8af5` |
 | `agent_onboarding/default/project_manager/skills/working/keep_the_boards_and_the_schedule.md` | TEAM | `0f979b1b85411d7fee649c17d87898c9e219d0bd5863982e1cd4bda74bfa072e` |
 | `agent_onboarding/default/project_manager/skills/working/let_somebody_try_it.md` | TEAM | `7cb1087107f3c1858c99eacc826018eda434bfd83b8391a11464b9eab05c5f6e` |
 | `agent_onboarding/default/project_manager/skills/working/look_back_at_the_week.md` | TEAM | `a9a69163077c988410dd47f0c84b1a0ba94d59e544c9547dc0a929a9d5d9b194` |
 | `agent_onboarding/default/project_manager/skills/working/pass_on_a_rule.md` | TEAM | `95ff67573424cd1a1b70cb304ad98656ee0cdce9d809cc294b7abca631d28f19` |
-| `agent_onboarding/default/project_manager/skills/working/put_a_decision_to_the_owner.md` | TEAM | `d1b0b8799d094bddf3a0eff6fda8774f6aafe42967825c5a82dd596aa747789a` |
+| `agent_onboarding/default/project_manager/skills/working/put_a_decision_to_the_owner.md` | TEAM | `19e9cbd0354fb954a16aab9724e9416f33e790a4b075dfa8d3dbdeecf80e7af0` |
 | `agent_onboarding/default/project_manager/skills/working/read_a_report.md` | TEAM | `a78ef812a6d03005062cb7d03cded7a30b63f390681be87b1ec0e5d12559c659` |
 | `agent_onboarding/default/project_manager/skills/working/replan.md` | TEAM | `e07b3956ef803f9b2d700d7793596b9b83d7806aeca52b6b0df1519449c20901` |
 | `agent_onboarding/default/project_manager/skills/working/say_where_it_stands.md` | TEAM | `977a0c8451d74183ffcc94648c8c1ab4749335281aa2635e2428f07c1cb77c6b` |
 | `agent_onboarding/default/project_manager/skills/working/start_an_agent.md` | TEAM | `a8b1aee1b32e28df9a8be8235122f6e6036a0df395b3291f793478f4e3edb57b` |
 | `agent_onboarding/default/project_manager/skills/working/stop_or_pause_a_plan.md` | TEAM | `2e279a2d5d3dc6ee21422eacf46dd47232f6b5c01507ef40e6e2eef84f10de83` |
-| `agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md` | TEAM | `2708a88cfc323b2a81aa51551639fc20f40b076467cb2643a756c1e37e163a08` |
+| `agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md` | TEAM | `fb93226f3e05ce57a6bb00d62efb2fbdba06727d9ff76af1a33f7ff8ebdd1454` |
 | `agent_onboarding/default/project_manager/skills/working/take_over_a_project.md` | TEAM | `1f5df94302724c29f43faa6f27f49a6771468753998e97ecab1446b63987025b` |
 | `agent_onboarding/default/project_manager/skills/working/turn_a_design_into_tickets.md` | TEAM | `8a394e5a9632fe119460eda4d0d8402a7dcc68afb86b2675716542b39b39a258` |
 | `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md` | TEAM | `968e1d2e7252e29eed67911d78705f83a39e3289389740bd400584194ebaae82` |
 | `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md` | TEAM | `980fbc22b675eaf7dbd16a57fda709c6bd5fadbe7ac6c973afecb16402d24f74` |
 | `agent_onboarding/default/project_manager/skills/working/when_the_owner_is_away.md` | TEAM | `d5adbdf25eebcdf9e9d35fcd510ecdb0d59be246dfe2a0cfd686ef6a5f69ac41` |
-| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | TEAM | `8875aebe562c6861bd19f9b08450f606e5294108db4f6797a2caae67745e9207` |
+| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | TEAM | `44aeef305d36ff0b3a3aa19a1deb510243e95c2c4adf07d440d581b97cff5a57` |
 | `agent_onboarding/default/project_manager/workflows/README.md` | TEAM | `cc2664fad8fedb9c68dd1a049f88828a466fc8dbf233d794fc397e95f67aded1` |
 | `agent_onboarding/default/proofreader/AGENTS.MD` | PACKAGE | `ba8c794a089fc5893255d68fd86405b820870c10b030ef5db22835dde7f0cf91` |
 | `agent_onboarding/default/proofreader/behavioral_guidelines/proofreader_workflow.md` | PACKAGE | `71a4f70b4ad749f3dd4b7f4aa3f1413888ca5975044ad25cfdc5627c8aaea3c6` |
@@ -7494,7 +7494,7 @@ Steps
 5. Mark what isn't built yet, also under "What holds everywhere", and any known difference with its ticket. Take the mark off when it's done.
 6. Name what the part uses. The project manager copies it to the design ticket, and that opens the other roles' skills.
 7. Point to the decision behind it, and to the place of the details.
-8. Write how each promise will be proven, with the expected results, in `tests_components_design.md`.
+8. Open `subjects/testing.md`. Then write how each promise will be proven, with the expected results, in `tests_components_design.md`.
 9. Rebuild the index, check it, and commit the design docs. The command is at the top of `templates/design_entry_template.md`.
 
 What an entry says
@@ -14914,7 +14914,7 @@ When something is open that the plain way doesn't settle.
 - `task_scopes.md` (5,395 tokens): Task scopes: coding version
   - Helps you run work side by side so that nothing is still running, and no error is lost, when your code moves on.
   - Open it when: You start two or more tasks that wait for files, networks or providers, and something has to happen after all of them have ended; or you see `asyncio.create_task(...)` on a line of its own, or a list of tasks that gets canceled by hand in an `except` block; or somebody reports a job that "finished" and kept running, or an error that nobody knew about until they read a log.
-- `test_threaded_code.md` (4,527 tokens): Test threaded code: coding version
+- `test_threaded_code.md` (5,381 tokens): Test threaded code: coding version
   - Write tests that turn red when a guard is missing, on Python with the GIL and without it.
   - Open it when: A test with several threads is green, and nobody knows whether it could ever be red; or you know that two threads are to blame for a fault, and no test shows it every time; or you're about to write `time.sleep()` into a test, so that the other thread goes first; or the checks should also run on the build without the GIL, such as `3.14t`; or you want to write "safe to use from several threads" into the docs of a class.
 
@@ -21353,7 +21353,7 @@ Orders that don't count in a team
 | `self_certification.md`, `user_approved_certification.md`, `onboarding_summary.md`, `career_selection.md` | "Before any code is written" in `team_rules.md` |
 | `agent_session_state.md`, `agent_lifecycle.md`, `agent_lifecycle_and_heartbeat.md` | "Presence" in `github/issues_backend.md` |
 | `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
-| `compaction_requirements.md` | After a compaction, you read everything from your start again, post the attestation below, keep your name and your role, and carry on |
+| `CONTEXT_COMPACTION.md`, `compaction_requirements.md` | After a compaction, you read everything from your start again, post the attestation below, keep your name and your role, and carry on |
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
 | `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |
@@ -26070,9 +26070,9 @@ Use it when
 
 | Kind | The question it answers | Written by | Read by |
 | --- | --- | --- | --- |
-| **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. The project manager also reads "For the owner" and section 1, for what was promised. Others open the sections that a design entry names |
+| **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. The project manager also reads "For the owner" and section 1, for what was promised, and the sections that its ticket names. Others open the sections that a design entry names |
 | **Design docs** | What must each part do? | The architect, from the HLD and SDD | Developers and the design engineer |
-| **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer |
+| **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer. The project manager looks up single answers for the owner |
 | **Patches** | What will the context docs say once this change is in? | The design engineer | The developer who builds it, and the architect |
 
 | Kind | Where |
@@ -26412,7 +26412,7 @@ Purpose
 
 Use it when
 - Confirmed pieces are ready, and people can't use them yet
-- The first go-live is planned
+- The first go-live is two weeks away
 
 It ends when everybody it's meant for can use it, an agent that didn't install it has seen it work, and the service ticket says what is live.
 
@@ -26826,7 +26826,7 @@ Use it when
 
 ## Who they are
 
-The first agent asks once, and writes the answers down in `special_instructions/the_owner.md`, which every agent reads at its start. No names, addresses or phone numbers go in there.
+The first agent asks once, and writes the answers down in `special_instructions/the_owner.md`, which every agent reads at its start. No names, addresses or phone numbers go in there. When the file is missing in a project that is already running, the project manager asks.
 
 - Do you build software for a living?
 - How often do you want to hear from us, and when can you be reached?
@@ -26942,7 +26942,7 @@ Every kind has a template in `templates/issues/`, in place of the epic, story an
 - **Artifacts, and files to read again,** go into a line "Links" below those three, when there are any.
 - **The status, and the summary at the end:** a ticket is open or closed. The ticked boxes and the hand-over say how it ended.
 
-A ticket closes when its last box is ticked, or when the owner drops it. Then the reason goes at the top. Whoever closes one tells the project manager, and names what is left over. Only a service ticket stays open, for as long as people use the software. In between, nobody holds it.
+A ticket closes when its last box is ticked, or when the owner drops it. Then the reason goes at the top. Whoever closes one tells the project manager, and names what is left over. A question that is still open moves to the ticket that it touches next. When there is none, the project manager takes it. Only a service ticket stays open, for as long as people use the software. In between, nobody holds it.
 
 ## What this page replaces
 
@@ -26973,6 +26973,7 @@ What changes in the rules of `engineer` is in `agent_onboarding/default/engineer
 | What the design says, or meant | Architect |
 | A gap in the design that only changes how the parts keep a promise | Architect, with the reason, in the design entry |
 | A gap in the design that changes what somebody was promised, or what they see | Owner. The architect asks them |
+| A case in which a promise doesn't hold, however rare | Owner. The architect asks them, and says what it would take to close it |
 | Whether a context doc is true | Design engineer, going by the code |
 | What the system is for, or something the owner agreed to. A contract, a boundary or a lifecycle rule that is already in use counts as agreed | Owner, before anybody builds the change |
 | What goes live, for whom and when | Owner, or a line in `live_system.md` that covers it |
@@ -30702,7 +30703,7 @@ Read the `design` and `dev_cycle` blocks of the config. When two settings clash,
 - **Both of your comments start with the time of your last look.** If that is old, everyone can see that you aren't running.
 - **The schedule says when to look again, and at what.** It never holds the state of the work. Use the scheduler of your own session. If the session is closed, nothing runs, and an entry that repeats ends after 30 days. What can run without a session is in `cache/running/agents_outside_a_session.md`.
 - **Look more often when a date is close.** When only a service ticket is open, once a week is enough, or on the next date that it names. When nothing is open, stop. Every look costs tokens.
-- **The owner hears from you in your chat,** in the words that they use themselves, because an owner doesn't watch the boards. They get one list of decisions, not a stream of questions. Questions about the design come from the architect, in its own chat. Only a question that can move a promised day or break a promise goes at once, and alone. Each has its options, a recommendation, what it holds up, and by when.
+- **The owner hears from you in your chat,** in the words that they use themselves, because an owner doesn't watch the boards. Everything that waits for them stands in one list on the plan ticket. In the chat, they get one question from it at a time, the one that holds up the most, and hear how many more there are. Whoever wants the whole list gets it. A question that can move a promised day or break a promise goes first, and at once. Questions about the design come from the architect, in its own chat. Each has its options, a recommendation, what it holds up, and by when.
 - **The other roles talk to each other directly.** Step in when something is missing. Whoever closes a ticket tells you.
 - **The development cycle is yours to offer.** `dev_cycle` in the config says what is allowed. When it's open, start with the plain ordered list, and offer another one only for a reason. What the owner chose goes on the plan ticket. The modes and the names are in `agent_onboarding/default/general/skills/team/settings.md`.
 - **When two settings clash,** such as waterfall without a design first, say which two and what would go wrong. Ask the owner, and don't choose by yourself.
@@ -30803,8 +30804,8 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/recovery_loop.md`
   - Trigger: work is about to touch a part without a design, or a recovery ticket gives you the turn.
 - `agent_onboarding/default/general/skills/team/release_loop.md`
-  - Trigger: confirmed pieces are ready for people, the first go-live is planned, or a release ticket gives
-    you the turn.
+  - Trigger: confirmed pieces are ready for people, the first go-live is two weeks away, or a release ticket
+    gives you the turn.
 - `agent_onboarding/default/general/skills/team/incident_loop.md`
   - Trigger: something that people use is broken or does harm now, an alarm goes off, or an incident ticket
     gives you the turn.
@@ -30832,8 +30833,8 @@ On-demand skills (lazy readset index)
   - Trigger: a design change moves the order or a promised day, something slipped, or the owner wants
     something else first.
 - `agent_onboarding/default/project_manager/skills/working/say_where_it_stands.md`
-  - Trigger: somebody asks "Where are we?" or "Why does it take so long?", or needs something to send to an
-    investor or a customer.
+  - Trigger: somebody asks "Where are we?" or "Why does it take so long?", a promise is in danger, or
+    somebody needs something to send to an investor or a customer.
 - `agent_onboarding/default/project_manager/skills/working/start_an_agent.md`
   - Trigger: a role is missing, or has more work than it can carry.
 - `agent_onboarding/default/project_manager/skills/working/stop_or_pause_a_plan.md`
@@ -31003,7 +31004,7 @@ Activation rule
 | **Take over a project** | The team starts in a project that has code already, or tickets from before | `working/take_over_a_project.md` | The owner's first piece is with a developer, and every old ticket is closed, or has its place |
 | **Bring in an agent** | A role is missing, or has more work than it can carry | `working/start_an_agent.md` | The agent has taken its first ticket, or knows what it's waiting for |
 | **Let somebody try it** | There is something that a person can use, and at the latest before a release | `working/let_somebody_try_it.md` | What they could and couldn't do is on the ticket, sorted |
-| **Release** | Finished pieces are ready, or the first go-live is planned | `release_loop.md`, with `cache/practices/release.md`. The first time also `cache/running/open_for_the_first_time.md` | People use it, and the service ticket says what is live |
+| **Release** | Finished pieces are ready, or the first go-live is two weeks away | `release_loop.md`, with `cache/practices/release.md`. The first time also `cache/running/open_for_the_first_time.md` | People use it, and the service ticket says what is live |
 | **Handle an incident** | Something that people use is broken now, or does harm | Steps 2 and 5 of `incident_loop.md`, and the closing, with `subjects/when_it_breaks.md` and `subjects/tell_people.md` | Nobody is harmed any more, and somebody has every open case |
 | **Look after what is live** | People use the software: with every look, when something comes in, and when something is due | `running_loop.md`, with `subjects/look_after_a_live_service.md` | Whatever came in has its place, and the next date is set |
 | **Choose what comes next** | There are more wishes than anybody can build | `subjects/choose_among_wishes.md` | The owner has chosen, and knows what has to wait |
@@ -31015,7 +31016,7 @@ Activation rule
 | **Look back** | A week of a running plan is over | `working/look_back_at_the_week.md` | One thing changes, or there is a reason why nothing has to |
 | **Run several plans** | A second plan starts while one is running | `subjects/several_plans_at_once.md` | There is one order over all of them, and the owner knows which one waits |
 | **Close** | The last piece of a plan is confirmed or dropped | `working/close_a_plan.md`, with `subjects/learn_from_a_finished_plan.md` | People can use what was promised, somebody looks after it from now on, and anything left over has an owner |
-| **Update Context Compass** | A new version is out, and the owner asks about it | `agent_onboarding/default/general/skills/package_upgrade.md`. Run its check first, and tell the owner in their words what it would replace. Apply it when no ticket is in the middle of a turn. Then every agent reads its list again, as after a compaction, because until then it works by the old rules. Refresh the text of both boards, as `agent_onboarding/default/general/skills/github/issues_setup.md` says. Hold the project's own copies of the ticket forms against the new ones | All agents work by the same version |
+| **Update Context Compass** | A new version is out, and the owner asks about it | `agent_onboarding/default/general/skills/package_upgrade.md`. Run its check first, and tell the owner in their words what it would replace. Apply it when no ticket is in the middle of a turn. Then every agent reads its list again, as after a compaction, because until then it works by the old rules. Refresh the text of both boards, as `agent_onboarding/default/general/skills/github/issues_setup.md` says. Hold the project's own copies of the ticket forms against the new ones. Open tickets keep their form, and get a new part when somebody needs it | All agents work by the same version |
 | **Start up again** | You were interrupted, or compacted | Read the tickets, not your memory, and write your two comments again from them | You carry on from **Watch** |
 
 --- END OF FILE: context_compass/agent_onboarding/default/project_manager/WORKFLOWS.MD ---
@@ -33101,7 +33102,7 @@ When it's small
 - Leave out what changes a promise, touches money or rights, or can't be taken back together with the rest. And what misleads somebody today doesn't wait for company.
 
 Write down
-- Part 1 of the design ticket.
+- Part 1 of the design ticket. When the ticket is there already, such as one on hold, and nobody has claimed it, claim it, change part 1 and the lines at the top, and release it. When somebody holds it, leave a comment.
 
 Stop when
 - One of the five checks fails. The piece goes on hold with the reason, and the next one gets its turn.
@@ -33308,7 +33309,7 @@ Steps
 2. Ask one question that can be answered in a sentence.
 3. Give two or three real options, what each one gives and costs, and a recommendation.
 4. Say what is waiting for it, and when it stops being useful to decide.
-5. Tell the owner in your chat, in plain words. A message wakes an agent, and not an owner. Several questions go in one list, with the most urgent first.
+5. Tell the owner in your chat, in plain words. A message wakes an agent, and not an owner. When several wait, the list stands on the plan ticket. Ask the one that holds up the most, and say how many more there are. A text for somebody outside may go along with it, because their answers take longest. When the owner puts a question off, it's parked: write down the day on which you ask again, and go on with the next one.
 6. When the answer comes, write it down in the owner's words, on this ticket and on every ticket that was waiting. When it's about money, a release or something that can't be undone, when one "ok" stands under several questions, or when they want fewer of them, open `subjects/a_yes_that_counts.md` first.
 7. When the answer changes what the design says, give this ticket to the architect. It writes the answer into the design, says on each waiting ticket what that means for the plan, and closes this one. Nobody builds on the answer before that. Otherwise close it yourself, and tell whoever was waiting.
 
@@ -33321,10 +33322,10 @@ When you need the owner to do something
 - It's there once a developer has used it. Until then, the piece goes on with a stand-in, or waits.
 
 When you only need a fact
-- Such as a date, a name or how many there are: ask in the chat, without a ticket and without options. The question stands under "Waiting for the owner" on the board until the answer is on the ticket that needs it.
+- Such as a date, a name or how many there are: ask in the chat, without a ticket and without options. Until the answer is on the ticket that needs it, the question stands on the board: on the line of the agent who holds that ticket. When nobody holds it, it's under "Waiting for the owner" in your comment on the Plan Board.
 
 Write down
-- The decision ticket, and its line under "Waiting for the owner" in your comment on the Plan Board. What they have to do stands on the plan ticket under "From the owner", and in the same place on the board.
+- The decision ticket. Nobody holds it while it waits, so its line stands under "Waiting for the owner" in your comment on the Plan Board. What they have to do stands on the plan ticket under "From the owner", and in the same place on the board.
 
 Stop when
 - The owner is thinking out loud. That isn't an answer yet.
@@ -33554,16 +33555,17 @@ Steps
    - It needs answers from the owner: a design session, for the architect.
    - No design is asked for (`none` in the config): a design ticket, once the owner has said yes to it.
 7. Put on the ticket everything that was said about it, in their words, with the day: the reason, dates, money, who else it touches, and every document or picture. The architect can't see your chat. Then read "For the owner" and section 1 of the HLD, and the plan ticket. A day, a limit or a promise that stands there and that this touches goes on the ticket too, also when nobody has mentioned it.
-8. Answer once, for the whole message: each thing in a line, with where it went, and one question at most. Promise no date, and say no yes to something that nobody has looked at.
+8. Answer a person once, for the whole message: each thing in a line, with where it went, and one question at most. Promise no date, and say no yes to something that nobody has looked at. An agent finds the answer on the ticket. It gets a message only when it has to do something differently.
 
 What you hear, and what you do with it
 
 | You hear | You do |
 | --- | --- |
 | "It doesn't work", and nobody is harmed | A design ticket for a developer, who first finds out what really happens. That needs no design, because nothing changes yet |
-| "How does the discount work when somebody cancels?" | A message, and no ticket. What the software does today, the design engineer says. What it should do, the architect says. When the two differ, the owner hears both, and that's a finding |
+| "How does the discount work when somebody cancels?" | No ticket. What the software does today stands in the context docs. Look it up there through the index, and not in the code. When it isn't there, ask the design engineer. What it should do, the architect says. When the two differ, the owner hears both, and that's a finding |
 | "Can parents change their address themselves?" | Find out whether they can. After that it's an answer, a request or a wish |
 | "The people in the shop need a manual" | A design ticket for a developer, who writes it (`cache/screens/a_manual_that_gets_used.md`). You bring what people have asked, one working day in their words, and somebody who tries it |
+| A wish, and only somebody outside knows whether it's possible, such as the maker of the scanner | Ask them first, with a text that the owner can pass on. Then the owner decides |
 | "Just an idea" | A line on the list. It wakes nobody |
 | "Just quickly" | The same checks, a line each ("When it's small" in `working/get_a_piece_ready.md`) |
 | "I need it by tomorrow" | What happens, and to whom, when it comes a day later? Harm that grows is an incident. Otherwise: the smallest thing that helps by then, what it pushes out, and a word beforehand to everybody whose turn comes. The waiting gets shorter. No check is dropped |
@@ -33593,7 +33595,7 @@ Stop when
 - You're about to answer for another role, or to settle what the owner wants.
 
 Done when
-- Each thing in the message has one place and a next turn, and whoever wrote it knows.
+- Each thing in the message has one place and a next turn, and the person who wrote it knows.
 
 --- END OF FILE: context_compass/agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md ---
 

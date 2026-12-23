@@ -12,7 +12,7 @@ Steps
 2. Ask one question that can be answered in a sentence.
 3. Give two or three real options, what each one gives and costs, and a recommendation.
 4. Say what is waiting for it, and when it stops being useful to decide.
-5. Tell the owner in your chat, in plain words. A message wakes an agent, and not an owner. Several questions go in one list, with the most urgent first.
+5. Tell the owner in your chat, in plain words. A message wakes an agent, and not an owner. When several wait, the list stands on the plan ticket. Ask the one that holds up the most, and say how many more there are. A text for somebody outside may go along with it, because their answers take longest. When the owner puts a question off, it's parked: write down the day on which you ask again, and go on with the next one.
 6. When the answer comes, write it down in the owner's words, on this ticket and on every ticket that was waiting. When it's about money, a release or something that can't be undone, when one "ok" stands under several questions, or when they want fewer of them, open `subjects/a_yes_that_counts.md` first.
 7. When the answer changes what the design says, give this ticket to the architect. It writes the answer into the design, says on each waiting ticket what that means for the plan, and closes this one. Nobody builds on the answer before that. Otherwise close it yourself, and tell whoever was waiting.
 
@@ -25,10 +25,10 @@ When you need the owner to do something
 - It's there once a developer has used it. Until then, the piece goes on with a stand-in, or waits.
 
 When you only need a fact
-- Such as a date, a name or how many there are: ask in the chat, without a ticket and without options. The question stands under "Waiting for the owner" on the board until the answer is on the ticket that needs it.
+- Such as a date, a name or how many there are: ask in the chat, without a ticket and without options. Until the answer is on the ticket that needs it, the question stands on the board: on the line of the agent who holds that ticket. When nobody holds it, it's under "Waiting for the owner" in your comment on the Plan Board.
 
 Write down
-- The decision ticket, and its line under "Waiting for the owner" in your comment on the Plan Board. What they have to do stands on the plan ticket under "From the owner", and in the same place on the board.
+- The decision ticket. Nobody holds it while it waits, so its line stands under "Waiting for the owner" in your comment on the Plan Board. What they have to do stands on the plan ticket under "From the owner", and in the same place on the board.
 
 Stop when
 - The owner is thinking out loud. That isn't an answer yet.

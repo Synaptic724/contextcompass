@@ -23,7 +23,7 @@ When it's small
 - Leave out what changes a promise, touches money or rights, or can't be taken back together with the rest. And what misleads somebody today doesn't wait for company.
 
 Write down
-- Part 1 of the design ticket.
+- Part 1 of the design ticket. When the ticket is there already, such as one on hold, and nobody has claimed it, claim it, change part 1 and the lines at the top, and release it. When somebody holds it, leave a comment.
 
 Stop when
 - One of the five checks fails. The piece goes on hold with the reason, and the next one gets its turn.

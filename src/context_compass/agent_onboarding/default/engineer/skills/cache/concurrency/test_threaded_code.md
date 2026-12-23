@@ -74,6 +74,39 @@ def test_the_last_lamp_is_sold_once() -> None:
 
 - You need both, the shaking and both builds. Where the check and the change were two short lines, 2,000 rounds without shaking saw the fault at most 14 times, and sometimes never, even without the GIL. And a fault inside one call, such as `max(d.values())` while others change `d`, shows only without the GIL.
 - With the GIL, a short switch interval (`sys.setswitchinterval(1e-6)`) didn't show the fault between the two short lines either.
+- **A guard that ends too early can hide from shaking.** The pauses slow the other call down as well, and it comes too late to see a short gap. With a gap of one line, and a loop of ten rounds between taking the lock and reading, the shaken test was green in all 433 rounds, with the GIL and without it. So for this break, hold the first call back right after it lets go, and send the second one through:
+
+```python
+import pytest                                        # the others as above
+
+class HoldsBack:
+    """A lock for tests. The first call to let go waits until the other one is through."""
+    def __init__(self) -> None:
+        self.lock, self.let_go, self.through = threading.Lock(), threading.Event(), threading.Event()
+
+    def __enter__(self) -> None:
+        self.lock.acquire()
+
+    def __exit__(self, *error: object) -> None:
+        first = not self.let_go.is_set()
+        self.lock.release()
+        if first:
+            self.let_go.set()
+            assert self.through.wait(5), "the other call never got through"
+
+def test_the_guard_lasts_until_the_change(monkeypatch: pytest.MonkeyPatch) -> None:
+    shop, lock = stock.Stock({"lamp": 1}), HoldsBack()
+    monkeypatch.setattr(shop, "_lock", lock)
+    with ThreadPoolExecutor(1) as pool:
+        first = pool.submit(shop.take, {"lamp": 1})
+        assert lock.let_go.wait(5)
+        second = shop.take({"lamp": 1})
+        lock.through.set()
+    assert [first.result(), second] == [True, False]
+    assert shop.count() == {"lamp": 0}
+```
+
+- With a guard that ended too early, it was red in each of 300 runs on both builds, and with the right one in none.
 
 **Both builds in the checks.** Run the same suite with the oldest Python that you support, the newest normal one, and the newest one without the GIL. Leave `3.13t` out, because it was an experiment. An import can switch the GIL on, and the run stays green. So check at the end, in `conftest.py`:
 
@@ -110,7 +143,7 @@ Rules
 
 | Rule | Why | How it gets broken |
 | --- | --- | --- |
-| **See it red first, on both builds.** Take the guard out. Then put it in the wrong place | Green runs show the orders that happened, and not the ones that can | "It passed a hundred times", with the GIL on |
+| **See it red first, on both builds.** Take the guard out. Then let it end too early, and hold the first call back to see that | Green runs show the orders that happened, and not the ones that can | "It passed a hundred times", with the GIL on |
 | **An error in a thread has to reach the test.** Ask each future for its `result()` | An `assert` that fails in a `Thread` of its own leaves the run green. pytest only shows a warning | `Thread(target=check).start()`, and the `assert` is in `check` |
 | **Make an order, and don't hope for one.** Use a `Barrier`, an `Event`, or a stand-in that waits for one | A `sleep` is too short on a busy machine, and slow everywhere else | `time.sleep(0.1)`, so that "the other one can start" |
 | **Every wait has a limit, and you look at the answer.** `event.wait(5)` says `False`. `join(5)` always says `None`, so ask `is_alive()` | A test that hangs tells nobody why. One that goes on after a missed wait tests nothing | `worker.join(timeout=5)`, and then the next line |
@@ -130,7 +163,8 @@ Tests that prove it
 
 | Green run | It shows | It doesn't show |
 | --- | --- | --- |
-| Shaken, on both builds, and it was red without the guard | The guard holds for this step | A step that no test calls. A wrong order of two locks |
+| Shaken, on both builds, and it was red without the guard | This step has a guard | A guard that ends too early. A step that no test calls. A wrong order of two locks |
+| The first call held back, right after it let go | The guard lasts until the change is there | Another place that writes the same value |
 | Many threads, with the GIL | Next to nothing about guards | A missing lock |
 | Many threads, without the GIL | Loops and long gaps are guarded | Short gaps |
 | The suite with `pytest-run-parallel` | Your tests hit no hidden global state | Objects that threads share |
@@ -150,7 +184,7 @@ Watch for
 - The module name in `shake`. When the code moves to another file, nothing gets shaken any more, and the test stays green. Seeing it red once more shows that.
 
 Done when
-- Each step that threads share has a test that was red without its guard, with the GIL and without it.
+- Each step that threads share has a test that was red without its guard, with the GIL and without it, and one that was red when the guard ended too early.
 - The checks run on both builds, and the GIL was off at the end of the one without it.
 - A test that hangs prints all stacks, and ends.
 

@@ -72,7 +72,7 @@ Every kind has a template in `templates/issues/`, in place of the epic, story an
 - **Artifacts, and files to read again,** go into a line "Links" below those three, when there are any.
 - **The status, and the summary at the end:** a ticket is open or closed. The ticked boxes and the hand-over say how it ended.
 
-A ticket closes when its last box is ticked, or when the owner drops it. Then the reason goes at the top. Whoever closes one tells the project manager, and names what is left over. Only a service ticket stays open, for as long as people use the software. In between, nobody holds it.
+A ticket closes when its last box is ticked, or when the owner drops it. Then the reason goes at the top. Whoever closes one tells the project manager, and names what is left over. A question that is still open moves to the ticket that it touches next. When there is none, the project manager takes it. Only a service ticket stays open, for as long as people use the software. In between, nobody holds it.
 
 ## What this page replaces
 
@@ -103,6 +103,7 @@ What changes in the rules of `engineer` is in `agent_onboarding/default/engineer
 | What the design says, or meant | Architect |
 | A gap in the design that only changes how the parts keep a promise | Architect, with the reason, in the design entry |
 | A gap in the design that changes what somebody was promised, or what they see | Owner. The architect asks them |
+| A case in which a promise doesn't hold, however rare | Owner. The architect asks them, and says what it would take to close it |
 | Whether a context doc is true | Design engineer, going by the code |
 | What the system is for, or something the owner agreed to. A contract, a boundary or a lifecycle rule that is already in use counts as agreed | Owner, before anybody builds the change |
 | What goes live, for whom and when | Owner, or a line in `live_system.md` that covers it |

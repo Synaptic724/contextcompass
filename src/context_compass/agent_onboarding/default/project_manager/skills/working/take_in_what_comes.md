@@ -18,16 +18,17 @@ Steps
    - It needs answers from the owner: a design session, for the architect.
    - No design is asked for (`none` in the config): a design ticket, once the owner has said yes to it.
 7. Put on the ticket everything that was said about it, in their words, with the day: the reason, dates, money, who else it touches, and every document or picture. The architect can't see your chat. Then read "For the owner" and section 1 of the HLD, and the plan ticket. A day, a limit or a promise that stands there and that this touches goes on the ticket too, also when nobody has mentioned it.
-8. Answer once, for the whole message: each thing in a line, with where it went, and one question at most. Promise no date, and say no yes to something that nobody has looked at.
+8. Answer a person once, for the whole message: each thing in a line, with where it went, and one question at most. Promise no date, and say no yes to something that nobody has looked at. An agent finds the answer on the ticket. It gets a message only when it has to do something differently.
 
 What you hear, and what you do with it
 
 | You hear | You do |
 | --- | --- |
 | "It doesn't work", and nobody is harmed | A design ticket for a developer, who first finds out what really happens. That needs no design, because nothing changes yet |
-| "How does the discount work when somebody cancels?" | A message, and no ticket. What the software does today, the design engineer says. What it should do, the architect says. When the two differ, the owner hears both, and that's a finding |
+| "How does the discount work when somebody cancels?" | No ticket. What the software does today stands in the context docs. Look it up there through the index, and not in the code. When it isn't there, ask the design engineer. What it should do, the architect says. When the two differ, the owner hears both, and that's a finding |
 | "Can parents change their address themselves?" | Find out whether they can. After that it's an answer, a request or a wish |
 | "The people in the shop need a manual" | A design ticket for a developer, who writes it (`cache/screens/a_manual_that_gets_used.md`). You bring what people have asked, one working day in their words, and somebody who tries it |
+| A wish, and only somebody outside knows whether it's possible, such as the maker of the scanner | Ask them first, with a text that the owner can pass on. Then the owner decides |
 | "Just an idea" | A line on the list. It wakes nobody |
 | "Just quickly" | The same checks, a line each ("When it's small" in `working/get_a_piece_ready.md`) |
 | "I need it by tomorrow" | What happens, and to whom, when it comes a day later? Harm that grows is an incident. Otherwise: the smallest thing that helps by then, what it pushes out, and a word beforehand to everybody whose turn comes. The waiting gets shorter. No check is dropped |
@@ -57,4 +58,4 @@ Stop when
 - You're about to answer for another role, or to settle what the owner wants.
 
 Done when
-- Each thing in the message has one place and a next turn, and whoever wrote it knows.
+- Each thing in the message has one place and a next turn, and the person who wrote it knows.

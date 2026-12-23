@@ -5,7 +5,7 @@ Purpose
 
 Use it when
 - Confirmed pieces are ready, and people can't use them yet
-- The first go-live is planned
+- The first go-live is two weeks away
 
 It ends when everybody it's meant for can use it, an agent that didn't install it has seen it work, and the service ticket says what is live.
 

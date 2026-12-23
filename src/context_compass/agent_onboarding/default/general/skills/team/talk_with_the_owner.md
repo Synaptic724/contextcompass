@@ -8,7 +8,7 @@ Use it when
 
 ## Who they are
 
-The first agent asks once, and writes the answers down in `special_instructions/the_owner.md`, which every agent reads at its start. No names, addresses or phone numbers go in there.
+The first agent asks once, and writes the answers down in `special_instructions/the_owner.md`, which every agent reads at its start. No names, addresses or phone numbers go in there. When the file is missing in a project that is already running, the project manager asks.
 
 - Do you build software for a living?
 - How often do you want to hear from us, and when can you be reached?
