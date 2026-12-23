@@ -121,37 +121,40 @@ The decision is made from three hashes, not one:
 | same | changed | replace |
 | same | same | skip |
 | changed | same | keep the local edit |
-| changed | changed | **conflict** - reported, not touched |
+| changed | changed | **conform** - the new version replaces the edit |
 
 One hash tells you a file changed. It cannot tell you who changed it, and that is
-the only thing that decides whether overwriting is safe. Without the shipped hash
-from the install's own manifest, rows three and four are indistinguishable from
-row one, so you either clobber local edits or never update anything.
+the only thing that decides what to do with it. Without the shipped hash from the
+install's own manifest, rows three and four are indistinguishable from row one.
 
-Conflicts are never merged automatically. A merge is a guess, and a wrong guess
-destroys work quietly. Resolve them by hand, or pass `--force-conflicts` to take
-the new version and lose the local edit knowingly.
+**In the last row, the local edit is gone after `--apply`.** The package owns these
+files, so its version wins, and `--check` names every one of them. Move what has to
+stay into `user_defined/` first. `--preserve-local` leaves them as they are instead,
+and they come up again whenever the package changes them. Nothing is merged: a merge
+is a guess, and a wrong guess destroys work quietly.
 
 ### Upgrading an install that predates the manifest
 
 An older install has no `MANIFEST.md`, so there are no shipped hashes and a local
-edit is indistinguishable from an upstream change. The tool does not guess. It
-reports **every** differing file as a conflict, still skips files that match, and
-still adds new ones:
+edit is indistinguishable from an upstream change. So **every** package file that
+differs is conformed to the new version, and named. Files that match are skipped,
+and new ones are added:
 
 ```
-NOTE: <install> has no MANIFEST.md, so this is its first manifest-aware upgrade.
-  replace   0
-  skip    331   already current
-  conflict  3   BOTH changed - not touched
+NOTE: <install> has no MANIFEST.md, so this is its first
+      manifest-aware upgrade.
+  replace      0  package changed, install untouched
+  skip       331  already current
+  conform      3  package file you edited - will be conformed
 ```
 
-Review the conflicts, then re-run with `--force-conflicts` to take the package
-version wholesale. Either way the upgrade writes the new manifest, so the next
-upgrade is a normal three-hash comparison and this only happens once.
+Read that list under `--check`, and save what has to stay, before you apply.
+`--preserve-local` leaves the differing files alone. Either way the upgrade writes the
+new manifest, so the next upgrade is a normal three-hash comparison and this only
+happens once.
 
 Project-owned lanes are untouched throughout: `system_docs/`, `tickets/`,
-`artifacts/` and `user_defined/` survive a forced upgrade intact.
+`artifacts/` and `user_defined/` survive it intact.
 
 ## Live files and managed blocks
 
@@ -185,7 +188,7 @@ leaving a key unmerged and saying so.
 - Comparing paths instead of content. A path-only diff reports a tree as correct
   while another project's boards and system documents sit at package paths.
 - Hand-editing `MANIFEST.md`.
-- Treating a conflict as something to resolve by picking the newer file.
+- Applying an upgrade without reading which edited files it will replace.
 - Upgrading without regenerating the manifest afterwards, which leaves the
   install claiming a version it is not.
 

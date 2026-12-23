@@ -48,7 +48,7 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "manifest: hash the path instead of the contents",
         "tools/package_manifest.py",
-        "    return hashlib.sha256(path.read_bytes()).hexdigest()",
+        "    return sha_bytes(path.read_bytes())",
         "    return hashlib.sha256(str(path).encode()).hexdigest()",
     ),
     (
@@ -109,7 +109,7 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "cleanup: reset stops protecting INSTANCE files",
         "tools/cleanup_context_compass.py",
-        '        if cls == "INSTANCE":\n            continue',
+        '        if cls == "INSTANCE":\n            continue          # the project\'s own work, in every mode',
         '        if False:\n            continue',
     ),
     (
@@ -125,9 +125,9 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "        if False:\n            case_twins.append(rel)\n            continue",
     ),
     (
-        "update: RESET and INSTANCE lanes are no longer skipped",
+        "update: RESET lanes are no longer skipped",
         "tools/update_context_compass.py",
-        '        if cls in ("RESET", "INSTANCE"):\n            continue',
+        '        if cls == "RESET":\n            continue',
         "        if False:\n            continue",
     ),
     (
@@ -182,7 +182,7 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "registry: a role the project added loses its registration",
         "tools/cleanup_context_compass.py",
-        "    merged, roles = keep_added_roles(merged, current, root)",
+        "    merged, roles = keep_added_roles(merged, current, root, yielding)",
         "    roles = []",
     ),
     (
@@ -213,13 +213,13 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "instance: seeding resurrects a file the user deliberately deleted",
         "tools/update_context_compass.py",
-        "            if not p.exists() and rel not in shipped:",
+        "            if not p.exists() and (rel not in shipped or args.seed_instance):",
         "            if not p.exists():",
     ),
     (
         "instance: a new lane never arrives (the original bug)",
         "tools/update_context_compass.py",
-        "            if not p.exists() and rel not in shipped:\n                added.append(rel)",
+        "            if not p.exists() and (rel not in shipped or args.seed_instance):\n                added.append(rel)",
         "            if False:\n                added.append(rel)",
     ),
     (
@@ -348,7 +348,73 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "        if not hit:\n            unmatched_nodes.append(ln)\n            continue",
         "        if not hit:\n            continue",
     ),
+    (
+        "team: a project's own role loses its name to a team that is off",
+        "tools/cleanup_context_compass.py",
+        "    return () if team == \"on\" else TEAM_ROLES",
+        "    return ()",
+    ),
+    (
+        "team: a role that needs a team can be read without one",
+        "tools/reading_routes.py",
+        "        if team == \"off\" and row[\"path\"] in TEAM_ROLES:",
+        "        if False:",
+    ),
+    (
+        "team: a role name that is taken no longer stops the upgrade",
+        "tools/cleanup_context_compass.py",
+        "                   and shipped.get(m[1].casefold(), m[2]) != m[2]})",
+        "                   and False})",
+    ),
+    (
+        "team: every project reads a role's list for a team",
+        "tools/reading_routes.py",
+        "        if team == \"on\" and (root / for_a_team).is_file():",
+        "        if (root / for_a_team).is_file():",
+    ),
+    (
+        "update: a list of files that cannot be read whole no longer stops it",
+        "tools/package_manifest.py",
+        "    if read and counted in (None, str(read)):",
+        "    if True:",
+    ),
+    (
+        "update: a file that somebody holds stops it in the middle",
+        "tools/update_context_compass.py",
+        "    if held:\n        print()",
+        "    if False:\n        print()",
+    ),
+    (
+        "update: the plan names only the first edited files",
+        "tools/update_context_compass.py",
+        "    for rel in conflict:                       # all of them: each one loses its edit",
+        "    for rel in conflict[:15]:",
+    ),
+    (
+        "update: a new setting brings the comment of the next one along",
+        "tools/update_context_compass.py",
+        "                               or idx + 1 < len(starts) and lines[end - 1].startswith(\"#\")):",
+        "                               ):",
+    ),
+    (
+        "update: the config comes back with other line ends",
+        "tools/update_context_compass.py",
+        "            p = install / rel\n            p.write_bytes(apply_eol(merged.encode(\"utf-8\"), detect_eol(p)))",
+        "            p = install / rel\n            p.write_bytes(merged.encode(\"utf-8\"))",
+    ),
 ]
+
+
+def renew_manifest(pkg: pathlib.Path) -> None:
+    """List a planted defect like any other change, so that only what the code does fails a test.
+
+    Some tests compare the package with its own list of files. Without this, they fail on
+    every changed byte, also in a comment, and each defect counts as caught.
+    """
+    rows = (pkg / "MANIFEST.md").read_text(encoding="utf-8").splitlines()
+    version = next(row.split("|")[2].strip() for row in rows if row.startswith("| package_version"))
+    subprocess.run([sys.executable, "-B", str(REPO / "src/context_compass/tools/package_manifest.py"),
+                    "--root", str(pkg), "--version", version], check=True, capture_output=True)
 
 
 def run_suite(root: pathlib.Path) -> tuple[bool, str]:
@@ -397,6 +463,18 @@ def main() -> int:
         shutil.rmtree(scratch, ignore_errors=True)
         return 2
 
+    harmless = pkg / "tools" / "update_context_compass.py"
+    original = harmless.read_bytes()
+    harmless.write_bytes(original + b"\n# A comment, which no test should notice.\n")
+    renew_manifest(pkg)
+    ok, line = run_suite(work)
+    harmless.write_bytes(original)
+    print(f"harmless comment: {'PASS' if ok else 'FAIL'}  {line}")
+    if not ok:
+        print("ERROR: a test fails on any change, so it would catch every mutation. Nothing was tested.")
+        shutil.rmtree(scratch, ignore_errors=True)
+        return 2
+
     caught, survived, skipped = 0, [], []
     print(f"\napplying {len(batch)} mutations "
           f"[{args.start}..{args.start + len(batch) - 1}]\n")
@@ -408,6 +486,7 @@ def main() -> int:
             print(f"  SKIP     {label}\n           (anchor not found in {rel})")
             continue
         target.write_text(original.replace(find, replace, 1), encoding="utf-8")
+        renew_manifest(pkg)
         try:
             passed, summary = run_suite(work)
         finally:

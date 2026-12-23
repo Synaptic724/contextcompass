@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from conftest import PKG_ROOT
+from conftest import PKG_ROOT, TEAM_ONLY_ROLES, is_a_teams
 from reading_routes import configured_reading_mode, manifest, registry, requirements
 
 pytestmark = pytest.mark.unit
@@ -34,7 +34,8 @@ def sub_items(lines, entry_line):
 
 
 def eager_and_lazy(role, ticket, communication):
-    route = requirements(PKG_ROOT, registry(PKG_ROOT), role, ticket, communication, "onboard", [])
+    route = requirements(PKG_ROOT, registry(PKG_ROOT), role, ticket, communication, "onboard", [],
+                         team="on" if role in TEAM_ONLY_ROLES else "off")
     eager = {item["path"] for item in route["required"]}
     lazy = {item["path"] for item in route["optional"] if item["state"] == "on_demand"}
     return eager, lazy
@@ -65,8 +66,13 @@ def test_every_lazy_entry_says_what_it_covers_and_what_loads_it():
     assert found, "no lazy entries found"
     for role, entry, lines in found:
         items = sub_items(lines, entry["line"])
-        assert any(item.startswith("- Covers:") for item in items), (role, entry["path"])
-        assert any(item.startswith("- Trigger:") for item in items), (role, entry["path"])
+        covers, trigger = (any(item.startswith(f"- {what}:") for item in items) for what in ("Covers", "Trigger"))
+        # Every role reads its whole list at each start, so a team's lists keep to the trigger
+        # when the name of the file says what it covers. An index of the cache can do without a
+        # trigger: it names its skills, and opens when somebody names one of them.
+        in_a_team = is_a_teams(registry(PKG_ROOT)[role]["path"])
+        assert covers or in_a_team, (role, entry["path"])
+        assert trigger or (in_a_team and covers and entry["path"].endswith("/INDEX.md")), (role, entry["path"])
         assert (PKG_ROOT / entry["path"]).exists(), (role, entry["path"])
 
 

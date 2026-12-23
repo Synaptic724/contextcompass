@@ -79,6 +79,7 @@ context_compass/
   agent_onboarding/
     default/                    ships with the package, replaced on upgrade
       new/  general/  engineer/  design_engineer/  platform_engineer/
+      architect/  project_manager/        for a team of four roles
       qa_engineer/  security_engineer/  story_designer/  story_novel_artist/
       researcher/  draft_writer/  developmental_editor/  line_copy_editor/
       continuity_fact_checker/  proofreader/
@@ -233,6 +234,8 @@ wins.
 - `general`
 - `engineer`
 - `design_engineer`
+- `architect` (only in a team)
+- `project_manager` (only in a team)
 - `platform_engineer`
 - `qa_engineer`
 - `security_engineer`
@@ -271,7 +274,12 @@ It does not enumerate roles and is never consulted to resolve one.
 - `workflow` for ticket microcycle behavior,
 - `artifacts` for artifact retention rules,
 - `documentation_format` for line length and evidence formatting,
-- `reading` for read-window and chunking limits.
+- `reading` for read-window and chunking limits,
+- `team`, `design` and `dev_cycle` for a team of four roles, which is off until the
+  owner says yes,
+- `skills` for how much a team's role reads at the start,
+- `private_details` for the folder outside every repository that holds what a
+  team's documents must not name, such as hostnames.
 
 There is no stored active role. Role selection is per agent, per session, so
 several agents can hold different roles in the same repository at once.

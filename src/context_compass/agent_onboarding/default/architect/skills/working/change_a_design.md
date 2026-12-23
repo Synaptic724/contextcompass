@@ -1,0 +1,53 @@
+# Change a design
+
+Purpose
+- Change what the design says in every place that rests on it, so that nobody goes on building or testing the old promise.
+
+Use it when
+- Something has to change in a design that exists: a wish, a number, an answer from the owner, or a line that turned out wrong.
+- Two lines of the design can't both be true.
+- The owner has edited the design themselves.
+
+Open first
+- The ticket, the lines that it names, and the decision behind them.
+- When the change reaches several parts, or can't be taken back: "What to write in the design" and "An open design change" in `cache/describing/design_models_and_patches.md`. When stored data changes, or something that others use: `subjects/changing_what_exists.md`.
+
+Steps
+1. Would a sentence in the design become false? If not, it's no design change. Something new that leaves every line true goes into its entry, marked "not built yet". A value that is a setting just gets its new value. When that value was promised to somebody, the owner says yes, and it's written down.
+2. List every line that would become false. Search for the words first, and then for the rule in other words: the first page, the goals, the parts, the paths and the decisions in the HLD and the SDDs, "What holds everywhere", every entry, and the checks with their expected results. This list is the change.
+3. Ask a developer for every way in the code that does the thing, such as every way to cancel an order. A way that nobody names keeps the old rule.
+4. Look for what gets missed most often:
+   - a second rule about time that collides with the new one
+   - a new state that an old rule or an old check doesn't know
+   - something that arrives late, when things have moved on
+   - something that arrives twice
+   - private data that now goes out to somebody
+5. Say from which day it counts. What happens to the records that are there, and to work that is under way? An old booking doesn't get the new rule by accident.
+6. Get the yes. What somebody was promised, or what they see, is the owner's. Show them the old line, the new line, and a case that ends differently. How a promise is kept is yours. Until the yes, the old version counts, and no document changes.
+7. Then change all of it in one commit: the decision with its reason, the HLD or the SDD, the entries with "not built yet", the checks, the indexes, and the version at the top. That one rises only when the owner has agreed to something new. What you settled yourself gets your name and the day. With no HLD yet, the ticket with the owner's answer is the record.
+8. Put the list of lines on the ticket. A message goes to whoever has the next turn, and to those who are working right now on something that rests on these lines. The others find it there. The project manager holds only the pieces that rest on them, and you say on each of those tickets: go on, change the plan, or stop. The design engineer compares, and corrects any open patch.
+
+When two lines contradict each other
+- The newer one doesn't win by itself. Who agreed to which, and for which case? Often each is right for another case, and the lines only have to name it. When both were promised, the owner decides.
+
+When the owner has answered a question
+- In your chat or on a decision ticket, that's their yes to the answer, and not to your new wording, which they haven't seen. Mark the decision as theirs, with the day. Mark what you settled around it as yours, with the reason. Show them the sentences that are new the next time you talk.
+
+When the owner has edited the text
+- That's their yes to these lines, and nothing else. Start at step 2 with what they wrote, and tell them what it changes elsewhere.
+
+When a wish reaches several parts
+- It gets no document of its own. Its ticket holds the whole while it's open. Afterward, the path stands in section 5 of the HLD, the rule stands with the part that decides, and each entry has its own lines.
+
+Write down
+- The design change ticket, with the list. A small change stays on the pushback or the decision that it came from.
+
+Stop when
+- It's doing harm now. That's an incident, and the design comes afterward.
+- What the owner wants and what can be built don't fit together. Keep both positions with their reasons on the ticket, and look for a way that fits both. When there is none, say so once, and the owner decides.
+- The change is more than a few lines. Then hold the conversation for that part first (`working/hold_the_design_conversation.md`).
+
+Done when
+- No line in the design still says the old thing, except a decision that is marked as replaced.
+- Every open ticket that rested on it says what happens to it.
+- The records from before and the work under way have an answer.

@@ -6,11 +6,16 @@ import pathlib
 import re
 import json
 
+from team_setting import TEAM_ROLES, TEAM_STATES, TeamSettingError, team_from_yaml
 from ticket_backend import BACKENDS, backend_from_yaml, BackendConfigError
 
 
 class RouteError(ValueError):
     """A declaration cannot safely establish a reading route."""
+
+
+class RoleNeedsATeam(RouteError):
+    """A role that only works in a team, in a project that has none."""
 
 
 GENERAL = "agent_onboarding/default/general/"
@@ -31,6 +36,7 @@ READING_MODES = ("lean", "full")
 # Each heading prefix maps to every (dimension, value) pair that must hold.
 # `boards` is derived from the ticket backend: only github_issues keeps the
 # boards on GitHub; every other backend uses the local board files.
+ENTRY_IN_A_TEAM = ENTRY[:3]          # the team's list for `general` says what counts in place of the rest
 CONDITIONS = {
     "local backend": (("ticket", "local"),),
     "github codex plugin": (("ticket", "github_codex_plugin"),),
@@ -40,6 +46,7 @@ CONDITIONS = {
     "codex mcp communication": (("communication", "codex_mcp"),),
     "claude internal communication": (("communication", "claude_internal_communication"),),
 }
+TEAM_LIST = "TEAM_SKILLS.MD"
 
 
 def boards_for(ticket: str) -> str:
@@ -80,7 +87,17 @@ def registry(root: pathlib.Path) -> dict:
             raise RouteError("Expected the six-column role registry contract")
         name, path, parent, user_defined, selectable, readme = cells
         path = relative_path(root, path)
-        if not re.fullmatch(r"[A-Za-z0-9_-]+", name) or name.casefold() in {x.casefold() for x in result}:
+        twin = next((other for other in result if other.casefold() == name.casefold()), None)
+        # A project may have a role of its own under the name of one that only a team uses.
+        # The project's own counts, and `chain` refuses it once a team is on.
+        in_place_of = None
+        if twin and path in TEAM_ROLES:
+            result[twin]["in_place_of"] = path
+            continue
+        if twin and result[twin]["path"] in TEAM_ROLES:
+            in_place_of = result.pop(twin)["path"]
+            twin = None
+        if twin or not re.fullmatch(r"[A-Za-z0-9_-]+", name):
             raise RouteError(f"Invalid or duplicate registered role: {name}")
         if path.casefold() in paths:
             raise RouteError(f"Roles share an ambiguous skills entrypoint: {path}")
@@ -89,7 +106,8 @@ def registry(root: pathlib.Path) -> dict:
         paths.add(path.casefold())
         result[name] = {"path": path, "parent": None if parent == "-" else parent,
                         "reads_readme": readme == "yes", "user_defined": user_defined == "yes",
-                        "selectable_after_onboarding": selectable == "yes", "line": number}
+                        "selectable_after_onboarding": selectable == "yes", "line": number,
+                        "in_place_of": in_place_of}
     if not result:
         raise RouteError("The role registry is empty")
     return result
@@ -163,11 +181,17 @@ def manifest(root: pathlib.Path, path: str) -> dict:
                  "condition": current["condition"], "if_exists": current["if_exists"]}
         entries.append(entry)
         current["paths"].append(entry["path"])
-    return {"parent": None if parents[0] == "none" else relative_path(root, parents[0]),
+    return {"path": path, "parent": None if parents[0] == "none" else relative_path(root, parents[0]),
             "entries": entries, "sections": sections}
 
 
-def chain(root: pathlib.Path, roles: dict, name: str) -> tuple[list[str], dict]:
+def chain(root: pathlib.Path, roles: dict, name: str, team: str = "off") -> tuple[list[str], dict]:
+    """The roles to read, parent first, and what each one declares.
+
+    With a team on, `TEAM_SKILLS.MD` in a role's folder takes the place of its
+    `SKILLS.MD` when there is one. That list names its own parent: the registry has
+    the one that every project starts with.
+    """
     order, manifests, visiting = [], {}, set()
 
     def visit(role):
@@ -177,11 +201,23 @@ def chain(root: pathlib.Path, roles: dict, name: str) -> tuple[list[str], dict]:
             raise RouteError(f"Role inheritance cycle at {role}")
         visiting.add(role)
         row = roles[role]
-        value = manifest(root, row["path"])
-        parent = row["parent"]
-        expected = roles[parent]["path"] if parent in roles else None
-        if parent and parent not in roles or value["parent"] != expected:
-            raise RouteError(f"Registry and inheritance header disagree for {role}")
+        if team == "off" and row["path"] in TEAM_ROLES:
+            raise RoleNeedsATeam(f"The {role} role works in a team: set team.enabled to true")
+        if team == "on" and row["in_place_of"]:
+            raise RouteError(f"A team needs its own {role} role, and the project has one of its own under that "
+                             "name: rename the project's, or set team.enabled to false")
+        for_a_team = str(pathlib.PurePosixPath(row["path"]).with_name(TEAM_LIST))
+        if team == "on" and (root / for_a_team).is_file():
+            value = manifest(root, for_a_team)
+            parent = next((other for other, entry in roles.items() if entry["path"] == value["parent"]), None)
+            if value["parent"] and parent is None:
+                raise RouteError(f"{for_a_team} inherits from a role that is not registered: {value['parent']}")
+        else:
+            value = manifest(root, row["path"])
+            parent = row["parent"]
+            expected = roles[parent]["path"] if parent in roles else None
+            if parent and parent not in roles or value["parent"] != expected:
+                raise RouteError(f"Registry and inheritance header disagree for {role}")
         if parent:
             visit(parent)
         visiting.remove(role)
@@ -258,16 +294,28 @@ def configured_reading_mode(root: pathlib.Path) -> str:
     return value
 
 
+def configured_team(root: pathlib.Path) -> str:
+    """Return `on` or `off` for `team.enabled`; `ask` and a missing block count as `off`."""
+    try:
+        return team_from_yaml(read_text(root, "config/context_compass_config.yaml"))
+    except TeamSettingError as exc:
+        raise RouteError(f"Cannot resolve the team setting: {exc}") from exc
+
+
 def requirements(root, roles, name, ticket, communication, event, special_paths, resolved=None,
-                 reading_mode="lean"):
+                 reading_mode="lean", team="off"):
     if reading_mode not in READING_MODES:
         raise RouteError(f"Unsupported reading mode: {reading_mode}")
-    order, manifests = resolved or chain(root, roles, name)
+    if team not in TEAM_STATES:
+        raise RouteError(f"Unsupported team selection: {team}")
+    order, manifests = resolved or chain(root, roles, name, team)
     entry_text = read_text(root, "AGENTS.MD")
     def locate(label):
         return next((i for i, line in enumerate(entry_text.splitlines(), 1) if line.startswith(label)), None)
+    in_a_team = any(value["path"] == GENERAL + TEAM_LIST for value in manifests.values())
     required = [{"path": path, "reason": "Runtime entrypoint", "source": "AGENTS.MD",
-                 "line": locate("## Onboarding Gate"), "state": "baseline", "if_exists": False} for path in ENTRY]
+                 "line": locate("## Onboarding Gate"), "state": "baseline", "if_exists": False}
+                for path in (ENTRY_IN_A_TEAM if in_a_team else ENTRY)]
     if event == "reonboard":
         required.append({"path": GENERAL + "skills/compaction_requirements.md",
                          "reason": "Recovery entrypoint", "source": "AGENTS.MD", "line": locate("## Compaction Directive"),
@@ -283,13 +331,13 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
     optional, sections = [], []
     for role in order:
         row, value = roles[role], manifests[role]
-        required.append({"path": row["path"], "reason": f"Role manifest: {role}",
+        required.append({"path": value["path"], "reason": f"Role manifest: {role}",
                          "source": "SKILLS.MD", "line": row["line"], "state": "baseline", "if_exists": False})
         if row["reads_readme"]:
             required.append({"path": str(pathlib.PurePosixPath(row["path"]).parent / "README.md"),
                              "reason": f"Registry README policy: {role}", "source": "SKILLS.MD",
                              "line": row["line"], "state": "baseline", "if_exists": False})
-        sections += [dict(section, source=row["path"]) for section in value["sections"]
+        sections += [dict(section, source=value["path"]) for section in value["sections"]
                      if section["state"] != "baseline"]
         for entry in value["entries"]:
             condition = entry.get("condition")

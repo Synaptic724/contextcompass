@@ -8,6 +8,8 @@
   - general
   - engineer
   - design_engineer
+  - architect
+  - project_manager
   - user_defined/*
 - Default Roles:
 - Trigger:

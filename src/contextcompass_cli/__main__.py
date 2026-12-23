@@ -82,6 +82,7 @@ def cmd_init(args: argparse.Namespace) -> int:
     n = sum(1 for p in target.rglob("*") if p.is_file())
     print(f"CREATED: {target}")
     print(f"  {n} files, version {__version__}")
+    print("  A team of four roles is part of it, and off: `team.enabled` in the config switches it on.")
     print()
     print("Next:")
     print(f"  1. Point your agent at {INSTALL_DIRNAME}/AGENTS.MD and ask it to onboard")
@@ -139,7 +140,7 @@ def cmd_version(args: argparse.Namespace) -> int:
 def cmd_token_report(args: argparse.Namespace) -> int:
     argv = ["--root", str(args.install.resolve()), "--encoding", args.encoding,
             "--event", args.event, "--max-file-bytes", str(args.max_file_bytes)]
-    for name in ("role", "ticket_backend", "communication_backend", "reading_mode", "out_dir"):
+    for name in ("role", "ticket_backend", "communication_backend", "reading_mode", "team", "out_dir"):
         value = getattr(args, name)
         if value is not None:
             argv.extend(["--" + name.replace("_", "-"), str(value)])
@@ -204,6 +205,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--event", choices=("onboard", "reonboard"), default="onboard")
     p.add_argument("--reading-mode", choices=("lean", "full"),
                    help="lean loads lazy entries by trigger; full reads them up front; default: config")
+    p.add_argument("--team", choices=("off", "on"),
+                   help="read the lists as a project with or without a team of roles; default: config")
     p.add_argument("--encoding", default="o200k_base")
     p.add_argument("--max-file-bytes", type=int, default=10 * 1024 * 1024)
     p.add_argument("--out-dir", type=pathlib.Path, help="write report.md, report.json and files.csv")

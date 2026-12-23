@@ -39,6 +39,23 @@ transport. If GitHub refuses, raise it to your owner.
 4. After an upgrade, replace each board's text with the new template. Leave the
    comments alone.
 
+## With a team
+
+1. Create the labels of the team's ticket forms: `cc-design-change`,
+   `cc-design-session`, `cc-recover-design`, `cc-docs-request`,
+   `cc-health-check`, `cc-map-system`, `cc-design-ticket`, `cc-pushback`,
+   `cc-try-out`, `cc-close-out`, `cc-incident`, `cc-owner-decision`, `cc-plan`,
+   `cc-problem`, `cc-release`, `cc-replan` and `cc-service`. GitHub leaves out a
+   label that doesn't exist.
+2. When the owner wants to open such tickets on GitHub themselves, copy the forms
+   from `templates/issues/` into `.github/ISSUE_TEMPLATE/`.
+3. After an upgrade, the project manager refreshes the header and the text of both
+   boards. While it isn't awake, the first agent that sees the old version does, and
+   claims the header issue before that. Nobody changes the text of a board at any
+   other time.
+4. When a team is switched on in a project that is already running, each agent takes its
+   own comment off the Plan Board, as soon as the project manager's stands there.
+
 ## Agent issue
 
 Only with the `mailbox` transport, where it is your inbox. At your first check-in,

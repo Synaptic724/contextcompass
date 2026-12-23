@@ -191,6 +191,18 @@ class TestUnmigratedBoards:
         assert "| work_item | status | owner |" in text
         assert "| system_doc_recomposition | in_progress |" in text, "rows preserved"
 
+    @pytest.mark.parametrize("eol", [b"\n", b"\r\n"])
+    def test_a_migrated_board_keeps_its_line_ends(self, legacy_install, eol):
+        install, new = legacy_install
+        board = install / "attention_board.md"
+        board.write_bytes(board.read_bytes().replace(b"\n", eol))
+
+        res = run_tool(MIGRATE, "--install", install, "--new", new, "--apply")
+        assert res.returncode == 0, res.stdout
+        after = board.read_bytes()
+        assert b"BEGIN USER-DEFINED" in after, "the board was not migrated, so this shows nothing"
+        assert after == after.replace(b"\r\n", b"\n").replace(b"\n", eol)
+
     def test_migration_does_not_carry_the_old_table_scaffolding(self, legacy_install):
         """The new board supplies its own header and separator. Carrying the old
         ones puts a second `| --- | --- |` inside the region, which renders as a

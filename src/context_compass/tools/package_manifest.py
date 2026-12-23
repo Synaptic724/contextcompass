@@ -73,6 +73,10 @@ MANIFEST_VERSION = "1.0.0"
 # reads an old manifest fine; an old tool cannot be taught a format that did not
 # exist when it shipped. So bumping this major is a breaking change for every
 # install still on an older package, and the error says exactly that.
+#
+# One column more, one less or another order is a new major, even if it looks
+# compatible. Tools up to 2.24.1 skip every row that does not have three cells, so
+# they would see an empty list and sweep the whole install.
 SUPPORTED_MANIFEST_MAJORS = frozenset({"1"})
 
 
@@ -309,6 +313,24 @@ def parse(text: str) -> dict[str, tuple[str, str]]:
         if len(cells) == 3 and len(cells[2]) == 64:
             entries[cells[0]] = (cells[1], cells[2])
     return entries
+
+
+def check_manifest_whole(text: str, source: str) -> str | None:
+    """None if every file this manifest counts can be read, else a message.
+
+    For a manifest that decides what gets deleted. Whatever is not on it is swept,
+    so a row that `parse` skips is not a small gap: it is a file that disappears.
+    """
+    counted = next((line.split("|")[2].strip() for line in text.splitlines()
+                    if line.startswith("| files |")), None)
+    read = len(parse(text))
+    if read and counted in (None, str(read)):
+        return None
+    return (f"the list of files in {source} cannot be read whole: it counts "
+            f"{counted or 'no'} files, and these tools can read {read}.\n"
+            f"  Every file that is not on the list would be deleted, so nothing was "
+            f"changed. The manifest\n  is damaged, or newer than these tools. Get the "
+            f"package again, or use the tools that came with it.")
 
 
 def main() -> int:

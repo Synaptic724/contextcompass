@@ -144,6 +144,9 @@ python context_compass/tools/package_manifest.py --root context_compass --check
    recovery reminder to your tool's custom instructions as described below. If
    you skip that setup, remind the agent yourself.
 
+Context Compass assumes a context window of at least 1M tokens. In Claude Code, type
+`/autocompact 1m` once, because its own default compacts much earlier.
+
 ### Set up recovery once
 
 During onboarding, the agent checks whether your personal custom instructions
@@ -345,6 +348,23 @@ where an upgrade keeps it, and create the `SKILLS.MD` it points to.
 | `qa_engineer` | `engineer` | test strategy, quality gates, release signoff |
 | `security_engineer` | `engineer` | threat modeling, security review, hardening |
 
+### A team of four roles
+
+Several Claude Code agents can work on one project as a team. It is off until you say
+yes: set `team.enabled: true` in the config, or let the first agent ask you. It asks
+once, and tells you what a team gives you and what it costs.
+
+| role | extends | what it does in a team |
+| --- | --- | --- |
+| `architect` | `general` | works the design out with you, and checks each plan against it |
+| `design_engineer` | `general` in a team | keeps the documents about the code true; the architect designs |
+| `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
+| `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
+
+A team needs `github_issues` and `claude_internal_communication`, at least four agents
+that run at the same time, and more tokens. Its roles, skills and ticket forms are part
+of every install, and nobody reads them while the team is off.
+
 ### Fiction and editorial roles
 
 | role | extends | choose it for |
@@ -478,6 +498,9 @@ alone. Notable keys:
 | `workflow.note_behavior.*` | append-only notes, required evidence ranges, per-ticket focus |
 | `artifacts.*` | store root, disposition defaults, ticket-link requirements |
 | `reading.read_loc_max` | chunk size for manual reads of large documents |
+| `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
+| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods and cycles agents may offer |
+| `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 
 Config is merged key by key on upgrade. New keys arrive with their comments; a
 value you set is never reset.
@@ -703,7 +726,7 @@ tooling is built around not destroying that work.
   mismatch rather than returning confidently wrong content.
 - **Regression tests, plus mutation testing.** A green suite is equally consistent with
   "the code is correct" and "the tests assert nothing", so
-  `tests/mutation_check.py` applies 49 deliberate defects and requires at least
+  `tests/mutation_check.py` applies over 50 deliberate defects and requires at least
   one test to fail for each. Several survived their first run; each named a real
   gap.
 

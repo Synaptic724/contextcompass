@@ -66,18 +66,22 @@ import hashlib
 import pathlib
 import re
 import sys
+from collections.abc import Collection
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from package_manifest import (  # noqa: E402
-    MANIFEST_NAME, parse, is_permissive, check_manifest_compatible,
+    MANIFEST_NAME, parse, is_permissive, check_manifest_compatible, check_manifest_whole,
     sha_bytes, detect_eol, apply_eol,
 )
 from cleanup_context_compass import (  # noqa: E402
     swap_managed, carry_project_text, orphaned_user_regions, user_regions,
+    roles_in_the_way, taken_role_message, yielding_roles,
 )
+from team_setting import TeamSettingError  # noqa: E402
 
 
-def conform_text(new_bytes: bytes, install_path: pathlib.Path) -> tuple[bytes, list[str], list[str]]:
+def conform_text(new_bytes: bytes, install_path: pathlib.Path,
+                 yielding: Collection[str] = ()) -> tuple[bytes, list[str], list[str]]:
     """The new version's file, with the install's user regions carried across.
 
     Returns (bytes_to_write, carried_names, orphaned_names). Binary or undecodable
@@ -91,7 +95,7 @@ def conform_text(new_bytes: bytes, install_path: pathlib.Path) -> tuple[bytes, l
     except (UnicodeDecodeError, ValueError):
         return new_bytes, [], []
     try:
-        merged, carried = carry_project_text(incoming, current, install_path.parent)
+        merged, carried = carry_project_text(incoming, current, install_path.parent, yielding)
         orphaned = orphaned_user_regions(incoming, current)
     except ValueError:
         # An unterminated region means we cannot tell where the install's text
@@ -105,6 +109,15 @@ def conform_text(new_bytes: bytes, install_path: pathlib.Path) -> tuple[bytes, l
 # as 300 local edits - see the note on `normalize_eol` there. Defining a second
 # copy is how the two tools would drift into disagreeing about what "changed"
 # means, which is the one thing the three-hash rule cannot survive.
+
+
+def can_be_written(path: pathlib.Path) -> bool:
+    """False while another program holds the file, or when it is write-protected."""
+    try:
+        with path.open("r+b"):
+            return True
+    except OSError:
+        return False
 
 
 def top_level_keys(yaml_text: str) -> dict[str, tuple[int, int]]:
@@ -121,7 +134,9 @@ def top_level_keys(yaml_text: str) -> dict[str, tuple[int, int]]:
     out: dict[str, tuple[int, int]] = {}
     for idx, (i, key) in enumerate(starts):
         end = starts[idx + 1][0] if idx + 1 < len(starts) else len(lines)
-        while end > i + 1 and lines[end - 1].strip() == "":
+        # What stands between two blocks explains the lower one, so it isn't part of this block.
+        while end > i + 1 and (lines[end - 1].strip() == ""
+                               or idx + 1 < len(starts) and lines[end - 1].startswith("#")):
             end -= 1
         out[key] = (i, end)
     return out
@@ -138,14 +153,12 @@ def merge_config(current: str, new: str) -> tuple[str, list[str], list[str]]:
     for key, (s, e) in new_keys.items():
         if key not in cur_keys:
             block = "\n".join(new_lines[s:e])
-            # carry the comment block immediately above the key
+            # carry everything between the block above and the key, as it stands there
             lead = s
             while lead > 0 and (new_lines[lead - 1].startswith("#")
                                 or new_lines[lead - 1].strip() == ""):
                 lead -= 1
-                if new_lines[lead].strip() == "" and lead < s - 1:
-                    break
-            comment = "\n".join(new_lines[lead:s]).strip("\n")
+            comment = "\n".join(new_lines[lead:s]).lstrip("\n")
             additions.append((comment + "\n" + block) if comment else block)
             added.append(key)
     for key in cur_keys:
@@ -196,11 +209,25 @@ def main() -> int:
         return 2
 
     incoming_text = (new / MANIFEST_NAME).read_text(encoding="utf-8")
-    problem = check_manifest_compatible(incoming_text, f"--new {new}")
+    problem = (check_manifest_compatible(incoming_text, f"--new {new}")
+               or check_manifest_whole(incoming_text, f"--new {new}"))
     if problem:
         print(f"ERROR: {problem}")
         return 2
     incoming = parse(incoming_text)
+
+    # Both checks come before the plan, so neither can leave a half-changed install.
+    try:
+        yielding = yielding_roles(install)
+    except TeamSettingError as exc:
+        print(f"ERROR: the config of {install}: {exc}")
+        return 2
+    taken = roles_in_the_way(new, install, yielding)
+    if taken:
+        print(taken_role_message(taken))
+        if not yielding:
+            print("  Without a team the project keeps its own: that is `team.enabled: false`.")
+        return 2
 
     # An install predating the manifest has no shipped hashes, so for every file
     # that differs we cannot tell a local edit from an upstream change. Every
@@ -299,7 +326,8 @@ def main() -> int:
             except (UnicodeDecodeError, ValueError):
                 migrated = False
             if migrated:
-                (live_conform if cur_sha != new_sha else skip).append(rel)
+                conformed = conform_text((new / rel).read_bytes(), p, yielding)[0]
+                (skip if sha_bytes(conformed) == cur_sha else live_conform).append(rel)
                 continue
             _, ch = swap_managed(p.read_text(encoding="utf-8"),
                                  (new / rel).read_text(encoding="utf-8"))
@@ -360,7 +388,7 @@ def main() -> int:
     for rel in replace + added + conflict + live_conform:
         if not (install / rel).is_file() or not (new / rel).is_file():
             continue
-        _, c, o = conform_text((new / rel).read_bytes(), install / rel)
+        _, c, o = conform_text((new / rel).read_bytes(), install / rel, yielding)
         if c:
             would_carry.append((rel, c))
         if o:
@@ -406,9 +434,9 @@ def main() -> int:
     if would_orphan:
         print(f"  ORPHAN   {len(would_orphan):>5}  user regions this version no longer offers "
               f"- NOT carried")
-        for rel, names in would_orphan[:8]:
+        for rel, names in would_orphan:
             print(f"    orphan   {rel}: {', '.join(names)}")
-    for rel in conflict[:15]:
+    for rel in conflict:                       # all of them: each one loses its edit
         print(f"    conform  {rel}")
     for rel in keep[:10]:
         print(f"    keep     {rel}")
@@ -438,13 +466,27 @@ def main() -> int:
         return 0
 
     conform = not args.preserve_local
+
+    # Try every file first. An upgrade that stops in the middle leaves a mixture behind.
+    written = replace + live_conform + (conflict if conform else []) + [rel for rel, _ in blocks]
+    written += [cfg[0]] if cfg and cfg[2] else []
+    held = [rel for rel in [*written, MANIFEST_NAME]
+            if (install / rel).is_file() and not can_be_written(install / rel)]
+    if held:
+        print()
+        print(f"ERROR: {len(held)} file(s) cannot be written, so nothing was changed. Another program may hold")
+        print("       them, such as an editor or a running agent. Run this again once they are free:")
+        for rel in held:
+            print(f"    held     {rel}")
+        return 2
+
     carried_report: list[tuple[str, list[str]]] = []
     orphan_report: list[tuple[str, list[str]]] = []
     for rel in replace + added + live_conform + (conflict if conform else []):
         src, dst = new / rel, install / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         eol = detect_eol(dst)          # BEFORE the write - the file is about to change
-        payload, carried, orphaned = conform_text(src.read_bytes(), dst)
+        payload, carried, orphaned = conform_text(src.read_bytes(), dst, yielding)
         if carried:
             carried_report.append((rel, carried))
         if orphaned:
@@ -458,7 +500,7 @@ def main() -> int:
         p = install / rel
         merged, _ = swap_managed(p.read_text(encoding="utf-8"),
                                  (new / rel).read_text(encoding="utf-8"))
-        p.write_bytes(merged.encode("utf-8"))
+        p.write_bytes(apply_eol(merged.encode("utf-8"), detect_eol(p)))
 
     swept = 0
     if not args.keep_retired:
@@ -482,9 +524,11 @@ def main() -> int:
     if cfg:
         rel, merged, a, _ = cfg
         if a:
-            (install / rel).write_bytes(merged.encode("utf-8"))
+            p = install / rel
+            p.write_bytes(apply_eol(merged.encode("utf-8"), detect_eol(p)))
 
-    (install / MANIFEST_NAME).write_bytes((new / MANIFEST_NAME).read_bytes())
+    p = install / MANIFEST_NAME
+    p.write_bytes(apply_eol((new / MANIFEST_NAME).read_bytes(), detect_eol(p)))
 
     print()
     print(f"APPLIED: replaced {len(replace)}, added {len(added)}, "
@@ -501,7 +545,7 @@ def main() -> int:
         print(f"         {len(orphan_report)} file(s) hold a user region this version no")
         print("         longer offers. NOT carried, and the old file is gone - recover from")
         print("         version control if you need it:")
-        for rel, names in orphan_report[:10]:
+        for rel, names in orphan_report:
             print(f"           {rel}: {', '.join(names)}")
     if conflict and not conform:
         print("         Edited package files were NOT changed (--preserve-local).")
@@ -514,4 +558,10 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except OSError as exc:               # a file that was free a moment ago, or a full disk
+        print(f"ERROR: {exc.filename or 'the disk'}: {exc.strerror or exc}")
+        print("       The upgrade may have stopped in the middle. Nothing of yours is lost: run the")
+        print("       same upgrade again once that is settled, and it goes on from there.")
+        raise SystemExit(1) from None

@@ -8,6 +8,7 @@ the table gets its own test.
 from __future__ import annotations
 
 import shutil
+import stat
 
 import pytest
 
@@ -108,6 +109,20 @@ class TestTruthTable:
         remanifest(newpkg, "2.0.0")
         res = run_tool(UPDATER, "--install", install, "--new", newpkg, "--check")
         assert "conform  tools/thing.py" in res.stdout
+
+    def test_every_conformed_file_is_named_however_many(self, install, newpkg):
+        """A list that stops early looks complete, and the rest loses its edits unannounced."""
+        rels = [f"agent_onboarding/default/engineer/skills/many_{i:02}.md" for i in range(20)]
+        for rel in rels:
+            write(install / rel, "# shipped\n")
+        remanifest(install, "1.0.0")
+        for rel in rels:
+            write(install / rel, "# mine\n")
+            write(newpkg / rel, "# v2\n")
+        remanifest(newpkg, "2.0.0")
+
+        res = run_tool(UPDATER, "--install", install, "--new", newpkg, "--check")
+        assert [rel for rel in rels if f"    conform  {rel}\n" not in res.stdout] == []
 
 
 class TestNewAndRetiredFiles:
@@ -212,6 +227,24 @@ class TestLiveAndConfig:
         assert "enforce: false" in merged, "the user's value stands"
         assert "new_thing:" in merged
 
+    @pytest.mark.parametrize("eol", [b"\n", b"\r\n"])
+    def test_what_an_upgrade_rewrites_keeps_its_line_ends(self, install, newpkg, eol):
+        rels = ("attention_board.md", "config/context_compass_config.yaml", "MANIFEST.md")
+        for rel in rels:
+            (install / rel).write_bytes((install / rel).read_bytes().replace(b"\n", eol))
+        before = {rel: (install / rel).read_bytes() for rel in rels}
+        board, config = newpkg / rels[0], newpkg / rels[1]
+        board.write_bytes(board.read_bytes().replace(b"Read SKILLS.MD", b"V2: read SKILLS.MD"))
+        config.write_bytes(config.read_bytes() + b"\nnew_thing:\n  enabled: true\n")
+        remanifest(newpkg, "2.0.0")
+
+        res = run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply")
+        assert res.returncode == 0, res.stdout
+        for rel in rels:
+            after = (install / rel).read_bytes()
+            assert after != before[rel], f"{rel} was not rewritten, so this shows nothing"
+            assert after == after.replace(b"\r\n", b"\n").replace(b"\n", eol), rel
+
 
 class TestContract:
     def test_refuses_without_apply_or_check(self, install, newpkg):
@@ -225,6 +258,51 @@ class TestContract:
         res = run_tool(UPDATER, "--install", install, "--new", unmanifested, "--check")
         assert res.returncode == 2
         assert "has no MANIFEST.md" in res.stdout
+
+    @pytest.mark.parametrize("damaged", [1, None], ids=["one row", "every row"])
+    def test_refuses_a_list_of_files_that_it_cannot_read_whole(self, install, newpkg, damaged):
+        """What is not on the list gets swept. With a fourth column in every row, the updater
+        of 2.24.1 read an empty list, called it READY, and deleted the install."""
+        remanifest(newpkg, "2.0.0")
+        manifest = newpkg / "MANIFEST.md"
+        lines = manifest.read_text(encoding="utf-8").split("\n")
+        rows = [i for i, line in enumerate(lines) if line.startswith("| `") and line.count("|") == 4]
+        for i in rows[:damaged]:
+            lines[i] += " more |"
+        manifest.write_bytes("\n".join(lines).encode("utf-8"))
+        before = {p: p.read_bytes() for p in install.rglob("*") if p.is_file()}
+
+        res = run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply")
+        assert res.returncode == 2, res.stdout
+        assert "cannot be read whole" in res.stdout
+        assert {p: p.read_bytes() for p in install.rglob("*") if p.is_file()} == before
+
+    def test_a_file_that_somebody_holds_stops_it_before_anything_is_written(self, install, newpkg):
+        """With several agents at work, a file can be open elsewhere. An upgrade that stops in
+        the middle leaves a mixture of two versions behind."""
+        (newpkg / "AGENTS.MD").write_bytes(b"# AGENTS v2\n")
+        (newpkg / "tools" / "thing.py").write_bytes(b"print('v2')\n")
+        remanifest(newpkg, "2.0.0")
+        held = install / "tools" / "thing.py"
+        before = {p: p.read_bytes() for p in install.rglob("*") if p.is_file()}
+        held.chmod(stat.S_IREAD)
+        try:
+            res = run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply")
+        finally:
+            held.chmod(stat.S_IREAD | stat.S_IWRITE)
+        assert res.returncode == 2 and "tools/thing.py" in res.stdout, res.stdout + res.stderr
+        assert "Traceback" not in res.stderr
+        assert {p: p.read_bytes() for p in install.rglob("*") if p.is_file()} == before
+        assert run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply").returncode == 0
+
+    def test_a_board_with_rows_of_its_own_is_not_announced_when_nothing_changes(self, install, newpkg):
+        board = "<!-- BEGIN USER-DEFINED: rows -->\n{}<!-- END USER-DEFINED: rows -->\n"
+        write(newpkg / "attention_board.md", board.format(""))
+        remanifest(newpkg, "2.0.0")
+        write(install / "attention_board.md", board.format("| T-1 | mark |\n"))
+        assert run_tool(UPDATER, "--install", install, "--new", newpkg, "--apply").returncode == 0
+        assert "| T-1 | mark |" in (install / "attention_board.md").read_text()
+        assert "boards" not in run_tool(UPDATER, "--install", install, "--new", newpkg, "--check").stdout
 
     def test_refuses_a_non_package_root(self, install, tmp_path):
         res = run_tool(UPDATER, "--install", install, "--new", tmp_path, "--check")

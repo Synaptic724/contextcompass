@@ -5,6 +5,7 @@ from __future__ import annotations
 import pytest
 
 import update_context_compass as up
+from conftest import PKG_ROOT
 
 pytestmark = pytest.mark.unit
 
@@ -80,6 +81,25 @@ class TestMergeConfig:
         merged, added, _ = up.merge_config(current, new)
         assert added == ["b"]
         assert "# what b does and why you might change it" in merged
+
+    def test_several_new_keys_bring_each_comment_once(self):
+        """A block that swallows the comment above the next key brings that comment twice."""
+        current = "a:\n  x: 1\n"
+        new = current + "\n# what b does\nb:\n  y: 2\n\n# what c does,\n# in two lines\nc: {z: 3}\n"
+        merged, added, _ = up.merge_config(current, new)
+        assert added == ["b", "c"]
+        assert merged == new
+
+    def test_a_comment_apart_from_its_key_comes_once_and_whole(self):
+        """Everything between two blocks explains the lower one, also with blank lines in it."""
+        current = "a:\n  x: 1\n"
+        new = (current + "\n# what b does\n\nb:\n  y: 2\n\n# ---- c ----\n\n# what c does\n\nc: {z: 3}\n\nd: 4\n")
+        assert up.merge_config(current, new)[0] == new
+
+    def test_the_settings_for_a_team_arrive_as_the_package_writes_them(self):
+        shipped = (PKG_ROOT / "config/context_compass_config.yaml").read_text(encoding="utf-8")
+        before = shipped[:shipped.index("# Only the owner changes this block")]
+        assert up.merge_config(before, shipped)[0] == shipped
 
     def test_user_comments_and_formatting_survive_a_merge(self):
         """Reformatting someone's config is a worse outcome than not merging."""

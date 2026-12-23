@@ -145,3 +145,58 @@ reading:
   viewer_tool_read_limit: 500 # Maximum lines per view/read operation
   read_loc_max: 500 # Maximum LOC per manual chunked read operation
 
+# Only the owner changes this block and the four below it.
+# What the values mean: agent_onboarding/default/general/skills/team/settings.md
+#
+# A team of four roles: architect, design engineer, developers and a project manager.
+# true  - all required roles must be running before any agent writes code. Needs
+#         work_tracking.backend: github_issues and
+#         agent_communication.backend: claude_internal_communication.
+#         An agent that finds another value there stops and says so.
+# false - one agent or several work as they do without a team. The design and
+#         dev_cycle blocks below aren't read.
+# ask   - the first agent asks the owner once, and writes true or false here.
+#         Until then the team is off. What to tell the owner is in the file above.
+team:
+  enabled: ask
+  required_roles: # how many of each must be running; more can be added when needed
+    architect: 1
+    design_engineer: 1
+    project_manager: 1
+    engineer: 1 # or a role that is built on it
+
+# How much has to be designed before there is code, and what the architect may offer.
+# Each category answers a different question and has a mode of its own:
+# open - offer whatever fits; choose - only what is listed; locked - what is listed,
+# everywhere; none - the plain way. `names` stays empty for open and none.
+design:
+  required_before_code: part # part, whole, new_only or none
+  methodologies:
+    domain: {mode: open, names: []} # which words, rules and responsibilities belong together?
+    contracts: {mode: open, names: []} # what may the other side count on?
+    data: {mode: open, names: []} # which form keeps the result right?
+    people: {mode: open, names: []} # whose outcome changes, and how will anyone know?
+    risk: {mode: open, names: []} # which doubt has to be settled next?
+    construction: {mode: open, names: []} # which small step should shape the design next?
+  structure:
+    deployment: {mode: open, names: []} # what gets released, and what runs it?
+    code: {mode: open, names: []} # where does a feature's code live?
+    dependencies: {mode: open, names: []} # what may the business rules depend on?
+    communication: {mode: open, names: []} # how do the parts tell each other things?
+    processing: {mode: open, names: []} # how is work in steps divided?
+    extension: {mode: open, names: []} # who supplies the extras?
+
+# How the work is run: agile, waterfall and so on. The same four modes.
+dev_cycle: {mode: open, names: []}
+
+# How much of its own skills a role reads at the start, in percent. The rest opens
+# when it's needed. The cache is never read at the start, whatever this says.
+skills:
+  eager_percent: 40
+
+# With a team on, hostnames, addresses, account names and the like stay out of every
+# document, ticket, board and template, in a private repository too. This names the one
+# folder outside every repository that holds them, with a subfolder for each project.
+# Never write a value here.
+private_details:
+  folder: ~/.context_compass/private

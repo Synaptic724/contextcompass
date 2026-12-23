@@ -93,12 +93,14 @@ import argparse
 import pathlib
 import re
 import sys
+from collections.abc import Collection
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from package_manifest import (  # noqa: E402
-    MANIFEST_NAME, SKIP_DIRS, parse, check_manifest_compatible,
+    MANIFEST_NAME, SKIP_DIRS, parse, check_manifest_compatible, check_manifest_whole,
     sha_bytes, detect_eol, apply_eol,
 )
+from team_setting import TEAM_ROLES, TeamSettingError, team_from_yaml  # noqa: E402
 
 MANAGED_BEGIN = "<!-- BEGIN MANAGED: {name} -->"
 MANAGED_END = "<!-- END MANAGED: {name} -->"
@@ -238,7 +240,8 @@ def only_user_text_differs(path: pathlib.Path, digest: str) -> bool:
         return False
 
 
-def keep_added_roles(incoming: str, current: str, root: pathlib.Path) -> tuple[str, list[str]]:
+def keep_added_roles(incoming: str, current: str, root: pathlib.Path,
+                     yielding: Collection[str] = ()) -> tuple[str, list[str]]:
     """Return `incoming` with rows for the roles this install added, and their names.
 
     A role a project adds has its files in `agent_onboarding/user_defined/`, which
@@ -251,11 +254,14 @@ def keep_added_roles(incoming: str, current: str, root: pathlib.Path) -> tuple[s
     Only a row in the user-defined lane whose `SKILLS.MD` still exists is moved,
     so a default role the package retired is not brought back, and neither is a
     row left over from a role somebody deleted.
+
+    A name that `incoming` ships is the package's, unless the role behind it is in
+    `yielding`; see `yielding_roles`.
     """
     if USER_BEGIN.format(suffix=f": {ROLE_REGION}") not in incoming:
         return incoming, []
     end = next(e for name, _, e in user_regions(incoming) if name == ROLE_REGION)
-    listed = {m[1].casefold() for m in _ROLE_ROW.finditer(incoming)}
+    listed = {m[1].casefold() for m in _ROLE_ROW.finditer(incoming) if m[2] not in yielding}
     added: dict[str, str] = {}
     for m in _ROLE_ROW.finditer(current):
         name, path = m[1], m[2]
@@ -266,14 +272,66 @@ def keep_added_roles(incoming: str, current: str, root: pathlib.Path) -> tuple[s
     return incoming[:end] + "".join(added.values()) + incoming[end:], list(added)
 
 
-def carry_project_text(incoming: str, current: str, root: pathlib.Path) -> tuple[str, list[str]]:
+def yielding_roles(root: pathlib.Path) -> tuple[str, ...]:
+    """The package's roles that make room for a project's own role of the same name.
+
+    Those are the two that only work in a team, while no team is on: nobody should
+    have to rename a role for a team they don't use. Raises TeamSettingError.
+    """
+    config = root / "config/context_compass_config.yaml"
+    team = team_from_yaml(config.read_text(encoding="utf-8")) if config.is_file() else "off"
+    return () if team == "on" else TEAM_ROLES
+
+
+def taken_role_names(incoming: str, current: str, root: pathlib.Path,
+                     yielding: Collection[str] = ()) -> list[str]:
+    """Roles this install added under a name that `incoming` is about to use itself.
+
+    Both rows would end up in the registry, and a registry with two roles of one
+    name resolves neither of them: no agent could onboard. The project has to rename
+    its role first, so the caller stops before it writes anything.
+
+    A role in `yielding` takes no name; see `yielding_roles`.
+    A row in the project's own table counts even when its role is gone, because an
+    upgrade carries that table across as it is.
+    """
+    shipped = {m[1].casefold(): m[2] for m in _ROLE_ROW.finditer(incoming) if m[2] not in yielding}
+    own = "".join(current[s:e] for name, s, e in user_regions(current) if name == ROLE_REGION)
+    return sorted({m[1] for m in _ROLE_ROW.finditer(current)
+                   if m[2].startswith(ROLE_OVERLAY_ROOT) and (m[0] in own or (root / m[2]).is_file())
+                   and shipped.get(m[1].casefold(), m[2]) != m[2]})
+
+
+def roles_in_the_way(package: pathlib.Path, install: pathlib.Path, yielding: Collection[str]) -> list[str]:
+    """The names `package` would take from roles that `install` added; see `taken_role_names`."""
+    shipped, current = package / "SKILLS.MD", install / "SKILLS.MD"
+    if not (shipped.is_file() and current.is_file()):
+        return []
+    try:
+        return taken_role_names(shipped.read_text(encoding="utf-8"), current.read_text(encoding="utf-8"),
+                                install, yielding)
+    except ValueError:
+        return []                        # a region without an end; the file is conformed whole, and named
+
+
+def taken_role_message(names: list[str]) -> str:
+    """What to do about roles whose names the package now uses. Nothing was changed yet."""
+    return (f"ERROR: the package needs {', '.join(f'`{n}`' for n in names)}, and SKILLS.MD already has a role of\n"
+            f"  the project's own under {'that name' if len(names) == 1 else 'each of those names'}.\n"
+            f"  Nothing was changed. Rename the project's own first: its folder under\n"
+            f"  {ROLE_OVERLAY_ROOT}, the paths inside its files, and its row in SKILLS.MD.\n"
+            f"  If nobody uses it any more, take the row out. Then run this again.")
+
+
+def carry_project_text(incoming: str, current: str, root: pathlib.Path,
+                       yielding: Collection[str] = ()) -> tuple[str, list[str]]:
     """Return `incoming` with everything in `current` that belongs to the project.
 
     The one definition of that, used by an upgrade and by a repair, so the two
     cannot disagree about what is the project's to keep.
     """
     merged, carried = carry_user_regions(incoming, current)
-    merged, roles = keep_added_roles(merged, current, root)
+    merged, roles = keep_added_roles(merged, current, root, yielding)
     return merged, carried + [f"role {name}" for name in roles]
 
 
@@ -340,11 +398,22 @@ def main() -> int:
         return 2
 
     manifest_text = man_path.read_text(encoding="utf-8")
-    problem = check_manifest_compatible(manifest_text, str(man_path))
+    problem = (check_manifest_compatible(manifest_text, str(man_path))
+               or check_manifest_whole(manifest_text, str(man_path)))
     if problem:
         print(f"ERROR: {problem}")
         return 2
     manifest = parse(manifest_text)
+    try:
+        yielding = yielding_roles(target)
+    except TeamSettingError as exc:
+        print(f"ERROR: the config of {target}: {exc}")
+        return 2
+    if args.mode == "repair":
+        taken = roles_in_the_way(reference, target, yielding)
+        if taken:
+            print(taken_role_message(taken))
+            return 2
     reset_roots = sorted({p.split("/")[0] + "/" for p, (c, _) in manifest.items()
                           if c == "RESET" and "/" in p})
 
@@ -496,7 +565,7 @@ def main() -> int:
         if not reset_mode and dst.is_file():
             try:
                 raw = carry_project_text(raw.decode("utf-8"), dst.read_text(encoding="utf-8"),
-                                         dst.parent)[0].encode("utf-8")
+                                         dst.parent, yielding)[0].encode("utf-8")
             except (UnicodeDecodeError, ValueError):
                 pass                     # not text, or a broken region: restore it whole
         dst.write_bytes(apply_eol(raw, detect_eol(dst)))
@@ -505,7 +574,7 @@ def main() -> int:
         p = target / rel
         new, _ = swap_managed(p.read_text(encoding="utf-8"),
                               (reference / rel).read_text(encoding="utf-8"))
-        p.write_bytes(new.encode("utf-8"))
+        p.write_bytes(apply_eol(new.encode("utf-8"), detect_eol(p)))
 
     # Prune only where this run actually removed something, and never fail the
     # whole operation on one undeletable directory.

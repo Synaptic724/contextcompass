@@ -27,6 +27,10 @@ uv run contextcompass version
 increment it for an ordinary package change. The manifest's `package_version`
 must match `__version__` and the distribution version.
 
+A new column in the list of files, one less, or another order is a new major
+`manifest_version`. Updaters up to 2.24.1 skip rows they cannot read and delete every
+file that is not on the list. A new major is the only thing that stops them.
+
 Keep local or unreleased version numbers out of examples that tell people to
 install from PyPI. A pin must refer to a published release. Human-facing release
 notes should explain new features, fixes, compatibility, and any action users

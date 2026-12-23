@@ -261,6 +261,8 @@ Before moving a ticket to a completed folder:
       artifacts were produced.
 
 ### When a task changes architecture or components
+With a team on, this is the design engineer's work: hand it over on the ticket.
+
 If a ticket modifies system behavior, make a small doc update as part of the same change:
 - Update `system_docs/src_architecture.md` when system boundaries/boot/ownership/invariants change.
 - Update `system_docs/src_components.md` when ownership, wiring, registries, or call flows change.

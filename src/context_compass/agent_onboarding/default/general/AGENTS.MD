@@ -32,6 +32,9 @@ Project replacements/waivers resolved in the Project Instructions Bootstrap
 scope; later baseline MUST statements do not reinstate overridden requirements.
 They are not optional references or soft suggestions.
 
+With a team on, `agent_onboarding/default/general/skills/team/team_rules.md`
+replaces the rules that it names. Everything else in this layer holds.
+
 ## Non-Negotiables
 
 ### 1) Unknowns Gate (No Unverified Claims)

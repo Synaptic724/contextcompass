@@ -63,6 +63,9 @@ trigger fires; in `full`, it also reads every lazy entry at onboarding and recov
 contextcompass token-report --role engineer --reading-mode full --out-dir context_compass_report
 ```
 
+`--team on|off` does the same for a team of roles, which changes what `engineer` and
+`design_engineer` read. `architect` and `project_manager` are only counted with a team on.
+
 ## What The Numbers Mean
 
 - **Known tokens:** one copy of the declared full reads plus any precisely identified
