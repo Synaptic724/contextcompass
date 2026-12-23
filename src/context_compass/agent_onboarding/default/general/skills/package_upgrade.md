@@ -69,6 +69,11 @@ Three things get partial handling:
   keys arrive with package defaults and their comments; a value you already set
   is never overwritten; keys dropped upstream are reported, not deleted.
 
+**A team's files** (`TEAM` in the manifest) arrive only in a project with a team. Set
+`team.enabled: true` in the config, then run the same upgrade again. Until then, the
+upgrade counts them and leaves them out. Once they are there, they are package files
+like any other.
+
 ## First upgrade of an older install
 
 An install predating the manifest has no shipped hashes, so a local edit and an
@@ -91,7 +96,9 @@ What a port must do:
    `| path | class | sha256 |`. Read both manifests: the install's (shipped) and
    the new version's (incoming).
 2. **Skip by class.** `RESET` and `INSTANCE` are never touched. `CONFIG` is
-   merged, never replaced. `LIVE` gets only its `MANAGED` block swapped.
+   merged, never replaced. `LIVE` gets only its `MANAGED` block swapped. `TEAM`
+   files are left out unless `team.enabled` is `true` or the install already has
+   some of them. Then treat them like `PACKAGE`.
 3. **For every `PACKAGE` file**, hash the install's copy and apply the table
    above. Report conflicts; do not resolve them.
 4. **Copy new files** the install does not have.

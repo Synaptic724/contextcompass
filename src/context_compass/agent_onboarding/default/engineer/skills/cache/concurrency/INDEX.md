@@ -1,0 +1,23 @@
+# concurrency: work that runs side by side
+
+For the developer. Open one of these, not all of them.
+
+## First: which one fits?
+
+When something is open that the plain way doesn't settle.
+
+- `agent_onboarding/default/general/skills/cache/concurrency/which_one_fits_concurrency_and_lifetimes.md` (2,433 tokens)
+  - Helps you decide whether work should overlap at all, what has to wait until all of it has ended, and where work goes when there's more of it than you can handle.
+  - Open it when: An operation waits for several files, services or providers, and somebody wants to do them at the same time; or a job reports "done" while something that it started is still running; or one slow or broken provider holds up work that has nothing to do with it; or work piles up in memory during an outage; or an answer arrives long after the request that asked for it has ended.
+
+## Then: how it's done
+
+- `bounded_queues.md` (2,836 tokens): Bounded queues: coding version
+  - Helps you connect a fast stage to a slow one, so that the amount of waiting work is a number that somebody chose, and nothing gets lost when it stops.
+  - Open it when: Two stages in one process run at different speeds, and the faster one can wait; or the design entry or the ticket names a bounded queue; or you see `asyncio.Queue()` without a `maxsize`, or memory that grows during an outage; or a run loads "everything that's pending" before it starts.
+- `cancellation_and_timeouts.md` (2,877 tokens): Cancellation and timeouts: coding version
+  - Helps you stop work at a deadline, or because something else failed, so that it cleans up after itself and nobody reads "stopped" as "didn't happen".
+  - Open it when: You call anything outside the process, such as a provider, a service or another system. It can hang; or the design entry or the ticket names a deadline; or a scope or a caller can stop your code halfway; or you see `except asyncio.CancelledError`, or a handler for a timeout that sends again; or a run hung, or one slow call held up everything behind it.
+- `task_scopes.md` (2,950 tokens): Task scopes: coding version
+  - Helps you run work side by side so that nothing is still running, and no error is lost, when your code moves on.
+  - Open it when: You start two or more tasks that wait for files, networks or providers, and something has to happen after all of them have ended; or the design entry or the ticket names a task scope, a task group or a nursery; or you see `asyncio.create_task(...)` on a line of its own, or a list of tasks that gets canceled by hand in an `except` block; or somebody reports a job that "finished" and kept running, or an error that nobody knew about until they read a log.

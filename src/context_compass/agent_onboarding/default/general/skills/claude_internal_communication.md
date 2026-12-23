@@ -36,6 +36,8 @@ recipient answers with `SendMessage`.
 
 - Send only to recipients your owner has authorized. A remembered name, a
   display label, or a board mention alone does not authorize contact.
+  With a team on, the owner has authorized every agent of the team to write to every
+  other one.
 - Resolve the recipient's exact session through `ListAgents` before sending.
   Agents are easiest to find when each session's name includes its agent name.
   If the listing does not make clear which session is the named agent, ask the

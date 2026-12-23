@@ -92,7 +92,8 @@ A claim is the write lock for a ticket.
 4. Release before a handoff. Closing the issue releases every claim on it.
 5. Post `break` against a claim, with the reason, only when its holder is
    `departed` or stale (see Presence), or the owner tells you to. Then claim
-   normally.
+   normally. With a team on, the project manager may do this too, once it has asked
+   the holder and had no answer by its next look.
 
 The holder is the ticket's only body writer. An assignee or label showing the
 holder is a display hint, never the source of truth.
@@ -132,6 +133,9 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - Otherwise write only ticket numbers and times (UTC); GitHub adds the titles.
   Findings, decisions and blockers belong on the ticket.
 - When an agent has left for good, delete its comments on the owner's word.
+- With a team on, your role stands after your name, as in
+  `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Only the project
+  manager keeps a comment on the Plan Board. The forms are in `templates/boards/`.
 
 Wherever Context Compass names a local board, use its GitHub form:
 
@@ -161,6 +165,9 @@ Wherever Context Compass names a local board, use its GitHub form:
 - resume_hierarchy: <parent-first Issue URLs ending at this ticket>
 - updated_at: <ISO-8601 UTC>
 ```
+
+With a team on, the three lines at the top of a ticket are its Route: whose turn it
+is, the next action, and what is on hold.
 
 Artifact files, context packs, system documents and special instructions stay in
 the repository, and tickets link them. Gates keep their meaning: "an active

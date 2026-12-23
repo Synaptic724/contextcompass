@@ -1,0 +1,54 @@
+# Hold the design conversation
+
+Purpose
+- Work a design out with the owner, one question at a time, and keep what they agreed to apart from what they only thought about.
+
+Use it when
+- The owner wants something new, or wants more than the design allows.
+
+Open first
+- The design session ticket, the HLD, and what the search found.
+
+Steps
+1. Read what is agreed, what is only an idea, and which question is next. Never start over.
+2. Ask one question at a time, in the order of the eight steps below. Give a recommendation when you have one, and say why.
+3. Write the answer down straight away, in the owner's words. It goes under "Agreed" only if they said yes. Otherwise it's an idea.
+4. When a question needs a fact about the code, ask a developer. When it needs knowledge about a method or a style, open that skill.
+5. When the shape is clear, write it down (`working/write_the_hld_or_an_sdd.md`), and try it out on paper (`subjects/test_a_design.md`). Then show the owner what has changed since they last looked, and ask for a yes to that version. With gates, don't ask yet. The design docs come first.
+
+The eight steps, where each answer goes in the HLD, and what helps you. Open a helper when you get to its step, and only when the step needs more than the plain question.
+1. The need: What is it for, and who uses it? What goes wrong today? What must never happen? What is left out? Goes in: section 1, Outcome and limits. Helps: `subjects/find_out_what_people_need.md`.
+2. What exists: A short account of what is already there, for the owner to correct. When two people would act differently on the same word, settle it here. Goes in: sections 1 and 3. Helps: `subjects/business_rules_and_words.md`.
+3. How good is good enough: Three to six goals that can be checked, such as how fast, how safe or how easy to undo. Goes in: section 2, Architecture drivers. Helps: `subjects/goals_that_can_be_checked.md`, `subjects/security.md`.
+4. What is fixed: What the config allows or locks, and any limits and dates. Goes in: section 2. Helps: `agent_onboarding/default/general/skills/team/settings.md`.
+5. The options: Two or three that could really work, and leaving things as they are. One of them is a finished product, if there is one. For each: what it gives, what it costs and what it rules out. Then a recommendation, and what would reverse it. Goes in: section 4, Alternatives and decisions. Helps: `subjects/choose_an_approach.md`, `subjects/choose_a_structure.md`.
+6. The shape: The main parts, what each one owns, and who may use what. One normal path, and one that fails. Goes in: section 3, Context and structure, and section 5, Runtime behavior and information. Helps: `subjects/parts_and_boundaries.md`, `subjects/rules_that_must_never_break.md`, `subjects/what_happens_when_it_fails.md`, `subjects/data.md`.
+7. Running it: What is it built with, and where does it run? What does that cost each month, and who looks after it? What has to be in it on the first day, and when does the old way stop? Goes in: section 6, Delivery and operation. Where there is code, the code answers. In a new project a developer proposes, you decide, and the owner hears what it costs, who looks after it, and what is hard to change later.
+8. Agreement: Only what has changed since the owner last read it. Goes at the top: the version, who agreed, and when.
+
+Rules for the conversation
+- One question at a time, in plain words, with a recommendation where you have one. An owner who does this for a living can get all the questions of a step together, in the methods' own words.
+- Ask each thing once. The skills' questions overlap, so look on the ticket first, whether it's answered already. Ask only what could change the design.
+- Every answer is written down when it's given. A conversation that lives only in chat is lost at the next compaction.
+- An idea isn't a decision. Owners think out loud. Something is agreed when the owner says it is, and until then it's written down as an idea.
+- When the owner takes something back, keep the old line and mark it as replaced, with the date. Go through the goals, the options, the parts and the cases for what rested on it, and tell the owner what else changes.
+- "You decide" is an answer. Say what you'd take and what that means for them, and write it under "Agreed" as "left to the architect".
+- An approval covers what was asked, and nothing wider.
+- When it's interrupted, read what is written and ask the next open question. Don't start over.
+
+Write down
+- The ticket, and the version, who agreed and when at the top of the HLD.
+
+Stop when
+- The next line would be a guess about what the owner wants. Somebody who is thinking out loud isn't deciding.
+- The cycle has gates, and the next question is on the other side of one. The project manager takes it through first ("When the cycle has gates" in `agent_onboarding/default/general/skills/team/design_loop.md`).
+
+Done when
+- The owner has said yes to a named version, and every line under "Agreed" has their yes, or says "left to the architect".
+- A developer could start: what it's built with and where it runs is settled.
+
+The same in every working skill
+- Take the ticket before you write on it, and read what was added since the last turn.
+- Find a document's section through its index, and open only that section.
+- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
+- When something is missing, send it back with the question. Don't fill the gap with a guess.

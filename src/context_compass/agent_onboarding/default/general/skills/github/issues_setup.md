@@ -39,6 +39,16 @@ transport. If GitHub refuses, raise it to your owner.
 4. After an upgrade, replace each board's text with the new template. Leave the
    comments alone.
 
+## With a team
+
+1. Create the labels of the team's ticket forms: `cc-design-session`,
+   `cc-design-change`, `cc-recover-design`, `cc-docs-request`, `cc-health-check`,
+   `cc-map-system`, `cc-design-ticket`, `cc-pushback`, `cc-try-out`, `cc-plan`,
+   `cc-owner-decision`, `cc-replan` and `cc-close-out`. GitHub leaves out a label
+   that doesn't exist.
+2. When the owner wants to open such tickets on GitHub themselves, copy the forms
+   from `templates/issues/` into `.github/ISSUE_TEMPLATE/`.
+
 ## Agent issue
 
 Only with the `mailbox` transport, where it is your inbox. At your first check-in,

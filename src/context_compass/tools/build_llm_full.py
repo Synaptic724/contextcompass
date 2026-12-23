@@ -2,9 +2,13 @@
 """Concatenate the whole package into one file, with a line-range index.
 
 `llm_full.md` is every shipped file end to end, each bracketed by markers naming
-its path. `llm_full_index.md` says which lines each file occupies. Together they
-turn a million-character blob into something addressable: read the index, slice
-the two or three files you actually need, and never load the rest.
+its path. One kind is left out: the big skills in a `skills/cache/` folder. An agent
+opens one of those at a time through the `INDEX.md` beside it, and together they are
+several times the size of everything else. Their indexes are in.
+
+`llm_full_index.md` says which lines each file occupies. Together the two turn a
+blob of millions of characters into something addressable: read the index, slice the
+two or three files you actually need, and never load the rest.
 
     python build_llm_full.py --root . --out ../../llm_full.md
     python build_llm_full.py --root . --out ../../llm_full.md --check
@@ -57,6 +61,12 @@ HEADER = _MARKER.replace("{kind}", "START")
 FOOTER = _MARKER.replace("{kind}", "END")
 
 BINARY_NOTE = "[binary file, {size} bytes - contents omitted]"
+CACHE = "/skills/cache/"
+
+
+def in_cache(rel: str) -> bool:
+    """True for a skill that is only ever opened through the index of its category."""
+    return CACHE in rel and not rel.endswith("/INDEX.md")
 
 
 def index_path_for(out: pathlib.Path) -> pathlib.Path:
@@ -69,7 +79,7 @@ def iter_files(root: pathlib.Path):
             continue
         if any(part in SKIP_DIRS for part in p.parts):
             continue
-        if p.suffix.lower() in SKIP_SUFFIXES:
+        if p.suffix.lower() in SKIP_SUFFIXES or in_cache(p.relative_to(root).as_posix()):
             continue
         yield p
 
@@ -79,7 +89,8 @@ def build(root: pathlib.Path, label: str) -> tuple[str, list[dict]]:
     lines: list[str] = [
         f"# {label} - full package",
         "",
-        "Every shipped file, concatenated. Each file opens with an HTML-style",
+        "Every shipped file, concatenated, except the skills in the `skills/cache/`",
+        "folders: their `INDEX.md` files are here. Each file opens with an HTML-style",
         "comment reading START OF FILE followed by its path, and closes with the",
         "matching END OF FILE comment.",
         "",

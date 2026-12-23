@@ -28,6 +28,8 @@ Purpose
 | `general` | `agent_onboarding/default/general/SKILLS.MD` | - | no | yes | no |
 | `engineer` | `agent_onboarding/default/engineer/SKILLS.MD` | `general` | no | yes | no |
 | `design_engineer` | `agent_onboarding/default/design_engineer/SKILLS.MD` | `engineer` | no | yes | no |
+| `architect` | `agent_onboarding/default/architect/SKILLS.MD` | `general` | no | yes | no |
+| `project_manager` | `agent_onboarding/default/project_manager/SKILLS.MD` | `general` | no | yes | no |
 | `platform_engineer` | `agent_onboarding/default/platform_engineer/SKILLS.MD` | `engineer` | no | yes | no |
 | `qa_engineer` | `agent_onboarding/default/qa_engineer/SKILLS.MD` | `engineer` | no | yes | no |
 | `security_engineer` | `agent_onboarding/default/security_engineer/SKILLS.MD` | `engineer` | no | yes | no |
@@ -42,6 +44,11 @@ Purpose
 | `synaptic_finishing_developer` | `agent_onboarding/user_defined/synaptic_finishing_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `synaptic_python_developer` | `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
+
+`architect` and `project_manager` come with a team. Their files are there only when
+`team.enabled` is `true`. Without a team, don't offer them. If your project has a role
+of its own under one of these names, that one counts. If `team.enabled` is `true` and
+the files are missing, the upgrade has to run once more.
 
 ### Your project's roles
 
@@ -81,6 +88,8 @@ not only the question to the user; they do not create unregistered roles.
    subject to any project role-prompt replacement resolved in the Project
    Instructions Bootstrap (`context_compass/AGENTS.MD`).
 3. Resolve the selected role to its `SKILLS.MD` path from the table.
+   With a team on (`team.enabled: true`), `TEAM_SKILLS.MD` in the same folder takes its
+   place when there is one, for every role in the chain.
 4. Read that `SKILLS.MD`, then walk `INHERITS_SKILLS_FROM` upward and read the
    whole chain **parent-first**.
 5. Treat the resolved chain as the routing manifest:

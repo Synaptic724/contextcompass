@@ -8,6 +8,8 @@
   - general
   - engineer
   - design_engineer
+  - architect
+  - project_manager
   - platform_engineer
   - qa_engineer
   - security_engineer

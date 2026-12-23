@@ -348,6 +348,30 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "        if not hit:\n            unmatched_nodes.append(ln)\n            continue",
         "        if not hit:\n            continue",
     ),
+    (
+        "team: an upgrade brings a team's files to every project",
+        "tools/update_context_compass.py",
+        "    team_files = [] if team == \"on\" else sorted(team_files_left_out(incoming, install))",
+        "    team_files = []",
+    ),
+    (
+        "team: an install that lost some of a team's files counts as one without a team",
+        "tools/package_manifest.py",
+        "    installed = any(rel.startswith(",
+        "    installed = all(rel.startswith(",
+    ),
+    (
+        "team: a role name that is taken no longer stops the upgrade",
+        "tools/cleanup_context_compass.py",
+        "                   and shipped.get(m[1].casefold(), m[2]) != m[2]})",
+        "                   and False})",
+    ),
+    (
+        "team: every project reads a role's list for a team",
+        "tools/reading_routes.py",
+        "        if team == \"on\" and (root / for_a_team).is_file():",
+        "        if (root / for_a_team).is_file():",
+    ),
 ]
 
 

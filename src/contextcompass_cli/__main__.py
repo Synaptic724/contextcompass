@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import pathlib
+import re
 import runpy
 import shutil
 import sys
@@ -51,6 +52,22 @@ def _run_tool(script: pathlib.Path, argv: list[str]) -> int:
         sys.argv = old_argv
 
 
+def _team_only_paths() -> tuple[set[str], int]:
+    """What a new install leaves out: a team's files, and the folders that hold nothing else.
+
+    Returns the paths and the number of files among them. The payload's manifest marks
+    the files. It is read as text, because importing the payload's tools would compile
+    bytecode into the installed package.
+    """
+    manifest = PAYLOAD / "MANIFEST.md"
+    text = manifest.read_text(encoding="utf-8") if manifest.is_file() else ""
+    rows = re.findall(r"(?m)^\| `([^`]+)` \| (\w+) \|", text)
+    folders = {cls: {str(folder) for path, kind in rows if (kind == "TEAM") == cls
+                     for folder in pathlib.PurePosixPath(path).parents} for cls in (True, False)}
+    files = {path for path, kind in rows if kind == "TEAM"}
+    return files | (folders[True] - folders[False]), len(files)
+
+
 def cmd_init(args: argparse.Namespace) -> int:
     target = args.into.resolve() / INSTALL_DIRNAME
     if target.exists():
@@ -70,11 +87,17 @@ def cmd_init(args: argparse.Namespace) -> int:
     # not part of the package. Copying those into someone's repository puts 29
     # untracked binary files in their first commit and makes the install
     # disagree with its own manifest.
-    ignore = shutil.ignore_patterns("__pycache__", "*.pyc", "*.pyo")
+    bytecode = shutil.ignore_patterns("__pycache__", "*.pyc", "*.pyo")
+    team_only, team_files = _team_only_paths()
+
+    def ignore(directory: str, names: list[str]) -> set[str]:
+        """Leave out bytecode, and what only a project with a team gets."""
+        here = pathlib.Path(directory).relative_to(PAYLOAD)
+        return bytecode(directory, names) | {n for n in names if (here / n).as_posix() in team_only}
 
     if args.check:
         n = sum(1 for p in PAYLOAD.rglob("*")
-                if p.is_file() and "__pycache__" not in p.parts)
+                if p.is_file() and "__pycache__" not in p.parts) - team_files
         print(f"WOULD CREATE: {target}  ({n} files, version {__version__})")
         return 0
 
@@ -82,6 +105,8 @@ def cmd_init(args: argparse.Namespace) -> int:
     n = sum(1 for p in target.rglob("*") if p.is_file())
     print(f"CREATED: {target}")
     print(f"  {n} files, version {__version__}")
+    if team_files:
+        print(f"  A team of roles adds {team_files} more. Your agent asks whether you want one.")
     print()
     print("Next:")
     print(f"  1. Point your agent at {INSTALL_DIRNAME}/AGENTS.MD and ask it to onboard")
@@ -139,7 +164,7 @@ def cmd_version(args: argparse.Namespace) -> int:
 def cmd_token_report(args: argparse.Namespace) -> int:
     argv = ["--root", str(args.install.resolve()), "--encoding", args.encoding,
             "--event", args.event, "--max-file-bytes", str(args.max_file_bytes)]
-    for name in ("role", "ticket_backend", "communication_backend", "reading_mode", "out_dir"):
+    for name in ("role", "ticket_backend", "communication_backend", "reading_mode", "team", "out_dir"):
         value = getattr(args, name)
         if value is not None:
             argv.extend(["--" + name.replace("_", "-"), str(value)])
@@ -204,6 +229,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--event", choices=("onboard", "reonboard"), default="onboard")
     p.add_argument("--reading-mode", choices=("lean", "full"),
                    help="lean loads lazy entries by trigger; full reads them up front; default: config")
+    p.add_argument("--team", choices=("off", "on"),
+                   help="read the lists as a project with or without a team of roles; default: config")
     p.add_argument("--encoding", default="o200k_base")
     p.add_argument("--max-file-bytes", type=int, default=10 * 1024 * 1024)
     p.add_argument("--out-dir", type=pathlib.Path, help="write report.md, report.json and files.csv")

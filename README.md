@@ -345,6 +345,23 @@ where an upgrade keeps it, and create the `SKILLS.MD` it points to.
 | `qa_engineer` | `engineer` | test strategy, quality gates, release signoff |
 | `security_engineer` | `engineer` | threat modeling, security review, hardening |
 
+### A team of four roles
+
+Several Claude Code agents can work on one project as a team. It is off until you say
+yes: the first agent asks you once, and tells you what it gives you and what it costs.
+
+| role | extends | what it does in a team |
+| --- | --- | --- |
+| `architect` | `general` | works the design out with you, and checks each plan against it |
+| `design_engineer` | `general` in a team | keeps the documents about the code true; the architect designs |
+| `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
+| `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
+
+A team needs `github_issues` and `claude_internal_communication`, at least four agents
+that run at the same time, and more tokens. Its roles, skills and ticket forms ship with
+every version and arrive only in a project that wants them: set `team.enabled: true`,
+then run `contextcompass upgrade --apply` once more. Without a team, nothing changes.
+
 ### Fiction and editorial roles
 
 | role | extends | choose it for |
@@ -478,6 +495,9 @@ alone. Notable keys:
 | `workflow.note_behavior.*` | append-only notes, required evidence ranges, per-ticket focus |
 | `artifacts.*` | store root, disposition defaults, ticket-link requirements |
 | `reading.read_loc_max` | chunk size for manual reads of large documents |
+| `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
+| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods and cycles agents may offer |
+| `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 
 Config is merged key by key on upgrade. New keys arrive with their comments; a
 value you set is never reset.
@@ -693,8 +713,8 @@ than confidently hand back the wrong file.
 The package installs into repositories that agents actively write to, so the
 tooling is built around not destroying that work.
 
-- **Ownership classes.** Every shipped file is PACKAGE, RESET, INSTANCE, LIVE or
-  CONFIG, recorded with its hash in a generated `MANIFEST.md` — derived from the
+- **Ownership classes.** Every shipped file is PACKAGE, TEAM, RESET, INSTANCE, LIVE
+  or CONFIG, recorded with its hash in a generated `MANIFEST.md` — derived from the
   files themselves, so it cannot drift the way a hand-bumped stamp does.
 - **Nothing deletes authored work automatically.** Every tool that can remove
   something refuses without `--apply`, and the one that deletes authored prose
@@ -703,7 +723,7 @@ tooling is built around not destroying that work.
   mismatch rather than returning confidently wrong content.
 - **Regression tests, plus mutation testing.** A green suite is equally consistent with
   "the code is correct" and "the tests assert nothing", so
-  `tests/mutation_check.py` applies 49 deliberate defects and requires at least
+  `tests/mutation_check.py` applies over 50 deliberate defects and requires at least
   one test to fail for each. Several survived their first run; each named a real
   gap.
 

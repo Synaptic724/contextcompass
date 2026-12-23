@@ -100,6 +100,8 @@ Run this sequence exactly once per trigger event.
    - the exact token: `CERTIFY: APPROVED`.
    If an explicit project override removes that requirement, complete the
    remaining requirements and any specified replacement without asking for a waived token.
+   With a team on, an agent that was certified before keeps its name, its role and its
+   certification. It does the reads, posts the attestation, and carries on.
 
 README policy
 - Role README reads are allowed only for `new` first-time onboarding.

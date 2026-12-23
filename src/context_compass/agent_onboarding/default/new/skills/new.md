@@ -31,6 +31,8 @@ Commonly used default roles:
 - `general` (shared baseline)
 - `engineer` (general-purpose implementation; recommended default)
 - `design_engineer` (software/system design; architecture planning and handoff)
+- `architect` (works a design out with the owner; only in a team)
+- `project_manager` (plans the work and lines up the agents; only in a team)
 - `platform_engineer` (CI/CD, deploy, observability, ops)
 - `qa_engineer` (test strategy, quality gates, release signoff)
 - `security_engineer` (threat modeling, security review, hardening)
@@ -44,7 +46,16 @@ Commonly used default roles:
 - `proofreader` (final surface/format lock)
 - `user_defined/*` (team/personal overlays)
 
-## 3) Exit Rule
+## 3) One agent, or a team
+
+- A new project can have a team of four roles: an architect, a design engineer,
+  developers and a project manager. `team.enabled` in the config is `ask` until the
+  owner has decided.
+- Ask them before they choose a role. What to tell them first is in
+  `agent_onboarding/default/general/skills/team/settings.md`, under "Whether there
+  is a team".
+
+## 4) Exit Rule
 
 - `new` must end with an explicit steady-state role selection and a clear next read path.
 

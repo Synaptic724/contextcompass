@@ -1,0 +1,63 @@
+# failure: what happens when something is slow, silent or down
+
+For the developer. Open one of these, not all of them.
+
+## How it's done
+
+- `bulkheads.md` (2,028 tokens): Bulkheads: coding version
+  - Keep capacity for important work that slow or heavy work can't take.
+  - Open it when: Slow or less important work uses up workers, connections or memory that other work needs; or the design entry or the design ticket names a bulkhead, a reserved share, or a cap for one kind of work; or you add a background job to a process or a database that also answers people; or one dependency hangs, and requests that don't use it fail too.
+- `choreographed_sagas.md` (2,693 tokens): Choreographed sagas: coding version
+  - Let parts finish or undo shared work by reacting to each other's facts, without losing track of who decides.
+  - Open it when: The design says that parts react to each other's events, and that no coordinator directs them; or the design entry or the design ticket names choreography, or a fact that another part waits for; or you write or change a handler that sells, pays back or releases something because of an event; or a shared process is stuck, and nobody can say at which part.
+- `circuit_breakers.md` (2,401 tokens): Circuit breakers: coding version
+  - Stop calls to a dependency that keeps failing, and let one small trial find out when it works again.
+  - Open it when: A fault lasts, calls keep coming, and each one holds a worker until its timeout; or the design entry or the design ticket names a circuit breaker for your part; or the other side can't recover, because everyone keeps calling it; or you find a switch such as "provider disabled" that a person has to turn back by hand.
+- `commands_documents_events.md` (2,640 tokens): Commands, documents and events: coding version
+  - Make each message say what it is, who has to act, how long it is good for and which format it has, so that no receiver has to guess.
+  - Open it when: You add or change a message that other code reads; or you can't say whether a message means "do this", "here is this" or "this happened"; or a message can arrive so late that acting on it would be useless or confusing; or old and new versions of a message have to work side by side; or the design entry or the design ticket names a Command Message, a Document Message, an Event Message, Message Expiration or a Format Indicator.
+- `dead_letters.md` (3,065 tokens): Dead letters and invalid messages: coding version
+  - Send each failed message to the place where someone can act on it, and move it back only when that is safe.
+  - Open it when: You write code that handles a message which can't be delivered or can't be processed; or a consumer catches an error, and then only logs it or goes on; or you set a delivery limit, a number of retries or an expiry; or you are about to move messages out of a dead-letter queue; or the design entry or the design ticket names a Dead Letter Channel or an Invalid Message Channel.
+- `endpoints.md` (3,079 tokens): Message endpoints: coding version
+  - Take messages off a channel so that a crash loses nothing and a repeat does no harm, and keep messaging out of the business code.
+  - Open it when: You write code that takes messages from a channel: a worker, a callback handler or a subscriber; or the effect of a message must not happen twice, such as a charge, a refund or a text to a customer; or a worker calls an outside provider, and can crash before it writes down the result; or business code builds messages or provider requests itself; or the design entry or the design ticket names a Transactional Client, an Idempotent Receiver, Competing Consumers, a Polling Consumer, an Event-Driven Consumer or a Messaging Gateway.
+- `idempotency_keys.md` (2,625 tokens): Idempotency keys: coding version
+  - Let a caller repeat a risky request and get the first answer back, without a second effect.
+  - Open it when: A write can arrive twice, because a reply got lost, a person pressed twice, or a message came again; or the design entry or the design ticket names a request key, or says that an effect happens once; or you call a provider that moves money or sends something, and the call may have to be repeated; or you handle notifications that the sender may deliver again.
+- `load_shedding.md` (2,137 tokens): Load shedding: coding version
+  - Keep the important work finishing when there is more work than the system can do.
+  - Open it when: Under load, everything gets slower for everybody; or the design entry or the design ticket says what may be left out or refused under pressure; or requests wait in a line that has no limit; or a slow dependency fills the service, although no more requests come in than usual.
+- `messages_and_channels.md` (3,080 tokens): Messages and channels: coding version
+  - Build channels that say what they carry, who reads them and what a crash can lose, so that no message goes missing by surprise.
+  - Open it when: One part hands work or news to another part, and must not wait for it; or you are about to write to a queue, a topic, a callback or a table that other code reads; or another application can't send or receive messages, and you have to connect it; or the design entry or the design ticket names a channel, Guaranteed Delivery, a Channel Adapter, a Messaging Bridge or a Message Bus.
+- `orchestrated_sagas.md` (2,743 tokens): Orchestrated sagas: coding version
+  - Finish work that spans several systems, or undo it properly, even when the process dies halfway.
+  - Open it when: Steps in different systems belong together and can't share a transaction; or the design entry or the design ticket names a saga, a coordinator or a compensation; or a function makes several remote calls and undoes them in an `except` block; or someone has to see which step a long process is in, and for how long.
+- `publish_and_subscribe.md` (2,706 tokens): Publish and subscribe: coding version
+  - Tell every interested part that something happened, without the publisher knowing who they are, and without losing news that is costly to miss.
+  - Open it when: Several parts react to one fact, and the publisher would have to change each time a new one appears; or you add a subscriber to an event that already exists; or you have to say what a subscriber misses while it restarts; or the design entry or the design ticket names a Publish-Subscribe Channel or a Durable Subscriber.
+- `rate_limiting.md` (2,219 tokens): Rate limiting: coding version
+  - Keep the work that starts inside a real allowance, across every sender that shares it.
+  - Open it when: Someone else allows only so many calls, bytes or units in a period; or the design entry or the design ticket names a rate, a quota or a pace; or the other side answers "too many requests" (HTTP 429); or a replay or a backlog could go out all at once; or each caller of your own service may only use so much.
+- `request_and_reply.md` (2,844 tokens): Request and reply: coding version
+  - Match every answer to the request that caused it, and have a plan for the answer that never comes.
+  - Open it when: An answer comes back later, as a message or a callback, and your code has to find the request that it belongs to; or a provider says "accepted" now, and reports the result later; or a person answers by text or email, and the answer carries no identifier; or a worker can restart while it still waits for answers; or the design entry or the design ticket names Request-Reply, a Return Address or a Correlation Identifier.
+- `retries.md` (2,810 tokens): Retries with backoff and jitter: coding version
+  - Repeat work only where a repeat is safe and can help, without making the failure worse.
+  - Open it when: A call failed or went silent, and another attempt at the same work could succeed; or the design entry or the design ticket asks for retries, or names who owns them; or a client, a proxy, a queue or a job runner on your path has a setting that repeats requests; or work has to get past a short fault without a person starting it again.
+- `routing.md` (3,234 tokens): Message routing: coding version
+  - Send every message to the right place by rules that live in one spot, and split and rejoin work without losing a piece.
+  - Open it when: A message can go to different places, and something in the message decides which; or you split a file or a batch into single pieces, and someone has to know when all of them are done; or you combine several results or replies into one; or a flow has several steps, and has to remember where it is while it waits; or the design entry or the design ticket names a Content-Based Router, a Recipient List, a Splitter, an Aggregator, a Scatter-Gather or a Process Manager.
+- `timeouts.md` (2,447 tokens): Timeouts: coding version
+  - Put a real upper limit on every wait, and record honestly what you know when the time runs out.
+  - Open it when: A call leaves your process, and nothing limits the whole wait for it; or the design entry or the design ticket names a time limit, a deadline or a latest useful time for your part; or workers or connections are all busy waiting for one slow dependency; or code catches a timeout and records the work as failed.
+- `transactional_outbox.md` (2,592 tokens): Transactional outbox: coding version
+  - Save a change together with the duty to act on it elsewhere, so that a crash can't lose one of them.
+  - Open it when: Code saves something and then tells another system about it; or the design entry or the design ticket says that something is always sent, told or done after a change; or a restart can lose a message that people rely on; or `publish()` or a provider call stands right next to `commit()`.
+- `transformation.md` (2,629 tokens): Message transformation: coding version
+  - Keep other systems' formats at the edge, and send each message with only the data that its receiver needs.
+  - Open it when: Another system's field names, codes or formats are about to enter your code; or a message needs data that its sender doesn't have; or a message would carry protected data, or more than its receiver needs; or the same information arrives in several formats; or the design entry or the design ticket names a Message Translator, a Content Filter, a Content Enricher, a Claim Check, a Normalizer or a Canonical Data Model.
+- `watching_and_changing.md` (2,467 tokens): Watching and changing a messaging design: coding version
+  - See what a running flow does, prove that it works from end to end, and change it without breaking the messages that are on their way.
+  - Open it when: Work crosses several channels, and nobody can say where a message is; or you add or change a field in a message that is already in use; or you add a subscriber, an outside system or a flow with several steps, or you remove a channel; or you build the alert for a flow; or the design entry or the design ticket names a Wire Tap, a Message Store, a Message History, a Smart Proxy, a Test Message or a Control Bus.

@@ -1,0 +1,37 @@
+"""Read the `team.enabled` setting from the config, without a YAML parser."""
+
+import re
+
+TEAM_STATES = ("off", "on")
+
+
+class TeamSettingError(ValueError):
+    """The team setting cannot be read without guessing."""
+
+
+def team_from_yaml(text: str) -> str:
+    """Return `on` when a project works as a team of roles, and `off` when it doesn't.
+
+    Only `true` switches the team on. `ask` means that nobody has decided yet, and a
+    config without the block predates the setting, so both count as off: an upgrade
+    must never put a running project under rules it did not choose. Any other value
+    is refused rather than read as one of the three.
+    """
+    lines = text.lstrip("\ufeff").splitlines()
+    start = next((i for i, line in enumerate(lines) if re.match(r"^team:", line)), None)
+    if start is None:
+        return "off"
+    if not re.fullmatch(r"team:\s*(?:#.*)?", lines[start]):
+        raise TeamSettingError("team must be a block with an `enabled` line below it")
+    end = next((i for i in range(start + 1, len(lines))
+                if lines[i].strip() and not lines[i][0].isspace() and not lines[i].startswith("#")), len(lines))
+    block = [line for line in lines[start + 1:end] if line.strip() and not line.lstrip().startswith("#")]
+    indent = min((len(line) - len(line.lstrip()) for line in block), default=0)
+    values = [match[1] for line in block if len(line) - len(line.lstrip()) == indent
+              and (match := re.fullmatch(r"\s*enabled:\s*(.*?)\s*", line))]
+    if len(values) > 1:
+        raise TeamSettingError("team.enabled is set more than once")
+    value = re.split(r"(?:^|\s+)#", values[0], maxsplit=1)[0].strip().strip("'\"").lower() if values else "ask"
+    if value not in ("true", "false", "ask"):
+        raise TeamSettingError(f"team.enabled is {value!r}: set it to true, false or ask")
+    return "on" if value == "true" else "off"

@@ -1,0 +1,150 @@
+"""A team of roles: what each role reads with a team, and that nothing changes without one."""
+
+import re
+
+import pytest
+
+import reading_routes
+from conftest import PKG_ROOT, write
+from package_manifest import classify
+from reading_routes import RouteError, chain, manifest, registry, requirements
+from team_setting import TeamSettingError, team_from_yaml
+
+pytestmark = pytest.mark.unit
+
+DEFAULT = "agent_onboarding/default/"
+NEW_ROLES = {"architect", "project_manager"}
+TEAM_LISTS = [DEFAULT + name for name in ("architect/SKILLS.MD", "project_manager/SKILLS.MD",
+                                          "engineer/TEAM_SKILLS.MD", "design_engineer/TEAM_SKILLS.MD")]
+# In a team the design engineer writes the documents, so a developer does not read how to.
+HANDED_OVER = {"system_docs/src_architecture.md"} | {DEFAULT + "engineer/" + name for name in (
+    "skills/documentation_standards.md", "skills/staleness_protocol.md", "skills/system_document_build.md",
+    "skills/src_graph_generation.md", "policies/ctx_autonomy_rubric.md", "policies/ctx_autonomy_policy.md")}
+
+
+def lists(role, team, reading_mode="lean"):
+    """The role chain, and the paths a role reads at the start and on demand."""
+    got = requirements(PKG_ROOT, registry(PKG_ROOT), role, "github_issues", "claude_internal_communication",
+                       "onboard", [], reading_mode=reading_mode, team=team)
+    return (got["role_chain"], {e["path"] for e in got["required"]},
+            {e["path"] for e in got["optional"] if e["state"] == "on_demand"})
+
+
+def entries(path, *states):
+    """The paths that one list names in sections of these states."""
+    wanted = states or ("baseline", "on_demand")
+    return {e["path"] for e in manifest(PKG_ROOT, path)["entries"] if e["state"] in wanted}
+
+
+@pytest.mark.parametrize("text, team", [
+    ("team:\n  enabled: true\n", "on"), ("team:\n  enabled: True # yes\n", "on"), ("team:\n  enabled: 'true'\n", "on"),
+    ("team:\n  enabled: false\n", "off"), ("team:\n  enabled: ask\n", "off"),
+    ("team:\n  required_roles:\n    enabled: true\n", "off"), ("other:\n  enabled: true\n", "off"), ("", "off"),
+])
+def test_only_a_plain_true_switches_the_team_on(text, team):
+    assert team_from_yaml(text) == team
+
+
+@pytest.mark.parametrize("text", ["team: true\n", "team:\n  enabled: maybe\n", "team:\n  enabled: # not yet\n",
+                                  "team:\n  enabled: true\n  enabled: false\n"])
+def test_a_team_setting_that_needs_guessing_is_refused(text):
+    with pytest.raises(TeamSettingError):
+        team_from_yaml(text)
+
+
+def test_the_shipped_config_asks_and_counts_as_no_team():
+    config = (PKG_ROOT / "config/context_compass_config.yaml").read_text(encoding="utf-8")
+    assert re.search(r"(?m)^team:\n  enabled: ask$", config)
+    assert reading_routes.configured_team(PKG_ROOT) == "off"
+    comment = config[:config.index("\nteam:\n")].rsplit("\n\n", 1)[1]
+    assert DEFAULT + "general/skills/team/settings.md" in comment, "an upgrade carries only this comment"
+
+
+@pytest.mark.parametrize("role", sorted(set(registry(PKG_ROOT)) - NEW_ROLES))
+def test_without_a_team_no_role_is_sent_to_a_teams_files_or_pays_for_their_lists(role):
+    """Those files are not there. And a role reads its whole list at every start, so
+    a team's entries in it would cost every project thousands of tokens."""
+    order, eager, lazy = lists(role, "off")
+    assert not {p for p in eager | lazy if classify(p) == "TEAM"}
+    assert not set(order) & NEW_ROLES
+    for path in (registry(PKG_ROOT)[name]["path"] for name in order):
+        text = (PKG_ROOT / path).read_text(encoding="utf-8")
+        assert not re.search(r"skills/(team|cache|subjects|working)/", text), path
+
+
+def test_a_developers_list_for_a_team_lacks_only_what_the_design_engineer_does():
+    """The list is a second one, so a skill that is added to the first is easily forgotten here."""
+    assert entries(DEFAULT + "engineer/SKILLS.MD") - entries(DEFAULT + "engineer/TEAM_SKILLS.MD") == HANDED_OVER
+    order, eager, _ = lists("engineer", "on")
+    assert order == ["general", "engineer"]
+    assert DEFAULT + "engineer/TEAM_SKILLS.MD" in eager and DEFAULT + "engineer/SKILLS.MD" not in eager
+    assert DEFAULT + "general/skills/team/team_rules.md" in eager
+
+
+def test_with_a_team_the_design_engineer_keeps_the_documents_and_does_not_design():
+    order, eager, lazy = lists("design_engineer", "on")
+    assert order == ["general", "design_engineer"], "built on `engineer`, it would read the developer's rules"
+    today = DEFAULT + "design_engineer/SKILLS.MD"
+    assert entries(today, "on_demand") <= lazy, "the guides for the documents and patches count with a team too"
+    assert not entries(today, "baseline") & (eager | lazy)
+    assert not {DEFAULT + "engineer/AGENTS.MD", DEFAULT + "engineer/skills/team_developer.md"} & (eager | lazy)
+
+
+def test_a_role_built_on_engineer_follows_its_list_for_a_team():
+    order, eager, _ = lists("synaptic_python_developer", "on")
+    assert order == ["general", "engineer", "synaptic_python_developer"]
+    assert DEFAULT + "engineer/skills/team_developer.md" in eager and not HANDED_OVER & eager
+
+
+@pytest.mark.parametrize("team", ["off", "on"])
+def test_every_listed_file_exists_and_a_full_read_opens_only_the_indexes_of_a_cache(team):
+    for role in registry(PKG_ROOT):
+        _, eager, lazy = lists(role, team)
+        missing = {p for p in eager | lazy if not p.startswith("system_docs/") and not (PKG_ROOT / p).exists()}
+        assert not missing, (role, sorted(missing))
+        _, full, _ = lists(role, team, reading_mode="full")
+        assert not {p for p in full if "/cache/" in p and not p.endswith("/INDEX.md")}, role
+
+
+@pytest.mark.parametrize("path", TEAM_LISTS)
+def test_every_entry_of_a_teams_list_belongs_to_the_title_above_it(path):
+    """A title the parser does not know, such as one with a comma, sends its entries
+    into the section before it without a word."""
+    lines = (PKG_ROOT / path).read_text(encoding="utf-8").splitlines()
+    titles = [n for n, line in enumerate(lines) if re.match(r"[A-Z]", line) and not lines[n - 1]]
+    for entry in manifest(PKG_ROOT, path)["entries"]:
+        above = lines[max(n for n in titles if n < entry["line"])]
+        assert above == entry["section"], (entry["path"], above)
+
+
+def test_a_list_for_a_team_has_to_name_a_registered_parent(tmp_path):
+    row = "| `{0}` | `roles/{0}/SKILLS.MD` | {1} | no | yes | no |\n"
+    write(tmp_path / "SKILLS.MD", "## Role registry\n\n" + row.format("base", "-") + row.format("one", "`base`"))
+    write(tmp_path / "roles/base/SKILLS.MD", "- `INHERITS_SKILLS_FROM: none`\n")
+    write(tmp_path / "roles/one/SKILLS.MD", "- `INHERITS_SKILLS_FROM: roles/base/SKILLS.MD`\n")
+    write(tmp_path / "roles/one/TEAM_SKILLS.MD", "- `INHERITS_SKILLS_FROM: roles/gone/SKILLS.MD`\n")
+    assert chain(tmp_path, registry(tmp_path), "one")[0] == ["base", "one"]
+    with pytest.raises(RouteError, match="not registered"):
+        chain(tmp_path, registry(tmp_path), "one", "on")
+
+
+def test_the_new_roles_are_built_on_general_and_name_nothing_private():
+    """These pages were written elsewhere, so nothing from there may come along."""
+    roles = registry(PKG_ROOT)
+    assert {roles[name]["parent"] for name in NEW_ROLES} == {"general"}
+    team_files = [p for p in PKG_ROOT.rglob("*")
+                  if p.is_file() and classify(p.relative_to(PKG_ROOT).as_posix()) == "TEAM"]
+    assert len(team_files) > 400
+    private = re.compile(r"[A-Z]:\\|/home/\w|/Users/\w|https?://|[\w.+-]+@[\w-]+\.\w|\b(?:\d{1,3}\.){3}\d{1,3}\b|(?<![\w&])#\d{2,}")
+    assert not [p.name for p in team_files if private.search(p.read_text(encoding="utf-8"))]
+
+
+def test_every_cache_skill_is_reached_through_an_index_a_role_lists():
+    """No list names the big skills, so an index nobody lists would hide them."""
+    listed = {path for name in TEAM_LISTS for path in entries(name)}
+    for index in PKG_ROOT.glob("agent_onboarding/default/*/skills/cache/*/INDEX.md"):
+        rel = index.relative_to(PKG_ROOT).as_posix()
+        text = index.read_text(encoding="utf-8")
+        assert rel in listed or "/general/" in rel, f"no role lists {rel}"
+        unnamed = [p.name for p in index.parent.glob("*.md") if p.name != "INDEX.md" and p.name not in text]
+        assert not unnamed, (rel, unnamed)
