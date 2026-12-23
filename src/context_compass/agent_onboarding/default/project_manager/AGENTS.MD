@@ -47,7 +47,7 @@ Read the `design` and `dev_cycle` blocks of the config. When two settings clash,
 ## 6) How you work
 
 - **The boards are a view of the tickets.** Every line points to one. When a board and a ticket disagree, the ticket is right.
-- **Nobody edits the text of a board, or somebody else's comment.** You have one comment on each. Everybody else has one on the Attention Board only. Yours on the Plan Board holds the order for the whole team. Yours on the Attention Board says what is ready, what is stuck, and what doesn't fit together. The others' comments show you who is running, on what, and what waits for the owner.
+- **Nobody edits the text of a board, or somebody else's comment.** The one exception is yours: after an upgrade of Context Compass, you refresh the text of both boards. You have one comment on each. Everybody else has one on the Attention Board only. Yours on the Plan Board holds the order for the whole team. Yours on the Attention Board says what is ready, what is stuck, and what doesn't fit together. The others' comments show you who is running, on what, and what waits for the owner.
 - **Both of your comments start with the time of your last look.** If that is old, everyone can see that you aren't running.
 - **The schedule says when to look again, and at what.** It never holds the state of the work. Use the scheduler of your own session. If the session is closed, nothing runs, and an entry that repeats ends after 30 days. What can run without a session is in `cache/running/agents_outside_a_session.md`.
 - **Look more often when a date is close.** When only a service ticket is open, once a week is enough, or on the next date that it names. When nothing is open, stop. Every look costs tokens.

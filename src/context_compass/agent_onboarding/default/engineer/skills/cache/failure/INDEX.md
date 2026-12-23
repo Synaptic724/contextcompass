@@ -28,7 +28,7 @@ For the developer. Open one of these, not all of them.
 - `load_shedding.md` (4,590 tokens): Load shedding: coding version
   - Keep the important work finishing when there is more work than the system can do.
   - Open it when: Under load, everything gets slower for everybody; or the design entry or the design ticket says what may be left out or refused under pressure; or requests wait in a line that has no limit; or a slow dependency fills the service, although no more requests come in than usual.
-- `mail_that_arrives.md` (4,325 tokens): Mail that arrives: coding version
+- `mail_that_arrives.md` (4,359 tokens): Mail that arrives: coding version
   - Send mail that lands where people look, and find out when it doesn't.
   - Open it when: "They should get a mail when it's shipped."; or "The mails end up in the spam folder."; or "Our log says sent, and the customer says that nothing came."; or "Customers answer our mails, and nobody ever reads it."; or mails come back, or an address turns out to be wrong; or somebody wants to write to all customers at once, or to put an offer into an order mail.
 - `messages_and_channels.md` (5,601 tokens): Messages and channels: coding version

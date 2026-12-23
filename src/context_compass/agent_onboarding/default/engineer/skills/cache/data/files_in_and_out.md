@@ -174,4 +174,4 @@ def for_comparing(name: str) -> str:
 - `cache/data/schema_evolution.md` when the sender changes the form.
 - `subjects/contracts_between_parts.md` for the temporary name of a file that you send.
 - `cache/incidents/repair_wrong_data.md` when wrong letters or amounts are stored already.
-- `cache/data/money_and_currencies.md` for amounts, and `cache/data/times_and_time_zones.md` for days and times.
+- `cache/data/money_and_currencies.md` for amounts, `cache/data/times_and_time_zones.md` for days and times, and `cache/data/invoices_as_pdf.md` for an invoice.

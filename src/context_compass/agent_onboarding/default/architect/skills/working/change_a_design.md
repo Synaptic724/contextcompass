@@ -25,7 +25,7 @@ Steps
 5. Say from which day it counts. What happens to the records that are there, and to work that is under way? An old booking doesn't get the new rule by accident.
 6. Get the yes. What somebody was promised, or what they see, is the owner's. Show them the old line, the new line, and a case that ends differently. How a promise is kept is yours. Until the yes, the old version counts, and no document changes.
 7. Then change all of it in one commit: the decision with its reason, the HLD or the SDD, the entries with "not built yet", the checks, the indexes, and the version at the top. That one rises only when the owner has agreed to something new. What you settled yourself gets your name and the day. With no HLD yet, the ticket with the owner's answer is the record.
-8. Give the list of lines to the project manager and the design engineer. The project manager holds only the pieces that rest on them, and you say on each of those tickets: go on, change the plan, or stop. The design engineer compares, and corrects any open patch.
+8. Put the list of lines on the ticket. A message goes to whoever has the next turn, and to those who are working right now on something that rests on these lines. The others find it there. The project manager holds only the pieces that rest on them, and you say on each of those tickets: go on, change the plan, or stop. The design engineer compares, and corrects any open patch.
 
 When two lines contradict each other
 - The newer one doesn't win by itself. Who agreed to which, and for which case? Often each is right for another case, and the lines only have to name it. When both were promised, the owner decides.

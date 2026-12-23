@@ -57,7 +57,7 @@ What gets in the way often belongs in the design. Take it to the architect while
 - They get help the way they'd have to, while the person whom everybody asks is away.
 - One of them hasn't heard the explanation.
 
-When two of them do it differently, change the screen or the instructions. Then somebody new tries it.
+When two of them do it differently, change the screen or the instructions (`cache/screens/a_manual_that_gets_used.md`, developer). Then somebody new tries it.
 
 **Look.** On the first morning, the person who leads the change is there, and may stop it. In the evening, ask that person: what was done the new way, what the old way, and which question came up twice? One good day proves little. Wait until every shift has had its turn, and the first hard case has come. Count jobs and shifts, and not single people. What a law says about watching people at work isn't covered here. Ask the owner.
 

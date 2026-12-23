@@ -72,4 +72,5 @@ Done when
 Then open
 - `cache/data/numbers_that_disagree.md` for a report over several parts.
 - `cache/promises/suppliers.md` for what the payment company promises.
+- `cache/data/invoices_as_pdf.md` for the invoice itself, and who makes it.
 - `subjects/what_happens_when_it_fails.md` when nobody knows whether a payment went through.

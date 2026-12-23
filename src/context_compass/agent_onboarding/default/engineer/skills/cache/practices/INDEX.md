@@ -33,7 +33,7 @@ When something is open that the plain way doesn't settle.
 - `git_in_one_folder.md` (3,695 tokens): Git in one folder: coding version
   - Commit, land and test your own change while others have unfinished work in the same folder.
   - Open it when: "The push was refused." Or somebody has pushed a fix that the folder doesn't have; or "Two of dev_3's files are in my commit." Or dev_3's lines are in your file; or "A hook stops me", because of a file that isn't yours. Or `index.lock` exists; or "The owner wants a pull request for every change."; or the clean copy is green, and you can't say whose code it ran.
-- `release.md` (9,374 tokens): Release: coding version
+- `release.md` (9,395 tokens): Release: coding version
   - Bring a checked version to the people it is for, see that it works there, and know at every step how to get back.
   - Open it when: You install or switch on something for real users; or somebody asks whether you can still go back; or an old and a new copy will run side by side, or only some people get it first; or a rollout went wrong, or nobody can say how it went.
 - `scripts_run_by_hand.md` (2,460 tokens): Scripts that people run by hand: coding version

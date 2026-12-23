@@ -93,7 +93,7 @@ Steps
 3. Build: write the next test, and watch its assertion fail.
 4. Build: write the least code that passes. Then add the example that a shortcut gets wrong.
 5. Build: clean up, with the same tests passing before and after.
-6. Hand over: commit, then test a clean copy (`cache/practices/git_in_one_folder.md`).
+6. Hand over: commit, then test a clean copy (`working/work_in_the_shared_folder.md`).
 7. Hand over: write down the commit, what ran, what failed, what was skipped, and what stays open.
 
 Start differently for a bug or inherited code:

@@ -30,13 +30,16 @@ When something is open that the plain way doesn't settle.
 - `deleting_personal_data.md` (4,297 tokens): Deleting personal data: coding version
   - Build one operation that takes a person out of every copy, leaves what has to stay, and still holds after a backup was put back.
   - Open it when: The design asks for a way to delete a person, or gives data about people an end date; or you add a field, a message, a log line, an export or a supplier that carries something about a person; or you are about to write `ON DELETE CASCADE` or a `deleted` flag for a person; or you write the steps that put a backup back.
-- `files_in_and_out.md` (6,015 tokens): Files in and out: coding version
+- `files_in_and_out.md` (6,037 tokens): Files in and out: coding version
   - Read a file that another program or a customer sends, and send one, so that no row, letter, zero or cent changes without anybody noticing.
   - Open it when: "The customer sends us a CSV every night. In column F it says 1.234,50."; or "It ran, and the last 300 customers are missing." Or the file comes again, with three corrections; or a name has two odd signs where its umlaut was. Or two names look the same, and the program says that they differ; or "In Excel, the article numbers in our export are wrong."; or you are about to write `open(path)` without `encoding=`, or to let a library find out the format.
 - `functional.md` (12,686 tokens): Functional design: coding version
   - Write rules that can be tested with plain values, and keep reading, writing and sending in thin code around them.
   - Open it when: A whole part is mostly rules, and they have to be tested and replayed without a store. The design entry or the design ticket then names functional design. One pure rule with a shell around it is `cache/storage/functional_core.md`; or a rule that you have to change can't be tested without a database or a fake clock; or several places need the same rule, or somebody has to find out later why it answered as it did; or you add a state or a result, and have to find every place that handles it.
-- `money_and_currencies.md` (4,110 tokens): Money and currencies: coding version
+- `invoices_as_pdf.md` (4,426 tokens): An invoice as a PDF: coding version
+  - Make an invoice that looks right on the customer's paper, with every letter and cent, and that never changes once it's out.
+  - Open it when: "We need the invoice as a PDF." Or a receipt, or a delivery note; or a customer's name has a box or a dot where a letter should be; or the total stands alone on the last page, or on every page; or "I clicked twice, and now there are two invoices."; or an old invoice, downloaded again, shows the new address.
+- `money_and_currencies.md` (4,137 tokens): Money and currencies: coding version
   - Round, split, convert and send amounts so that every cent has a place, and nobody gets charged a hundred times too much.
   - Open it when: An invoice is one cent off; or you are about to divide an amount: a discount over several lines, a bill among three people, half a month; or you send an amount to a payment service, or read one from it; or a second currency comes into the code, such as yen.
 - `numbers_that_disagree.md` (3,550 tokens): Numbers that disagree: coding version

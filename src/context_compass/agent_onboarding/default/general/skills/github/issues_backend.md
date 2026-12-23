@@ -141,7 +141,8 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - With a team on, your role stands after your name, as in
   `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Only the project
   manager keeps a comment on the Plan Board. The forms are in `templates/boards/`.
-  When you hand a ticket on, take it off your line. It comes back with your next turn.
+  When you hand a ticket on, take it off your line. It comes back with your next turn,
+  and with the time at which that one started.
 
 Wherever Context Compass names a local board, use its GitHub form:
 

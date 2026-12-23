@@ -30,7 +30,7 @@ What to write down
 - **Paths through data or events.** Two programs that share a database don't call each other, so the lists show both ends and not the way between them. When the order carries a promise, write the path in numbered steps, and say which writes are saved together.
 - **Copies.** Say how many copies of a program run in each environment, when that changes an answer. A lock in one program's memory protects nothing once a second copy runs.
 - **What it's based on.** The revision, what you left out and why, and what the lists can't show. Whatever you leave out can hide something, such as a business rule in a shared folder. Say whether each list is complete, or nobody knows what a missing line means.
-- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, in its guide's twelve fields, and so does the list of who writes which data.
+- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, and so does the list of who writes which data. A new or rebuilt doc has its guide's twelve fields. Otherwise the entries that stand there show the form, also when one grows.
 - **No more than that.** For a small system, all of this fits on one page. Draw a picture only when the relationships are hard to follow in a table.
 
 In which words
@@ -89,7 +89,6 @@ Watch for
 - A clean list of imports that passes for the structure. Jobs, shared tables and events never show up in it.
 - The same fact in two docs. Keep it in one, and point to it from the other.
 - Detail without a use. Before you add it, name the wrong change that it would prevent. Signatures and class diagrams go stale, so generate them when somebody asks.
-- A characterization test, which records what the code does now. In the tests docs, call it that. It doesn't prove that anybody wanted it.
 
 Done when
 - A reader who doesn't know the code can say where a change belongs, everything that writes a given table, and everything that runs without being called.

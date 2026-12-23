@@ -30,7 +30,7 @@ When something is open that the plain way doesn't settle.
 - `model_driven.md` (9,941 tokens): Model-driven design: design version
   - Decide which repeated decisions live in one model, what is derived from it and what stays hand-written, so that a change reaches every place it has to reach.
   - Open it when: The same structures or rules have to reach many places, such as a schema, classes, interfaces and documents, and they keep drifting apart; or several platforms or languages have to stay consistent for years, and someone can own the generator; or a privacy or safety rule has to reach every place, and you have to be able to show that it does; or someone in the business owns definitions, and has to read and confirm them; or the code already has generated parts, and you have to work out what they promise.
-- `outside_rules.md` (5,882 tokens): Rules from outside: design version
+- `outside_rules.md` (5,917 tokens): Rules from outside: design version
   - Turn what a law, a contract or a certifier asks for into promises that the software keeps, and that a stranger can check.
   - Open it when: A law, a contract or a certifier asks for something, or the owner wants to know whether one does; or an auditor or a customer wants to see where each rule is met; or a rule changes on a certain day, or a new edition comes out; or somebody says "we need the certificate by summer"; or the software starts to keep health data or take payments, and nobody has asked whose rules come with that.
 - `risk_driven.md` (12,893 tokens): Risk-driven design: design version

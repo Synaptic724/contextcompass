@@ -19,8 +19,8 @@ What to write down
 - **A line for each outcome, with the caller's next step.** A failure must not look like a "no": a database that is down isn't "sold out". "Saved" and "only accepted" are two outcomes. Over a network, no answer is one too. Say how the caller finds out what happened, and whether it may send again.
 - **A line "Not promised".** It tells callers what not to build on, and developers what they may change without asking. What a caller relies on today, although nobody promised it, goes here, and to the architect.
 - **"None" where there is nothing to say.** Otherwise nobody can tell empty from forgotten.
-- **One real call,** copied from a caller or a test at that commit, with its place. An example that somebody only typed has never run. Beside it, the mistake that people make most.
-- **Each answer has its field** in the guide for `src_components`. The other four fields are for whoever changes the part.
+- **One real call,** copied from a caller or a test at that commit, with its place. An example that somebody only typed has never run. Beside it, the mistake that people make most, or "none known yet".
+- **Each answer has its field** in the guide for `src_components`. The other four fields are for whoever changes the part. When the entries there have an older, shorter form, keep it, and put each answer where it fits.
 
 | What a caller asks | Field |
 | --- | --- |

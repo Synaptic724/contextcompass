@@ -11,7 +11,7 @@ Open first
 - The design entry, and the agreed cases on the design ticket.
 
 Steps
-1. Go through each case yourself first, as that person: their device, their rights, their way in, from the login on. Use no admin account and no direct link. Go on until the result is there, and not only until the last screen.
+1. Go through each case yourself first, as that person: their device, their rights, their way in, from the login on. Use no admin account and no direct link. Go on until the result is there, and not only until the last screen. When people have no way in here, because the screen is somewhere else, go through the calls instead. Then write down what somebody still has to try, and where.
 2. Set up a place that can't reach real people or real money (`cache/practices/a_place_to_try_it.md`). Read the version from the running system.
 3. Fill it with made-up data that looks like a busy day. Five tidy orders hide what a full Monday shows.
 4. Set up how each case starts, also the one that gets refused.

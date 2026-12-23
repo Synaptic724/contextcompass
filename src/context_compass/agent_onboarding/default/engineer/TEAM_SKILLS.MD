@@ -129,7 +129,7 @@ On-demand team skills (lazy readset index)
   - Trigger: you're about to plan an interface, a base class, a factory or a wrapper, or two pieces of code
     look alike.
 - `agent_onboarding/default/engineer/skills/subjects/read_a_change.md`
-  - Trigger: you read another developer's change, or yours came back with a remark.
+  - Trigger: you read another developer's change, or yours came back with a remark that you think is wrong.
 - `agent_onboarding/default/engineer/skills/subjects/rules_that_must_never_break.md`
   - Trigger: something else can change the same data, a request can come twice, or you're about to write "if
     it's free, save it".
@@ -161,13 +161,14 @@ only by a name.
   - Covers: 3 "Which one fits?", a_package_for_others, api_design, aspect_oriented, component_based,
     connect_to_another_system, contract_first, event_driven, service_oriented.
 - `agent_onboarding/default/engineer/skills/cache/data/INDEX.md`
-  - Trigger: a customer's file, odd letters in a name, zeros that Excel took away, an appointment next year,
-    every Monday at nine, a second currency, an amount to divide, an odd cent, a new shape for data in use,
-    a code that changed its meaning, two numbers that disagree, work without a connection, one report from
-    several systems, or a person's data to pass on or delete.
+  - Trigger: a customer's file, an invoice or a receipt as a PDF, a box in place of a letter, odd letters in
+    a name, zeros that Excel took away, an appointment next year, every Monday at nine, a second currency,
+    an amount to divide, an odd cent, a new shape for data in use, a code that changed its meaning, two
+    numbers that disagree, work without a connection, one report from several systems, or a person's data to
+    pass on or delete.
   - Covers: 2 "Which one fits?", copies_that_meet_again, data_centered, data_modeling, data_oriented,
-    deleting_personal_data, files_in_and_out, functional, money_and_currencies, numbers_that_disagree,
-    schema_evolution, structured_analysis, times_and_time_zones.
+    deleting_personal_data, files_in_and_out, functional, invoices_as_pdf, money_and_currencies,
+    numbers_that_disagree, schema_evolution, structured_analysis, times_and_time_zones.
 - `agent_onboarding/default/engineer/skills/cache/people/INDEX.md`
   - Trigger: what somebody really needs, or examples that both sides agree on.
   - Covers: 1 "Which one fits?", behavior_driven, use_case_driven, user_centered.
@@ -231,10 +232,10 @@ only by a name.
     several_locks, shared_state_in_threads, task_scopes, test_threaded_code.
 - `agent_onboarding/default/engineer/skills/cache/screens/INDEX.md`
   - Trigger: lost input, displays that disagree, React, Vue, Svelte or Angular, something that runs twice, a
-    color or a distance, dark mode, "1 items", a translation, an old browser or a weak line, or a page that
-    works without a mouse.
-  - Covers: 1 "Which one fits?", built_from_components, how_it_looks, in_somebodys_browser, mvc, mvp, mvvm,
-    several_languages, usable_by_everybody.
+    color or a distance, dark mode, "1 items", a translation, an old browser or a weak line, a page that
+    works without a mouse, or a manual, a help page or a sheet next to the till.
+  - Covers: 1 "Which one fits?", a_manual_that_gets_used, built_from_components, how_it_looks,
+    in_somebodys_browser, mvc, mvp, mvvm, several_languages, usable_by_everybody.
 - `agent_onboarding/default/engineer/skills/cache/principles/INDEX.md`
   - Trigger: copied code, a class with several jobs, or more structure than it needs.
   - Covers: 1 "Which one fits?", grasp, information_hiding, refactoring, solid.

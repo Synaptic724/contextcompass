@@ -21,7 +21,7 @@ When something is open that the plain way doesn't settle.
 - `agents_outside_a_session.md` (2,777 tokens): Agents when no session is open: planning version
   - Tell the owner what can run while nobody is there, and get every agreement that it needs before the first run.
   - Open it when: "Can an agent watch it at night?"; or "Can't it just do that every morning by itself?"; or somebody wants an alarm, a new ticket or a failed test run to start an agent; or nobody can say when such a run last brought something.
-- `bring_people_along.md` (3,630 tokens): Bring people along: planning version
+- `bring_people_along.md` (3,655 tokens): Bring people along: planning version
   - Get the owner's own people to work with the software, and not around it.
   - Open it when: The owner's own people have to work with it, and they don't want to, or they keep the old way beside it; or "The people in the shop don't want it."; or "They all had the training, and they still keep the old list."; or something new will change their working day, and nobody has asked them yet. That's the best moment, because their answer can still change something.
 - `did_it_help.md` (5,058 tokens): Did it help: planning version

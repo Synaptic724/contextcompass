@@ -891,7 +891,7 @@ from the files themselves, which is the only reason it can be trusted.
 | --- | --- |
 | manifest_version | 1.0.0 |
 | package_version | 3.0.0 |
-| files | 1225 |
+| files | 1228 |
 
 ## Lane policy
 
@@ -914,7 +914,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | class | files | cleanup | update |
 | --- | --- | --- | --- |
 | PACKAGE | 375 | restore | replace |
-| TEAM | 747 | restore once a team is on | add and replace once a team is on |
+| TEAM | 750 | restore once a team is on | add and replace once a team is on |
 | RESET | 26 | keep listed, remove unlisted | leave alone |
 | INSTANCE | 72 | never touched | never touched |
 | LIVE | 4 | reset managed block | swap managed block |
@@ -928,7 +928,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `AGENTS.MD` | PACKAGE | `c2f078eaf32a86adea27f359b2dbcb80f9e5ed385f6df59a7c3989c3095da9c9` |
 | `agent_onboarding/default/architect/AGENTS.MD` | TEAM | `9a47d1c218db3e92f907738ebef4c1b19587bb88046e2b331f063a84252d25a6` |
 | `agent_onboarding/default/architect/README.md` | TEAM | `24457dd401160d98074242be5b698a8e23b4eafbf9c2f80f7644f7b165996107` |
-| `agent_onboarding/default/architect/SKILLS.MD` | TEAM | `83c1143a93d8dcfc0f0058290a60c582975a65a6eb46fb5acb6705ff8da757dd` |
+| `agent_onboarding/default/architect/SKILLS.MD` | TEAM | `244382dc7cd11b01e3fbd137f1ad820d8bb15479fd6381a98a96ed13a4948cf2` |
 | `agent_onboarding/default/architect/skills/cache/access/INDEX.md` | TEAM | `b1ec5fe07642e01ccc1248f253303ee882bbb7379a7ddee5885136db92df780d` |
 | `agent_onboarding/default/architect/skills/cache/access/logins_and_sessions.md` | TEAM | `5fc9c04c3be81798477f5169dc662ce1140c918291603852d9908ab9e5570d77` |
 | `agent_onboarding/default/architect/skills/cache/access/many_customers_in_one_system.md` | TEAM | `1983847c3fa159cc0eb9243f8714696a6dd83d36fb10a408c74d9f9c4c5cb0d3` |
@@ -962,8 +962,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/cache/data/data_oriented.md` | TEAM | `980461dd040ec028d52aec9b29981c74c878e0e5ac78aa1be17b702cec28f04d` |
 | `agent_onboarding/default/architect/skills/cache/data/deleting_personal_data.md` | TEAM | `c6938e02f5accfd8b87876a2ff4b7086e3ad9b3bf54f02f9c05a7ab374588c8c` |
 | `agent_onboarding/default/architect/skills/cache/data/functional.md` | TEAM | `18b39ed0183095fc04cf93714cf6a180d38fb9f29be26f22876c247ee67c5a59` |
-| `agent_onboarding/default/architect/skills/cache/data/INDEX.md` | TEAM | `abc7002ab6b47fa67bc1c7a9a2d3136b3cef50e9f20b7f6af42a945267d24fc0` |
-| `agent_onboarding/default/architect/skills/cache/data/money_and_currencies.md` | TEAM | `f13485649ccf6aeece1c1211deb2ab447395cfae11e3f99209b2152aada08041` |
+| `agent_onboarding/default/architect/skills/cache/data/INDEX.md` | TEAM | `54f0c885bd68ff9dab6b5949bea4ea8b87710b377dc3f1e6aa68d445001dafc6` |
+| `agent_onboarding/default/architect/skills/cache/data/invoices_as_pdf.md` | TEAM | `b61c0fbc444553e4e5da93fd11867df64de1f7a2e334b5e91e601dcd8926309b` |
+| `agent_onboarding/default/architect/skills/cache/data/money_and_currencies.md` | TEAM | `7079ced139115246edd7c68db5f65c3de5adbcd74da36433c8f4d91a2f66faee` |
 | `agent_onboarding/default/architect/skills/cache/data/numbers_that_disagree.md` | TEAM | `b15b58f36c6f0e411950ad3464db725e8b22d352a42a8d70943c79fa8af17011` |
 | `agent_onboarding/default/architect/skills/cache/data/schema_evolution.md` | TEAM | `01514f4430847c70efb1b6554e910053f332429303cd73be876a67d147b2f8aa` |
 | `agent_onboarding/default/architect/skills/cache/data/structured_analysis.md` | TEAM | `d4e40636e102ffe773d669e77372f65cc36f41cf2b57e9a6f1e55eb21440e656` |
@@ -1034,9 +1035,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/cache/risk/attribute_driven.md` | TEAM | `c4ca5bdbf9bc6bd13519703f2160dbac8c8e0822ce424e859c36695a9bb29b29` |
 | `agent_onboarding/default/architect/skills/cache/risk/constraint_based.md` | TEAM | `2739b2e78d2fb0f11e4dad2e31d172a8813c0f3079740d4d78f153b5e3074b5d` |
 | `agent_onboarding/default/architect/skills/cache/risk/formal_specification.md` | TEAM | `9e06b9918971608120fe7ab810cd40a58f21b68c1021e509594ee713bd11ed3e` |
-| `agent_onboarding/default/architect/skills/cache/risk/INDEX.md` | TEAM | `137de35df1b4d955220f7685c99ac322f6dbf9b90f10e91a3d29b2153161f143` |
+| `agent_onboarding/default/architect/skills/cache/risk/INDEX.md` | TEAM | `6c58dd213c26240e07091559b5322e6a8a67d3a8219e5e9a20522426b15ee22c` |
 | `agent_onboarding/default/architect/skills/cache/risk/model_driven.md` | TEAM | `f693facdfd17a9470cf2b32ee69825843176538399c7ea56e89852850328c0cd` |
-| `agent_onboarding/default/architect/skills/cache/risk/outside_rules.md` | TEAM | `8212ef18d409d37eed0ca71d1eabf7b772caf62a18ca25dd9cfed718c676780e` |
+| `agent_onboarding/default/architect/skills/cache/risk/outside_rules.md` | TEAM | `0c1c1628efa5bf1ce996c4bc2d6d05c89f0cb8d13f53146261c40f4170abf39b` |
 | `agent_onboarding/default/architect/skills/cache/risk/risk_driven.md` | TEAM | `9b43e06318f1a0bcb0e6b6d59d97c38986be39b28ce772b3aec884ee444ea1b7` |
 | `agent_onboarding/default/architect/skills/cache/risk/threat_modelling.md` | TEAM | `16250d867eabd39cb4a076b9239263941860542f9cc24feedcee25225d302ecf` |
 | `agent_onboarding/default/architect/skills/cache/running/INDEX.md` | TEAM | `1ced39c5f2ca6e9dc9b2d1824996e2ccce0156d8e5058097936e37d2e70d7f92` |
@@ -1046,7 +1047,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/cache/running/switch_off.md` | TEAM | `b90d714ff58e3e228a3afda266e5b8d3be2699d6e3c1ab4ab5a2cef69c248a30` |
 | `agent_onboarding/default/architect/skills/cache/screens/built_from_components.md` | TEAM | `57f06eb249cab277685c229ae982612b6763f654dcf03e07865d08a465877467` |
 | `agent_onboarding/default/architect/skills/cache/screens/how_it_looks.md` | TEAM | `fee6c8c143b41dcb5f18385e4205b00c2756546759075e77e227f7442c53b40f` |
-| `agent_onboarding/default/architect/skills/cache/screens/INDEX.md` | TEAM | `7dd8fa3f456d6c9ad6a930e02170be097ae5a1d7d3da8bffe26089bbc70ff8e2` |
+| `agent_onboarding/default/architect/skills/cache/screens/INDEX.md` | TEAM | `00b7d010e22373456676861cb1b92cc88486d629267d76355d3cb5b0efffd0ec` |
 | `agent_onboarding/default/architect/skills/cache/screens/screen_patterns.md` | TEAM | `d472df9f455e19a43af999df74742a8594b64b55b4f4363de6a5489f22a02cf6` |
 | `agent_onboarding/default/architect/skills/cache/screens/several_languages.md` | TEAM | `081575d9544029b4a4f5c86147c242ec7e221319c16a426bf9d6547e74d75ad5` |
 | `agent_onboarding/default/architect/skills/cache/storage/cqrs.md` | TEAM | `0ee3c0f9eb71102ecac60d0a24c146d09a4ab516ea18c6293fc3c752987ad0af` |
@@ -1079,8 +1080,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/subjects/when_two_people_decide.md` | TEAM | `fa17dcdb3e0643d360627969463aabdf02103739c72feba1e6852fabda93ed37` |
 | `agent_onboarding/default/architect/skills/subjects/work_in_the_background.md` | TEAM | `995b632ee97219aba5d25c1f3bfe6a7c18baaea98baa8870c410b7e040e00559` |
 | `agent_onboarding/default/architect/skills/working/answer_a_pushback.md` | TEAM | `d9c80175d141b6285df36827f4a4752e2137bfb3d0ff5411c425fe0a502a7fb4` |
-| `agent_onboarding/default/architect/skills/working/change_a_design.md` | TEAM | `d73cabdab169b105972fb16287a2e1a8b88bb0110d51f4f0b7c9647238436df2` |
-| `agent_onboarding/default/architect/skills/working/check_a_plan.md` | TEAM | `7451286a95ace549b3c02984b8e283e4a48214f244d21fe4028eb15d284e60fb` |
+| `agent_onboarding/default/architect/skills/working/change_a_design.md` | TEAM | `f4e5d04ccedfea23eede43d6394bf6c07c6d3e3ad3a6903673b1d5b9128f8d11` |
+| `agent_onboarding/default/architect/skills/working/check_a_plan.md` | TEAM | `be80a03f0e00c057db1be48b193106f5b21d81469c1a136cd3c6f61c1fae1357` |
 | `agent_onboarding/default/architect/skills/working/hold_the_design_conversation.md` | TEAM | `b3546b5151cbd367a0bf6f2d44f63a2e7eaee955ec3fd56e1734fd194b76f1ca` |
 | `agent_onboarding/default/architect/skills/working/look_for_an_earlier_design.md` | TEAM | `922d306d6908882a9a5842989155dd9988c32adff66e83015b12928355292b39` |
 | `agent_onboarding/default/architect/skills/working/recover_a_design.md` | TEAM | `fc45be6a346004e0e017461e74be6303bf098b8168b9fe523dab60cbb6b7f764` |
@@ -1218,9 +1219,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md` | PACKAGE | `e1b401d41dfeb9a253137f1ade29017de40c02528a529232fa42369bbfca8c80` |
 | `agent_onboarding/default/design_engineer/skills/src_components_instructions.md` | PACKAGE | `ec3b72a523be424cdcc5b0072f2af071fdf40e0742012e01ee0dd451947f957d` |
 | `agent_onboarding/default/design_engineer/skills/subjects/compare_code_with_a_design.md` | TEAM | `fd39a061302c48e0647ec8eb3037e83b83082d67e33a67e6144acdd055f1f069` |
-| `agent_onboarding/default/design_engineer/skills/subjects/describe_a_structure.md` | TEAM | `717bc4e8e123e6a9f5d63ded763988b3b459370667cb676dca07e9948fc8acbf` |
-| `agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md` | TEAM | `6e79acbaa0e49b86f8167576e53998deb3a0d6bf974ecff65e60484bcd18507a` |
-| `agent_onboarding/default/design_engineer/skills/subjects/describe_the_tests.md` | TEAM | `36798721c91dc4d7b42ff4ce99670cc534526efbd50eadccf7a97a48dab383cc` |
+| `agent_onboarding/default/design_engineer/skills/subjects/describe_a_structure.md` | TEAM | `f279621315d51f573144b7e8b44dcf435710f66b95b29e3180393c2044f66f7c` |
+| `agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md` | TEAM | `2910c88c380ea1a78c7ea2e66930e440a822bb018609a7afc538732bd72df874` |
+| `agent_onboarding/default/design_engineer/skills/subjects/describe_the_tests.md` | TEAM | `08f76e28e16e0988fd999db8acec2169d3924003ca00f23879345c08712b2d3b` |
 | `agent_onboarding/default/design_engineer/skills/system_design_method.md` | PACKAGE | `f26ba249567eeeaf4bbd9791901fc6ca76c3755b7093cd8405b416f7cf5e61a1` |
 | `agent_onboarding/default/design_engineer/skills/team_design_engineer.md` | TEAM | `b4a7b1bcabf82110cbe26ac86de0e7c4c8f76c4087219a929212948d789d8809` |
 | `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md` | PACKAGE | `dd70b92b19ef49b2e55660a644c4df715c477ca5bac8cb4ef3abe059cde0d3ca` |
@@ -1230,11 +1231,11 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/working/compare_a_pair.md` | TEAM | `20bf1a5c35d872cfbb7258097965951819b26ea68bde739175a4968ef6d29aff` |
 | `agent_onboarding/default/design_engineer/skills/working/rename_split_or_remove_a_part.md` | TEAM | `ea73cfbff139c34f312a4779993063e95b9783a0ea2e0d21f6eec710427ad28d` |
 | `agent_onboarding/default/design_engineer/skills/working/revive_old_documents.md` | TEAM | `cad761e05266cf235e5f3139d1260f690e7e75c9fa92703555794d20822ac439` |
-| `agent_onboarding/default/design_engineer/skills/working/take_a_hand_over.md` | TEAM | `7c0553cd495117d9b29c50815e6dbf37e71781a9e62323ffab67a0c7a2990e27` |
-| `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md` | TEAM | `13e4575ac188ed13978906be6bcfeeeaf2f67ea79871fede6f9199d4ce17589b` |
-| `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md` | TEAM | `8c16179045ac08ca30ce73066d629882ac724c6b692990bc23cc345ca92c7aec` |
+| `agent_onboarding/default/design_engineer/skills/working/take_a_hand_over.md` | TEAM | `c9f7a05c8fbb2d1bfc3c708f6f3e26e9d42fb7ac3e075a758be4959bb48e53e0` |
+| `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md` | TEAM | `939b6ece3ba00d4418757b725537c718e503208a1d5caa3870d6e8ea6ef2ddb0` |
+| `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md` | TEAM | `35af6ae5642211c35b6788cadae1b47f6657e9993f3f96a2721d8c1407d7b309` |
 | `agent_onboarding/default/design_engineer/skills/working/write_the_first_docs.md` | TEAM | `67631fe224358ad346059ddf9d5973c73a474468f8d454fd8ec391e5a20b3132` |
-| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | TEAM | `6315b0106f8ed1e51414a6ba2b5c945d3e3578817c56d1414ef8de764a28feb5` |
+| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | TEAM | `bd4f6a35ee7bdd59f9e59a995c541fb4b7de08c249b800a14de2c1dc9325c57b` |
 | `agent_onboarding/default/design_engineer/WORKFLOWS.MD` | PACKAGE | `b05c817b49933c7b71cf0f4c7d6e32a3dfd109cd69109d83c1ffe9111563218f` |
 | `agent_onboarding/default/design_engineer/workflows/README.md` | PACKAGE | `6bcd77f00c6b1254c2ca6fe2cd5a50e9b251e5c4dd97d5b19a3040d75e485dd3` |
 | `agent_onboarding/default/developmental_editor/AGENTS.MD` | PACKAGE | `10248c89d24b1eadb95e0ca8ea6d037c4b96bf759931eb27334662003260ffba` |
@@ -1290,12 +1291,12 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/communication/INDEX.md` | TEAM | `5177877986a09cd954eb64836a6310844adc5f82e00f0f617426c63f78cb1427` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/bounded_queues.md` | TEAM | `09790f17e7683e68573cd7160cd013def76fea1ea0c005e52d2e1aff6f1cb42e` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/cancellation_and_timeouts.md` | TEAM | `b6399474bd9824e0ef59c9b71b14fc7682b4fcfea558adbcbb239f259beab7b7` |
-| `agent_onboarding/default/engineer/skills/cache/concurrency/INDEX.md` | TEAM | `8fc2d4c4c97635eb4378a2e797a43a8de8ef606c14f5d92b2d3bb8e288b5a573` |
+| `agent_onboarding/default/engineer/skills/cache/concurrency/INDEX.md` | TEAM | `6afc04bc79639b791ceac13215b31ad0392dfe1811a48a7a5e2359f0503d9c98` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/python_without_the_gil.md` | TEAM | `4a1eeaab223c472b016d6df6d49072faba830ee59af9c5f6452f052b0ae41179` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/several_locks.md` | TEAM | `7bb5b2ecd63d38c7e6458a81ae9c210ddf1d09509dd2e5667e0edc3db83f8d5f` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/shared_state_in_threads.md` | TEAM | `b9fdf281f94c14f01f2b3a805297b77a91fc6a28f1708f964a306a41a9ab3b1f` |
 | `agent_onboarding/default/engineer/skills/cache/concurrency/task_scopes.md` | TEAM | `49c8132bb09a01801f76d5edf161500273da851d8710f63a2d922f630e49fe22` |
-| `agent_onboarding/default/engineer/skills/cache/concurrency/test_threaded_code.md` | TEAM | `0bba1d1b3072a5436a7439f2a7f7485670130584e4d7d8c65caf5c76c26e2034` |
+| `agent_onboarding/default/engineer/skills/cache/concurrency/test_threaded_code.md` | TEAM | `90a75d4aad3e0782d8166d1a7ecee037f6f96f31dd11514fe8eedd73c3eeda67` |
 | `agent_onboarding/default/engineer/skills/cache/construction/INDEX.md` | TEAM | `5d972eaf8c8d8edc3a6e9b37d4c58b2de9d986e0fe5ac9182df8117f3562d117` |
 | `agent_onboarding/default/engineer/skills/cache/construction/pattern_language.md` | TEAM | `6ec4ce54ba6b74cb4db0ff044f5f5ecccd2e254ac4bc76294b65c6597bcd9a4d` |
 | `agent_onboarding/default/engineer/skills/cache/construction/tests_that_make_up_cases.md` | TEAM | `9faeb086477633ba106673be55b311226228af74dca1c141c63ea3b25388c6ad` |
@@ -1314,10 +1315,11 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/data/data_modeling.md` | TEAM | `6da6502fad9fce6733dfe49637ad593979fd04951b7f4e731beba3dd12009d35` |
 | `agent_onboarding/default/engineer/skills/cache/data/data_oriented.md` | TEAM | `d8cc524fb2e571d1a7535ce08686d96ed786752565cf7c7e888ad74da1d01dec` |
 | `agent_onboarding/default/engineer/skills/cache/data/deleting_personal_data.md` | TEAM | `fa6ba663c114aeeacd43edec2f320ad7829eda7e4653f960ff0b56865f9b5acb` |
-| `agent_onboarding/default/engineer/skills/cache/data/files_in_and_out.md` | TEAM | `0085419ea9731c6aeb1761403f1f84acf6cecec3f7bfe3b58ae0b0654533ff3b` |
+| `agent_onboarding/default/engineer/skills/cache/data/files_in_and_out.md` | TEAM | `bbb8f94595c1d7f9dbd4a494bdc3d4f2541eeaea3a5df34939d2d24bc9a71d2c` |
 | `agent_onboarding/default/engineer/skills/cache/data/functional.md` | TEAM | `4de99d41e5f9c79f0c530750bec1b6ca113cd60e1cd8fb561260d5ee6c4f14dd` |
-| `agent_onboarding/default/engineer/skills/cache/data/INDEX.md` | TEAM | `8a0e85739a8697ae687417f2257cee5980ecc0187bebc019f15331fbd8f62e4c` |
-| `agent_onboarding/default/engineer/skills/cache/data/money_and_currencies.md` | TEAM | `d365f71dc9e26db9bf88011d6f46510f332490a4cf18f921b13592fdcad372d7` |
+| `agent_onboarding/default/engineer/skills/cache/data/INDEX.md` | TEAM | `b47970310ff6288f8d8cb377c6aac59ab4ad896aa7034e36cc2f0411bf6a5a5d` |
+| `agent_onboarding/default/engineer/skills/cache/data/invoices_as_pdf.md` | TEAM | `64fcd90bfaf30186b33487babfe53068bd3e7568158513ac0c25afca731ed727` |
+| `agent_onboarding/default/engineer/skills/cache/data/money_and_currencies.md` | TEAM | `bb0abc6a01a16de7e299e43f10b743d4a2588609b0518705a16023b9f15c61e6` |
 | `agent_onboarding/default/engineer/skills/cache/data/numbers_that_disagree.md` | TEAM | `03b6031042267d512a6359f4ad3fd9555b1e18ad62089e0962f220c1edaad72b` |
 | `agent_onboarding/default/engineer/skills/cache/data/schema_evolution.md` | TEAM | `82da51b99605fe0c42e9581b6b2f7cb4a16a037772edecdba599eba3a4515d1a` |
 | `agent_onboarding/default/engineer/skills/cache/data/structured_analysis.md` | TEAM | `e2c7577781155e9f3fce36c965d3674c4a65c7b49e10ce4930307bea0cfe81d1` |
@@ -1348,9 +1350,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/failure/dead_letters.md` | TEAM | `84023bfd7d5ed64990a9ea33f61401d43a2b29abea002fd7502b8ec29bfe354c` |
 | `agent_onboarding/default/engineer/skills/cache/failure/endpoints.md` | TEAM | `5d2d3d75466bab0fb37e25ae9117f41b978c009fd893dba35cda2b328fb29cd2` |
 | `agent_onboarding/default/engineer/skills/cache/failure/idempotency_keys.md` | TEAM | `5f0b6d2661497c0ab20701b3f466d47a3d80eda75f8c663883c13812b56403ae` |
-| `agent_onboarding/default/engineer/skills/cache/failure/INDEX.md` | TEAM | `ca61ba41bdc180f98723a9b139eb85aa0253de155537b9c68dc068e6d53cc563` |
+| `agent_onboarding/default/engineer/skills/cache/failure/INDEX.md` | TEAM | `7ff1ea4b0d426adb00345f6e95c7578bfba1d5a0ac72549e798ba38ff1f8c56a` |
 | `agent_onboarding/default/engineer/skills/cache/failure/load_shedding.md` | TEAM | `004dd995985b71dc0012990ca61d35d89d6b557bda02bb7cb822815843b748b2` |
-| `agent_onboarding/default/engineer/skills/cache/failure/mail_that_arrives.md` | TEAM | `97aad00144c3b2edfdf05ef8244056fe3d769b948440cee58d951ae5e333a530` |
+| `agent_onboarding/default/engineer/skills/cache/failure/mail_that_arrives.md` | TEAM | `8b25112008315133533532c5873b44324c76d3357a77c73bec4f26d7abe621a0` |
 | `agent_onboarding/default/engineer/skills/cache/failure/messages_and_channels.md` | TEAM | `331f8d1aa6f0105cc49027993365dcec800cd0cedc1d364001ddac93b72d45b2` |
 | `agent_onboarding/default/engineer/skills/cache/failure/orchestrated_sagas.md` | TEAM | `12d86884a5430e8365b77f18735bee54ddfbb2fa59e283a6ed704f913e127f56` |
 | `agent_onboarding/default/engineer/skills/cache/failure/publish_and_subscribe.md` | TEAM | `8a93bc956f02a01cc14572703846c5628ea1eb144a6b5396fa4e1d40daf3cb05` |
@@ -1411,8 +1413,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/practices/a_place_to_try_it.md` | TEAM | `2f566f69095346cd80201982e1948ef17a2fdaca9381d54d336de17e9d05f705` |
 | `agent_onboarding/default/engineer/skills/cache/practices/ci_cd.md` | TEAM | `775b2eecb82ce3677d95bf11c27c83372aba81d70fed9cbd89fb86daa4089f79` |
 | `agent_onboarding/default/engineer/skills/cache/practices/git_in_one_folder.md` | TEAM | `1154ac9716afb24667c45d358c7663a7efffd5dd8af9c15eda397353de60b3f0` |
-| `agent_onboarding/default/engineer/skills/cache/practices/INDEX.md` | TEAM | `f68e55e19ddd7cc297a2e24bbad4b10f15aae26530b9da9e4c636d7daaffe769` |
-| `agent_onboarding/default/engineer/skills/cache/practices/release.md` | TEAM | `8d6121a5cd43af661a4b30363f74cee809fe172543bf0780b17efa734270f207` |
+| `agent_onboarding/default/engineer/skills/cache/practices/INDEX.md` | TEAM | `1a67f5fee512192f76b01e5b067c9a82b634e528c219f4db3c992886ce79d21d` |
+| `agent_onboarding/default/engineer/skills/cache/practices/release.md` | TEAM | `24c5f920b41ced839672b79357b9cd4697adcddbccb1f7826c1f2a83c57ce398` |
 | `agent_onboarding/default/engineer/skills/cache/practices/scripts_run_by_hand.md` | TEAM | `9b66ca9b42c192dcdf785feb04333d1752e1051396a60db4150c1367f8d2453e` |
 | `agent_onboarding/default/engineer/skills/cache/practices/secure_development.md` | TEAM | `2a7f22b61dfd36493a423fe134e2f4242db9d41a941b76d4595004f4fa8048d1` |
 | `agent_onboarding/default/engineer/skills/cache/practices/the_same_everywhere.md` | TEAM | `5c45aac50ea7ce5396be997c3b917b00b8b7c3fbf78024b35180682ff6e931ff` |
@@ -1447,9 +1449,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/running/sre.md` | TEAM | `5a270d2d6bc7329dd3f1ec0aacd144d9503cdbd3c9faf0f0241e4ba1dcaff07e` |
 | `agent_onboarding/default/engineer/skills/cache/running/switch_off.md` | TEAM | `7bbca8e306fca82ff006b3f2cec3def3f73910852471805dcf48e212e6251ba8` |
 | `agent_onboarding/default/engineer/skills/cache/running/what_runs_out.md` | TEAM | `d11c3b68e5837fc8dd43b1bd720c7132e5333f72330e57b0b57c2ccd4e62ee02` |
+| `agent_onboarding/default/engineer/skills/cache/screens/a_manual_that_gets_used.md` | TEAM | `ff8e0d11170af12a1eecbabf0048c0ccf99ab0315cc75ae98381ff906f221373` |
 | `agent_onboarding/default/engineer/skills/cache/screens/built_from_components.md` | TEAM | `9fd0eb3ab5e3c80cf2fadda5724a12277dd2d427922d8b4d2867ea2cc39c19a0` |
 | `agent_onboarding/default/engineer/skills/cache/screens/how_it_looks.md` | TEAM | `93dcae53b98ff56f0a31b68e0a532e8d5fc02625949dc3fb3904b40c1653c06a` |
-| `agent_onboarding/default/engineer/skills/cache/screens/INDEX.md` | TEAM | `6c700a8a3aab6d16938516bd95beafb26a4a6eefe7d010cae8821a3e3ed9e635` |
+| `agent_onboarding/default/engineer/skills/cache/screens/INDEX.md` | TEAM | `4c66b4f8a2a31a4c69f0965e0eee126459438d573df79f8bb66008213bd7345c` |
 | `agent_onboarding/default/engineer/skills/cache/screens/in_somebodys_browser.md` | TEAM | `2f859bab861555f756eee0b1432d48df2619a4fc7bfbad9d7d77327ea730b479` |
 | `agent_onboarding/default/engineer/skills/cache/screens/mvc.md` | TEAM | `bf7dc8f46d7950520dbbe15b933c88e55c3c5818eeaae66c762d3ca61f51e117` |
 | `agent_onboarding/default/engineer/skills/cache/screens/mvp.md` | TEAM | `032f1219a2a7f1b508d07a9b4975821676f16a95e56d101da9db620d50e01bef` |
@@ -1498,26 +1501,26 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/subjects/make_it_faster.md` | TEAM | `6988cc221fc1f6bce4c84b988248f127c94e98a14dbfcb064d0d9de794b6a55f` |
 | `agent_onboarding/default/engineer/skills/subjects/parts_and_boundaries.md` | TEAM | `d64ea94fd3be4e677f9f15d84a69b78187674260c6e6ed5d9bc0cc4042462559` |
 | `agent_onboarding/default/engineer/skills/subjects/patterns.md` | TEAM | `1fd930c0e689955357629d882e99a4f7711952eefc8f46ec991e1d8c50449ddb` |
-| `agent_onboarding/default/engineer/skills/subjects/read_a_change.md` | TEAM | `d2d4cc4cb5fa4f7b7b748985288b920c5b81a0293b22d42122247d32b40c6388` |
+| `agent_onboarding/default/engineer/skills/subjects/read_a_change.md` | TEAM | `03f84d2fe51749ccccfc595bcad72b0c5df28b75820b369e2f802dfeeb51bf06` |
 | `agent_onboarding/default/engineer/skills/subjects/rules_that_must_never_break.md` | TEAM | `b0d66b1cd1d011c3b1d13f50ed9a9c834d8d504d1fe2afb2999e862a1d4495e5` |
 | `agent_onboarding/default/engineer/skills/subjects/security.md` | TEAM | `b14b919adcd623d532d039795ce37e1ca47abc64c2c78210824b89e875659f29` |
 | `agent_onboarding/default/engineer/skills/subjects/structure_a_screen.md` | TEAM | `7783df94812f448bb1be3698a718f8645cc47521f60e9038d21bb58b5863e1a8` |
-| `agent_onboarding/default/engineer/skills/subjects/testing.md` | TEAM | `d8331ddc4ba227322c2943c4978eae3b76eea6a40018f6f10c0cde07755d6904` |
+| `agent_onboarding/default/engineer/skills/subjects/testing.md` | TEAM | `b6d957adf798571e983ddf8f5fc24892beace356a2a25ceef01aab2f7672277b` |
 | `agent_onboarding/default/engineer/skills/subjects/what_happens_when_it_fails.md` | TEAM | `5c2794bbb1d5ebd68d6f5223a925aa3babc023d15e88120eb359c2a7a3d46393` |
 | `agent_onboarding/default/engineer/skills/subjects/when_it_breaks.md` | TEAM | `808d6565d3a592c4705faf64a446b1a972a2d304db70c55d63d9bc20cac1f3a5` |
 | `agent_onboarding/default/engineer/skills/subjects/work_in_the_background.md` | TEAM | `1637d8badca7768ec5dc8ca273534fa5a8b0b1d1350634c70a119c1307c61c92` |
 | `agent_onboarding/default/engineer/skills/system_document_build.md` | PACKAGE | `b53ca5318f8d695929014ce745e7ff3ffd343a0fda2c23a7354fa87a14220c1e` |
 | `agent_onboarding/default/engineer/skills/system_orientation.md` | PACKAGE | `6791c2395ed9764a735bb51b403d2f0d15d13bfd195fa4f5c648d56b3c3c935a` |
-| `agent_onboarding/default/engineer/skills/team_developer.md` | TEAM | `894940b89f473988f19ad78176f086c9f4333845cc446914ce2365bdce63a8b4` |
+| `agent_onboarding/default/engineer/skills/team_developer.md` | TEAM | `a30a6e52e7d96691140d74342b2962887d84ac2b093bd9af3b7eb7c013de81a6` |
 | `agent_onboarding/default/engineer/skills/technical_expertise.md` | PACKAGE | `07f2979c10673b405581017aab541790153b66424a3e75ea0a841a5f832b9adf` |
 | `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `c07c2ecb962d2395527b3946c1bdc669610f6e7535eafa3befcae9d2f2472758` |
-| `agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | TEAM | `d405bca794668bf1a58d45f077bddd674abb1c748c324d1a82bb4aa16857590c` |
-| `agent_onboarding/default/engineer/skills/working/let_somebody_try_it.md` | TEAM | `867d0bf808d18393dbb21c6e74ff26b8f0e1d690a5c97241ab010ccdcc9a6abd` |
+| `agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | TEAM | `12e5424a53051867735d9da6c56a16823482cbf3edc3c40d627baae7343c69a9` |
+| `agent_onboarding/default/engineer/skills/working/let_somebody_try_it.md` | TEAM | `d07391cc2f670ca019a387111355f49c43743467dbc7497e8d550062b6929c4f` |
 | `agent_onboarding/default/engineer/skills/working/plan_against_the_design.md` | TEAM | `854fa69d65d5817cded81e6c579a9efc1c697826bc77aedc95be34d169c5e62b` |
 | `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md` | TEAM | `4566097c67b53fa88cb9c3f49c42baeb7fb7a36e9be177ffffcf01d964d1bf51` |
 | `agent_onboarding/default/engineer/skills/working/stop_or_pause_a_plan.md` | TEAM | `ea8b569ac943aa52be77f658c6b5fc40a59542b03cb976f09655953b81f4d5cf` |
-| `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | TEAM | `da980fcadad5dd7ca74e7b519d2d1d6235f0c5c83a64c58ed209662ea6f738ed` |
-| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | TEAM | `4d71462247f3c5b9280607f7b328f92e02880a9ccf0f1d44ce5d42f4dc4512b2` |
+| `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | TEAM | `2ac2a31fc4c5fc7de09eadf4a2f5404965df3bc45b19faec8a10fe5d6bf77258` |
+| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | TEAM | `823102c2ceb69928b89081093e9370b4dc1e5711d428e70994bc954146873988` |
 | `agent_onboarding/default/engineer/WORKFLOWS.MD` | PACKAGE | `2804d7032d8a718304193ad9fc237e75537e3f778360703b34a3f0383d5c2599` |
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
 | `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `b8ef7b2ec81f2d99acfb1444eda1a571a8249149bdd3f53390e3161ab37ab65b` |
@@ -1610,7 +1613,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `27a72472c8c7ae7048e588f48f7203107e0a25ac11018e5c3b3be1d8105c74ac` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `466d44e970bdc8a2d66f26254637ee485a3537f7e2285f0cee0a4a0ead25bfc3` |
 | `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `1fc9a063f606453cf52de1dc91a814614bc27e2d38ddc642857e797399da5159` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
@@ -1629,7 +1632,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/role_local_workflows.md` | PACKAGE | `16522921503b15518dbf98e4525b18f73bbaf01ed355aa3905a94287aa8dff8b` |
 | `agent_onboarding/default/general/skills/security_and_secrets.md` | PACKAGE | `bd58e29bce07c500a3678ba6571c7955d61309a9ea53f909e8ec9527a98c0cbd` |
 | `agent_onboarding/default/general/skills/self_certification.md` | PACKAGE | `f52b2d367fdbca0f6eb687be935235ba2e7566b6ebfa9fb6bb1f54995ba31aab` |
-| `agent_onboarding/default/general/skills/team/build_loop.md` | TEAM | `8e80d6b893cb17be33b39668d5f92cf63652f16275a977bf38ed09cd7b7ef739` |
+| `agent_onboarding/default/general/skills/team/build_loop.md` | TEAM | `19780490e43e6644afb6edc9c971b8575ec1456e19c3fe101373b628a42a69e5` |
 | `agent_onboarding/default/general/skills/team/design_loop.md` | TEAM | `c072a6344e6110cf378b9581bec0f7ecd21c3e042ae99eba52aedd167500390b` |
 | `agent_onboarding/default/general/skills/team/documents.md` | TEAM | `649e6230c7ee094102b521acb50a5b04e1fe0943cbab4c2d498d81108569e4f5` |
 | `agent_onboarding/default/general/skills/team/help_with_the_app.md` | TEAM | `3fc0e4ca8c41d30d1ee18ab55a00f757cf65c4664c7769a2e14871d11fe3e304` |
@@ -1640,10 +1643,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/team/release_loop.md` | TEAM | `6bfd8d30e5396b68e480a939ce541eb8d324a8fe5c36561ca484c8554ea4fb5e` |
 | `agent_onboarding/default/general/skills/team/running_loop.md` | TEAM | `c253dbec12ad0e7b467379e6c7ec8683f0ede3e8d8eeadde146b88d8bded901a` |
 | `agent_onboarding/default/general/skills/team/settings.md` | PACKAGE | `a399e478acf3d62bb91290010567af2895737a5eeb953215efecb5e88c975193` |
-| `agent_onboarding/default/general/skills/team/several_methods.md` | TEAM | `defc45724e0e39b33b37fef240d374c42ab7b1144beef2cb97b06ca79b4152cf` |
-| `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | TEAM | `22dad7096b20e465e3082560eb953b9ae24cef54107673cfecdf234ca28f3948` |
+| `agent_onboarding/default/general/skills/team/several_methods.md` | TEAM | `7c688633ba2bf43a14b261ab0662f94830963f11cf0211b0fbd70f8d56574228` |
+| `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | TEAM | `4ca751b249475bfe5a663bf5b61da920da82df1ecf83d53c2ddddf74d040a72d` |
 | `agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | TEAM | `085996a09c49cd8bdf1fbc03f37000323ff5e205567cc63e5296ff697db0e776` |
-| `agent_onboarding/default/general/skills/team/team_rules.md` | TEAM | `2e3ea436788c47854dcb8badf07b1c23e0d2a75267fb4b297f53aad456f82dbd` |
+| `agent_onboarding/default/general/skills/team/team_rules.md` | TEAM | `dc08aa9b8bed961a173af30db0c9317383015093e25aa52877bbbfbbd3d187ed` |
 | `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `0c71c385160d4dfaea42f040d8489a5f206745647c7c1b5b24ebab0c4f3daef5` |
 | `agent_onboarding/default/general/skills/ticketing_skill_contract.md` | PACKAGE | `86154f6068b36af47999b50300a7760c628dfb1ea670a1bd8b78e774b20e309b` |
 | `agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | PACKAGE | `001ebf4aa2c927421c94beb93eb84d4d07878d3d1ab121c66b6a4671268d6937` |
@@ -1653,7 +1656,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `b3f89d4aeb77dc65558f3872604c1d0620a4b3c05029de577f32050d2da233d4` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `4d1f23b822d54da42ec7bb7ffc89ecb643d39809b6b094aa1794627d26716342` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -1707,7 +1710,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/platform_engineer/skills/platform_security_basics.md` | PACKAGE | `9f0b259af5c58b7cb19df8f11be2bf8ad5d7dcbc52021775835451e5808c296c` |
 | `agent_onboarding/default/platform_engineer/WORKFLOWS.MD` | PACKAGE | `7b23e211bbaba81a5c4faeb7d5fe7ac3693b1705addc2ac1e2838891e0d62df4` |
 | `agent_onboarding/default/platform_engineer/workflows/README.md` | PACKAGE | `b907300dd04cebedb75a0ca4c8751af53111ffc22ed208ab7497e98e8c1da813` |
-| `agent_onboarding/default/project_manager/AGENTS.MD` | TEAM | `11f91e6d6170813087af210a2ccd61242e78833196b350d0639a6b462b8e21f3` |
+| `agent_onboarding/default/project_manager/AGENTS.MD` | TEAM | `7e67fe62f50a0869180bd79bb4f2317d10218654483a8bfe345e3035ec0d669d` |
 | `agent_onboarding/default/project_manager/README.md` | TEAM | `dadb5f0af6f1b72c5ab7b181bf8feccc04ae21152d5fb09016db8e86abca4d58` |
 | `agent_onboarding/default/project_manager/SKILLS.MD` | TEAM | `923cc454721451ed30d33041bc79d23d773bf82dd856316f16c39116380fba18` |
 | `agent_onboarding/default/project_manager/skills/cache/access/INDEX.md` | TEAM | `013cd79758da726d484a2442eec8368e14f40db2fec398009ae48698eb45fc17` |
@@ -1802,10 +1805,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/risk_first/spiral.md` | TEAM | `783097295d85c59ba90044c4a5254c4589cb47a4e625c12ca1a7dfe1752d222c` |
 | `agent_onboarding/default/project_manager/skills/cache/running/agents_outside_a_session.md` | TEAM | `20611c32c438d54e7520dd2cc8cecb05f09ac73fd14f80940a106f2beb74ce89` |
 | `agent_onboarding/default/project_manager/skills/cache/running/a_bill_that_grows.md` | TEAM | `5e2f523c9f88dc5b2280b341d13f371310afcc994e1a09bad3e1d6d745628280` |
-| `agent_onboarding/default/project_manager/skills/cache/running/bring_people_along.md` | TEAM | `9d0b3e463319b4ab78c085ce70c0fe2d1fd9569ced76dc1c9a4854e227016405` |
+| `agent_onboarding/default/project_manager/skills/cache/running/bring_people_along.md` | TEAM | `ceca465d8524c42611028653f620805de04398c7b71b6ea466afdad3fce46b56` |
 | `agent_onboarding/default/project_manager/skills/cache/running/did_it_help.md` | TEAM | `03719d6a7c8910eee546d7b35b10991c9acb3b2cf3db62e302d6a8fe66ad5107` |
 | `agent_onboarding/default/project_manager/skills/cache/running/hand_it_over.md` | TEAM | `0fef3bedea08d11508b3ce8b1d818bcde808fd4f11a9ea8bc4c73a00068d90b4` |
-| `agent_onboarding/default/project_manager/skills/cache/running/INDEX.md` | TEAM | `b8da154ffb7b5fb8d4f2a8d31c6e265fda21dc5e45660e32269330fae5d089cb` |
+| `agent_onboarding/default/project_manager/skills/cache/running/INDEX.md` | TEAM | `9afeaf2d982fb08474398f591068ab87bc283dd580c7c34c710101f2fa95b29c` |
 | `agent_onboarding/default/project_manager/skills/cache/running/itil.md` | TEAM | `e52db550c738d17e2852540ba6e67969390eedd9e1deb645ebd5c9f6de3f0736` |
 | `agent_onboarding/default/project_manager/skills/cache/running/open_for_the_first_time.md` | TEAM | `ed97e6fb5a2ebd938a5b3e2dd0996379ca9e05c1055f7670e44912880782a66e` |
 | `agent_onboarding/default/project_manager/skills/cache/running/requests.md` | TEAM | `687eea7dd2dd4fb8dc605694e8211c4729eb3909be6727ff04f03437059f5012` |
@@ -1838,7 +1841,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/working/find_what_is_stuck.md` | TEAM | `9b0864c4038b8d33b80ad9dfbe111dfdc33ded71fe2cf1d8aacba2a00a15d004` |
 | `agent_onboarding/default/project_manager/skills/working/get_a_piece_ready.md` | TEAM | `fcf20718201f087960d3a65aaefc60e369543bf04bf4276a99d60d64645e6cb7` |
 | `agent_onboarding/default/project_manager/skills/working/guide_an_agent.md` | TEAM | `70e676d7c73e67a48906ff847826bcc104f1a1c8f4d44797185a86d8bd5c8af5` |
-| `agent_onboarding/default/project_manager/skills/working/keep_the_boards_and_the_schedule.md` | TEAM | `d483498759369612cefc381c2df7c1452adc265af92bd1bd7d68ad1e1c09f82b` |
+| `agent_onboarding/default/project_manager/skills/working/keep_the_boards_and_the_schedule.md` | TEAM | `0f979b1b85411d7fee649c17d87898c9e219d0bd5863982e1cd4bda74bfa072e` |
 | `agent_onboarding/default/project_manager/skills/working/let_somebody_try_it.md` | TEAM | `7cb1087107f3c1858c99eacc826018eda434bfd83b8391a11464b9eab05c5f6e` |
 | `agent_onboarding/default/project_manager/skills/working/look_back_at_the_week.md` | TEAM | `a9a69163077c988410dd47f0c84b1a0ba94d59e544c9547dc0a929a9d5d9b194` |
 | `agent_onboarding/default/project_manager/skills/working/pass_on_a_rule.md` | TEAM | `95ff67573424cd1a1b70cb304ad98656ee0cdce9d809cc294b7abca631d28f19` |
@@ -1848,13 +1851,13 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/working/say_where_it_stands.md` | TEAM | `977a0c8451d74183ffcc94648c8c1ab4749335281aa2635e2428f07c1cb77c6b` |
 | `agent_onboarding/default/project_manager/skills/working/start_an_agent.md` | TEAM | `a8b1aee1b32e28df9a8be8235122f6e6036a0df395b3291f793478f4e3edb57b` |
 | `agent_onboarding/default/project_manager/skills/working/stop_or_pause_a_plan.md` | TEAM | `2e279a2d5d3dc6ee21422eacf46dd47232f6b5c01507ef40e6e2eef84f10de83` |
-| `agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md` | TEAM | `1186815b7c5f5ffcc648e7320bfa152242f53c781f6bf44bcb114346bf0a7f77` |
+| `agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md` | TEAM | `2708a88cfc323b2a81aa51551639fc20f40b076467cb2643a756c1e37e163a08` |
 | `agent_onboarding/default/project_manager/skills/working/take_over_a_project.md` | TEAM | `1f5df94302724c29f43faa6f27f49a6771468753998e97ecab1446b63987025b` |
 | `agent_onboarding/default/project_manager/skills/working/turn_a_design_into_tickets.md` | TEAM | `8a394e5a9632fe119460eda4d0d8402a7dcc68afb86b2675716542b39b39a258` |
 | `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md` | TEAM | `968e1d2e7252e29eed67911d78705f83a39e3289389740bd400584194ebaae82` |
 | `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md` | TEAM | `980fbc22b675eaf7dbd16a57fda709c6bd5fadbe7ac6c973afecb16402d24f74` |
 | `agent_onboarding/default/project_manager/skills/working/when_the_owner_is_away.md` | TEAM | `d5adbdf25eebcdf9e9d35fcd510ecdb0d59be246dfe2a0cfd686ef6a5f69ac41` |
-| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | TEAM | `cd78cc17410d2a8e709d276d15f0f8c66b06d7374baeaa22c048e1f06b2e17ef` |
+| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | TEAM | `8875aebe562c6861bd19f9b08450f606e5294108db4f6797a2caae67745e9207` |
 | `agent_onboarding/default/project_manager/workflows/README.md` | TEAM | `cc2664fad8fedb9c68dd1a049f88828a466fc8dbf233d794fc397e95f67aded1` |
 | `agent_onboarding/default/proofreader/AGENTS.MD` | PACKAGE | `ba8c794a089fc5893255d68fd86405b820870c10b030ef5db22835dde7f0cf91` |
 | `agent_onboarding/default/proofreader/behavioral_guidelines/proofreader_workflow.md` | PACKAGE | `71a4f70b4ad749f3dd4b7f4aa3f1413888ca5975044ad25cfdc5627c8aaea3c6` |
@@ -2077,7 +2080,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `NOTICE` | PACKAGE | `8f903e125dc5d0d04da8a086f3501255a4aa7c7430c7b826ba6a5f9a7e0c696a` |
 | `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
 | `README.md` | PACKAGE | `556cc45bb210585a0d9def34a3595af9261a1627e633eb16fb85167b9fb00325` |
-| `SKILLS.MD` | PACKAGE | `0cb5b3d48b4ed8ef8cd8eaa7231afd4cf1a4fb30c1754ad2c2ac86f00d3c3649` |
+| `SKILLS.MD` | PACKAGE | `58d52eed111459c5207b4a76ed5b43ae79051f9cdfbe128777c22bd2db2c6966` |
 | `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `system_docs/patches/active/README.md` | RESET | `f0d1e1f0716475bb4e14ad38ae0f8fbb2dcd5a4b4c00d3e366bb38d961dc383b` |
@@ -2100,7 +2103,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `templates/issues/design-engineer-docs-request.md` | TEAM | `4dabfe5631c917d48f06086221d7696c53dd99cc6c22ecf29ab0ef44c5b98c3c` |
 | `templates/issues/design-engineer-health-check.md` | TEAM | `1d12042a2e0ef2fd2474f4accda77612996ff30486b4ada39316e17ff1a31f48` |
 | `templates/issues/design-engineer-map-system.md` | TEAM | `491a17cef62069e5e26380afd439f016ee6e8eafd91b619d27da3d22f3f70edc` |
-| `templates/issues/developer-design-ticket.md` | TEAM | `9db662d2aa41915c46db4f789a18be9677630d50f8b0719030da28706e00acc8` |
+| `templates/issues/developer-design-ticket.md` | TEAM | `0e52148557dfd16d2beb5dafa98f01bbc9e0c145f56b31ffd058e6c64bfb360c` |
 | `templates/issues/developer-pushback.md` | TEAM | `8e8c4f57eaca0a615eb3f459262fb849451bac663eaf3a6c3fb1fd4a5a5c0796` |
 | `templates/issues/developer-try-out.md` | TEAM | `1006d8009b1f13a5f37b4a684e44bb3ef0b35b1db14935c039ae4d711d143755` |
 | `templates/issues/project-manager-close-out.md` | TEAM | `158122b2052e5392185a9682675b3bc707da52f0314269b5e845c1ec52f4d0b0` |
@@ -3046,7 +3049,8 @@ not only the question to the user; they do not create unregistered roles.
    Instructions Bootstrap (`context_compass/AGENTS.MD`).
 3. Resolve the selected role to its `SKILLS.MD` path from the table.
    With a team on (`team.enabled: true`), `TEAM_SKILLS.MD` in the same folder takes its
-   place when there is one, for every role in the chain.
+   place when there is one, for every role in the chain. Its own
+   `INHERITS_SKILLS_FROM` says who comes before it.
 4. Read that `SKILLS.MD`, then walk `INHERITS_SKILLS_FROM` upward and read the
    whole chain **parent-first**.
 5. Treat the resolved chain as the routing manifest:
@@ -3411,12 +3415,13 @@ you open everything that was chosen. An entry without a trigger opens only by a 
   - Covers: 3 "Which one fits?", api_design, aspect_oriented, component_based, contract_first, event_driven,
     service_oriented, a_package_for_others (developer), connect_to_another_system (developer).
 - `agent_onboarding/default/architect/skills/cache/data/INDEX.md`
-  - Trigger: an appointment next year, every Monday at nine, a second currency, an odd cent, a new shape for
-    data in use, two numbers that disagree, work without a connection, one report from several systems, or a
-    person's data to delete.
+  - Trigger: an appointment next year, every Monday at nine, a second currency, an odd cent, who makes the
+    invoices, a company that refuses our PDF, an invoice with a mistake, a new shape for data in use, two
+    numbers that disagree, work without a connection, one report from several systems, or a person's data to
+    delete.
   - Covers: 2 "Which one fits?", copies_that_meet_again, data_centered, data_modeling, data_oriented,
-    deleting_personal_data, functional, money_and_currencies, numbers_that_disagree, schema_evolution,
-    structured_analysis, times_and_time_zones, files_in_and_out (developer).
+    deleting_personal_data, functional, invoices_as_pdf, money_and_currencies, numbers_that_disagree,
+    schema_evolution, structured_analysis, times_and_time_zones, files_in_and_out (developer).
 - `agent_onboarding/default/architect/skills/cache/people/INDEX.md`
   - Trigger: what somebody really needs, or examples that both sides agree on.
   - Covers: 1 "Which one fits?", behavior_driven, use_case_driven, user_centered.
@@ -3492,8 +3497,8 @@ you open everything that was chosen. An entry without a trigger opens only by a 
   - Trigger: lost input, displays that disagree, React or plain pages, "make it modern", a logo and nothing
     else, or a second language.
   - Covers: 1 "Which one fits?", built_from_components, how_it_looks, screen_patterns, several_languages,
-    in_somebodys_browser (developer), mvc (developer), mvp (developer), mvvm (developer),
-    usable_by_everybody (developer).
+    a_manual_that_gets_used (developer), in_somebodys_browser (developer), mvc (developer), mvp (developer),
+    mvvm (developer), usable_by_everybody (developer).
 - `agent_onboarding/default/architect/skills/cache/principles/INDEX.md`
   - Trigger: copied code, a class with several jobs, or more structure than it needs.
   - Covers: 1 "Which one fits?", grasp, information_hiding, take_structure_out, refactoring (developer),
@@ -3821,7 +3826,10 @@ When something is open that the plain way doesn't settle.
 - `functional.md` (12,765 tokens): Functional design: design version
   - Design rules that can be run, tested and replayed on their own, and settle who wins when two changes compete.
   - Open it when: A whole part is mostly rules, and they have to be tested and replayed without a store. One pure rule with a shell around it is `cache/storage/functional_core.md`; or several rules interact, and a request can end in many different ways; or the rules change often, and every change has to be checked fast; or a rule can't be run on its own today, because it fetches its facts as it goes; or the owner asks for functional design by name, or the config locks it.
-- `money_and_currencies.md` (2,384 tokens): Money and currencies: design version
+- `invoices_as_pdf.md` (2,498 tokens): An invoice as a PDF: design version
+  - Settle what counts as the invoice, who makes it, and how a mistake is corrected, before the first one goes out.
+  - Open it when: "The customer's company refuses our PDF."; or "Can't we just mail them a PDF?", and the customers are companies or public offices; or the design has to say who makes the invoices; or "The address on the invoice is wrong. Can't you just change it?".
+- `money_and_currencies.md` (2,419 tokens): Money and currencies: design version
   - Say which amount was agreed and how every other one follows from it, before somebody asks where a cent went.
   - Open it when: "We want to sell in other countries too", or prices should show in the customer's own currency; or something gets shared, taxed, discounted or paid back in part; or a report has to add up sales in several currencies.
 - `numbers_that_disagree.md` (2,813 tokens): Numbers that disagree: design version
@@ -4396,7 +4404,7 @@ When something is open that the plain way doesn't settle.
 - `model_driven.md` (9,941 tokens): Model-driven design: design version
   - Decide which repeated decisions live in one model, what is derived from it and what stays hand-written, so that a change reaches every place it has to reach.
   - Open it when: The same structures or rules have to reach many places, such as a schema, classes, interfaces and documents, and they keep drifting apart; or several platforms or languages have to stay consistent for years, and someone can own the generator; or a privacy or safety rule has to reach every place, and you have to be able to show that it does; or someone in the business owns definitions, and has to read and confirm them; or the code already has generated parts, and you have to work out what they promise.
-- `outside_rules.md` (5,882 tokens): Rules from outside: design version
+- `outside_rules.md` (5,917 tokens): Rules from outside: design version
   - Turn what a law, a contract or a certifier asks for into promises that the software keeps, and that a stranger can check.
   - Open it when: A law, a contract or a certifier asks for something, or the owner wants to know whether one does; or an auditor or a customer wants to see where each rule is met; or a rule changes on a certain day, or a new edition comes out; or somebody says "we need the certificate by summer"; or the software starts to keep health data or take payments, and nobody has asked whose rules come with that.
 - `risk_driven.md` (12,893 tokens): Risk-driven design: design version
@@ -4485,7 +4493,7 @@ When something is open that the plain way doesn't settle.
 
 ## What only the developer has
 
-`in_somebodys_browser`, `mvc`, `mvp`, `mvvm`, `usable_by_everybody`.
+`a_manual_that_gets_used`, `in_somebodys_browser`, `mvc`, `mvp`, `mvvm`, `usable_by_everybody`.
 
 The developer chooses among these. When a promise depends on one, name it in the design entry, with the promise it keeps. The developer then opens the skill for it.
 
@@ -7208,7 +7216,7 @@ Steps
 5. Say from which day it counts. What happens to the records that are there, and to work that is under way? An old booking doesn't get the new rule by accident.
 6. Get the yes. What somebody was promised, or what they see, is the owner's. Show them the old line, the new line, and a case that ends differently. How a promise is kept is yours. Until the yes, the old version counts, and no document changes.
 7. Then change all of it in one commit: the decision with its reason, the HLD or the SDD, the entries with "not built yet", the checks, the indexes, and the version at the top. That one rises only when the owner has agreed to something new. What you settled yourself gets your name and the day. With no HLD yet, the ticket with the owner's answer is the record.
-8. Give the list of lines to the project manager and the design engineer. The project manager holds only the pieces that rest on them, and you say on each of those tickets: go on, change the plan, or stop. The design engineer compares, and corrects any open patch.
+8. Put the list of lines on the ticket. A message goes to whoever has the next turn, and to those who are working right now on something that rests on these lines. The others find it there. The project manager holds only the pieces that rest on them, and you say on each of those tickets: go on, change the plan, or stop. The design engineer compares, and corrects any open patch.
 
 When two lines contradict each other
 - The newer one doesn't win by itself. Who agreed to which, and for which case? Often each is right for another case, and the lines only have to name it. When both were promised, the owner decides.
@@ -7256,7 +7264,7 @@ Steps
 2. Hold the line "What it uses from other parts" against "Used by, and uses" in the design entry. May this part use that one, and does that one promise what the plan relies on? Then look for what the plan leaves out, such as what callers see when it fails, and who else uses the part.
 3. Give an answer for each part of the plan: it fits, it doesn't, the design doesn't say, or there is no design and none is needed. What fits goes on, and only the rest waits. So say in part 3 what the next agent can begin with. When the rest isn't settled before the build begins, ask the project manager for a ticket of its own for it. Then this one can go through to the end.
 4. If it doesn't fit, name the line and the reason for it. Don't rewrite the plan. When the plan breaks a line and is better than the line, don't send it back. If the line only says how a promise is kept, change the line first, with the plan as its reason, and say yes. If it's a promise, it's a question for the owner.
-5. If the design doesn't say, ask what the answer would change. If it changes what somebody was promised or what they see, ask the owner in your own chat, with a case, the options and your recommendation (`subjects/a_yes_that_counts.md`). The question and the answer stand on this ticket. What waits for it goes on the line "On hold", the project manager hears about it, and the rest goes on. If it only changes how the parts keep a promise, decide it yourself, with the reason, and write it into the entry. What your decision adds to the plan, you write into part 3, and the developer doesn't come back for it. When it adds a method or a pattern that the part uses, add that to the line "The part uses" in part 1, because the turn is yours. What comes in new while the piece is being built goes the same way: your answer first, then the patch, when the context docs will have to say something else. Only then does the developer build it.
+5. If the design doesn't say, ask what the answer would change. If it changes what somebody was promised or what they see, ask the owner in your own chat, with a case, the options and your recommendation (`subjects/a_yes_that_counts.md`). The question and the answer stand on this ticket. What waits for it goes on the line "On hold", the project manager hears about it, and the rest goes on. If it only changes how the parts keep a promise, decide it yourself, with the reason, and write it into the entry. What your decision adds to the plan, you write into part 3, and the developer doesn't come back for it. When it adds a method or a pattern that the part uses, add that to the line "The part uses" in part 1, because the turn is yours. What comes in new while the piece is being built goes the same way: your answer first, then the patch, when the context docs will have to say something else. Only then does the developer build it. When the code does it already, and only a test is new, no patch is needed.
 6. A check adds no work to a piece, with one exception: the piece can't keep its own promise without it. Then say so. Anything else that you notice goes to the project manager, as a piece of its own.
 7. When the plan says that the context docs stay as they are, write "none needed" in part 4 of the ticket, and give the turn back to the developer.
 
@@ -8291,20 +8299,20 @@ Every system document that you don't read at the start, such as:
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_architecture.md`.
-  - Trigger: you write `src_architecture.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `src_architecture.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/skills/src_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_components.md`.
-  - Trigger: you write `src_components.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `src_components.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_architecture.md`.
-  - Trigger: you write `tests_architecture.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `tests_architecture.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/skills/tests_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_components.md`.
-  - Trigger: you write `tests_components.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `tests_components.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/policies/system_document_quality_rubric.md`
   - Covers: scoring the four system documents on whether they say anything useful.
   - Trigger: a health check, or one of those four documents is new.
@@ -8383,8 +8391,9 @@ only by a name.
 - `agent_onboarding/default/design_engineer/skills/cache/domain/INDEX.md`
   - Covers: agent_oriented, domain_driven, object_oriented, responsibility_driven.
 - `agent_onboarding/default/design_engineer/skills/cache/contracts/INDEX.md`
-  - Trigger: a patch changes what somebody else relies on. When the design entry names no method,
-    `api_design.md` is the one to open.
+  - Trigger: a patch changes what another program relies on, such as a web address or a message. When the
+    design entry names no method, `api_design.md` is the one to open. For a call inside one program,
+    `describe_how_to_use_a_part.md` is enough.
   - Covers: api_design, aspect_oriented, component_based, contract_first, event_driven, service_oriented.
 - `agent_onboarding/default/design_engineer/skills/cache/data/INDEX.md`
   - Trigger: a patch touches stored data.
@@ -10980,7 +10989,7 @@ What to write down
 - **Paths through data or events.** Two programs that share a database don't call each other, so the lists show both ends and not the way between them. When the order carries a promise, write the path in numbered steps, and say which writes are saved together.
 - **Copies.** Say how many copies of a program run in each environment, when that changes an answer. A lock in one program's memory protects nothing once a second copy runs.
 - **What it's based on.** The revision, what you left out and why, and what the lists can't show. Whatever you leave out can hide something, such as a business rule in a shared folder. Say whether each list is complete, or nobody knows what a missing line means.
-- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, in its guide's twelve fields, and so does the list of who writes which data.
+- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, and so does the list of who writes which data. A new or rebuilt doc has its guide's twelve fields. Otherwise the entries that stand there show the form, also when one grows.
 - **No more than that.** For a small system, all of this fits on one page. Draw a picture only when the relationships are hard to follow in a table.
 
 In which words
@@ -11039,7 +11048,6 @@ Watch for
 - A clean list of imports that passes for the structure. Jobs, shared tables and events never show up in it.
 - The same fact in two docs. Keep it in one, and point to it from the other.
 - Detail without a use. Before you add it, name the wrong change that it would prevent. Signatures and class diagrams go stale, so generate them when somebody asks.
-- A characterization test, which records what the code does now. In the tests docs, call it that. It doesn't prove that anybody wanted it.
 
 Done when
 - A reader who doesn't know the code can say where a change belongs, everything that writes a given table, and everything that runs without being called.
@@ -11082,8 +11090,8 @@ What to write down
 - **A line for each outcome, with the caller's next step.** A failure must not look like a "no": a database that is down isn't "sold out". "Saved" and "only accepted" are two outcomes. Over a network, no answer is one too. Say how the caller finds out what happened, and whether it may send again.
 - **A line "Not promised".** It tells callers what not to build on, and developers what they may change without asking. What a caller relies on today, although nobody promised it, goes here, and to the architect.
 - **"None" where there is nothing to say.** Otherwise nobody can tell empty from forgotten.
-- **One real call,** copied from a caller or a test at that commit, with its place. An example that somebody only typed has never run. Beside it, the mistake that people make most.
-- **Each answer has its field** in the guide for `src_components`. The other four fields are for whoever changes the part.
+- **One real call,** copied from a caller or a test at that commit, with its place. An example that somebody only typed has never run. Beside it, the mistake that people make most, or "none known yet".
+- **Each answer has its field** in the guide for `src_components`. The other four fields are for whoever changes the part. When the entries there have an older, shorter form, keep it, and put each answer where it fits.
 
 | What a caller asks | Field |
 | --- | --- |
@@ -11180,7 +11188,7 @@ Use it when
 - There are hundreds of tests, and nobody can say what they protect.
 
 What to write down
-- **In `tests_architecture`:** how to run them, what has to be running first, what runs on every change, and what runs later. Then each kind of check that the project has, in the words of this table. And in a section of their own, the promises that no test shows.
+- **In `tests_architecture`:** how to run them, what has to be running first, what runs on every change, and what runs later. Then each kind of check that the project has, in the words of this table. After a hand-over, only the lines change that aren't true any more. The promises that no test shows stand with their parts in `tests_components`, and a line here points there.
 
 | What runs | What a pass shows | What stays open |
 | --- | --- | --- |
@@ -11228,7 +11236,7 @@ How to compare it with the code
    - Has each fake passed the same tests as the real one?
 3. Ask which wrong code would still pass. With one customer and an empty shop, nearly any does.
 4. Count conditions, and not tests. A promise with two conditions needs both shown.
-5. When a hand-over touches tests, compare the list that the test runner collects with the document. Nothing else watches these paths, because the graph only knows the source.
+5. When a hand-over touches tests, compare the list that the test runner collects with the document. Listing the tests isn't running them, so you may do that yourself. Nothing else watches these paths, because the graph only knows the source.
 6. When it has to be run to know, a developer runs it.
 
 What a break looks like
@@ -12418,7 +12426,7 @@ Open first
 Steps
 1. Read the code before the hand-over convinces you. The hand-over says where to look. Only the code is proof. Read it at the commit on the ticket, and not in the shared folder, where others are still changing files.
 2. Go through the patch line by line. Was it built as written, built differently, not built, or built without being in the patch? Correct the patch to what is there. With "none needed" on the ticket, look whether that was right.
-3. Merge it. Change only what the change made untrue, and add what is new. Search all four documents for the names of what changed, because other entries mention them too. Write the commit that you read on each entry, and not on the whole document: other pieces have landed meanwhile, and their entries still describe the code from before.
+3. Merge it. Change only what the change made untrue, and add what is new. Search all four documents for the names of what changed, because other entries mention them too. Write the commit that you read on each entry, or on each section where a document has no entries, and not on the whole document: other pieces have landed meanwhile, and their entries still describe the code from before.
 4. Keep an entry for a flag, or for an old form beside a new one, until its code is gone. When the change brings in an outside component, or takes one out, bring the list of them in `src_architecture` up to date. When a part got a new name, was split or is gone, open `working/rename_split_or_remove_a_part.md`.
 5. Rebuild each index right after you've changed its document. When the project has a graph, build it from a clean copy of the last commit.
 6. Look for other open patches that quote a line that you've just changed, and bring what they say about "now" up to date. Move this patch to `completed/`, and commit the docs.
@@ -12449,7 +12457,7 @@ Open first
 - The plan, and the sections of the context docs that it touches. When another open patch touches the same section, start from what that one says, and write down that yours builds on it. When the other one is dropped, lands later or comes out differently, yours has to be corrected.
 
 Steps
-1. Read the sections as they are today. When one isn't true now, or leaves out something that the change builds on, put it right first, in a commit of its own. Otherwise the patch mixes a correction with a change. When the part has no entry yet, first write down what the change touches, as the code does it today (`working/write_the_first_docs.md`).
+1. Read the sections as they are today. Part 8 of the part's last ticket can name a loose word that waits for you. The last patch in `completed/` has the ticket's number. When one isn't true now, or leaves out something that the change builds on, put it right first, in a commit of its own. Otherwise the patch mixes a correction with a change. When the part has no entry yet, first write down what the change touches, as the code does it today (`working/write_the_first_docs.md`).
 2. Ask of every statement in those sections: will it still be true afterward? And what is new, that none of them says yet? Search all four documents for the names of what changes, because other parts' entries often say the same thing. If they all stay true and nothing is new, write "none needed" and pass it on.
 3. Quote each one that won't, before and after. Add what is new, what must hold, and what stays the same where a reader would expect a change.
 4. When there is a design entry, quote the sentence in it that allows the change. Say what changes in the tests and checks.
@@ -12521,6 +12529,7 @@ Write down
 
 Stop when
 - Somebody asks why something is so, and no document says it. That's a question for the architect.
+- It's for people who use the software, and don't build it. The developer writes that page (`cache/screens/a_manual_that_gets_used.md`).
 
 Done when
 - Somebody new has found the right place with nothing but this page.
@@ -14150,7 +14159,7 @@ On-demand team skills (lazy readset index)
   - Trigger: you're about to plan an interface, a base class, a factory or a wrapper, or two pieces of code
     look alike.
 - `agent_onboarding/default/engineer/skills/subjects/read_a_change.md`
-  - Trigger: you read another developer's change, or yours came back with a remark.
+  - Trigger: you read another developer's change, or yours came back with a remark that you think is wrong.
 - `agent_onboarding/default/engineer/skills/subjects/rules_that_must_never_break.md`
   - Trigger: something else can change the same data, a request can come twice, or you're about to write "if
     it's free, save it".
@@ -14182,13 +14191,14 @@ only by a name.
   - Covers: 3 "Which one fits?", a_package_for_others, api_design, aspect_oriented, component_based,
     connect_to_another_system, contract_first, event_driven, service_oriented.
 - `agent_onboarding/default/engineer/skills/cache/data/INDEX.md`
-  - Trigger: a customer's file, odd letters in a name, zeros that Excel took away, an appointment next year,
-    every Monday at nine, a second currency, an amount to divide, an odd cent, a new shape for data in use,
-    a code that changed its meaning, two numbers that disagree, work without a connection, one report from
-    several systems, or a person's data to pass on or delete.
+  - Trigger: a customer's file, an invoice or a receipt as a PDF, a box in place of a letter, odd letters in
+    a name, zeros that Excel took away, an appointment next year, every Monday at nine, a second currency,
+    an amount to divide, an odd cent, a new shape for data in use, a code that changed its meaning, two
+    numbers that disagree, work without a connection, one report from several systems, or a person's data to
+    pass on or delete.
   - Covers: 2 "Which one fits?", copies_that_meet_again, data_centered, data_modeling, data_oriented,
-    deleting_personal_data, files_in_and_out, functional, money_and_currencies, numbers_that_disagree,
-    schema_evolution, structured_analysis, times_and_time_zones.
+    deleting_personal_data, files_in_and_out, functional, invoices_as_pdf, money_and_currencies,
+    numbers_that_disagree, schema_evolution, structured_analysis, times_and_time_zones.
 - `agent_onboarding/default/engineer/skills/cache/people/INDEX.md`
   - Trigger: what somebody really needs, or examples that both sides agree on.
   - Covers: 1 "Which one fits?", behavior_driven, use_case_driven, user_centered.
@@ -14252,10 +14262,10 @@ only by a name.
     several_locks, shared_state_in_threads, task_scopes, test_threaded_code.
 - `agent_onboarding/default/engineer/skills/cache/screens/INDEX.md`
   - Trigger: lost input, displays that disagree, React, Vue, Svelte or Angular, something that runs twice, a
-    color or a distance, dark mode, "1 items", a translation, an old browser or a weak line, or a page that
-    works without a mouse.
-  - Covers: 1 "Which one fits?", built_from_components, how_it_looks, in_somebodys_browser, mvc, mvp, mvvm,
-    several_languages, usable_by_everybody.
+    color or a distance, dark mode, "1 items", a translation, an old browser or a weak line, a page that
+    works without a mouse, or a manual, a help page or a sheet next to the till.
+  - Covers: 1 "Which one fits?", a_manual_that_gets_used, built_from_components, how_it_looks,
+    in_somebodys_browser, mvc, mvp, mvvm, several_languages, usable_by_everybody.
 - `agent_onboarding/default/engineer/skills/cache/principles/INDEX.md`
   - Trigger: copied code, a class with several jobs, or more structure than it needs.
   - Covers: 1 "Which one fits?", grasp, information_hiding, refactoring, solid.
@@ -14904,7 +14914,7 @@ When something is open that the plain way doesn't settle.
 - `task_scopes.md` (5,395 tokens): Task scopes: coding version
   - Helps you run work side by side so that nothing is still running, and no error is lost, when your code moves on.
   - Open it when: You start two or more tasks that wait for files, networks or providers, and something has to happen after all of them have ended; or you see `asyncio.create_task(...)` on a line of its own, or a list of tasks that gets canceled by hand in an `except` block; or somebody reports a job that "finished" and kept running, or an error that nobody knew about until they read a log.
-- `test_threaded_code.md` (4,486 tokens): Test threaded code: coding version
+- `test_threaded_code.md` (4,527 tokens): Test threaded code: coding version
   - Write tests that turn red when a guard is missing, on Python with the GIL and without it.
   - Open it when: A test with several threads is green, and nobody knows whether it could ever be red; or you know that two threads are to blame for a fault, and no test shows it every time; or you're about to write `time.sleep()` into a test, so that the other thread goes first; or the checks should also run on the build without the GIL, such as `3.14t`; or you want to write "safe to use from several threads" into the docs of a class.
 
@@ -15021,13 +15031,16 @@ When something is open that the plain way doesn't settle.
 - `deleting_personal_data.md` (4,297 tokens): Deleting personal data: coding version
   - Build one operation that takes a person out of every copy, leaves what has to stay, and still holds after a backup was put back.
   - Open it when: The design asks for a way to delete a person, or gives data about people an end date; or you add a field, a message, a log line, an export or a supplier that carries something about a person; or you are about to write `ON DELETE CASCADE` or a `deleted` flag for a person; or you write the steps that put a backup back.
-- `files_in_and_out.md` (6,015 tokens): Files in and out: coding version
+- `files_in_and_out.md` (6,037 tokens): Files in and out: coding version
   - Read a file that another program or a customer sends, and send one, so that no row, letter, zero or cent changes without anybody noticing.
   - Open it when: "The customer sends us a CSV every night. In column F it says 1.234,50."; or "It ran, and the last 300 customers are missing." Or the file comes again, with three corrections; or a name has two odd signs where its umlaut was. Or two names look the same, and the program says that they differ; or "In Excel, the article numbers in our export are wrong."; or you are about to write `open(path)` without `encoding=`, or to let a library find out the format.
 - `functional.md` (12,686 tokens): Functional design: coding version
   - Write rules that can be tested with plain values, and keep reading, writing and sending in thin code around them.
   - Open it when: A whole part is mostly rules, and they have to be tested and replayed without a store. The design entry or the design ticket then names functional design. One pure rule with a shell around it is `cache/storage/functional_core.md`; or a rule that you have to change can't be tested without a database or a fake clock; or several places need the same rule, or somebody has to find out later why it answered as it did; or you add a state or a result, and have to find every place that handles it.
-- `money_and_currencies.md` (4,110 tokens): Money and currencies: coding version
+- `invoices_as_pdf.md` (4,426 tokens): An invoice as a PDF: coding version
+  - Make an invoice that looks right on the customer's paper, with every letter and cent, and that never changes once it's out.
+  - Open it when: "We need the invoice as a PDF." Or a receipt, or a delivery note; or a customer's name has a box or a dot where a letter should be; or the total stands alone on the last page, or on every page; or "I clicked twice, and now there are two invoices."; or an old invoice, downloaded again, shows the new address.
+- `money_and_currencies.md` (4,137 tokens): Money and currencies: coding version
   - Round, split, convert and send amounts so that every cent has a place, and nobody gets charged a hundred times too much.
   - Open it when: An invoice is one cent off; or you are about to divide an amount: a discount over several lines, a bill among three people, half a month; or you send an amount to a payment service, or read one from it; or a second currency comes into the code, such as yen.
 - `numbers_that_disagree.md` (3,550 tokens): Numbers that disagree: coding version
@@ -15254,7 +15267,7 @@ For the developer. Open one of these, not all of them.
 - `load_shedding.md` (4,590 tokens): Load shedding: coding version
   - Keep the important work finishing when there is more work than the system can do.
   - Open it when: Under load, everything gets slower for everybody; or the design entry or the design ticket says what may be left out or refused under pressure; or requests wait in a line that has no limit; or a slow dependency fills the service, although no more requests come in than usual.
-- `mail_that_arrives.md` (4,325 tokens): Mail that arrives: coding version
+- `mail_that_arrives.md` (4,359 tokens): Mail that arrives: coding version
   - Send mail that lands where people look, and find out when it doesn't.
   - Open it when: "They should get a mail when it's shipped."; or "The mails end up in the spam folder."; or "Our log says sent, and the customer says that nothing came."; or "Customers answer our mails, and nobody ever reads it."; or mails come back, or an address turns out to be wrong; or somebody wants to write to all customers at once, or to put an offer into an order mail.
 - `messages_and_channels.md` (5,601 tokens): Messages and channels: coding version
@@ -15565,7 +15578,7 @@ When something is open that the plain way doesn't settle.
 - `git_in_one_folder.md` (3,695 tokens): Git in one folder: coding version
   - Commit, land and test your own change while others have unfinished work in the same folder.
   - Open it when: "The push was refused." Or somebody has pushed a fix that the folder doesn't have; or "Two of dev_3's files are in my commit." Or dev_3's lines are in your file; or "A hook stops me", because of a file that isn't yours. Or `index.lock` exists; or "The owner wants a pull request for every change."; or the clean copy is green, and you can't say whose code it ran.
-- `release.md` (9,374 tokens): Release: coding version
+- `release.md` (9,395 tokens): Release: coding version
   - Bring a checked version to the people it is for, see that it works there, and know at every step how to get back.
   - Open it when: You install or switch on something for real users; or somebody asks whether you can still go back; or an old and a new copy will run side by side, or only some people get it first; or a rollout went wrong, or nobody can say how it went.
 - `scripts_run_by_hand.md` (2,460 tokens): Scripts that people run by hand: coding version
@@ -15759,6 +15772,9 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
+- `a_manual_that_gets_used.md` (3,900 tokens): A manual that gets used: coding version
+  - Write the page that somebody opens in the middle of their work, so that they get one thing done with it.
+  - Open it when: "The people in the shop need a manual. Can you write it?"; or somebody wants a help page in the program, or a sheet next to the till; or there is a help page, and nobody opens it; or your change makes a printed page wrong.
 - `built_from_components.md` (6,663 tokens): Screens built from components: coding version
   - Build a screen in React, Vue, Svelte, Angular or the like so that each value has one home, nothing runs twice, and nobody gets somebody else's data.
   - Open it when: You build or change a screen that is made of components; or what somebody typed in one row stands in another row after the list has changed; or it runs twice, or the same request goes out again and again; or it's right after a reload, and wrong after clicking around; or the page flickers at the start, or the console reports a "hydration mismatch"; or the form is empty after an error, or it works in development and not when it's built.
@@ -18731,7 +18747,7 @@ Done when
 - You wrote down the expected results before you opened the code.
 - Every path that the change touches has been read, or stands on the list of what hasn't.
 - Each finding has a case, and the ticket names the commit that you read and ran.
-- With a finding, the builder has the turn again. Without one, it goes to the design engineer.
+- With a finding, the builder has the turn again, and the ticket says whether you need to see the repair. For a missing test, name the mistake that it has to notice. Then you usually don't. Without a finding, it goes to the design engineer.
 
 Then open
 - `subjects/testing.md` when a test can't fail, or a rule has none
@@ -19302,7 +19318,7 @@ Steps
 3. Build: write the next test, and watch its assertion fail.
 4. Build: write the least code that passes. Then add the example that a shortcut gets wrong.
 5. Build: clean up, with the same tests passing before and after.
-6. Hand over: commit, then test a clean copy (`cache/practices/git_in_one_folder.md`).
+6. Hand over: commit, then test a clean copy (`working/work_in_the_shared_folder.md`).
 7. Hand over: write down the commit, what ran, what failed, what was skipped, and what stays open.
 
 Start differently for a bug or inherited code:
@@ -20232,7 +20248,7 @@ Use it when
 ## What is yours
 
 - **Final say on:** what the code can really do.
-- **You keep:** code, tests, docstrings and comments. Docstrings are part of the code, so they stay with you. So are the texts that people read to use it: the help text, the README, guides, examples, and the notes for the next version. They change in the same commit. Only the page that helps a newcomer find their way is the design engineer's.
+- **You keep:** code, tests, docstrings and comments. Docstrings are part of the code, so they stay with you. So are the texts that people read to use it: the help text, the README, guides, examples, and the notes for the next version, when the project has a file for them. They change in the same commit. Only the page that helps a newcomer find their way is the design engineer's.
 - **You never:** edit a design doc, a context doc or a patch. Ask for the change on the ticket. Change the live system without the owner's yes, or a line in `special_instructions/live_system.md` that covers it.
 - **The architect is your equal.** It knows what was meant, and you know what is there. Neither of you can settle a mismatch alone.
 
@@ -20572,12 +20588,12 @@ Use it when
 
 Steps
 1. Put the commit on the ticket. When there are several, name them in order, and say which ones only reshape the code. After a pull request, it's the commit on the main branch, because a squash or a rebase gives it a new number.
-2. Say what it does differently now, not only which files changed. When people will notice it, write the sentence for the notes of the next version too. In a month, nobody remembers it.
+2. Say what it does differently now, not only which files changed. When people will notice it, write the sentence for the notes of the next version too. In a month, nobody remembers it. When the project has no file for them, the sentence stands here.
 3. Say what moved or got a new name, with the old name beside it.
 4. Go through the plan and the patch. What came out differently, and why?
 5. Say what surprised you. That's what the docs most often get wrong. Say too what couldn't be changed in one place, and which quick fix is still there after two pieces. That's for the architect.
 6. Say what is still open, and what no test shows. The project manager plans it. When part 1 of the ticket names a reader, that one has the turn next, and the design engineer after that.
-7. When the docs come back, open only the sections on the list and read them against the code. Say yes, or point to the line of code that says otherwise.
+7. When the docs come back, open only the sections on the list and read them against the code. Say yes, or point to the line of code that says otherwise. When only a word is loose, and nobody would build something wrong from it, say yes, and write the better word into part 8.
 
 Write down
 - Parts 6 and 8 of the ticket.
@@ -20605,7 +20621,7 @@ Open first
 - The design entry, and the agreed cases on the design ticket.
 
 Steps
-1. Go through each case yourself first, as that person: their device, their rights, their way in, from the login on. Use no admin account and no direct link. Go on until the result is there, and not only until the last screen.
+1. Go through each case yourself first, as that person: their device, their rights, their way in, from the login on. Use no admin account and no direct link. Go on until the result is there, and not only until the last screen. When people have no way in here, because the screen is somewhere else, go through the calls instead. Then write down what somebody still has to try, and where.
 2. Set up a place that can't reach real people or real money (`cache/practices/a_place_to_try_it.md`). Read the version from the running system.
 3. Fill it with made-up data that looks like a busy day. Five tidy orders hide what a full Monday shows.
 4. Set up how each case starts, also the one that gets refused.
@@ -20742,9 +20758,9 @@ Steps
 6. The folder is on one branch, for everybody. Don't switch it, and don't pull or rebase in it. When a push is refused, a hook stops you, somebody has pushed a fix, or the owner wants a pull request, open `cache/practices/git_in_one_folder.md`.
 7. While you build, run the tests that reach what you change, and note what else was in the folder at the time. If somebody else's unfinished change breaks them, say so on the ticket. Don't fix it. When a test turns red that has nothing to do with your change, see whether another agent's tests are running right now. Then wait, and run yours again. How two runs stay apart is rule 8 in `cache/practices/a_place_to_try_it.md`.
 8. Read your whole change, line by line, before you commit it. Each line belongs to something in the plan. Take out what only helped you: files from trying, output for yourself, a guard against something that can't happen, a comment that tells what the code did before.
-9. Commit your own files by name, with `git commit -m "<message>" -- <files>`, and never with "add all". A new file needs `git add -N <file>` first. The message says what is different now and why, and ends with the ticket and your name, as in "(#214, dev_2)", because all agents commit under the same Git name. Put no word such as "fixes" or "closes" in front of the number: GitHub would close the ticket with the push, before the docs are done.
+9. Commit your own files by name, with `git commit -m "<message>" -- <files>`, and never with "add all". A new file needs `git add -N <file>` first. The message says what is different now and why. Its first line ends with the ticket and your name, as in "(#214, dev_2)", because all agents commit under the same Git name. Put no word such as "fixes" or "closes" in front of the number: GitHub would close the ticket with the push, before the docs are done.
 10. Does a tool make a file from all the others, such as an index or a list of hashes? Make it new in a clean copy of your commit, copy it back, and commit it too. When somebody else was faster, make it again. Don't merge it by hand.
-11. Run the whole suite once, on a clean copy of your last commit: `git worktree add --detach ../copy-214 <commit>`, and afterward `git worktree remove ../copy-214`. Keep it next to the project's folder. In a deep one, such as the folder for temporary files, git on Windows stops with `Filename too long`. When the copy has to be there, take only what the tests need: `git archive -o <file>.tar <commit> <code> <tests>`, and unpack that with `tar -xf`. Make sure that the tests run the copy's own code, because an installation for development points to the shared folder. There, a green run also counts everybody's unfinished work.
+11. Run the whole suite once, on a clean copy of your last commit: `git worktree add --detach ../copy-214 <commit>`, and afterward `git worktree remove ../copy-214`. Keep it next to the project's folder. In a deep one, such as the folder for temporary files, git on Windows stops with `Filename too long`. When the copy has to be there, take only what the tests need: `git archive -o <file>.tar <commit> <code> <tests>`, and unpack that with `tar -xf` from the folder in which it lies. In Git Bash, `tar` takes a path that begins with `C:` for another computer. Make sure that the tests run the copy's own code, because an installation for development points to the shared folder. There, a green run also counts everybody's unfinished work.
 12. Your change has landed when it's pushed. Push the commit that you tested, and not the branch: `git push origin <commit>:main`. Whether you may push, merge or release is in the owner's own rules.
 
 Write down
@@ -21327,7 +21343,7 @@ Skill classes (non-negotiable)
 - You MUST NOT claim that a file was read unless it was actually read.
 
 Orders that don't count in a team
-- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain.
+- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain. The chain is what `INHERITS_SKILLS_FROM` in these lists says, and not the table in `SKILLS.MD`. So a design engineer doesn't read the developer's list.
 - Other pages, such as `AGENTS.MD`, still tell you to read files that aren't on this list. In a team, don't open them for that. This is what counts in their place:
 
 | Files | What counts in a team |
@@ -21337,6 +21353,7 @@ Orders that don't count in a team
 | `self_certification.md`, `user_approved_certification.md`, `onboarding_summary.md`, `career_selection.md` | "Before any code is written" in `team_rules.md` |
 | `agent_session_state.md`, `agent_lifecycle.md`, `agent_lifecycle_and_heartbeat.md` | "Presence" in `github/issues_backend.md` |
 | `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
+| `compaction_requirements.md` | After a compaction, you read everything from your start again, post the attestation below, keep your name and your role, and carry on |
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
 | `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |
@@ -21347,7 +21364,7 @@ Rules that count everywhere
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
-- **After a compaction, what you remember doesn't count.** Open it again.
+- **After a compaction, what you remember doesn't count.** Open it again. Every trigger counts anew, too. When only the computer was restarted, and your conversation is still there, look at what has changed on your tickets and in the folder.
 - **After an upgrade of Context Compass,** read your list again before you go on, as after a compaction. Until then, you work by the old rules.
 - **No claim about speed without a measurement.**
 - **Follow the project's own conventions, and invent none.** Before you change a folder, read its own `AGENTS.MD` or `AGENTS.override.md`, if there is one.
@@ -21377,9 +21394,6 @@ Shared baseline skills
 - `agent_onboarding/default/general/skills/security_and_secrets.md`
 
 On-demand skills (lazy readset index)
-- `agent_onboarding/default/general/skills/compaction_requirements.md`
-  - Covers: what to read again after a compaction or a handoff, and in which order.
-  - Trigger: a compaction or a handoff has happened.
 - `agent_onboarding/default/general/skills/harness_custom_instructions.md`
   - Covers: whether the owner's personal instructions lead back to Context Compass after a compaction.
   - Trigger: they don't name Context Compass, or somebody wants to change them.
@@ -24262,7 +24276,8 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - With a team on, your role stands after your name, as in
   `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Only the project
   manager keeps a comment on the Plan Board. The forms are in `templates/boards/`.
-  When you hand a ticket on, take it off your line. It comes back with your next turn.
+  When you hand a ticket on, take it off your line. It comes back with your next turn,
+  and with the time at which that one started.
 
 Wherever Context Compass names a local board, use its GitHub form:
 
@@ -25956,7 +25971,7 @@ It ends when the developer has confirmed the updated context docs, and the desig
 - **A small fix takes the same steps, a line each.** When the plan says that the context docs stay as they are, step 4 is only the words "none needed". The architect writes them with its answer and gives the turn straight back to the developer. At step 7 the design engineer sees whether that was right.
 - **The tests at the hand-over, and the graph, use a clean copy of the last commit,** not the shared folder. That folder also holds other developers' half-written code. It can make a test pass or fail for the wrong reason, and it would end up in the docs.
 - **What was changed in a hurry comes here afterward,** and so does what the owner has changed alone. Nobody hands them a form: a developer fills in the ticket from the commit, and asks only what it doesn't show. The code is there already. So the plan says what was done and why, the architect holds it against the design, and it goes on at step 6.
-- **A second developer reads the change** when a mistake would be expensive or hard to take back: money, stored data, who may see what, or a rule that must never break. The project manager names the reader at step 1. With only one developer, it's the architect, who reads code and never writes it. The reader has the turn after step 6, with `subjects/read_a_change.md` from the developer's folder. What it finds goes back to step 5. The owner may want this for every piece, or for none. The plan ticket says so. When they want to read every change themselves, that turn is theirs, after step 6. Then their hours decide how many pieces may be open, and a piece has to be small enough to read in one go.
+- **A second developer reads the change** when a mistake would be expensive or hard to take back: money, stored data, who may see what, or a rule that must never break. The project manager names the reader at step 1. With only one developer, it's the architect, who reads code and never writes it. The reader has the turn after step 6, with `subjects/read_a_change.md` from the developer's folder. What it finds goes back to step 5, and the reader says whether it needs to see the repair. When it doesn't, the design engineer is next. The owner may want this for every piece, or for none. The plan ticket says so. When they want to read every change themselves, that turn is theirs, after step 6. Then their hours decide how many pieces may be open, and a piece has to be small enough to read in one go.
 - **Finished isn't live.** A piece gets to people with a release (`release_loop.md`).
 
 ## When the design doesn't say something
@@ -25983,6 +25998,7 @@ It can turn up in the plan (step 2) or while building (step 5). The developer wr
 | At step 7, the hand-over is too thin | It goes back to the developer with the missing question |
 | At step 7, the code has moved away from the design | The context doc says what the code does. A plain defect goes to the project manager. Any other difference becomes a pushback |
 | At step 8, a section isn't true | The developer points to the code that shows it, and it goes back to step 7 |
+| At step 8, only a word is loose, and nobody would build something wrong from it | The developer confirms, and writes the better word into part 8. The design engineer puts it right with the next patch for that section |
 | It takes longer than somebody said | They tell the project manager on the same day, and not at the hand-over |
 | An agent is interrupted | It starts again from the last finished step on the ticket |
 | An agent is gone | The project manager gives the ticket to another one, and writes on it that the unfinished changes go with it. The new one saves a copy of them outside the folder first, and then keeps or drops each one |
@@ -26751,6 +26767,8 @@ Patterns, such as a repository or a retry, work inside these. The developer choo
 | Working out a design | "Which one fits?" for every open question, then the whole design version of everything that was chosen |
 | Planning a piece | "Rules" and "Steps" of the one to three that it touches |
 | Checking a plan | "Rules" and "What to look for in a plan" of the same ones |
+| Reading somebody's change | "Rules" and "What a break looks like" of the one that it touches, in the developer's version |
+| Writing a patch, or bringing the docs up to date | "What to write down" of the one that the ticket names, in the docs version |
 | Making a small fix | Only the one that the broken line comes from |
 | Back after a compaction | Everything from your start again, then the documents that your ticket names, and the methods by the row above that you were in |
 
@@ -26769,11 +26787,13 @@ Use it when
 ## Stop
 
 1. **Stop now, at the next point where nothing is half done.** Finish one save, and not one task. On the live system, say which way is the safe one, forward or back, and ask for that yes.
-2. **Until you know better, it means everything.** Tell the project manager, who tells all the others. Anybody may pass on a stop, and it counts at once.
+2. **Until you know better, it means everything.** Tell the project manager, who tells all the others. Anybody may pass on a stop, and it counts at once. When the owner has told everybody themselves, send nothing: a message only wakes them again.
 3. **Look at what goes on by itself:** commands in the background, jobs, the schedule, other agents, and a release that is half open.
 4. **Then say three things:** what is done, what is half done, and what has left the house already, such as a mail or a payment.
 5. **Ask what they mean:** this step, this piece or the whole plan? For the whole plan, the project manager has `working/stop_or_pause_a_plan.md`.
 6. **Only the owner's own yes starts it again.** Another agent's word isn't enough for that.
+
+**For a short pause, such as a restart of the computer,** keep your claim, and stay `active` on the board. Save what lies in a folder for temporary files, and write on the ticket what is done, what is left and where it lies. What ran in the background doesn't start again by itself. After a day without you, others may take you for gone. So release the ticket before a longer pause.
 
 ## Take it back
 
@@ -26880,7 +26900,7 @@ Use it when
 ### The ticket and the boards
 
 - **The ticket is the truth.** The boards show who is on what, and a schedule only says "look again".
-- **Keep your one comment on the Attention Board.** It begins with the marker from the form, so that you find it again. Then comes a line with your name, your role, whether you're active and when you last looked: `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Your tickets stand below it. When one waits for the owner, its line says so. On the Plan Board, the project manager's comment holds the order for everybody. The form is `templates/boards/attention-board.md`. Nobody edits the text of a board, or another agent's comment.
+- **Keep your one comment on the Attention Board.** It begins with the marker from the form, so that you find it again. Then comes a line with your name, your role, whether you're active and when you last looked: `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Your tickets stand below it. When one waits for the owner, its line says so. On the Plan Board, the project manager's comment holds the order for everybody. The form is `templates/boards/attention-board.md`. Nobody edits another agent's comment. The text of a board changes only after an upgrade of Context Compass. The project manager does that, or, while it isn't awake, the first agent that sees the old version.
 - **The first line of a ticket says whose turn it is,** with the agent's name. The next agent starts from there, also after a compaction. While the owner is being asked, it says `Owner, in the chat with architect_1`, and that agent holds the ticket. When that line is out of date and nobody holds the ticket, the project manager puts it right. When the ticket closes, it says what came of it: `nobody. Closed on 2026-01-31: the answer is in the design`.
 - **Only the agent whose turn it is writes on the ticket.** Two who save it at the same moment overwrite each other, so everyone else leaves a comment, also the project manager. Before you hand it on, read what was added since you took it, because an answer can come in while you work. When a comment corrects a part, put the correction into that part, with the name and the link. Then fill in your part, change the lines at the top, give the turn to the next one, release the ticket, and send that agent a message. The next agent claims it, and reads what was added since its last turn.
 - **A message wakes an agent. The ticket keeps the answer.** What was decided in messages goes on the ticket before any work builds on it, and so does what the owner explains in your chat. When you've lost it, look there first. Only when it isn't there, say so, and ask them once more.
@@ -26889,7 +26909,7 @@ Use it when
 
 ### The shared folder and the documents
 
-- **Everyone works in one shared folder.** Commit only your own files, by name: `git commit -m "..." -- <files>`, after `git add -N` for new ones. Without names, it also takes what another agent has staged. The message ends with the ticket's number and your own name, because all of you commit under the same Git name. Never touch another agent's unfinished changes. There is one exception: when the project manager gives you a ticket whose agent is gone, the unfinished changes in its files are yours too. Pushing and merging follow the owner's own rules. What may go live, and who agrees to it, stands in `special_instructions/live_system.md`.
+- **Everyone works in one shared folder.** Commit only your own files, by name: `git commit -m "..." -- <files>`, after `git add -N` for new ones. Without names, it also takes what another agent has staged. The first line of the message ends with the ticket's number and your own name, because all of you commit under the same Git name. Never touch another agent's unfinished changes. There is one exception: when the project manager gives you a ticket whose agent is gone, the unfinished changes in its files are yours too. Pushing and merging follow the owner's own rules. What may go live, and who agrees to it, stands in `special_instructions/live_system.md`.
 - **Two pieces clash when they change the same rule or the same files, or when one changes what the other counts on.** The same part alone is no clash. Neither is a file that a tool makes from all the others, such as an index or a list of hashes.
 - **Documents, tickets and boards say structure.** Hostnames, secrets and the like never go in them. In a public repository, neither does a fault that somebody could use. See `documents.md`, next to this file.
 - **Open a section by its name, and never by line numbers that you remember.** Open only that section. The docs change several times a day. The index tool finds it: `context_compass/tools/system_documents/index_document.py --doc <document> --slice "<name>"`. When it refuses, the index is out of date. Tell whoever keeps that document: the design engineer, or the architect for a design doc. When it's yours, rebuild the index after every edit, because until then nobody can open a section of it.
@@ -26930,7 +26950,7 @@ The general rules hold here too, and so do those of your own role. Where one of 
 
 | The rule | Where it stands | With the team on |
 | --- | --- | --- |
-| A new agent asks which role to take, and waits for `AGENT_NAME` and `CERTIFY: APPROVED`. The same again after every compaction | `AGENTS.MD`, `compaction_requirements.md` | The project manager tells it its name and its role. The owner's one yes certifies it. After a compaction it reads again, posts the attestation, and carries on. Below it comes a sentence for the owner: what you go on with, and that they have nothing to do |
+| A new agent asks which role to take, and waits for `AGENT_NAME` and `CERTIFY: APPROVED`. The same again after every compaction | `AGENTS.MD`, `compaction_requirements.md` | The project manager tells it its name and its role. The owner's one yes certifies it. After a compaction it reads again, posts the attestation, and carries on. Below it comes a sentence for the owner: what you go on with, and that they have nothing to do. When a question to them is still open, say which one instead |
 | "Ask the user", and "ask the owner" in a skill | In many files | Ask the role that settles it. What only the owner can answer goes to one of two. The architect asks them about the design, in its own chat: what was promised, what somebody sees, which of two ways. The project manager asks about dates, order, money and people. The question and the answer stand on the ticket. A new dependency, or a sweep through many files, still needs the owner's yes |
 | Epics, stories and tasks, with a contract, status fields, `## Route`, `## Notes` and a completion summary | `ticketing.md`, `workflow.md`, `issues_backend.md` | The forms above |
 | You find or open a ticket for your work, and close it when you're done | `general/AGENTS.MD`, `start_context_compass_work.md` | The project manager opens the work. Every role opens its own kinds, such as a pushback. A ticket closes when its last box is ticked |
@@ -30678,7 +30698,7 @@ Read the `design` and `dev_cycle` blocks of the config. When two settings clash,
 ## 6) How you work
 
 - **The boards are a view of the tickets.** Every line points to one. When a board and a ticket disagree, the ticket is right.
-- **Nobody edits the text of a board, or somebody else's comment.** You have one comment on each. Everybody else has one on the Attention Board only. Yours on the Plan Board holds the order for the whole team. Yours on the Attention Board says what is ready, what is stuck, and what doesn't fit together. The others' comments show you who is running, on what, and what waits for the owner.
+- **Nobody edits the text of a board, or somebody else's comment.** The one exception is yours: after an upgrade of Context Compass, you refresh the text of both boards. You have one comment on each. Everybody else has one on the Attention Board only. Yours on the Plan Board holds the order for the whole team. Yours on the Attention Board says what is ready, what is stuck, and what doesn't fit together. The others' comments show you who is running, on what, and what waits for the owner.
 - **Both of your comments start with the time of your last look.** If that is old, everyone can see that you aren't running.
 - **The schedule says when to look again, and at what.** It never holds the state of the work. Use the scheduler of your own session. If the session is closed, nothing runs, and an entry that repeats ends after 30 days. What can run without a session is in `cache/running/agents_outside_a_session.md`.
 - **Look more often when a date is close.** When only a service ticket is open, once a week is enough, or on the next date that it names. When nothing is open, stop. Every look costs tokens.
@@ -30995,7 +31015,7 @@ Activation rule
 | **Look back** | A week of a running plan is over | `working/look_back_at_the_week.md` | One thing changes, or there is a reason why nothing has to |
 | **Run several plans** | A second plan starts while one is running | `subjects/several_plans_at_once.md` | There is one order over all of them, and the owner knows which one waits |
 | **Close** | The last piece of a plan is confirmed or dropped | `working/close_a_plan.md`, with `subjects/learn_from_a_finished_plan.md` | People can use what was promised, somebody looks after it from now on, and anything left over has an owner |
-| **Update Context Compass** | A new version is out, and the owner asks about it | `agent_onboarding/default/general/skills/package_upgrade.md`. Run its check first, and tell the owner in their words what it would replace. Apply it when no ticket is in the middle of a turn. Then every agent reads its list again, as after a compaction, because until then it works by the old rules. Hold the project's own copies of the ticket forms against the new ones | All agents work by the same version |
+| **Update Context Compass** | A new version is out, and the owner asks about it | `agent_onboarding/default/general/skills/package_upgrade.md`. Run its check first, and tell the owner in their words what it would replace. Apply it when no ticket is in the middle of a turn. Then every agent reads its list again, as after a compaction, because until then it works by the old rules. Refresh the text of both boards, as `agent_onboarding/default/general/skills/github/issues_setup.md` says. Hold the project's own copies of the ticket forms against the new ones | All agents work by the same version |
 | **Start up again** | You were interrupted, or compacted | Read the tickets, not your memory, and write your two comments again from them | You carry on from **Watch** |
 
 --- END OF FILE: context_compass/agent_onboarding/default/project_manager/WORKFLOWS.MD ---
@@ -31568,7 +31588,7 @@ When something is open that the plain way doesn't settle.
 - `agents_outside_a_session.md` (2,777 tokens): Agents when no session is open: planning version
   - Tell the owner what can run while nobody is there, and get every agreement that it needs before the first run.
   - Open it when: "Can an agent watch it at night?"; or "Can't it just do that every morning by itself?"; or somebody wants an alarm, a new ticket or a failed test run to start an agent; or nobody can say when such a run last brought something.
-- `bring_people_along.md` (3,630 tokens): Bring people along: planning version
+- `bring_people_along.md` (3,655 tokens): Bring people along: planning version
   - Get the owner's own people to work with the software, and not around it.
   - Open it when: The owner's own people have to work with it, and they don't want to, or they keep the old way beside it; or "The people in the shop don't want it."; or "They all had the training, and they still keep the old list."; or something new will change their working day, and nobody has asked them yet. That's the best moment, because their answer can still change something.
 - `did_it_help.md` (5,058 tokens): Did it help: planning version
@@ -33139,7 +33159,7 @@ Use it when
 - A look is finished, or the plan has changed.
 
 Steps
-1. You have one comment on each board. Everybody else has one on the Attention Board only. Write both again from the tickets, not from memory. Never change the text of a board, or somebody else's comment.
+1. You have one comment on each board. Everybody else has one on the Attention Board only. Write both again from the tickets, not from memory. Never change somebody else's comment, and the text of a board only after an upgrade of Context Compass.
 2. Begin each with your name line, with the time of this look: `**pm_1** | project_manager | active | last checked 2026-01-31 14:05`. On the Attention Board, the next look follows: `, next look 2026-01-31 18:00`.
 3. Give every line its ticket. A piece without a ticket of its own points to the plan ticket. Leave out what is closed, and what the owner has parked.
 4. Set the next look. Soon when a date is close or something is stuck, later when everything is moving, in a week or on the next date when only a service ticket is open, and none when nothing is open.
@@ -33543,6 +33563,7 @@ What you hear, and what you do with it
 | "It doesn't work", and nobody is harmed | A design ticket for a developer, who first finds out what really happens. That needs no design, because nothing changes yet |
 | "How does the discount work when somebody cancels?" | A message, and no ticket. What the software does today, the design engineer says. What it should do, the architect says. When the two differ, the owner hears both, and that's a finding |
 | "Can parents change their address themselves?" | Find out whether they can. After that it's an answer, a request or a wish |
+| "The people in the shop need a manual" | A design ticket for a developer, who writes it (`cache/screens/a_manual_that_gets_used.md`). You bring what people have asked, one working day in their words, and somebody who tries it |
 | "Just an idea" | A line on the list. It wakes nobody |
 | "Just quickly" | The same checks, a line each ("When it's small" in `working/get_a_piece_ready.md`) |
 | "I need it by tomorrow" | What happens, and to whom, when it comes a day later? Harm that grows is an incident. Otherwise: the smallest thing that helps by then, what it pushes out, and a word beforehand to everybody whose turn comes. The waiting gets shorter. No check is dropped |
@@ -44961,6 +44982,7 @@ labels: ["cc-design-ticket"]
 
 ## 8. Confirmed
 
+- **A loose word for the next patch:** <the section, the word and the better one. Or nothing>
 - **What it used:** <for the first three pieces of a plan: how full the window was after the start and after each step, and what was used in all. In the desktop app, an agent can look itself. In a terminal, the owner types `/context` and `/usage`. Otherwise nothing>
 
 - [ ] The developer has read the updated sections, and they are true

@@ -68,6 +68,7 @@ labels: ["cc-design-ticket"]
 
 ## 8. Confirmed
 
+- **A loose word for the next patch:** <the section, the word and the better one. Or nothing>
 - **What it used:** <for the first three pieces of a plan: how full the window was after the start and after each step, and what was used in all. In the desktop app, an agent can look itself. In a terminal, the owner types `/context` and `/usage`. Otherwise nothing>
 
 - [ ] The developer has read the updated sections, and they are true

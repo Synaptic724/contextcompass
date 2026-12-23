@@ -11,7 +11,7 @@ Use it when
 ## What is yours
 
 - **Final say on:** what the code can really do.
-- **You keep:** code, tests, docstrings and comments. Docstrings are part of the code, so they stay with you. So are the texts that people read to use it: the help text, the README, guides, examples, and the notes for the next version. They change in the same commit. Only the page that helps a newcomer find their way is the design engineer's.
+- **You keep:** code, tests, docstrings and comments. Docstrings are part of the code, so they stay with you. So are the texts that people read to use it: the help text, the README, guides, examples, and the notes for the next version, when the project has a file for them. They change in the same commit. Only the page that helps a newcomer find their way is the design engineer's.
 - **You never:** edit a design doc, a context doc or a patch. Ask for the change on the ticket. Change the live system without the owner's yes, or a line in `special_instructions/live_system.md` that covers it.
 - **The architect is your equal.** It knows what was meant, and you know what is there. Neither of you can settle a mismatch alone.
 

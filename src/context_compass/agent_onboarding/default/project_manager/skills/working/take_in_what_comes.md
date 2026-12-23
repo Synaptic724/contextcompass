@@ -27,6 +27,7 @@ What you hear, and what you do with it
 | "It doesn't work", and nobody is harmed | A design ticket for a developer, who first finds out what really happens. That needs no design, because nothing changes yet |
 | "How does the discount work when somebody cancels?" | A message, and no ticket. What the software does today, the design engineer says. What it should do, the architect says. When the two differ, the owner hears both, and that's a finding |
 | "Can parents change their address themselves?" | Find out whether they can. After that it's an answer, a request or a wish |
+| "The people in the shop need a manual" | A design ticket for a developer, who writes it (`cache/screens/a_manual_that_gets_used.md`). You bring what people have asked, one working day in their words, and somebody who tries it |
 | "Just an idea" | A line on the list. It wakes nobody |
 | "Just quickly" | The same checks, a line each ("When it's small" in `working/get_a_piece_ready.md`) |
 | "I need it by tomorrow" | What happens, and to whom, when it comes a day later? Harm that grows is an incident. Otherwise: the smallest thing that helps by then, what it pushes out, and a word beforehand to everybody whose turn comes. The waiting gets shorter. No check is dropped |

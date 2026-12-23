@@ -12,6 +12,9 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
+- `a_manual_that_gets_used.md` (3,900 tokens): A manual that gets used: coding version
+  - Write the page that somebody opens in the middle of their work, so that they get one thing done with it.
+  - Open it when: "The people in the shop need a manual. Can you write it?"; or somebody wants a help page in the program, or a sheet next to the till; or there is a help page, and nobody opens it; or your change makes a printed page wrong.
 - `built_from_components.md` (6,663 tokens): Screens built from components: coding version
   - Build a screen in React, Vue, Svelte, Angular or the like so that each value has one home, nothing runs twice, and nobody gets somebody else's data.
   - Open it when: You build or change a screen that is made of components; or what somebody typed in one row stands in another row after the list has changed; or it runs twice, or the same request goes out again and again; or it's right after a reload, and wrong after clicking around; or the page flickers at the start, or the console reports a "hydration mismatch"; or the form is empty after an error, or it works in development and not when it's built.

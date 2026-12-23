@@ -91,7 +91,7 @@ Ask this for each field that the new version writes, and for the waiting jobs to
 
 **2. Cut it three ways: what people need together, what can be installed alone, and what can be taken back together.**
 - Why: the three are seldom the same. Too much in one release hides a bad change behind the good result of another. Too little gives people half a service, such as a pickup order that never reaches the counter.
-- Do: write all three on the ticket. Count what isn't code too: a message text, a help page, the instructions for staff.
+- Do: write all three on the ticket. Count what isn't code too: a message text, a help page, the instructions for staff (`cache/screens/a_manual_that_gets_used.md`).
 - A change that nobody agreed to stays out, even when it is finished and tested. If it is in the package, it stays switched off.
 - What breaks: you go back because of one bad change, and a good one that people already use goes away with it.
 

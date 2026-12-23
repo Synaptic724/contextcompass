@@ -25,6 +25,7 @@ Write down
 
 Stop when
 - Somebody asks why something is so, and no document says it. That's a question for the architect.
+- It's for people who use the software, and don't build it. The developer writes that page (`cache/screens/a_manual_that_gets_used.md`).
 
 Done when
 - Somebody new has found the right place with nothing but this page.

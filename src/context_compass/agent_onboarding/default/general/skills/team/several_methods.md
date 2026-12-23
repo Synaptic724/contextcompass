@@ -76,5 +76,7 @@ Patterns, such as a repository or a retry, work inside these. The developer choo
 | Working out a design | "Which one fits?" for every open question, then the whole design version of everything that was chosen |
 | Planning a piece | "Rules" and "Steps" of the one to three that it touches |
 | Checking a plan | "Rules" and "What to look for in a plan" of the same ones |
+| Reading somebody's change | "Rules" and "What a break looks like" of the one that it touches, in the developer's version |
+| Writing a patch, or bringing the docs up to date | "What to write down" of the one that the ticket names, in the docs version |
 | Making a small fix | Only the one that the broken line comes from |
 | Back after a compaction | Everything from your start again, then the documents that your ticket names, and the methods by the row above that you were in |

@@ -9,11 +9,13 @@ Use it when
 ## Stop
 
 1. **Stop now, at the next point where nothing is half done.** Finish one save, and not one task. On the live system, say which way is the safe one, forward or back, and ask for that yes.
-2. **Until you know better, it means everything.** Tell the project manager, who tells all the others. Anybody may pass on a stop, and it counts at once.
+2. **Until you know better, it means everything.** Tell the project manager, who tells all the others. Anybody may pass on a stop, and it counts at once. When the owner has told everybody themselves, send nothing: a message only wakes them again.
 3. **Look at what goes on by itself:** commands in the background, jobs, the schedule, other agents, and a release that is half open.
 4. **Then say three things:** what is done, what is half done, and what has left the house already, such as a mail or a payment.
 5. **Ask what they mean:** this step, this piece or the whole plan? For the whole plan, the project manager has `working/stop_or_pause_a_plan.md`.
 6. **Only the owner's own yes starts it again.** Another agent's word isn't enough for that.
+
+**For a short pause, such as a restart of the computer,** keep your claim, and stay `active` on the board. Save what lies in a folder for temporary files, and write on the ticket what is done, what is left and where it lies. What ran in the background doesn't start again by itself. After a day without you, others may take you for gone. So release the ticket before a longer pause.
 
 ## Take it back
 

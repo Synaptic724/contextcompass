@@ -115,3 +115,4 @@ def test_a_mistake_of_ours_drops_no_address() -> None:
 ## Then open
 - `cache/running/monitoring.md`: to compare what was due with what arrived
 - `cache/practices/a_place_to_try_it.md`: so that no trial reaches a customer
+- `cache/data/invoices_as_pdf.md`: when an invoice goes out with the mail

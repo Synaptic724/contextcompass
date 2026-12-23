@@ -33,7 +33,10 @@ When something is open that the plain way doesn't settle.
 - `functional.md` (12,765 tokens): Functional design: design version
   - Design rules that can be run, tested and replayed on their own, and settle who wins when two changes compete.
   - Open it when: A whole part is mostly rules, and they have to be tested and replayed without a store. One pure rule with a shell around it is `cache/storage/functional_core.md`; or several rules interact, and a request can end in many different ways; or the rules change often, and every change has to be checked fast; or a rule can't be run on its own today, because it fetches its facts as it goes; or the owner asks for functional design by name, or the config locks it.
-- `money_and_currencies.md` (2,384 tokens): Money and currencies: design version
+- `invoices_as_pdf.md` (2,498 tokens): An invoice as a PDF: design version
+  - Settle what counts as the invoice, who makes it, and how a mistake is corrected, before the first one goes out.
+  - Open it when: "The customer's company refuses our PDF."; or "Can't we just mail them a PDF?", and the customers are companies or public offices; or the design has to say who makes the invoices; or "The address on the invoice is wrong. Can't you just change it?".
+- `money_and_currencies.md` (2,419 tokens): Money and currencies: design version
   - Say which amount was agreed and how every other one follows from it, before somebody asks where a cent went.
   - Open it when: "We want to sell in other countries too", or prices should show in the customer's own currency; or something gets shared, taxed, discounted or paid back in part; or a report has to add up sales in several currencies.
 - `numbers_that_disagree.md` (2,813 tokens): Numbers that disagree: design version

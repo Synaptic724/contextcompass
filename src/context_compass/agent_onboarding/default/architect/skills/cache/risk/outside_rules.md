@@ -144,6 +144,7 @@ A parcel service takes a photo at each delivery. A large shop signs a contract, 
 - `cache/phased/which_one_fits_regulated_or_fixed_scope_delivery.md` when an outside approval shapes the work
 - `subjects/security.md` to protect the data, and to decide who has to look
 - `cache/data/deleting_personal_data.md` when a rule is about deleting
+- `cache/data/invoices_as_pdf.md` when it's about what an invoice has to be
 - `cache/risk/constraint_based.md` when the rules work against each other
 - `subjects/record_a_decision.md` when a rule decides between options
 - `subjects/keep_a_design_alive.md` to notice the next change in time

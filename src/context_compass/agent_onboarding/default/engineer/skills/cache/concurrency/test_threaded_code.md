@@ -118,7 +118,7 @@ Rules
 | **pytest's own tools stay in the main thread:** `raises`, `warns`, `monkeypatch`, `capsys` | They change things for all threads at once | `with pytest.raises(...)` in a worker |
 
 Steps
-1. **Plan.** List each step that has to be one for other threads, and what must hold after it. Each one gets a shaken test.
+1. **Plan.** List each step that has to be one for other threads, and what must hold after it. Each one gets a shaken test, except where one forced order is enough (`cache/concurrency/shared_state_in_threads.md`).
 2. **Build.** Write the test, and see it fail without the guard. Then put the guard in.
 3. Two locks in one step? A stress test nearly never sees a wrong order. Take the ranked locks from `cache/concurrency/several_locks.md`.
 4. Run your other tests in many threads too. The plug-in `pytest-run-parallel` does that. It finds hidden global state, and not faults in an object that threads share. Tests with `capsys` or `monkeypatch` still run in one thread. With `-v`, the others say `PARALLEL PASS`.

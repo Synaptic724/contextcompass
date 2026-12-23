@@ -7,7 +7,7 @@ Use it when
 - A look is finished, or the plan has changed.
 
 Steps
-1. You have one comment on each board. Everybody else has one on the Attention Board only. Write both again from the tickets, not from memory. Never change the text of a board, or somebody else's comment.
+1. You have one comment on each board. Everybody else has one on the Attention Board only. Write both again from the tickets, not from memory. Never change somebody else's comment, and the text of a board only after an upgrade of Context Compass.
 2. Begin each with your name line, with the time of this look: `**pm_1** | project_manager | active | last checked 2026-01-31 14:05`. On the Attention Board, the next look follows: `, next look 2026-01-31 18:00`.
 3. Give every line its ticket. A piece without a ticket of its own points to the plan ticket. Leave out what is closed, and what the owner has parked.
 4. Set the next look. Soon when a date is close or something is stuck, later when everything is moving, in a week or on the next date when only a service ticket is open, and none when nothing is open.

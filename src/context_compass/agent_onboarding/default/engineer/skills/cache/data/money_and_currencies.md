@@ -130,3 +130,4 @@ Then open
 - `cache/objects/adapter.md` to keep a service's units out of the rest of the code.
 - `cache/data/numbers_that_disagree.md` when a report still doesn't match.
 - `cache/incidents/repair_wrong_data.md` when wrong amounts have gone out.
+- `cache/data/invoices_as_pdf.md` for the invoice as a file.

@@ -10,7 +10,7 @@ Use it when
 - There are hundreds of tests, and nobody can say what they protect.
 
 What to write down
-- **In `tests_architecture`:** how to run them, what has to be running first, what runs on every change, and what runs later. Then each kind of check that the project has, in the words of this table. And in a section of their own, the promises that no test shows.
+- **In `tests_architecture`:** how to run them, what has to be running first, what runs on every change, and what runs later. Then each kind of check that the project has, in the words of this table. After a hand-over, only the lines change that aren't true any more. The promises that no test shows stand with their parts in `tests_components`, and a line here points there.
 
 | What runs | What a pass shows | What stays open |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ How to compare it with the code
    - Has each fake passed the same tests as the real one?
 3. Ask which wrong code would still pass. With one customer and an empty shop, nearly any does.
 4. Count conditions, and not tests. A promise with two conditions needs both shown.
-5. When a hand-over touches tests, compare the list that the test runner collects with the document. Nothing else watches these paths, because the graph only knows the source.
+5. When a hand-over touches tests, compare the list that the test runner collects with the document. Listing the tests isn't running them, so you may do that yourself. Nothing else watches these paths, because the graph only knows the source.
 6. When it has to be run to know, a developer runs it.
 
 What a break looks like

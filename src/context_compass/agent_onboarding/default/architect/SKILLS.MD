@@ -145,12 +145,13 @@ you open everything that was chosen. An entry without a trigger opens only by a 
   - Covers: 3 "Which one fits?", api_design, aspect_oriented, component_based, contract_first, event_driven,
     service_oriented, a_package_for_others (developer), connect_to_another_system (developer).
 - `agent_onboarding/default/architect/skills/cache/data/INDEX.md`
-  - Trigger: an appointment next year, every Monday at nine, a second currency, an odd cent, a new shape for
-    data in use, two numbers that disagree, work without a connection, one report from several systems, or a
-    person's data to delete.
+  - Trigger: an appointment next year, every Monday at nine, a second currency, an odd cent, who makes the
+    invoices, a company that refuses our PDF, an invoice with a mistake, a new shape for data in use, two
+    numbers that disagree, work without a connection, one report from several systems, or a person's data to
+    delete.
   - Covers: 2 "Which one fits?", copies_that_meet_again, data_centered, data_modeling, data_oriented,
-    deleting_personal_data, functional, money_and_currencies, numbers_that_disagree, schema_evolution,
-    structured_analysis, times_and_time_zones, files_in_and_out (developer).
+    deleting_personal_data, functional, invoices_as_pdf, money_and_currencies, numbers_that_disagree,
+    schema_evolution, structured_analysis, times_and_time_zones, files_in_and_out (developer).
 - `agent_onboarding/default/architect/skills/cache/people/INDEX.md`
   - Trigger: what somebody really needs, or examples that both sides agree on.
   - Covers: 1 "Which one fits?", behavior_driven, use_case_driven, user_centered.
@@ -226,8 +227,8 @@ you open everything that was chosen. An entry without a trigger opens only by a 
   - Trigger: lost input, displays that disagree, React or plain pages, "make it modern", a logo and nothing
     else, or a second language.
   - Covers: 1 "Which one fits?", built_from_components, how_it_looks, screen_patterns, several_languages,
-    in_somebodys_browser (developer), mvc (developer), mvp (developer), mvvm (developer),
-    usable_by_everybody (developer).
+    a_manual_that_gets_used (developer), in_somebodys_browser (developer), mvc (developer), mvp (developer),
+    mvvm (developer), usable_by_everybody (developer).
 - `agent_onboarding/default/architect/skills/cache/principles/INDEX.md`
   - Trigger: copied code, a class with several jobs, or more structure than it needs.
   - Covers: 1 "Which one fits?", grasp, information_hiding, take_structure_out, refactoring (developer),

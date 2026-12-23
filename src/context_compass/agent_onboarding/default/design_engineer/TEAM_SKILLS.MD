@@ -60,20 +60,20 @@ Every system document that you don't read at the start, such as:
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_architecture.md`.
-  - Trigger: you write `src_architecture.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `src_architecture.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/skills/src_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/src_components.md`.
-  - Trigger: you write `src_components.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `src_components.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_architecture.md`.
-  - Trigger: you write `tests_architecture.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `tests_architecture.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/skills/tests_components_instructions.md`
   - Covers: the exact build protocol for `system_docs/tests_components.md`.
-  - Trigger: you write `tests_components.md` for the first time, or rebuild it. For a change of a
-    few lines, the entries that stand there show the form.
+  - Trigger: you write `tests_components.md` for the first time, or rebuild it. For any
+    other change, the entries that stand there show the form, also when one grows.
 - `agent_onboarding/default/design_engineer/policies/system_document_quality_rubric.md`
   - Covers: scoring the four system documents on whether they say anything useful.
   - Trigger: a health check, or one of those four documents is new.
@@ -152,8 +152,9 @@ only by a name.
 - `agent_onboarding/default/design_engineer/skills/cache/domain/INDEX.md`
   - Covers: agent_oriented, domain_driven, object_oriented, responsibility_driven.
 - `agent_onboarding/default/design_engineer/skills/cache/contracts/INDEX.md`
-  - Trigger: a patch changes what somebody else relies on. When the design entry names no method,
-    `api_design.md` is the one to open.
+  - Trigger: a patch changes what another program relies on, such as a web address or a message. When the
+    design entry names no method, `api_design.md` is the one to open. For a call inside one program,
+    `describe_how_to_use_a_part.md` is enough.
   - Covers: api_design, aspect_oriented, component_based, contract_first, event_driven, service_oriented.
 - `agent_onboarding/default/design_engineer/skills/cache/data/INDEX.md`
   - Trigger: a patch touches stored data.

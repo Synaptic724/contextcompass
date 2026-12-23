@@ -89,7 +89,8 @@ not only the question to the user; they do not create unregistered roles.
    Instructions Bootstrap (`context_compass/AGENTS.MD`).
 3. Resolve the selected role to its `SKILLS.MD` path from the table.
    With a team on (`team.enabled: true`), `TEAM_SKILLS.MD` in the same folder takes its
-   place when there is one, for every role in the chain.
+   place when there is one, for every role in the chain. Its own
+   `INHERITS_SKILLS_FROM` says who comes before it.
 4. Read that `SKILLS.MD`, then walk `INHERITS_SKILLS_FROM` upward and read the
    whole chain **parent-first**.
 5. Treat the resolved chain as the routing manifest:

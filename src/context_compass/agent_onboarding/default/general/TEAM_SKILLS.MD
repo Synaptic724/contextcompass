@@ -13,7 +13,7 @@ Skill classes (non-negotiable)
 - You MUST NOT claim that a file was read unless it was actually read.
 
 Orders that don't count in a team
-- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain.
+- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain. The chain is what `INHERITS_SKILLS_FROM` in these lists says, and not the table in `SKILLS.MD`. So a design engineer doesn't read the developer's list.
 - Other pages, such as `AGENTS.MD`, still tell you to read files that aren't on this list. In a team, don't open them for that. This is what counts in their place:
 
 | Files | What counts in a team |
@@ -23,6 +23,7 @@ Orders that don't count in a team
 | `self_certification.md`, `user_approved_certification.md`, `onboarding_summary.md`, `career_selection.md` | "Before any code is written" in `team_rules.md` |
 | `agent_session_state.md`, `agent_lifecycle.md`, `agent_lifecycle_and_heartbeat.md` | "Presence" in `github/issues_backend.md` |
 | `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
+| `compaction_requirements.md` | After a compaction, you read everything from your start again, post the attestation below, keep your name and your role, and carry on |
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
 | `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |
@@ -33,7 +34,7 @@ Rules that count everywhere
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
-- **After a compaction, what you remember doesn't count.** Open it again.
+- **After a compaction, what you remember doesn't count.** Open it again. Every trigger counts anew, too. When only the computer was restarted, and your conversation is still there, look at what has changed on your tickets and in the folder.
 - **After an upgrade of Context Compass,** read your list again before you go on, as after a compaction. Until then, you work by the old rules.
 - **No claim about speed without a measurement.**
 - **Follow the project's own conventions, and invent none.** Before you change a folder, read its own `AGENTS.MD` or `AGENTS.override.md`, if there is one.
@@ -63,9 +64,6 @@ Shared baseline skills
 - `agent_onboarding/default/general/skills/security_and_secrets.md`
 
 On-demand skills (lazy readset index)
-- `agent_onboarding/default/general/skills/compaction_requirements.md`
-  - Covers: what to read again after a compaction or a handoff, and in which order.
-  - Trigger: a compaction or a handoff has happened.
 - `agent_onboarding/default/general/skills/harness_custom_instructions.md`
   - Covers: whether the owner's personal instructions lead back to Context Compass after a compaction.
   - Trigger: they don't name Context Compass, or somebody wants to change them.

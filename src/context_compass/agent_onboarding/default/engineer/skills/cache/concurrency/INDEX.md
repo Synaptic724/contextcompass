@@ -30,6 +30,6 @@ When something is open that the plain way doesn't settle.
 - `task_scopes.md` (5,395 tokens): Task scopes: coding version
   - Helps you run work side by side so that nothing is still running, and no error is lost, when your code moves on.
   - Open it when: You start two or more tasks that wait for files, networks or providers, and something has to happen after all of them have ended; or you see `asyncio.create_task(...)` on a line of its own, or a list of tasks that gets canceled by hand in an `except` block; or somebody reports a job that "finished" and kept running, or an error that nobody knew about until they read a log.
-- `test_threaded_code.md` (4,486 tokens): Test threaded code: coding version
+- `test_threaded_code.md` (4,527 tokens): Test threaded code: coding version
   - Write tests that turn red when a guard is missing, on Python with the GIL and without it.
   - Open it when: A test with several threads is green, and nobody knows whether it could ever be red; or you know that two threads are to blame for a fault, and no test shows it every time; or you're about to write `time.sleep()` into a test, so that the other thread goes first; or the checks should also run on the build without the GIL, such as `3.14t`; or you want to write "safe to use from several threads" into the docs of a class.
