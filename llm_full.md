@@ -1653,7 +1653,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `21d19c4cd402afec485dcb1703925d79691128733c84ebac6c1bd1e0f146543a` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `61d08ca382f5cb5a1d3ed6a70e12a195f6cd865e8aa60f0034e0aaf4303c4934` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -21323,7 +21323,7 @@ Inheritance
 
 Skill classes (non-negotiable)
 - **Baseline** sections are read in full at onboarding and at recovery.
-- **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+- **On-demand** entries are read in full when their trigger fires, and before any work in that scope. A method that the ticket names covers its subject, so you don't open both.
 - You MUST NOT claim that a file was read unless it was actually read.
 
 Orders that don't count in a team
@@ -21340,6 +21340,8 @@ Orders that don't count in a team
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
 | `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |
+
+- A note needs no score (`SCORE_0_TO_10`). The forms of the tickets say what has to stand there.
 
 Rules that count everywhere
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
@@ -21359,6 +21361,7 @@ The attestation
 ONBOARD: COMPLETE
 AGENT_NAME: <your name>
 ROLES:
+- special_instructions: <one rule from there that changes what you do, when there are any>
 - general: <one rule from here that changes what you do>
 - <your role>: <one rule from it that changes what you do>
 RESUMING: <ticket and next action, only after a compaction>

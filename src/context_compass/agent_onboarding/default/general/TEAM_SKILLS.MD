@@ -9,7 +9,7 @@ Inheritance
 
 Skill classes (non-negotiable)
 - **Baseline** sections are read in full at onboarding and at recovery.
-- **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+- **On-demand** entries are read in full when their trigger fires, and before any work in that scope. A method that the ticket names covers its subject, so you don't open both.
 - You MUST NOT claim that a file was read unless it was actually read.
 
 Orders that don't count in a team
@@ -26,6 +26,8 @@ Orders that don't count in a team
 | `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
 | `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
 | `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role in what you write, where its form has a place for them, the config, and `team/documents.md`. The line width in the config counts for files, not for tickets |
+
+- A note needs no score (`SCORE_0_TO_10`). The forms of the tickets say what has to stand there.
 
 Rules that count everywhere
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
@@ -45,6 +47,7 @@ The attestation
 ONBOARD: COMPLETE
 AGENT_NAME: <your name>
 ROLES:
+- special_instructions: <one rule from there that changes what you do, when there are any>
 - general: <one rule from here that changes what you do>
 - <your role>: <one rule from it that changes what you do>
 RESUMING: <ticket and next action, only after a compaction>
