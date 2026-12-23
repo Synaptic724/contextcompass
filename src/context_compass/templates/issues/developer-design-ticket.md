@@ -21,7 +21,7 @@ labels: ["cc-design-ticket"]
 - **Cycle:** <its name, or the plain list>
 - **The part uses:** <from its design entry: each method and structure with its category, such as `data/schema_evolution`, and any fixed pattern. Or the plain way>
 - **Agreed cases:** <where they are, or none>
-- **A second developer reads it:** <who, or nobody>
+- **Who reads the change:** <another developer, or the architect when there is only one. Or nobody>
 - **What another team or company has to deliver:** <what, by when, and the common try-out of both parts. Or nothing>
 - **Built against:** <the versions of the design and the contracts, when it matters which ones>
 
@@ -60,7 +60,7 @@ labels: ["cc-design-ticket"]
 - **What came out differently from the plan or the patch:**
 - **Anything surprising:**
 - **Still open, or not shown by any test:**
-- **What the second developer found:** <only when somebody was named>
+- **What the reader found:** <only when somebody was named>
 
 ## 7. Docs updated
 

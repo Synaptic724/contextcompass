@@ -627,12 +627,12 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/team_developer.md` | TEAM | `894940b89f473988f19ad78176f086c9f4333845cc446914ce2365bdce63a8b4` |
 | `agent_onboarding/default/engineer/skills/technical_expertise.md` | PACKAGE | `07f2979c10673b405581017aab541790153b66424a3e75ea0a841a5f832b9adf` |
 | `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `c07c2ecb962d2395527b3946c1bdc669610f6e7535eafa3befcae9d2f2472758` |
-| `agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | TEAM | `5939aae1192315ce449fece150973fe54304e3160ea5aabf78540bebe4cf3032` |
+| `agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | TEAM | `d405bca794668bf1a58d45f077bddd674abb1c748c324d1a82bb4aa16857590c` |
 | `agent_onboarding/default/engineer/skills/working/let_somebody_try_it.md` | TEAM | `867d0bf808d18393dbb21c6e74ff26b8f0e1d690a5c97241ab010ccdcc9a6abd` |
 | `agent_onboarding/default/engineer/skills/working/plan_against_the_design.md` | TEAM | `854fa69d65d5817cded81e6c579a9efc1c697826bc77aedc95be34d169c5e62b` |
 | `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md` | TEAM | `4566097c67b53fa88cb9c3f49c42baeb7fb7a36e9be177ffffcf01d964d1bf51` |
 | `agent_onboarding/default/engineer/skills/working/stop_or_pause_a_plan.md` | TEAM | `ea8b569ac943aa52be77f658c6b5fc40a59542b03cb976f09655953b81f4d5cf` |
-| `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | TEAM | `35f6b8ba78b64ae82b556791ceaa881a8e62fd29e0e23bd1a946b1d3e46a4b5a` |
+| `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | TEAM | `da980fcadad5dd7ca74e7b519d2d1d6235f0c5c83a64c58ed209662ea6f738ed` |
 | `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | TEAM | `4d71462247f3c5b9280607f7b328f92e02880a9ccf0f1d44ce5d42f4dc4512b2` |
 | `agent_onboarding/default/engineer/WORKFLOWS.MD` | PACKAGE | `2804d7032d8a718304193ad9fc237e75537e3f778360703b34a3f0383d5c2599` |
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
@@ -727,7 +727,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
 | `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `27a72472c8c7ae7048e588f48f7203107e0a25ac11018e5c3b3be1d8105c74ac` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `255d0a17b0c30233637ec82f32999dc636fd2adb3ce4a8ae6ed86d50cc8f379f` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `1fc9a063f606453cf52de1dc91a814614bc27e2d38ddc642857e797399da5159` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
@@ -745,7 +745,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/role_local_workflows.md` | PACKAGE | `16522921503b15518dbf98e4525b18f73bbaf01ed355aa3905a94287aa8dff8b` |
 | `agent_onboarding/default/general/skills/security_and_secrets.md` | PACKAGE | `bd58e29bce07c500a3678ba6571c7955d61309a9ea53f909e8ec9527a98c0cbd` |
 | `agent_onboarding/default/general/skills/self_certification.md` | PACKAGE | `f52b2d367fdbca0f6eb687be935235ba2e7566b6ebfa9fb6bb1f54995ba31aab` |
-| `agent_onboarding/default/general/skills/team/build_loop.md` | TEAM | `e4b5e335a5a4672c55eee3ecf8447129c80cfe2a995d9eed5b3bba30e7d96cf2` |
+| `agent_onboarding/default/general/skills/team/build_loop.md` | TEAM | `8e80d6b893cb17be33b39668d5f92cf63652f16275a977bf38ed09cd7b7ef739` |
 | `agent_onboarding/default/general/skills/team/design_loop.md` | TEAM | `c072a6344e6110cf378b9581bec0f7ecd21c3e042ae99eba52aedd167500390b` |
 | `agent_onboarding/default/general/skills/team/documents.md` | TEAM | `649e6230c7ee094102b521acb50a5b04e1fe0943cbab4c2d498d81108569e4f5` |
 | `agent_onboarding/default/general/skills/team/help_with_the_app.md` | TEAM | `3fc0e4ca8c41d30d1ee18ab55a00f757cf65c4664c7769a2e14871d11fe3e304` |
@@ -769,7 +769,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `61d08ca382f5cb5a1d3ed6a70e12a195f6cd865e8aa60f0034e0aaf4303c4934` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `b3f89d4aeb77dc65558f3872604c1d0620a4b3c05029de577f32050d2da233d4` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -1216,7 +1216,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `templates/issues/design-engineer-docs-request.md` | TEAM | `4dabfe5631c917d48f06086221d7696c53dd99cc6c22ecf29ab0ef44c5b98c3c` |
 | `templates/issues/design-engineer-health-check.md` | TEAM | `1d12042a2e0ef2fd2474f4accda77612996ff30486b4ada39316e17ff1a31f48` |
 | `templates/issues/design-engineer-map-system.md` | TEAM | `491a17cef62069e5e26380afd439f016ee6e8eafd91b619d27da3d22f3f70edc` |
-| `templates/issues/developer-design-ticket.md` | TEAM | `49263527638e199188a069814961d69f405b78fee63fae288471939434caf1c7` |
+| `templates/issues/developer-design-ticket.md` | TEAM | `9db662d2aa41915c46db4f789a18be9677630d50f8b0719030da28706e00acc8` |
 | `templates/issues/developer-pushback.md` | TEAM | `8e8c4f57eaca0a615eb3f459262fb849451bac663eaf3a6c3fb1fd4a5a5c0796` |
 | `templates/issues/developer-try-out.md` | TEAM | `1006d8009b1f13a5f37b4a684e44bb3ef0b35b1db14935c039ae4d711d143755` |
 | `templates/issues/project-manager-close-out.md` | TEAM | `158122b2052e5392185a9682675b3bc707da52f0314269b5e845c1ec52f4d0b0` |

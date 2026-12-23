@@ -49,6 +49,10 @@ transport. If GitHub refuses, raise it to your owner.
    label that doesn't exist.
 2. When the owner wants to open such tickets on GitHub themselves, copy the forms
    from `templates/issues/` into `.github/ISSUE_TEMPLATE/`.
+3. After an upgrade, the project manager refreshes the header and the text of both
+   boards. While it isn't awake, the first agent that sees the old version does, and
+   claims the header issue before that. Nobody changes the text of a board at any
+   other time.
 
 ## Agent issue
 

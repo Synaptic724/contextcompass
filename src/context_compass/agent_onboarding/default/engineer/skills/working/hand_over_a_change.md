@@ -12,7 +12,7 @@ Steps
 3. Say what moved or got a new name, with the old name beside it.
 4. Go through the plan and the patch. What came out differently, and why?
 5. Say what surprised you. That's what the docs most often get wrong. Say too what couldn't be changed in one place, and which quick fix is still there after two pieces. That's for the architect.
-6. Say what is still open, and what no test shows. The project manager plans it. When part 1 of the ticket names a second developer, that one has the turn next, and the design engineer after that.
+6. Say what is still open, and what no test shows. The project manager plans it. When part 1 of the ticket names a reader, that one has the turn next, and the design engineer after that.
 7. When the docs come back, open only the sections on the list and read them against the code. Say yes, or point to the line of code that says otherwise.
 
 Write down
