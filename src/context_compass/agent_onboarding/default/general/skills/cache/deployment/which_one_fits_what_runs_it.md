@@ -5,7 +5,7 @@ Purpose
 
 Use it when
 - Step 7 of the design conversation: "What do we build it with, where does it run, and what does that cost each month?"
-- A developer proposes a platform, a framework or a database, and the architect has to decide.
+- A developer proposes a platform, and the architect has to decide.
 - Something needs a place to run, such as a nightly import or sending messages.
 - Somebody says "serverless", "cluster" or "it scales", and nobody has named the goal that needs it.
 - The bill is higher than what the owner heard.
@@ -57,7 +57,7 @@ No product is named here, and no price. Look both up for the exact version, regi
 1. **Choose the family first,** such as "a relational database" or "a web framework". Name a product only where the choice is clear. Until then, the family is enough for the design.
 2. **Ask the same ten things about each:** the problem that it solves, how well it supports the goals that matter most, the cost with learning and support, the license, who helps and looks after it, how long it takes to learn, how mature it is, how many use it, how well it fits with the rest, and how big it is.
 3. **The goals that matter most come first.** If it can't keep one of them, the other nine don't make up for it.
-4. **Take what the code uses and the people know,** unless it fails such a goal. What counts is who can bring it back, and not what an agent can write.
+4. **Take what the code uses and the people know,** unless it fails such a goal. What counts is who can bring it back, and not what an agent can write. For a language, a framework or a library that everything will rest on, open `cache/existing/which_one_fits_choosing_a_technology.md`.
 5. **When you can't look up the answer that decides,** build a small trial for just that question.
 6. **A framework brings questions of its own.** One for the web brings sign-in sessions and forged forms. The design has to answer them, even if nobody asked for them.
 7. **A name leaves a lot open.** With "several copies", say how many, where, and how you know that one is healthy.
@@ -112,9 +112,11 @@ An example, with made-up prices: a parcel service gets 60 bookings a day on 26 d
 Then open
 - `cache/deployment/serverless.md` for functions, queues, workflow engines and jobs, with the sums
 - `subjects/work_in_the_background.md` for work that can wait
+- `cache/storage/which_one_fits_choosing_a_database.md` when somebody proposes a second database, or another kind
 - `cache/deployment/which_one_fits_modular_monolith_or_microservices.md` before anything becomes a separate service
 - `cache/existing/which_one_fits_make_buy_or_reuse.md` when a finished product could do the whole job
 - `cache/running/recovery.md` for how long it may be down, and how much may be lost
+- `cache/practices/the_same_everywhere.md` for what a container loses when a new one takes its place (developer)
 - `cache/running/which_one_fits_who_looks_after_it.md` for question 8
 - `subjects/running_it.md` for the account, the contracts and the place to try things out (architect)
 - `cache/promises/suppliers.md` for the provider's terms (architect)

@@ -6,7 +6,7 @@ Purpose
 Use it when
 - You write or change a handler, a caller or a contract file for an HTTP, gRPC or GraphQL interface.
 - You rename, remove or add a field, a value or an operation that a program outside your release uses.
-- You call somebody else's API, or receive their messages.
+- You call somebody else's API, and know how it behaves. When you don't, open `cache/contracts/connect_to_another_system.md` first.
 
 ## Don't use it when
 - The parts call each other inside one program.
@@ -184,7 +184,7 @@ The design version has the same rules, with the same numbers and the same words.
 | 2 | A failure never travels as a success. | Retries, monitoring and caches read only the status | A nightly import gets 200 with `"imported": false`, and reports success. In the morning, the prices are wrong |
 | 3 | Name things with nouns, and let the method say what happens to them. | For HTTP. Every new verb would need a new address. The one exception is a custom method such as `:cancel`, if the design chose that way for actions. Callers rely on any structure that they can read in an identifier, so keep identifiers opaque (nothing to read in them) | One-off addresses, and callers that take identifiers apart |
 | 4 | A thing has one shape, in every reply that returns it. | Callers can use one model for it. Leave a field out only for callers who may not see it | Code that reads the list fails on the single order |
-| 5 | Every error has a stable type. Programs act on the type, and people read the text. | Wording changes, and gets translated | A better sentence breaks every caller that searched the text |
+| 5 | Every error has a stable type. Programs act on the type, and people read the text. | Wording changes, and gets translated (`cache/screens/several_languages.md`) | A better sentence breaks every caller that searched the text |
 | 6 | Page every list from the first release. | An old caller reads one reply, and never learns that there is more | Paging arrives later, and old callers show the first 50 as if that were all |
 | 7 | A page token says where to continue. It never gives access. | Tokens get copied into other sessions | Someone reads page two of a list that they may not open |
 | 8 | Everything that a caller may have to repeat is safe to repeat, by its method or by a key. | After a lost reply, the caller can't know whether it worked | Two orders, or "sold out" for the customer who just bought the last one |
@@ -217,7 +217,7 @@ Build
 5. Save the effect, the key and the answer in one transaction.
 6. Send the details of a crash to the server's log. The reply gets a fixed type.
 7. For a break that was agreed: add the new form beside the old one, move every caller, watch until nobody uses the old form, and only then remove it. Announce it in the replies. `Deprecation` takes `@` and the seconds since 1970. `Sunset` takes an HTTP date, and can't be earlier.
-8. When a supplier sends you messages, store each one under the supplier's identifier. A known identifier changes nothing.
+8. When a supplier sends you messages (a webhook), check who sent them. Then store each one under the supplier's identifier. A known identifier changes nothing. `cache/failure/endpoints.md` has the whole order.
 
 Hand over
 9. Run both checks in the build: every reply against the contract, and the new contract against the last released one. The second one stops on every break, unless a recorded decision names exactly that change.
@@ -281,5 +281,7 @@ What green doesn't show: a valid contract can describe a bad API. No check finds
 - `cache/failure/idempotency_keys.md` when several servers share the stored answers.
 - `cache/failure/retries.md` and `cache/failure/timeouts.md` before you call someone else's API.
 - `cache/objects/adapter.md` to keep a supplier's API in one place.
+- `cache/construction/tests_that_make_up_cases.md` to check a running interface against its description.
 - `cache/data/schema_evolution.md` when stored records change along with the contract.
 - `subjects/security.md` when private fields or a login are involved.
+- `cache/language_models/tools_for_a_model.md` when the caller is a language model, also through MCP.

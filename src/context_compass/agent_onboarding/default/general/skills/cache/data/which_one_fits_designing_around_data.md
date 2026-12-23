@@ -87,6 +87,7 @@ What would change the answer
 Then open
 - `subjects/data.md` for the plain way.
 - `cache/data/data_modeling.md` when the facts lead.
+- `cache/storage/which_one_fits_choosing_a_database.md` when the question is where the data lives.
 - `cache/data/data_oriented.md` when an access pattern leads.
 - `cache/data/data_centered.md` when the streams lead.
 - `cache/data/schema_evolution.md` when old and new programs overlap during a change.

@@ -13,7 +13,7 @@ labels: ["cc-docs-request"]
 
 ## What is wrong or missing
 
-<Document and section. What it says, and what you expected>
+<Document and section. What it says, and what you expected. Or: what you want to do, with which part, and the words that you searched for>
 
 ## What the code does
 
@@ -31,4 +31,4 @@ labels: ["cc-docs-request"]
 
 - [ ] The claim was checked against the code
 - [ ] The docs and their indexes are updated
-- [ ] Whoever asked has the answer
+- [ ] Whoever asked has used the answer, and it's true

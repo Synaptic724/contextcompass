@@ -5,7 +5,7 @@ Purpose
 
 Use it when
 - A design entry names transforms, derived tables, packed tables, or a target for time or memory.
-- A patch adds a cache, a summary or an index that the application keeps, or lets a batch job read a new column.
+- A patch adds a summary or an index that the application keeps, or lets a batch job read a new column. For a cache, open `cache/storage/stored_answers.md`.
 
 What to write down, and what shows that the code has left it
 - **Each transform** (code that turns one table into another). The tables and columns that it reads, the table that it makes, whether it replaces or changes that table, and whether a rerun gives the same result. Left when it reads a column that isn't listed, above all a protected one, or edits in place what it should replace.

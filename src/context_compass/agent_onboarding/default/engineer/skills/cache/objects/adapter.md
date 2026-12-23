@@ -89,7 +89,7 @@ class SupplierStock:  # the Adapter
 ## Steps
 **Plan**
 1. Write down what the caller does first with a result, and what it does with each failure.
-2. Get one accepted and one refused reply from the real supplier. Put every fact that the contract promises beside the field that supplies it.
+2. Get one accepted and one refused reply from the real supplier. When nobody here knows that supplier yet, open `cache/contracts/connect_to_another_system.md` first. Put every fact that the contract promises beside the field that supplies it.
 3. Go through the arguments, the order of the calls, the fields and units, and the known failures.
 4. Put the callers' own code tables side by side. Where two of them differ, ask the architect which meaning is right before one adapter replaces both.
 5. If a promised fact has no field, stop and push back.

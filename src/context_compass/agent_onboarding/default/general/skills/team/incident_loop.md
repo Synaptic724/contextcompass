@@ -35,7 +35,7 @@ Use it when
 - **Nobody corrects people's data by hand.** Wrong data gets a list first, then the owner's yes, and then a change that is recorded.
 - **Names and other private details stay off the ticket.** A number that leads to the case is enough.
 
-**When somebody has got in, or has seen what they shouldn't:** close that one way, and keep the traces before anybody cleans up. Tell only the owner and the project manager. In a public repository, the ticket says that there is an incident, and nothing about how it works. What the law asks for after a leak isn't covered here. Ask the owner at once, because there can be deadlines.
+**When somebody has got in, or has seen what they shouldn't:** the project manager and the developer open `cache/incidents/security_incident.md` first, each in their own folder. Close that one way, and keep the traces before anybody cleans up. Tell only the owner and the project manager. In a public repository, the ticket says that there is an incident, and nothing about how it works. What the law asks for after a leak isn't covered here. Ask the owner at once, because there can be deadlines, and write down when it was noticed. Their country's data protection authority takes such reports, often through a form that leads step by step. Whether it's needed, that authority or a lawyer can say.
 
 ## What it becomes
 

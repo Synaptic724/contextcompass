@@ -6,7 +6,7 @@
 
 ## For the owner
 
-{{One page, in the owner's words. What is it for, and who gets something out of it? What do they get first? What does it promise, and what will it never do? What does it run on, what does that cost each month, and who looks after it? What is still open? This page is what the owner agrees to. The rest says how that is kept.}}
+{{One page, in the owner's words. What is it for, and who gets something out of it? What do they get first? What does it promise, and what will it never do? What does it run on, what does that cost each month, and who looks after it? Is there a day that somebody counts on, or a limit on money? Once there is a plan, its ticket has the days, and this page doesn't repeat them. What is still open? This page is what the owner agrees to. The rest says how that is kept.}}
 
 | Document control | Value |
 | --- | --- |

@@ -12,7 +12,7 @@ Use it when
 - The operation can load the object once and pass it along. That is the plain way, and usually enough.
 - Callers only read. Copies that can't change do no harm.
 - Your mapping tool already gives back the same object for the same key in one session.
-- You want speed. A map can save some reads, but that isn't its job. A cache for many requests has its own rules for age, access and removal.
+- You want speed. A map can save some reads, but that isn't its job. A cache for many requests has its own rules for age, access and removal (`cache/storage/stored_answers.md`).
 
 ## What it looks like in code
 Every read path ends in the same small step. If the object is already loaded, hand it out. If not, build it and keep it.

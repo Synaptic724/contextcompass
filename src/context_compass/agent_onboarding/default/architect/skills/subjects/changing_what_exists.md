@@ -49,7 +49,7 @@ The developer works by rules 1 to 6 in the same words.
 7. **The design changes first.** Then the code and its checks change together.
 
 Steps
-1. Write down what it is now, from the code, the jobs and real data. Name every reader and every writer, the sleeping ones too.
+1. Write down what it is now. A developer finds that out, from the code, the jobs and real data. Name every reader and every writer, the sleeping ones too.
 2. Write down what it should become, and which promises stay as they are.
 3. For a new form: add it beside the old one (expand). Write both, fill in the old records, read the new form, stop writing the old one (migrate). Then remove the old one (contract). Reports and imports move before the old form stops being written.
 4. For a new store, or a part that takes over the right to write, move that right once:

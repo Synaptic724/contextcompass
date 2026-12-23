@@ -9,6 +9,7 @@ Use it when
 - A file or message that another system makes or reads changes its shape.
 - The contents of a document or a JSON field change. A store without a schema still has one, in the code that reads it.
 - A migration failed, stalled the application or left rows behind.
+- One code means two things, such as type 3: a return at first, and a pickup since May.
 
 ## Don't use it when
 
@@ -135,13 +136,15 @@ def problems_in(text: str) -> list[str]:
     missing = [name for name in REQUIRED if name not in (reader.fieldnames or ())]
     if missing:
         return [f"missing column {name}" for name in missing]
-    units = ((line, row.get("unit") or "kg") for line, row in enumerate(reader, start=2))  # absent means kg
+    units = ((reader.line_num, row.get("unit") or "kg") for row in reader)  # absent means kg
     return [f"line {line}: unknown unit {unit!r}" for line, unit in units if unit not in ("kg", "lb")]
 ```
 
 - Check the rest of the contract in the same place: types, duplicates, and rules between two fields.
-- Ignore fields that you don't use. A reader that refuses everything unknown stops the other side from adding anything.
+- Decode the file as agreed. One that a spreadsheet has saved can begin with an invisible mark (BOM). Read as `utf-8`, its first column then counts as missing, and `utf-8-sig` takes the mark away.
+- Ignore fields that you don't use. A reader that refuses everything unknown stops the other side from adding anything. But tell somebody when a new one turns up. A new "currency" changes what the amount beside it means. Whether a new one is ignored or refused stands on the page that you agreed on with the sender (`cache/data/files_in_and_out.md`).
 - Replace the stored rows in one transaction, and only when the list is empty. Otherwise keep yesterday's rows and raise an alarm. When other rows point at them, add and correct rows instead of replacing them.
+- All or nothing is right for rows that only make sense together, such as a schedule. When each row stands alone, such as a price, set the bad one aside and load the others (`subjects/errors_and_logs.md`, step 2). The design says which of the two it is.
 
 ## Rules
 
@@ -258,6 +261,7 @@ Bring proof: a failing test, a count or a measured time.
 - **"Backward compatible" as an argument.** People use it in two ways that can contradict each other. Say who reads what, written by whom.
 - **Copying a row when it is next updated.** It spreads the work. Meanwhile every reader has to handle both forms, and rows that nobody touches still need a backfill.
 - **Personal data in a backfill.** Read and write only the two columns that it needs. Then no log and no record names a person.
+- **One code with two meanings.** Type 3 was a return, and since May it's a pickup. Find where the meaning changes: a day, a version, or the program that wrote the row. Check that against a second fact in the same rows. Then give each meaning a value of its own. Rows that fit neither wait for somebody who knows.
 - **Two branches with the same migration number.** Merge often, or put a timestamp in the version.
 - **Combining old migrations into one.** Do it only after every environment has run them. Keep them able to run until then.
 - **MySQL and Oracle.** They can't undo a failed migration as a whole. Someone repairs it by hand before the next try.
@@ -277,6 +281,8 @@ Bring proof: a failing test, a count or a measured time.
 - `cache/practices/trunk_based.md`: branches live long, or a new kind of data waits behind a flag
 - `cache/storage/repository.md`: reads and writes of the table are spread over the code
 - `cache/contracts/contract_first.md`: an API or a message format changes in the same way
+- `cache/slow_or_stuck/slow_queries.md`: nobody has checked whether the new index will be used
 - `cache/failure/transactional_outbox.md`: messages in the old format are still waiting to be sent
 - `cache/storage/event_sourcing.md`: the data is a store of events
 - `cache/data/data_modeling.md`: the new shape itself is in doubt
+- `cache/data/copies_that_meet_again.md`: an old version of an app comes back after months, with unsent work in the old form

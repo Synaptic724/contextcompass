@@ -108,3 +108,4 @@ Then open
 - A process of several steps that somebody has to answer for: `cache/processing/which_one_fits_processing_and_coordination.md`
 - Lost replies and outside services: `subjects/what_happens_when_it_fails.md` (architect, developer)
 - Where a worker runs: `cache/deployment/serverless.md`
+- One report that needs all of them: `cache/data/which_one_fits_one_report_from_several_systems.md`

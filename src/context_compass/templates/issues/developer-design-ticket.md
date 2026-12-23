@@ -13,22 +13,26 @@ labels: ["cc-design-ticket"]
 
 ## 1. What we want
 
-<The result, and the lines of the design entries that it changes, with links>
+<The result, and the lines of the design entries that it changes, or that a repair has to keep, with links>
 
 - **Plan:** <link>
 - **Needed by:** <the day and why, or nothing>
+- **Without a plan ticket:** <who puts it live, and when. When it's meant to make something better: the number today, and who looks on which day whether it changed>
 - **Cycle:** <its name, or the plain list>
 - **The part uses:** <from its design entry: each method and structure with its category, such as `data/schema_evolution`, and any fixed pattern. Or the plain way>
 - **Agreed cases:** <where they are, or none>
 - **A second developer reads it:** <who, or nobody>
+- **What another team or company has to deliver:** <what, by when, and the common try-out of both parts. Or nothing>
 - **Built against:** <the versions of the design and the contracts, when it matters which ones>
 
 ## 2. The plan
 
-- **Started:** <the day a developer took it>
+- **Started:** <the day the developer claimed it>
+- **For a repair, the cause, and what shows it:**
 - **What will change, and in which files:**
 - **What must stay true:**
 - **What it uses from other parts:** <each part, and what the plan relies on there. Or nothing>
+- **Who relies on what changes:** <each place, and whether it changes along. Or nobody>
 - **What the context docs will have to say differently:** <which statements, what is new, or nothing>
 - **How we'll know it works:**
 - **What the design doesn't say:** <and what waits for the answer>
@@ -60,9 +64,11 @@ labels: ["cc-design-ticket"]
 
 ## 7. Docs updated
 
-<Sections changed. Any difference from the design, with its pushback ticket>
+<Sections changed. Any difference from the design, with the ticket that it has now>
 
 ## 8. Confirmed
+
+- **What it used:** <for the first three pieces of a plan: how full the window was after the start and after each step, and what was used in all. In the desktop app, an agent can look itself. In a terminal, the owner types `/context` and `/usage`. Otherwise nothing>
 
 - [ ] The developer has read the updated sections, and they are true
 - [ ] The architect has taken "not built yet", or the known difference, off the design entry, if it was there

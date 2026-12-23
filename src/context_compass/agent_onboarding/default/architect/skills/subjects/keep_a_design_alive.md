@@ -56,6 +56,12 @@ Steps
 | Nobody answers for a part | The owner names somebody. Until then, nobody can agree to a change in it |
 | A goal or a section is about something that's gone | Retire it, with the reason |
 
+When the HLD gets long
+- Ask of each section who needs it, and what they would decide wrongly without it. When nobody can say, it goes. The version history keeps it.
+- What only one part needs moves to its SDD. Decisions move to `decisions/`, and one line for each stays.
+- A promise moves word for word. The lines "Details" and "Why" in the entries move with it, in the same commit.
+- The first page changes only with the owner.
+
 What to write in the design
 - A "Revisit if" that somebody can notice: an event, a number or a day. "If things change" helps nobody.
 - Beside each goal, who set it. An agent may propose a number, and never set one.

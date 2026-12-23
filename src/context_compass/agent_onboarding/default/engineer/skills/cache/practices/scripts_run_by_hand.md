@@ -62,7 +62,7 @@ At the top of the script
 - What it costs, and when somebody looks at it again
 
 When it runs every week
-- It's a missing feature. It works only while somebody remembers it, and a holiday is enough to break it.
+- It's a missing feature. It works only while somebody remembers it, and a holiday is enough to break it. When a clock should start an agent for it, open `cache/running/agents_outside_a_session.md`.
 - Tell the project manager. It goes on the list for the next version, or the owner accepts what it costs, with a date to look again.
 
 Tests that prove it

@@ -57,7 +57,7 @@ The words don't tell you. "Send me the pickup code again" can be three things:
 - **One request never becomes the way in for another one.** Sending again doesn't change the address.
 - **Never do it twice by accident.** When nobody knows whether it happened, look at the result first.
 - **Never ask for a password, a sign-in code or a card number.** Somebody who can't get in gets a link that works once, and sets the password alone.
-- **Somebody starts:** one person, one role that exists already, one first day, and an account that nobody shares. **Somebody leaves:** their access ends the same day, and what they created stays.
+- **Somebody starts:** one person, one role that exists already, one first day, and an account that nobody shares. **Somebody leaves:** their access ends the same day, and what they created stays. The live keys that they have seen are changed too: `cache/access/keys_and_secrets.md`.
 
 ## How to run it with this team
 
@@ -85,7 +85,7 @@ The words don't tell you. "Send me the pickup code again" can be three things:
 - A form that asks only "What do you need?"
 - The fault is repaired, and nobody tells the people who reported it.
 - People go around the way, because it doesn't fit the software any more.
-- Somebody wants all the data about them, or wants it deleted. A law can have a say in that, and it isn't covered here. Ask the owner.
+- Somebody wants all the data about them, or wants it deleted. A law can have a say in that, and it isn't covered here. Write down the day on which it came, because there can be a deadline. Delete nothing yet, and have a developer list what is stored about that person. When the owner asks you whether they have to answer, don't give the question back. Say that you can't tell, and that somebody who knows this law can, with that list in hand. For a first answer in general terms, a small company can often ask for free: its country's data protection authority about data on people (in the United Kingdom, the ICO), the tax office about tax, and a chamber of commerce or a public office for small companies about contracts and the rest (in Germany the IHK, in the United States the partners of the SBA). An answer for their own case, on which they can rely, comes from a lawyer or a tax adviser.
 
 ## Done when
 
@@ -98,3 +98,4 @@ The words don't tell you. "Send me the pickup code again" can be three things:
 - `cache/incidents/problem_management.md`: the same thing keeps failing
 - `subjects/choose_among_wishes.md`: nobody ever offered it
 - `cache/practices/secure_development.md`: who can get in, and who has left
+- `cache/running/what_runs_out.md`: the domain, the bank card or a job is in the name of somebody who leaves

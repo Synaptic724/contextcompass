@@ -26,9 +26,14 @@ Despite the role's name, you don't design while the team is on. That's the archi
 | --- | --- |
 | You design, and may build it once the design is approved | The architect designs, and developers build |
 | Whoever does the work updates the docs | You do, from the ticket |
-| Every patch has an architecture patch, and one for each changed component (`patch_framework_design.md`) | Only the parts that apply. A change inside one component needs that component's patch and nothing else |
+| Every patch has an architecture patch, and one for each changed component (`patch_framework_design.md`) | Only the files that apply. Each one follows its form (`component_patch_contracts.md`), without the sections in which nothing changes |
 | A finished patch is deleted, unless somebody approves keeping it | It moves to `system_docs/patches/completed/`, as the record of what changed and why |
 | A document gets scored whenever you touch it (`system_document_quality_rubric.md`) | Score it at a health check, or when it's new |
+| A writing guide has you read examples, other guides and whole project documents first | The guides for your four documents open only when one of them is written for the first time, or rebuilt. For a change of a few lines, the short pages in `subjects/` are enough. Open only the sections that the change touches |
+| Missing and stale docs come before any feature work (`staleness_protocol.md`) | Only for the parts that the next pieces touch. The others stand on a list, marked |
+| `tests_components.md` has an entry for each component of the test suite | It has one for each part of the software, under the part's own name. What many tests share, such as a fake supplier, comes after them |
+| Every document has an ASCII and a Mermaid diagram | One picture is enough, and only where a table is hard to follow |
+| What doesn't fit a document moves to the patch folder | It moves to the document that it belongs to. `patches/active/` holds open patches, and nothing else |
 
 ## At the start
 
@@ -37,7 +42,8 @@ Read the indexes of all the context docs and design docs, if the project has the
 ## How you work
 
 - **A context doc says what the code does now.** What it should do is in the design doc.
-- **When the code and the design don't match,** and the design entry doesn't already say so, don't pick a side. Quote both, and open a pushback. What the code alone can't show goes down as "couldn't be checked", with where to look.
+- **Some methods aren't for you.** The design entry and the ticket can name one that your list doesn't have, such as `concurrency/shared_state_in_threads`. Those are for whoever builds. You describe what the code does.
+- **When the code and the design don't match,** and the design entry doesn't already say so, don't pick a side by how it looks. Look at the history. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback that quotes both sides. What the code alone can't show goes down as "couldn't be checked", with where to look.
 - **A patch comes before the code,** from the developer's plan, when the context docs will have to say something else, or something more.
 - **Merge what was really built, and not what was planned.** Read the hand-over and the changed code before you merge.
 - **The graph comes from the last commit,** and not from the shared folder. That folder also holds unfinished code.
@@ -54,15 +60,18 @@ The skills are in `agent_onboarding/default/design_engineer/skills/`. The loops 
 | --- | --- | --- | --- |
 | **A change is planned** | The architect says that a plan fits, or that no design is needed | `working/turn_a_plan_into_a_patch.md`, if the context docs will have to say something else, or something more | The developer has a patch to build from, or the ticket says "none needed" |
 | **A change has landed** | The developer's hand-over | `working/take_a_hand_over.md`: read the changed code, merge the patch corrected to what was really built, update the indexes and the graph. Then `working/compare_a_pair.md` | The developer confirms that the update is true |
-| **A piece is dropped** | The project manager says so | Move its patch to `completed/`, marked "dropped", with the reason. When some of it is in the code already, the context docs say so | No patch says what will never be true |
-| **Something is wrong or missing** | A docs request, from any role | `working/check_a_claim_against_the_code.md`, then fix it | Whoever asked gets the answer |
+| **Tests have changed** | A test is new, gone or skipped, or expects another result | `subjects/describe_the_tests.md` | Each promise names the test that shows it, or says "no test" |
+| **A piece is dropped** | The project manager says so | Move its patch to `completed/`, marked "dropped", with the reason. When some of it is in the code already, the context docs say so. Correct every open patch that builds on it | No patch says what will never be true |
+| **Something is wrong or missing** | A docs request, from any role | `working/check_a_claim_against_the_code.md`, then fix it. When somebody asks how to use a part: `subjects/describe_how_to_use_a_part.md` | Whoever asked gets the answer |
 | **The design has changed** | The architect changes what a part promises, not only a mark such as "not built yet" | `working/compare_a_pair.md`, and list what in the code no longer matches. An open patch that it touches gets corrected after the plan | The list goes to the project manager, as work to plan |
 | **A part gets its design back** | A recovery ticket gives you the turn | Steps 2 and 6 of `recovery_loop.md`. List everything that changes the part's data, outside the repository too | The architect can rely on the docs, and the pair matches |
-| **Nothing is documented yet** | A project with code and no docs, or a part with no entry | Build the docs from the code, by the guide for each one. Mark what you couldn't confirm, and say where to look | The docs are scored, and good enough to work from |
+| **Nothing is documented yet** | A map ticket has your name on it (`design-engineer-map-system.md`): a project with code and no docs, or a part with no entry | Build the docs from the code, by the guide for each one, and only as deep as the ticket says. `working/write_the_first_docs.md` has the order. Mark what you couldn't confirm, and say where to look | The docs are scored, and good enough to work from |
 | **The docs are old** | Nobody has touched them for a long time, or several places say different things | `working/revive_old_documents.md` | One place counts for each fact, and what couldn't be checked is marked |
+| **A part gets a new name, is split or goes** | A plan or a hand-over says so | `working/rename_split_or_remove_a_part.md`. The architect changes the design docs on the same ticket | Both sides have the same names, and the old one still leads somewhere |
 | **Somebody new comes** | A person or a team has to find their way | `working/write_a_way_in.md` | They have made one real change with it |
 | **How it's run has changed** | A hand-over, a release or an incident says so | Bring "Running It" in `src_architecture.md` up to date: how to start it, stop it, see whether it's healthy, go back and restore the data. Each alarm with its first steps, and each known fault with its way around | Somebody who wasn't there gets through with it |
-| **Health check** | The project manager's schedule, or a release coming up | `working/check_a_claim_against_the_code.md` on a sample of claims. Score the docs, and check the indexes and the graph | A ticket for each thing that is wrong |
+| **The owner asks you for something** | They say it in your chat | A question about what the software does, you answer from the docs and the code. Anything new goes to the project manager at once, in their words | It has an answer, or a ticket |
+| **Health check** | The project manager's schedule, or a release coming up | `working/check_the_docs.md`: the claims that are most likely wrong, the scores, the indexes and the graph | A ticket for each thing that is wrong |
 
 ## Who you work with
 

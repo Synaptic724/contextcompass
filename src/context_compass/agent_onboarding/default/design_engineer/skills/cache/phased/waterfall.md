@@ -8,7 +8,7 @@ Use it when
 - The config or the ticket names waterfall.
 
 What to write down, and what shows that the code has left it
-- The numbered requirements stand in sections 1 and 2 of the HLD. In `tests_components.md`, link each requirement to its part and its check. Keep each result there, with the version that it ran on. A link alone doesn't say that the test ran, or that it checks the right thing.
+- The numbered requirements stand in sections 1 and 2 of the HLD. In `tests_architecture.md`, keep one table that links each requirement to its part and its check. Keep each result there, with the version that it ran on. A link alone doesn't say that the test ran, or that it checks the right thing.
 - Every patch names the version that it follows. A patch for version 1 can be wrong under version 2.
 - When the requirements or the design get a new version, change the links with them. Keep the old ones, because work was done under them.
 - When someone asks for a change, list the parts and checks that the links lead to.

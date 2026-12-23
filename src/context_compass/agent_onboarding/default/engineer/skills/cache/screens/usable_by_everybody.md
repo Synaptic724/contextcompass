@@ -22,7 +22,7 @@ What changes for you
 - **Do them again after a refresh and after a refusal.** The usual fault: the list reloads, the focus stays on the first button, and that button now belongs to another item. Somebody who can't see the change moves the wrong delivery.
 - Tie each control to its item by ID, never by its position. When the item is gone, put the focus on a message that says why, and what to do next. The server still checks the item when it saves.
 - When people have to correct something, keep the page and their input, and move the focus to the errors. When your code changes the page without a reload, change its title, and move the focus to the new heading.
-- Zoom in, and make the window as narrow as a phone. Nothing may cover the control that has the focus.
+- Zoom in, and make the window as narrow as a phone. Nothing may cover the control that has the focus. For contrast, sizes and each state of a screen, open `cache/screens/how_it_looks.md`.
 - Check the whole way, from the first link to the result. Parts that pass alone can still fail together.
 - An automatic check finds only some of this. It doesn't show what a screen reader says, or whether anybody understood it. Let somebody who works that way try it (`working/let_somebody_try_it.md`).
 - Write down what you checked, with what, and what's open. Never write that the screen "conforms". That takes every criterion that applies, on whole pages and for the whole task.

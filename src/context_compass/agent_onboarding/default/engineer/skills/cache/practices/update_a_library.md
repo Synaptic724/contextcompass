@@ -4,15 +4,16 @@ Purpose
 - Bring in a new version of somebody else's code without a surprise for the people who use yours.
 
 Use it when
-- A library or package that the project uses has a new version.
+- A library or package that the project uses has a new version, or gets none any more.
 - A bot proposes updates, or a scanner reports a weakness in a package.
-- Since an update, something looks different, such as a time, a price or a page on a phone.
+- Since an update, something looks different, such as a time or a price.
 
 Don't use it when
 - You can show that the library touches nothing that people get, such as a tool that only formats the code. Update it, run the tests, let another agent read the change (`subjects/read_a_change.md`), and name it in the release. That's enough.
-- The library is new here. Open `cache/practices/secure_development.md`.
+- The library is new here. Open `cache/practices/secure_development.md`. When everything will rest on it, `cache/existing/which_one_fits_choosing_a_technology.md` comes first. Whether you may use it at all is in `cache/risk/licenses_of_free_code.md`.
 - It does harm right now. Stop that first, with `team/incident_loop.md`.
 - It's your own package, and others install it. Open `cache/contracts/a_package_for_others.md`.
+- It's a language model that changes, and not a library. Open `cache/language_models/change_the_model.md`.
 
 What it looks like in code
 - A test runs in the time zone of whoever starts it, and the live server may run in another one. A process reads its time zone when it starts. So give each zone a process of its own. `pickup_text` is the shop's own function, and it uses the library:
@@ -54,8 +55,8 @@ Steps
 
 | The library touches | Check |
 | --- | --- |
-| Dates and times | The same test in the time zone of the live server, and in another one |
-| A screen | The whole task on a phone, or in a browser of that size |
+| Dates and times | The same test in the time zone of the live server, and in another one. For new rules of a zone, `cache/data/times_and_time_zones.md` |
+| A screen | The whole task on a phone. A small window in your own browser only shows the layout (`cache/screens/in_somebodys_browser.md`) |
 | A call that can fail | The failure itself. Does your code still notice it? |
 | Saved rows or waiting messages | The new version reads what the old one left. The old one reads what the new one writes |
 | An outside service | Whether the version or a setting at the supplier has to change too |
@@ -70,6 +71,13 @@ When an update has already broken something:
 3. Write the check that fails on the bad version, and passes on the last good one.
 4. Bring the update back by itself, with that check.
 5. If a standing yes let it through, tell the project manager which check it lacks.
+
+When no new version comes any more:
+1. Quiet isn't abandoned. A small library can be finished. It's a problem when a weakness stays open, or when it won't run on the next version of the language. What still gets repairs, and until when, is in `cache/running/what_runs_out.md`.
+2. Write down which of its functions you really use. Often it's one or two.
+3. Write tests for exactly these, with the odd cases, while the old one still works. Whatever comes next has to give the same answers.
+4. Put the ways side by side, with what each one costs. Stay, with a reason and the day on which you look again. Write the one function yourself. Take another library (`cache/existing/which_one_fits_choosing_a_technology.md`). Or keep a copy, and look after it from now on.
+5. Another library takes the owner's yes. When a design entry names the old one, the architect decides.
 
 What a break looks like
 - Every check is green, and customers read the wrong hour.
@@ -97,3 +105,4 @@ Then open
 - `cache/practices/release.md`: to get it to people.
 - `cache/contracts/component_based.md`: to write down what you rely on as one set of tests for every version.
 - `subjects/find_the_cause.md`: something is different, and you aren't sure that the update did it.
+- `cache/running/what_runs_out.md`: the language, the database or the system below it loses its support.

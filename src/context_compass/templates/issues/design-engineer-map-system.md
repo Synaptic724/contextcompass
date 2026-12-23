@@ -21,7 +21,7 @@ labels: ["cc-map-system"]
 
 ## How deep
 
-<Architecture only, or down to components and tests>
+<Which parts get a whole entry, for which ones it's enough to say how to use them, and which ones only get a line>
 
 ## What couldn't be confirmed
 
@@ -32,6 +32,6 @@ labels: ["cc-map-system"]
 ## Done when
 
 - [ ] The architecture and components docs are written from the code, with their test pair
-- [ ] The indexes and the graph are built
+- [ ] The indexes are built, and the graph if somebody needs one
 - [ ] The docs are scored: <score>
 - [ ] A developer has confirmed that a sample is true

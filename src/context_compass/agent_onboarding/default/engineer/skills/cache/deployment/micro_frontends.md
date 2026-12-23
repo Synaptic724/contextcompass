@@ -12,7 +12,7 @@ Use it when
 ## Don't use it when
 
 - All parts reach users in one build. Write modules, and load heavy pages on demand. You need no manifest, no loader and no start contract.
-- You only want to share a control. Put it in the design system.
+- You only want to share a control. Put it in the design system (`cache/screens/how_it_looks.md`).
 
 Two things to leave out, while the rest still counts:
 

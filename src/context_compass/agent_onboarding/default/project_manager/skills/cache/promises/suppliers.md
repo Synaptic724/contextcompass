@@ -69,7 +69,7 @@ The architect works by rules 1 to 3 in the same words.
 | Data | What they hold about our customers |
 | Leaving | The four answers from the last part |
 
-**When news arrives,** such as a new price or an interface that ends:
+**When news arrives,** such as a new price or an interface that ends (when it's a language model that ends, `cache/language_models/change_the_model.md` comes on top):
 1. Read what changes, from which day, and for which version. The dangerous kind keeps its name and changes its meaning, such as an answer that used to mean "paid" and now means "received".
 2. Ask the architect which promise it touches, and what has to be built.
 3. Count back from their day: the release, the test with old and new answers, the build, the design. Put the day on which you have to start on the calendar, and not only theirs.
@@ -151,5 +151,6 @@ One person who answers for the result, and a tried contact at each company, are 
 - `cache/incidents/problem_management.md` when the same company fails again.
 - `cache/promises/service_levels.md` when a promise of ours rests on them.
 - `subjects/what_it_costs.md` for a new price.
+- `cache/running/a_bill_that_grows.md` when their bill is higher, and their price is the same.
 - `subjects/forecasts_and_promises.md` when their date threatens ours.
 - `cache/teams/which_one_fits_coordinating_teams.md` before anybody appoints a coordinator.

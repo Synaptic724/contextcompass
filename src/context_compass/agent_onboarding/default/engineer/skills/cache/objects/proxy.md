@@ -148,5 +148,6 @@ When every protected read has to be logged, keep this order, with or without a p
 - `cache/objects/which_one_fits_adding_behavior_around_an_object.md` when direct code or another wrapper might do.
 - `subjects/security.md` when the proxy carries an access rule.
 - `cache/storage/lazy_load.md` when the delayed load is about stored data.
+- `cache/storage/stored_answers.md` when it keeps answers for a while.
 - `cache/failure/timeouts.md` when the real object is remote.
 - `cache/failure/idempotency_keys.md` when an action may have to be repeated after a lost reply.

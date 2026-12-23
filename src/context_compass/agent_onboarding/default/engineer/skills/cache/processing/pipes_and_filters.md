@@ -13,6 +13,7 @@ Use it when
 
 - **The steps always ship together, and nothing waits, retries or runs in parallel between them.** One routine is enough. Write it as a chain of named pure functions. Queues would only add ways to fail.
 - **A rule has to hold across several steps at every moment.** No transaction spans the filters, so there is always a moment in between. Put the rule into one guarded write.
+- **It's one flat file, and one routine loads it.** Open `cache/data/files_in_and_out.md`.
 - **A caller waits for the combined answer.** Use a request and a reply.
 - **Items wait for days for a timer, a reply or a person.** Each wait becomes one more table and one more scheduled query. That job needs stored progress for each item.
 
@@ -308,4 +309,5 @@ Bring the proof, not the opinion.
 - `cache/failure/transactional_outbox.md` when a result starts work in another part
 - `cache/data/schema_evolution.md` when the format of a record changes
 - `cache/storage/functional_core.md` to keep the filters pure
+- `cache/running/monitoring.md` for the check that goes out together with a nightly job
 - `cache/processing/which_one_fits_processing_and_coordination.md` when you think that the style itself is wrong

@@ -277,3 +277,5 @@ Don't soften the rule in the code while you wait. Changing a rule, its scope or 
 - `cache/risk/formal_specification.md`: when there are more orders of events than a guard and tests can settle
 - `cache/judging/conformance.md`: to check automatically who may call or write what
 - `cache/practices/secure_development.md`: for security work around the whole build
+- `cache/risk/files_from_strangers.md`: when people can send files
+- `cache/language_models/text_from_outside.md`: when a language model reads what strangers write

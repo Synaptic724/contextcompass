@@ -21,4 +21,4 @@ What to write down, and what shows that the code has left it
   - The test that keeps the list is switched off, or its list has grown.
   - A job only logs an error that a person should hear about.
   - A safeguard that the judgment counted on is gone, such as a printed list.
-- **Say which kind of problem it is.** When the design has the rule and the code goes around it, that is a defect, and the developer repairs it. When the change breaks what a judgment depends on, it is a question for the architect.
+- **Say which kind of problem it is.** When the design has the rule and the code goes around it, that is a defect for the project manager. When the change breaks what a judgment depends on, it is a question for the architect.

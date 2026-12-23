@@ -35,7 +35,7 @@ The rules that make it what it is
 6. **Count the slip from the original.** The newest forecast replaces the last one. Two days, and then two more, are four days late.
 7. **Say what an unconfirmed date depends on.** "Thursday, if the supplier opens the test account on Tuesday."
 8. **Never save a date by dropping a required check.** Leave out only what was agreed as optional, and only when that really shortens the longest chain.
-9. **Give early estimates as a range.** They can be several times too low or too high. If the owner needs a firm number, finish a few real pieces first, and promise then.
+9. **Give early estimates as a range.** They can be several times too low or too high. If the owner needs a firm number, finish a few real pieces first, and promise then. When the result hangs on a language model, promise the day of the decision (`cache/language_models/a_language_model_inside.md`).
 10. **A warning isn't a change, and neither is your proposal.** The plan stands until the right person approves another one. Being able to write a proposal doesn't give you the right to decide it.
 
 What could go wrong
@@ -52,7 +52,7 @@ How to run it with this team
 - **Replan.**
   1. Ask about the missing result. Perhaps it exists, and the receiver doesn't know.
   2. Walk backward from the promised result. What has to be there? Include outside people, test systems and each check.
-  3. Add up the longest chain from today. Count the days that pass, not the work. A supplier's ten-minute answer can take a week to arrive. If two chains need the same role at the same time, they run one after the other.
+  3. Add up the longest chain from today. Count the days that pass, not the work. A supplier's ten-minute answer can take a week to arrive. How long stores, payment companies and others take is in `cache/running/what_takes_weeks.md`. If two chains need the same role at the same time, they run one after the other.
   4. Put the end on the calendar: the next release, or the next day on which the checker or the supplier is there.
   5. Compare with the limits. Inside: adjust, and tell those who wait. Outside: go to the owner now.
   6. Look for what really helps. Overlap steps and accept some rework, add help to the slow step, or deliver a smaller part first. More agents can't speed up an outside answer or a single approval.

@@ -23,7 +23,7 @@ There is one for each thing that is released by itself (`project-manager-service
 
 ## The door
 
-The project manager sorts what comes in. One question decides nearly everything: **what was promised?**
+The project manager sorts what comes in. A message with several things in it gets split first (`working/take_in_what_comes.md` in its folder). One question decides nearly everything: **what was promised?**
 
 | What it is | How you tell | Where it goes |
 | --- | --- | --- |
@@ -31,9 +31,9 @@ The project manager sorts what comes in. One question decides nearly everything:
 | **A defect** | The design promises it, the code doesn't do it, and nobody is stuck | The build loop, as a small fix. It starts with a test that fails |
 | **The design is wrong** | The code does what the design says, and that doesn't help people | The architect, as a design change |
 | **A request** | The software offers it already, and nothing in it has to change, such as correcting an address | It's done the way that is written down in "Running It" (`src_architecture.md`). When nothing is there yet, the owner decides once, and that becomes the way |
-| **A wish** | Nobody ever promised it | The list for the next version |
+| **A wish** | Nobody ever promised it | The list for the next version, unless the owner wants it now (`working/take_in_what_comes.md`) |
 | **The same again** | The same part has failed before, whatever people call it | A ticket that asks why (`project-manager-problem.md`), with every report linked to it |
-| **News from outside** | A supplier, a contract or a law changes something | The date goes on the calendar. The architect says which promise it touches, and the owner decides about money |
+| **News from outside** | A supplier, a contract or a law changes something | The date goes on the calendar, with the day on which the work has to start. For a supplier, "When news arrives" in `cache/promises/suppliers.md` of the project manager has the steps. The architect says which promise it touches, and the owner decides about money |
 
 - **Sort by what was owed, and not by the words.** "Please send it again" can be a request, or the first sign that something is broken.
 - **When nobody knows whether it was promised,** the architect says.
@@ -42,7 +42,7 @@ The project manager sorts what comes in. One question decides nearly everything:
 
 ## The calendar
 
-The intervals are a start for a small service, and the owner can change them. Each line stands on the service ticket, with who does it and when it was last done.
+The intervals are a start for a small service, and the owner can change them. Each line stands on the service ticket, with who does it and when it was last done. When it's a developer's turn, the project manager opens a try-out for it (`developer-try-out.md`) with one question, such as "Does last night's backup come back in time?" What has to change afterward gets a design ticket.
 
 | What | How often | Who |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ The intervals are a start for a small service, and the owner can change them. Ea
 | Putting a backup back | Once a year at least, and when the way of storing has changed | One developer, while another agent watches |
 | Who can get in | When somebody leaves, or changes jobs | Developer, with the owner's list |
 | Is the design still right? | After an incident, a finished plan, or news from outside | Architect |
-| What runs out by itself: certificates, domains, contracts, trial accounts, and versions that lose their support | On its date, early enough to act | Project manager keeps the date |
+| What runs out by itself: certificates, domains, contracts, trial accounts, and versions that lose their support (`cache/running/what_runs_out.md`) | On its date, early enough to act | Project manager keeps the date |
 | Standing yeses, and ways around a known fault | On the date that each one has | Whoever holds it |
 
 ## The next version
@@ -70,7 +70,7 @@ Wishes, defects that can wait, and upkeep stand on one list, on the service tick
 - **An agent looks only while its session is open.** So an alarm goes to a person first, and an agent is the second to know.
 - **The monthly page is the sign of life.** A schedule in a session ends after 30 days at the latest, and sooner when the app is closed. So the owner's page says: "When the monthly page hasn't come by the 5th, nobody is looking any more. Start the project manager." The few dates that would really hurt, such as the certificate and the domain, also go in the owner's own calendar.
 - **A run that an alarm or a clock has started isn't a member of the team.** Nobody has certified it. It may do only what `live_system.md` allows for such a run. For anything else, it opens an incident ticket, writes down what it saw, and stops.
-- **How such a run gets started changes often.** Look in the documentation of Claude Code before you rely on one.
+- **How such a run gets started changes often.** What there is, and what has to be agreed first, is in `cache/running/agents_outside_a_session.md`, for the project manager and for the developer.
 
 ## Switching something off
 

@@ -4,7 +4,7 @@ Purpose
 - Decide for each screen how much structure it needs, and write down what its displays promise to the people who look at them.
 
 Use it when
-- A screen does more than submit once and show the answer.
+- You put the choice for a screen into the design. While it's open which structure fits, `cache/screens/which_one_fits_structuring_a_user_interface.md` comes first.
 - Several displays show the same data, or somebody says "it has to update live".
 - A plan or an owner names MVC, MVP, MVVM, a presenter or a ViewModel.
 - Two layouts have to behave the same, such as a phone and a counter screen.
@@ -205,6 +205,7 @@ The design entry for the dispatch board says:
 ## Then open
 
 - `cache/screens/which_one_fits_structuring_a_user_interface.md` while the choice is still open.
+- `cache/screens/built_from_components.md` when nobody has said whether pages come from the server, from the build or from the browser, or when somebody names a framework.
 - `cache/objects/behavioral.md` when you design the notices themselves, or an action that has to wait or be undone.
 - `subjects/contracts_between_parts.md` for the notice and its version as a promise of the model.
 - `subjects/what_happens_when_it_fails.md` when a request can end without an answer.

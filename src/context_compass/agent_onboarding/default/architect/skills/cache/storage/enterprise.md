@@ -16,7 +16,7 @@ Use it when
 - The question is one application or several. The patterns fit both. What changes is how a write that crosses two stores can be kept whole.
 
 ## Ask first
-Choose for each operation, not for the whole system. Ask the owner about callers, results and refusals in everyday words. Look up the rest in the code, or ask the developer.
+Choose for each operation, not for the whole system. Ask the owner about callers, results and refusals in everyday words. Ask the developer for the rest.
 
 | Ask | The small answer | The bigger one, and when |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Choose for each operation, not for the whole system. Ask the owner about callers
 | Code: how often does a path need the related data? | Select the known fields, or load them in one batch when most rows need them | **Lazy Load**, when a path rarely needs them |
 
 Ask the owner two more things, whatever the pattern:
-- What does the second person hear, when two want the same thing? The answer is a promise, and the guarded write keeps it.
+- What does the second person hear, when two want the same thing? The answer is a promise, and the guarded write keeps it. `cache/storage/two_changes_at_once.md` has the four answers to choose from.
 - Who may see or change what, and what has to be logged? A small procedure has to do this just like a rich model.
 
 ## What it costs

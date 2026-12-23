@@ -167,11 +167,12 @@ The local plans of the coordinator. This table is also a small BDI agent: events
 | Inquiry deadline, still no final answer | Save "unresolved". Offer the case to the next holder once | The duty, until the other one accepts |
 | A valid final answer after that offer | Settle the case | The earlier "unresolved", in the history of the case |
 
-When a language model plays the role:
+When a language model plays the role (the code around the call is in `cache/language_models/a_language_model_inside.md`):
 - Give it references in place of names and addresses, and the facts for this one choice.
 - Treat its answer as a proposal. Code checks the party, the single award, the time and what may be shown.
 - Save what it chose, from which facts, and what reopens the choice.
 - Without a final answer from the authority, it keeps the case open like any other holder.
+- When it reads what strangers write, it may obey them. Open `cache/language_models/text_from_outside.md`.
 
 ## Rules
 
@@ -266,7 +267,7 @@ def test_closing_stops_a_late_pickup_and_frees_the_parcel(db: sqlite3.Connection
 
 A test in memory shows that your rules handle the runs that you thought of. It says nothing about the real transaction. Run at least the race and the lost reply on the installed storage.
 
-With a model in the role, also count its wrong proposals that the guards caught, and the statuses that claimed too much.
+With a model in the role, also count its wrong proposals that the guards caught, and the statuses that claimed too much. How many cases that takes is in `cache/language_models/test_a_models_answers.md`.
 
 ## What a break looks like
 
@@ -323,5 +324,7 @@ Bring a run, not an opinion. Use the same facts, rights and times for both sides
 - `cache/failure/timeouts.md`: setting the reply deadline.
 - `cache/failure/transactional_outbox.md`: a message has to go out with a saved change.
 - `cache/describing/state_machines.md`: one policy decides, and a saved state machine is enough.
+- `cache/language_models/tools_for_a_model.md`: a language model acts through a tool.
+- `cache/language_models/what_it_remembers.md`: a language model holds the case, and has to go on after a stop.
 - `cache/domain/which_one_fits_modelling_autonomous_agents.md`: you want to push back on the choice of agents.
 - `subjects/testing.md`: choosing what each test has to show.

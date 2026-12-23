@@ -87,7 +87,7 @@ What would change the answer
 - **Stay where you are** when both reach the same result with the same effort and the same controls. One refused version or one worker that is down says something about that implementation, not about the style.
 
 Then open
-- Configuration: nothing more to open. Write down each setting's allowed values, who may change it, and what happens to records made under the old value.
+- Configuration: nothing more to open, unless the settings say who may do what. Then it's `cache/access/roles_and_rights.md`. Write down each setting's allowed values, who may change it, and what happens to records made under the old value.
 - `cache/dependencies/hexagonal.md`: built-in adapters behind an interface.
 - `cache/deployment/modular_monolith.md`: a supervised worker from the same release.
 - `cache/extension/microkernel.md`: plug-ins.

@@ -134,5 +134,7 @@ Then open
 - `cache/running/recovery.md` for putting a backup back.
 - `cache/running/requests.md` when somebody has asked to be deleted.
 - `cache/failure/transactional_outbox.md` for a copy outside the database.
+- `cache/language_models/answers_from_your_own_documents.md` when the copy is an index that a language model searches.
+- `cache/language_models/what_it_remembers.md` when a model keeps notes about people.
 - `cache/data/schema_evolution.md` to move the details into their own table while the software runs.
 - `subjects/errors_and_logs.md` for what a log may hold, and `cache/storage/audit_log.md` for the record of who did what.

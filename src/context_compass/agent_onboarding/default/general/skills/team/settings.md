@@ -8,9 +8,10 @@ Use it when
 - You are about to offer the owner a method, a structure or a development cycle
 - A ticket or the config names one that you haven't opened yet
 - Two settings seem to clash
+- The owner asks what so many agents and steps are for, or finds them too much
 - A part has no design, and you have to know whether it needs one
 
-Only the owner changes the config. An agent that thinks a setting is wrong says so, and leaves it alone.
+Only the owner decides what stands in the config. Once they've said it in the chat, an agent writes it in for them, and tells the others who are running. An agent that thinks a setting is wrong says so, and leaves it alone.
 
 ## Whether there is a team
 
@@ -22,7 +23,14 @@ Only the owner changes the config. An agent that thinks a setting is wrong says 
 | `false` | One agent or several work as they do without a team. The rest of this page isn't read |
 | `ask` | Nobody has decided yet. The first agent asks the owner once, and writes the answer here. Until then it counts as `false` |
 
-**Before you ask, say what a team means for the owner:**
+**Ask first: "Do you build software for a living?"** With a no, say it in their words, such as: "I can do this alone, or bring in three helpers. One works it out with you, one builds it, and one keeps our papers true. That costs more, because all of us use your AI budget. We work only while this app is open. Nothing reaches your customers without your yes."
+
+**Then recommend one of the two:**
+
+- **A team is worth it** when people depend on the result, when it holds money or private data, or when several pieces run at once.
+- **One agent is enough** for a small tool, a trial, or something that nobody relies on yet.
+
+**This is what a team means for the owner:**
 
 - **They get** a design that they agreed to, docs that stay true, and somebody who notices when work stops.
 - **It costs more.** At least four agents run, and each one uses part of the owner's AI budget while it works. A piece of work goes through up to eight steps, also a small fix.
@@ -30,7 +38,11 @@ Only the owner changes the config. An agent that thinks a setting is wrong says 
 - **It needs** GitHub Issues, and Claude Code for every agent.
 - **Agents do less by themselves.** Developers don't edit the docs, and the project manager hands out the work.
 
-**When the owner says yes,** write `true`, and ask them to let the upgrade run once more. That brings the team's files. When they say no, write `false`.
+**When the owner says yes,** write `true`, and ask them to let the upgrade run once more. That brings the team's files. Then the project manager comes first, because that role brings in the others. Ask the owner whether it may be you, so that they go on talking to the agent that they know. With a yes, read that role's list from its beginning. When they don't want a team, write `false`.
+
+**One thing in Claude Code belongs to it:** ask the owner to type `/autocompact 1m` once. Otherwise it summarizes long conversations early, and an agent loses the detail in the middle of a piece. The value is saved for that model, and counts in later sessions too.
+
+**When a team gets too much for them,** ask which step they mean. Say what that step has found lately, which setting makes it lighter, and what they would lose. When the pieces only waited, say that first, because no setting helps with it. The owner decides, and nobody leaves out a step alone.
 
 ## How much design comes first
 

@@ -264,6 +264,7 @@ def test_open_views_follow_and_a_closed_one_is_left_alone() -> None:
 ## Then open
 
 - `cache/screens/mvvm.md` when a page has to react to each choice without a reload, so that it keeps its own screen state and gets late answers.
+- `cache/screens/built_from_components.md` when that page is built in React, Vue, Svelte, Angular or the like.
 - `cache/screens/mvp.md` when a desktop screen gets decisions of its own that are worth testing.
 - `cache/objects/observer.md` for the notices of desktop MVC.
 - `subjects/structure_a_screen.md` when a direct handler may be enough, or when an answer can come after another edit or after the screen has closed.

@@ -1,0 +1,33 @@
+# Take over a project
+
+Purpose
+- Get from "it's all there, just fix the export" to a first piece that reaches people, without mapping and designing everything before it.
+
+Use it when
+- The team starts in a project that has code already, or tickets from before.
+
+Steps
+1. Take harm first. Then ask who uses it. When people do, the service ticket and the rules for the live system come before any change (`team/running_loop.md`).
+2. Ask the owner three questions. What do you want from us first? Who else works on the code, and is something half done? What was promised, to whom, and for which day?
+3. Let a developer check the ground, and change nothing. Can it be built? Do the tests run on a clean copy, and what do they show? Is this the code that people use? Which branches and uncommitted changes lie around, and whose are they? Nobody deletes or commits any of them. What nobody claims, the developer saves as a copy outside the folder, and the owner says whether it still counts. When the people who built it are gone, "When nobody knows the system" in `team/recovery_loop.md` has more.
+4. Open a map ticket for the design engineer (`design-engineer-map-system.md`): the whole system on one page, and more only for the parts that the first two or three pieces touch. Old documents about the code go to it as well. An old design or a specification goes on a design session as it is, and the architect takes it in.
+5. Open a plan ticket, also when only one piece is known yet. From now on, every promise needs a place. Then choose the first piece with the owner: small, wanted, and going all the way to people. It shows whether building, testing, the docs and a release work here at all. When a repair is under way before there is a plan, let it go on. The questions for the owner that other skills want answered before the first piece then come as one list, when it's done.
+6. Get the design back for the part that it touches, then for the parts of the next two pieces, and no more (`team/recovery_loop.md`). `design.required_before_code` says how much has to have one.
+7. Sort the old tickets first, and read them later (below).
+8. After this first look, tell the owner what is there, what nobody could check, what comes first, what has to happen before the first change, and which setting would change that.
+
+The old tickets
+- Sort them by title and last comment: somebody can't do what they were promised, somebody waits for it, it's done already (a developer looks), it's the same as another one, nobody understands it, or it's a wish. The owner gets these groups with a recommendation for each, and not sixty tickets.
+- A ticket isn't true because it's there, and it isn't dead because it's old. When nobody understands one, ask whoever wrote it, once. Otherwise a developer tries it once. Then close it with "couldn't be seen any more", and with what would open it again.
+- Each one that you close says how it ended: done, the same as another one, not wanted, or not seen any more. When two become one, both people stay on it. Closing one tells everybody who wrote on it or watches the project, in the name of the account that does it, so get the owner's yes for the whole list first. Then close them one after the other, at least a second apart, with GitHub's own reason (completed, not planned or duplicate), and never delete one: a closed ticket can be opened again, a deleted one can't.
+- The others keep their form. When one is next, it gets a design ticket that links to it.
+
+Write down
+- The first piece, the map and what the owner answered: on the plan ticket. The groups of old tickets stay there until each one has its place.
+
+Stop when
+- Somebody wants to tidy up or redesign all of it first. Say what that would hold up and what it costs. The owner decides.
+
+Done when
+- The owner's first piece is with a developer.
+- Every old ticket is closed, or has its place in the order.

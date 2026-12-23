@@ -86,7 +86,7 @@ class MoveDeliveryViewModel:
 - `changed` stands in for the toolkit's notice. The bound controls read their values again when it comes. If your toolkit sends one notice for each property, put the values that belong together into one immutable value.
 - The model in this sample answers at once. When it answers later, the reply to `move` may only bring the message. By then the user can have a newer draft, and `_load` would wipe it out.
 - The accepted delivery isn't in this sample. It's a property of its own, bound one-way, and only the model's notice changes it.
-- A toolkit may use the name ViewModel for something else. Check in its documentation who updates the view, and when links are dropped.
+- A toolkit may use the name ViewModel for something else. Check in its documentation who updates the view, and when links are dropped. For React, Vue, Svelte, Angular and the like, begin with `cache/screens/built_from_components.md`.
 
 ## Rules
 

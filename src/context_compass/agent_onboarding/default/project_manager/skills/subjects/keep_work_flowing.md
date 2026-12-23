@@ -22,7 +22,7 @@ The rules that make it what it is
 3. **Count everything that is started and not finished.** Blocked and returned pieces count too. When a piece goes back, its checker is free again, but the piece keeps its place in the total.
 4. **Finish before you start.** A free developer helps with an open piece first: reproduce the failure, collect real examples, or get the one missing answer. Help means facts and checks, not a second draft of the same code. Something new needs a place of its own.
 5. **Start a piece only when four things are true.** An empty place is a permission, not an order.
-   - Fit: it has what the next step needs, and no open piece changes the same rule or the same files. The same part alone is no clash.
+   - Fit: it has what the next step needs, and no open piece changes the same rule or the same files, or what this one counts on. The same part alone is no clash.
    - Order: it's next in the agreed order.
    - Room: the limit allows it.
    - Somebody: the one who does the next step can really take it.

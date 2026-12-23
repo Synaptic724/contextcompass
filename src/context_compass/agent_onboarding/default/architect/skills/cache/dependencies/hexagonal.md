@@ -166,8 +166,8 @@ They hold for each part that the design calls hexagonal. The coding version has 
 5. Say exactly what you found: "hexagonal, with these exceptions". Then ask the owner what was meant.
 
 **When it breaks several rules, repair in this order:**
-1. Stop new breaks. Record today's, each with an owner and a reason.
-2. Fix what can hurt someone now: a broken promise, an error that lies, a path around the rules or the log.
+1. Fix what can hurt someone now: a broken promise, an error that lies, a path around the rules or the log. When it does harm today, it's an incident (`team/incident_loop.md`).
+2. Stop new breaks. Record today's, each with an owner and a reason.
 3. Remove what leaked into the innermost code.
 4. Put the riskiest outside systems behind ports: money first, then the providers that fail.
 5. Move rules out of the adapters.

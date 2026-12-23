@@ -85,7 +85,7 @@ What to write in the design
 - Status, who decided, and which parts it applies to. A refused one names its parts too, so that people find it before they change them.
 - The day it was accepted, and the moment it takes effect. Until that moment the old decision governs. If it starts with an event, name the event, and fill in the moment afterward.
 - What it replaces, and what replaced it, with the cases.
-- What holds today goes in the design itself. The log shows how it got there. Keep the log in the HLD while it's short. Move it to separate records, with the same numbers, when several people change it at once or it gets hard to read. They live in `system_docs/design/decisions/`, with an `INDEX.md` and plain numbers. That also works before there is an HLD. Until then, the ticket with the decision can be the record too, if the design entry points to it.
+- What holds today goes in the design itself. The log shows how it got there. A decision that only one part has to know stands in its design entry, with the reason. One that several parts build on, or that the owner agreed to, goes in the log. Keep the log in the HLD while it's short. Move it to separate records, with the same numbers, when several people change it at once or it gets hard to read. They live in `system_docs/design/decisions/`, with an `INDEX.md` and plain numbers. That also works before there is an HLD. Until then, the ticket with the decision can be the record too, if the design entry points to it.
 
 What to look for in a plan
 - It doesn't name the decisions for the parts that it touches, the refused ones included.

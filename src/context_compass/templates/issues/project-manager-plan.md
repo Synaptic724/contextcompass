@@ -22,6 +22,14 @@ labels: ["cc-plan"]
 | | | | | |
 
 **Going live:** <who does it, and when>
+**The number today that this should change:** <the number, the day, and how it was counted. Or nothing>
+**What it may cost:** <the range, the limit, and who may go past it>
+
+## What could go wrong
+
+| What is true now, what could happen, and what that does to a promise | The sign, and who watches for it | The answer that is ready |
+| --- | --- | --- |
+| | | |
 
 ## How we work
 
@@ -36,6 +44,12 @@ labels: ["cc-plan"]
 | 1 | | | | |
 
 **Not in this plan:** <ideas that the owner didn't agree to, and pieces that they dropped, with the reason>
+
+## From the owner
+
+| What only they can do or get | For which piece | By when | Asked on, and done |
+| --- | --- | --- | --- |
+| | | | |
 
 ## What can run side by side
 

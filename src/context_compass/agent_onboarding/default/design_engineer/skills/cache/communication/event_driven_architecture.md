@@ -6,6 +6,7 @@ Purpose
 Use it when
 - A part publishes or handles events, or a ticket adds, changes or removes one
 - You compare code that uses events with its design
+- The ticket names `event_driven` too. Then keep one table: the rows of `cache/contracts/event_driven.md`, with what only this page asks for: the key, how long an event is kept, and how late a consumer may be
 
 What to write down, and what shows that the code has left it
 - Write one row for each event in `src_architecture`, because events cross the parts: its name, the part that publishes it, what has happened, its key, what it never carries, how long it is kept, and who reacts. Add its schema version, and which older ones can still be in the event log
@@ -20,4 +21,4 @@ What to write down, and what shows that the code has left it
   - a handler adds or sends something without a check for repeats
   - two different consumers use the same group name
   - nothing measures a delay that the design sets, or the list of events set aside grows and nobody reads it
-- Your rows say what the code does now. When that differs from the design, don't edit the difference away. Open a pushback: either the code goes back, or the architect decides that the design changes
+- Your rows say what the code does now. When that differs from the design, don't edit the difference away. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback

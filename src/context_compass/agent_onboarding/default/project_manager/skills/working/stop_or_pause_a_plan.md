@@ -4,7 +4,7 @@ Purpose
 - End a plan or put it on ice, so that nobody is left hanging, nothing goes on costing unnoticed, and a stranger could pick it up.
 
 Use it when
-- The owner has decided to stop a plan, or to pause it "until the autumn".
+- The owner has decided to stop a plan, or to pause it "until the autumn". A "Stop!" in the middle of the work isn't that. It's `team/stop_or_take_it_back.md`.
 - When that's still open, use `cache/managing/which_one_fits_going_on_or_stopping.md` first.
 
 Steps
@@ -28,9 +28,3 @@ Stop when
 Done when
 - Everybody who waited for it knows, and nothing costs money without the owner's yes.
 - An agent that has never seen the plan could go on from the note.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

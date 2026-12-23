@@ -66,11 +66,13 @@ def test_every_lazy_entry_says_what_it_covers_and_what_loads_it():
     assert found, "no lazy entries found"
     for role, entry, lines in found:
         items = sub_items(lines, entry["line"])
+        covers, trigger = (any(item.startswith(f"- {what}:") for item in items) for what in ("Covers", "Trigger"))
         # Every role reads its whole list at each start, so a team's lists keep to the trigger
-        # when the name of the file says what it covers.
-        if classify(registry(PKG_ROOT)[role]["path"]) != "TEAM":
-            assert any(item.startswith("- Covers:") for item in items), (role, entry["path"])
-        assert any(item.startswith("- Trigger:") for item in items), (role, entry["path"])
+        # when the name of the file says what it covers. An index of the cache can do without a
+        # trigger: it names its skills, and opens when somebody names one of them.
+        in_a_team = classify(registry(PKG_ROOT)[role]["path"]) == "TEAM"
+        assert covers or in_a_team, (role, entry["path"])
+        assert trigger or (in_a_team and covers and entry["path"].endswith("/INDEX.md")), (role, entry["path"])
         assert (PKG_ROOT / entry["path"]).exists(), (role, entry["path"])
 
 

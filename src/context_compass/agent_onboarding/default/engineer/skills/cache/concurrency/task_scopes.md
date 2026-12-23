@@ -12,7 +12,7 @@ Use it when
 ## Don't use it when
 - There's one thing to wait for. Write one `await`.
 - The steps have to happen in order, or the time that you'd save doesn't matter. Write a loop.
-- The work computes instead of waiting. A task that never awaits holds up every other task on the loop, so overlapping gains nothing.
+- The work computes instead of waiting. A task that never awaits holds up every other task on the loop, so overlapping gains nothing. `cache/slow_or_stuck/where_the_time_goes.md` shows which one it is.
 - Every part should run to its end, whatever happens to the others. Take `asyncio.gather(..., return_exceptions=True)`, and look at every result, because errors come back as values.
 - The work is still owed after the caller has gone, or after a restart. Save it, and let something that lives longer pick it up.
 

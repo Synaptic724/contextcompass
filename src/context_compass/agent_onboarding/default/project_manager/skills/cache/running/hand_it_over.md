@@ -85,6 +85,7 @@ Each row also says who has the duty until then, what happens when they can't do 
 ## Then open
 - `subjects/look_after_a_live_service.md` for what they do from now on.
 - `cache/promises/suppliers.md` when a contract changes hands.
+- `cache/running/what_runs_out.md` for the dates that they take over.
 - `working/close_a_plan.md` when your plan ends with it.
 - `cache/running/did_it_help.md` for the look that comes later.
 - `cache/running/switch_off.md` when nobody takes it.

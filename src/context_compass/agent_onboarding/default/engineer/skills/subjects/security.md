@@ -66,7 +66,7 @@ Rules
 | **Send and log only what the purpose needs.** | Each message, log and error text is one more copy, with its own readers and lifetime. | A private note sits in the provider's archive. |
 | **Give each running part only the rights that it needs.** | The code says what a job should do. Its rights say what it can do. | A message job can change every parcel. |
 | **Everything that's added from outside has a reason and a version.** | Fit depends on the use. Warnings are about certain versions. | Nobody can say whether a warning matters to you. |
-| **Put nothing secret in the code or the logs.** | A link that still works is a secret too, even when it shows no name. | Whoever reads the log can use it. |
+| **Put nothing secret in the code or the logs.** | A link that still works is a secret too, even when it shows no name. Keys: `cache/access/keys_and_secrets.md`. | Whoever reads the log can use it. |
 
 Steps
 
@@ -75,7 +75,7 @@ Steps
 1. List the promises that your change touches. For each, name the place that enforces it and the test that proves it.
 2. List every route to that data or action: screens, staff tools, links, exports and jobs.
 3. List every new field that's sent, logged, exported or shown in an error. Also list what each job's account may do, and which jobs share one. The account's real name stays off the ticket.
-4. Look for a login, a check and an access log that already do the job. Use them.
+4. Use the login, the check and the access log that are there already. To build a login: `cache/access/logins_and_sessions.md`.
 5. For each thing from outside, write down why you need it, where it comes from, its version, where it runs, which settings and fields matter, and how news about it reaches the team.
 
 **Build**
@@ -128,8 +128,8 @@ Watch for
 - A package, a service and a deployment can each set their own value. Check the one that's in effect, where the program reads it. A setting that can change without a new build gets its own check before release.
 - After the code, a package or a setting changes, old results describe the old version. Rerun the checks that depend on it. After an interruption, compare your recorded results with what's there now.
 - When two systems have to agree, get proof from both. Yours can say "canceled" while the provider still lets people in. "Unknown" stays open.
-- A package that was fine for a demo needs a new look before real use.
-- Another agent's review can find a gap. It doesn't replace the independent person that a rule asks for.
+- A package from a demo needs a new look.
+- Another agent's review doesn't replace the person that a rule asks for.
 - Two agents who change one permission rule at the same time. Each change looks right, and together they clash.
 - When the design names ASVS, write the edition with the number, such as v5.0.0-8.2.2. Claim a level only when everything that applies at that level and below has passed.
 
@@ -140,9 +140,12 @@ Done when
 - The ticket says what was tested and what's still open.
 
 Then open
-- `subjects/testing.md` when you plan the tests
+- `cache/access/roles_and_rights.md` for roles and lists
 - `subjects/rules_that_must_never_break.md` when several people can act at once
 - `cache/failure/idempotency_keys.md` when a request can arrive twice
 - `subjects/what_happens_when_it_fails.md` when an outside service can be down or late
-- `cache/practices/secure_development.md` when the ticket asks for proof about the exact build that ships
+- `cache/practices/secure_development.md` for proof about the exact build that ships
+- `cache/risk/files_from_strangers.md` for files that people send
+- `cache/promises/a_customers_security_questions.md` when a customer asks what is protected
 - `cache/risk/threat_modelling.md` when you find a threat that the design doesn't have
+- `cache/language_models/text_from_outside.md` when a language model reads what strangers write, or its answer goes into a page or a query

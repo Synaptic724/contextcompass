@@ -41,7 +41,7 @@ Ask first
 | | Several workflows change, and old agreements keep their terms | An explicit shared model. Keep the terms with each agreement |
 | 5. What has to work while a provider or the store is down? | An effect that can wait | Take it off the request's path, under any option |
 | | A commit while the only store is down | No option here does that. Decide on storage and availability first |
-| | A binding answer for people who are offline | Decide who may commit. Where nobody can, offer a pending result |
+| | A binding answer for people who are offline | Decide who may commit (`cache/data/copies_that_meet_again.md`, architect and developer). Where nobody can, offer a pending result |
 | 6. Which data may a screen, a job or an export show, and what has to be logged? | Public data in one fixed shape | A narrow direct read is fine |
 | | Protected data | Every path goes through an operation that checks and logs. Enforce it where the system runs, too |
 | 7. What does each layer or interface do? | It only passes values along | Remove it, or allow one narrow direct read |

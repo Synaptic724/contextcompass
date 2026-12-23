@@ -4,9 +4,9 @@ Purpose
 - Build checks and alarms that tell a person about a failure before customers do, and that stay quiet the rest of the time
 
 Use it when
-- People wait for what your piece does, and nothing would tell anybody that it has stopped
+- You add a nightly job, an outside service or a new path for users, and nothing would tell anybody that it has stopped
 - "Everything was green the whole time", and nothing had arrived since yesterday
-- You add a nightly job, an outside service or a new path for users. Its check goes out together with it
+- People wait for what your piece does. Its check goes out together with it
 - An alarm goes off every night, and people click it away
 - The alarms are due for their look, once a quarter
 
@@ -135,7 +135,7 @@ Build
 6. Keep each provider's answer, with the number that joins it to the order.
 7. Save the time at which each reading was taken, and show its age next to it.
 8. Set up a test customer for the watching alone. It takes no real stock, sends nothing to real people, and stays out of every report. Let it take the risky step, and check the content too, such as the date in the confirmation. It rings after three failures in a row, and not after one.
-9. Let a script take a first step that is always the same, such as running an import once more. It rings when that didn't help. When the step changes the live system, a line in `live_system.md` has to allow it.
+9. Let a script take a first step that is always the same, such as running an import once more. It rings when that didn't help. When the step changes the live system, a line in `live_system.md` has to allow it. When the alarm should start an agent as well, open `cache/running/agents_outside_a_session.md`.
 10. Log each release with its time, next to the readings. It helps whoever has to find out why.
 
 Hand over
@@ -212,7 +212,11 @@ Then send one test alarm the real way, to the real phone, at a time that this pe
 ## Then open
 - `team/incident_loop.md`: when an alarm turns out to be real.
 - `subjects/goals_that_can_be_checked.md`: for the number behind an alarm.
+- `cache/running/sre.md`: when the ticket names SRE, an SLO or an error budget.
 - `cache/failure/watching_and_changing.md`: for work that crosses several channels.
+- `cache/failure/mail_that_arrives.md`: when what should arrive is a mail.
 - `subjects/errors_and_logs.md`: for what belongs in the log.
+- `cache/slow_or_stuck/memory_that_grows.md`: when a program keeps getting killed or restarted.
 - `cache/running/open_for_the_first_time.md`: before the first go-live.
 - `cache/running/recovery.md`: for the backup, which also has to be tried before somebody needs it.
+- `cache/running/what_runs_out.md`: for a check on everything that has a last day, such as a certificate.

@@ -7,7 +7,7 @@ Use it when
 - Somebody can refuse, start work or propose another way, and that changes what the system can do next.
 - Someone asks for "agents", for a multi-agent system, or for parts that negotiate.
 - One shared workflow keeps changing because an outside party changed its own rules.
-- A language model will choose between actions inside the system.
+- A language model will choose between actions, and outside parties with goals of their own are involved too.
 
 The options
 - **Services with a durable workflow** (the plain way). One worker holds each case, which is one piece of work from start to end. It saves the state, the timers and the outcomes, so it can go on after a restart. It reaches everything else through service interfaces.
@@ -27,7 +27,7 @@ Take the word "agent" apart. These are five decisions, and only the first one is
 | Language model | How does a proposal or an action get made? |
 | Deployment | Where does the code run? |
 
-A language model can work inside a plain workflow. Several agents can run in one application. An agent can sit behind an ordinary service interface.
+A language model can work inside a plain workflow. Several agents can run in one application. An agent can sit behind an ordinary service interface. How much of the work a language model should steer is a question of its own: `cache/language_models/which_one_fits_call_workflow_or_agent.md`.
 
 Then ask these. The first three choose between the two. The last three show what either one must have.
 
@@ -109,3 +109,4 @@ Then open
 - `cache/contracts/component_based.md`: the plain way. Replacing a provider while its work is still open.
 - `cache/describing/state_machines.md` (architect, developer): the table of states and legal next steps.
 - `cache/domain/agent_oriented.md`: agent-oriented design, also when you only want it on paper.
+- `cache/language_models/what_it_remembers.md` (architect, developer): a language model makes one of the choices, and the case goes on for days.

@@ -127,7 +127,7 @@ Then look in the code:
 | Release | Build files, image definitions, migrations and the release pipeline | |
 | Behavior | Tests named after scenarios, traces and logs | Races, when the tests run the steps in the order that was drawn |
 
-Then hold what you found against the design. A **divergence** is in the code only. An **absence** is in the design only. A missing "must use" is a finding, and a "may use" that the code doesn't need is harmless. Open a pushback for every divergence and every other absence that the design entry doesn't name yet, with the place in the code. The finding says where the two disagree, not which one is wrong. The developer and the architect settle that.
+Then hold what you found against the design. A **divergence** is in the code only. An **absence** is in the design only. A missing "must use" is a finding, and a "may use" that the code doesn't need is harmless. Report every divergence and every other absence that the design entry doesn't name yet, with the place in the code. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback. A pushback says where the two disagree, not which one is wrong. The developer and the architect settle that.
 
 Three rules for reading code against a view:
 
@@ -171,7 +171,7 @@ Three rules for reading code against a view:
 - The mappings have no gap, and every name in them is the same in the code.
 - Every connector has its three answers, and they match what the code does.
 - The patch names every view, with its change or with the reason why it stays.
-- Every divergence, and every absence that isn't harmless, is named in the design entry, or in a pushback with the place in the code.
+- Every divergence, and every absence that isn't harmless, is named in the design entry, or on a ticket with the place in the code.
 - The current views show only what the code does now.
 - The developer who made the change has confirmed them.
 

@@ -7,12 +7,12 @@ Use it when
 - You plan a piece that starts work that goes on by itself.
 - Calls overlap, or a fast step feeds a slow one.
 - A job has to get through a crash, an outage or a repeat.
-- A job says "done", and items are missing, doubled or late.
+- A job says "done", and items are missing, doubled or late. From a file, `cache/data/files_in_and_out.md` comes first.
 
 Don't use it when
-- A loop that handles one item at a time meets the deadline. Then leave overlap out, and write the loop as a row of named functions. That gives most of what separate steps give, at almost no cost.
+- A loop that handles one item at a time meets the deadline. Then leave overlap out, and write the loop as a row of named functions. That brings most of the gain, at almost no cost.
 - Each step needs the one before it, or the work computes and hardly waits. On one event loop, overlap doesn't make computing faster, and a stop can't reach it until it waits.
-- Both cases only rule out overlap. The rules on saved work, outcomes, keys and retries still hold for a plain loop.
+- Both only rule out overlap. All the other rules still hold.
 
 What it looks like in code
 - **Start here.** A job reads the saved rows without a final outcome and handles them one by one. The table is the queue. It reads the next batch when it is ready.
@@ -135,9 +135,10 @@ Done when
 
 Then open
 - `cache/concurrency/task_scopes.md` when tasks overlap
-- `cache/concurrency/cancellation_and_timeouts.md` for deadlines and clean stops
-- `cache/concurrency/bounded_queues.md` when a fast step feeds a slow one
+- `cache/concurrency/cancellation_and_timeouts.md` for deadlines
+- `cache/concurrency/bounded_queues.md` for a slow step
+- `cache/running/monitoring.md` for the job's alarm
 - `cache/processing/pipes_and_filters.md` for a chain of steps
 - `cache/failure/idempotency_keys.md` when an effect may repeat
-- `cache/failure/transactional_outbox.md` when a saved change has to start other work
+- `cache/failure/transactional_outbox.md` when a change starts work
 - `subjects/what_happens_when_it_fails.md` for retries and outages

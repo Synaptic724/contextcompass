@@ -6,8 +6,8 @@ Purpose
 Use it when
 - You build a report, an import, a batch job or a screen that reads many rows.
 - A design entry names a transform, a derived table, a packed table, or a target for time or memory.
-- You are about to add a cache, a summary table, an in-memory index or a "done" flag.
-- Someone asks you to make something faster.
+- You are about to add a summary table, an in-memory index or a "done" flag. For a cache, open `cache/storage/stored_answers.md`.
+- You have measured what takes too long (`subjects/make_it_faster.md`), and the time goes into very many rows.
 
 ## Don't use it when
 
@@ -289,3 +289,4 @@ Bring a measurement or a failing test.
 - `cache/storage/event_sourcing.md`: the authority is a log of events, and every view is rebuilt from it
 - `cache/processing/pipes_and_filters.md`: transforms run as a chain
 - `cache/data/schema_evolution.md`: stored data has to move to the new layout
+- `cache/slow_or_stuck/slow_queries.md`: one query is slow, and nobody has looked at its plan

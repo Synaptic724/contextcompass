@@ -42,7 +42,7 @@ Ask the owner:
 | "What do we say when something was down and we couldn't decide?" | A result of its own, apart from every refusal |
 | "What is a message still worth when it's late?" | A small rule of its own: send it, drop it, or give it to a person |
 
-Find out yourself, from the code and the providers:
+Have a developer find out, from the code and the providers:
 - What else can change these facts between the read and the save? Look at other channels, jobs, and things that many records share. This sets how wide the **guard** is: a version check or a constraint that refuses the save when a fact has changed, or a lock that's held from the read to the save.
 - Does each provider honor a repeated request key (an idempotency key), so that a second send does nothing? Can you ask it what happened? Until you know, the promise is "at least one attempt", and the question stays open in the design.
 - Which facts are slow, remote, sensitive or often not needed? They decide how many rounds there are.

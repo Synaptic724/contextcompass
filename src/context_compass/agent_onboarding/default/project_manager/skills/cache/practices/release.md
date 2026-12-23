@@ -96,7 +96,7 @@ A quiet first day belongs on the second list. It means "not known yet".
 
 - **The owner wants a standing rule.** Write these on the plan ticket: which changes are in the class, which checks must have passed on this package, the hours, what blocks it, what stops it, who can respond, and who gets the exceptions. When one of these is unknown, the change waits. The rule counts once the owner has agreed to its line in `special_instructions/live_system.md`.
 - **Something new arrives: an outside approval, a payment change, a move of stored data.** Take that kind of change off the automatic path. The rest goes on as before.
-- **A release failed.** It's an incident, and `team/incident_loop.md` says whose turn it is. Stopping the harm waits for no plan. See that each of these has somebody:
+- **A release failed, and people were hit.** It's an incident, and `team/incident_loop.md` says whose turn it is. When it was taken back before that, this ticket is enough. Stopping the harm waits for no plan. See that each of these has somebody:
   1. Stop the harm, and confirm in the running system that it stopped.
   2. Go back to a version that can read what is there now. If there is none, repair forward.
   3. Confirm the recovery with new real use.
@@ -148,7 +148,9 @@ Four things close by themselves, and none of them closes another:
 - `cache/practices/which_one_fits_approving_changes.md`: when it isn't settled who may say yes, or what may be done at night.
 - `cache/practices/which_one_fits_release_frequency_and_control.md`: when the question is how often, or whether a person has to choose.
 - `cache/practices/ci_cd.md`: when finished work waits before the release.
+- `cache/practices/a_place_to_try_it.md`: when there is nowhere to try it except the live system.
 - `working/let_somebody_try_it.md`: when somebody tries it before the yes.
 - `subjects/tell_people.md`: for the note to everybody whose work changes.
 - `subjects/look_after_a_live_service.md`: when it's open, and the service ticket needs its new lines.
 - `cache/running/open_for_the_first_time.md`: for the first go-live.
+- `cache/risk/licenses_of_free_code.md`: when people outside get the software for the first time.

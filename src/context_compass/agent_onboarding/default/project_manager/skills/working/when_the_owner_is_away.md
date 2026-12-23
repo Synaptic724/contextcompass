@@ -14,7 +14,7 @@ Before they go:
 2. Go through it together. Each one is decided now, goes to a person who has agreed to decide it, or waits. "Don't wait for me" isn't a yes to going live, to spending, or to changing a promise.
 3. Write down six things for each permission: who gave it and until when, what it covers, who may use it and how often, what has to be shown each time, when to stop and how to go back, and what gets written down. Ask about any that is missing.
 4. For the live system, only a line in `special_instructions/live_system.md` lasts. A yes in the chat covers one action, and no other agent can pass it on. Go through that file with them: who agrees to a release, and what may agents stop by themselves when it does harm? Claude Code's own settings have to allow it too, and only the owner changes those.
-5. Ask who gets the alarm, and who can open a session again. An agent works only while its session is open.
+5. Ask who gets the alarm, and who can open a session again. An agent works only while its session is open. When something should start by itself in the meantime, the owner agrees to it before they go (`cache/running/agents_outside_a_session.md`).
 6. Put the pieces first that need nothing from the owner.
 
 While they're away:
@@ -35,9 +35,3 @@ Stop when
 Done when
 - Before: every line of the list is decided, has a person, or may wait.
 - After: the owner has the page, and no old permission is left.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

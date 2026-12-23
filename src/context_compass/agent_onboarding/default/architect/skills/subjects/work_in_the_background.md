@@ -105,9 +105,10 @@ Done when
 - Every kind of failure has an answer, and someone who hears about it.
 
 Then open
-- `cache/processing/which_one_fits_processing_and_coordination.md` to choose between the four ways
+- `cache/processing/which_one_fits_processing_and_coordination.md` when the table above leaves two ways open
 - `cache/concurrency/which_one_fits_concurrency_and_lifetimes.md` when calls might overlap
 - `cache/processing/pipes_and_filters.md` for a chain of steps
 - `cache/deployment/serverless.md` when a platform would start the work
 - `cache/describing/state_machines.md` when items move through several states
 - `subjects/what_happens_when_it_fails.md` for retries, repeats and outages
+- `cache/data/times_and_time_zones.md` when it runs at a time on the wall

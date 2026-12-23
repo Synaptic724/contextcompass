@@ -6,6 +6,7 @@ Purpose
 Use it when
 - Somebody else is going to run the software.
 - Whoever runs it still has to ask the builders.
+- "Running It" gets a new alarm, or a known fault.
 
 What to write down, and what shows that the code has left it
 - For each alarm and each known fault: how to recognize it, the first step or the safe way around, what comes next, and how to see that it worked. When there is nothing to do, say that too.

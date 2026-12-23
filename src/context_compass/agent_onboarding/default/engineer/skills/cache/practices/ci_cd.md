@@ -86,7 +86,7 @@ def still_open(candidate: Candidate, required: Set[str], runs: List[CheckRun]) -
 **2. Check the combination that will land, then the commit that landed.**
 - Why: a merge without conflicts only means that the texts fit. If someone changed what a function answers, your code still merges. Then it fails, or it quietly does the wrong thing.
 - Do: run the required checks again when the line, a dependency or a setting has changed since your last run. After the landing, read which commit the checks ran on. Some tools make a new commit when they merge.
-- In this team, the shared folder also holds the unfinished edits of other agents. A test run in the folder checks a mix that no commit contains. So check each commit by itself, in a clean copy.
+- In this team, the shared folder also holds the unfinished edits of other agents. A test run in the folder checks a mix that no commit contains. So check each commit by itself, in a clean copy that runs its own code (`cache/practices/git_in_one_folder.md`).
 - What breaks: one version was reviewed, a second one was tested, and a third one is on the line.
 
 **3. A broken line gets repaired first.**
@@ -98,7 +98,7 @@ def still_open(candidate: Candidate, required: Set[str], runs: List[CheckRun]) -
 - What breaks: new work piles up on the broken part, and every further failure has more suspects.
 
 **4. Build once. What was checked is what goes live.**
-- Why: a second build of the same commit can pick up another dependency, tool or packaging option. Then your checks were about other bytes.
+- Why: a second build of the same commit can pick up another dependency, tool or packaging option. Then your checks were about other bytes. How to fix them is in `cache/practices/the_same_everywhere.md`.
 - Do: keep the package from the first stage, and select it by its digest. A version label or a moving tag such as `latest` helps you find a package. It doesn't prove which one you have. Compare digests of the same kind. The digest of an image and the digest of a list of images are about different things.
 - Treat settings the same way. Record the digest of the bundle and the name of the profile in use. A change by hand in the live system makes new settings, and needs its own record.
 - Keep the package that you would go back to for as long as you might need it, and fetch it once before you do. A digest doesn't bring the bytes back.
@@ -114,7 +114,7 @@ def still_open(candidate: Candidate, required: Set[str], runs: List[CheckRun]) -
 | The check ran and failed | The product, the expectation or the test setup is wrong | Find out which of the three |
 | It never ran, because the runner stopped | Nothing | Repair the runner, and run the check on the same combination |
 | It was skipped, and the total is green | The result that you need is missing | Fix the filter that skipped it, and run it |
-| It passes and fails on the same input | Nothing that you can build on | Keep both results, and look for the cause. Use another check only if it supports the same decision, and write that down |
+| It passes and fails on the same input | Nothing that you can build on | Keep both results, and look for the cause. Use another check only if it supports the same decision, and write that down. When threads are part of it, `cache/concurrency/test_threaded_code.md` makes the fault show nearly every time |
 
 - A pass is good for one next step: installing it with the feature off, showing it to a few, or opening it to everyone. Each step asks for evidence of its own.
 - What breaks: someone runs the check again until it is green, and the fault that it had caught goes live.
@@ -236,4 +236,5 @@ Bring the proof to the architect, or to the project manager when it is about the
 - `cache/data/schema_evolution.md`: when stored data changes its form.
 - `cache/failure/idempotency_keys.md`: when a request can arrive twice.
 - `cache/failure/retries.md`: before you repeat a call that failed or timed out.
+- `cache/access/keys_and_secrets.md`: when the pipeline needs a key, or shows one in its log.
 - `cache/practices/which_one_fits_release_frequency_and_control.md`: when someone asks for more releases or for automatic ones.

@@ -16,4 +16,4 @@ What to write down, and what shows that the code has left it
 - **What a refusal says.** The code has left the design when it gives away who holds the place, and that is private.
 - **"Impossible", "best" and "always"** only with what was held fixed, and with how it was shown: argued for every case, or tried on named ones.
 - **In a patch,** which given fact or promise changes, what happens to existing records, and how every writer gets to the new rule before it applies.
-- **A difference between code and design** can be a defect, or a promise that the owner now wants changed. A defect goes to the developer. A new promise goes to the architect before the code changes.
+- **A difference between code and design** can be a defect, or a promise that the owner now wants changed. A defect goes to the project manager. A new promise goes to the architect before the code changes.

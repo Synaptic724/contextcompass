@@ -5,7 +5,7 @@ Purpose
 
 Use it when
 - A design entry or a design ticket names CQRS (one model decides changes, others answer questions).
-- A patch adds a read table, a search index, a cache or a replica to such a part.
+- A patch adds a read table, a search index, a cache or a replica to such a part. For a cache anywhere else, open `cache/storage/stored_answers.md`.
 
 What to write down, and what shows that the code has left it
 - **Each read model:** who may see it, its fields, how old its answer may be, and how to rebuild it. Say where it lives: computed from the same tables, updated in the same transaction, updated after the commit, or in a second store.

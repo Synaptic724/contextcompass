@@ -147,3 +147,4 @@ The design fixes one owner for tracking, order and conflicts. How changes are fo
 - `cache/storage/repository.md`: the objects come from named questions.
 - `cache/failure/transactional_outbox.md`: you record outgoing work with the change.
 - `subjects/rules_that_must_never_break.md`: you choose how the write refuses a conflict.
+- `cache/storage/two_changes_at_once.md`: you have to know what your database does at its level, and what a refusal looks like.

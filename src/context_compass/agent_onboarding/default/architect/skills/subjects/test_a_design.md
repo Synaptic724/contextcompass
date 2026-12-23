@@ -113,6 +113,7 @@ Done when
 Then open
 - `subjects/goals_that_can_be_checked.md` when a goal has no response that somebody can observe.
 - `subjects/what_happens_when_it_fails.md` when a trace shows a failure that nobody planned for.
+- `subjects/a_yes_that_counts.md` when the owner agrees within seconds, or leaves a tradeoff to you.
 - `subjects/record_a_decision.md` for each choice, refusal or "not yet" that comes out of it.
 - `cache/judging/which_one_fits_evaluating_an_architecture.md` when you're not sure how much testing it deserves.
 - `cache/judging/atam.md` when the owner asks for an ATAM, or when goals are disputed and the choice is hard to undo.

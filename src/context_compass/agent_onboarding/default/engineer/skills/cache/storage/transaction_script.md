@@ -135,4 +135,5 @@ The design fixes one thing: the procedure owns the sequence of its request. Help
 - `cache/storage/service_layer.md`: several kinds of callers need this operation and its follow-up.
 - `cache/domain/which_one_fits_structuring_business_logic.md`: you prepare a pushback about where the rules belong.
 - `subjects/rules_that_must_never_break.md`: you choose the guarded write.
+- `cache/storage/two_changes_at_once.md`: you build it, in the database that you have.
 - `cache/storage/audit_log.md`: the design asks for an audit log.

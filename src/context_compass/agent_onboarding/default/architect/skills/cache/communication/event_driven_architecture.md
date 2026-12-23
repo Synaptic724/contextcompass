@@ -121,10 +121,10 @@ These are free in each place: what an event carries, who runs a flow, which chan
 9. Look for events that could fail to appear. A job that never ran publishes nothing. Design a check that expects the event by a certain time
 10. Write down the decision, and what would reverse it
 
-When the code has events and no design, recover the lists first:
+When the code has events and no design, have a developer bring you the lists first:
 - Collect the event types, where each one is published, and which handlers are registered for it
 - Look for tables of outgoing events, handled identifiers and positions, for group names, and for schema files
-- Read the four choices from the code. Identifiers only, with calls back to the producer, is notification. Full records in the consumers' tables is state transfer. State that is rebuilt from events that are never deleted is event sourcing. One table with the state of a process and commands going out is a mediator
+- The code shows the four choices. Identifiers only, with calls back to the producer, is notification. Full records in the consumers' tables is state transfer. State that is rebuilt from events that are never deleted is event sourcing. One table with the state of a process and commands going out is a mediator
 - Then ask the owner which of these flows was meant, and how late each may be
 
 ## What to write in the design

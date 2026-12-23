@@ -31,9 +31,3 @@ Stop when
 
 Done when
 - The owner could find a mistake in it.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

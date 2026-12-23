@@ -131,4 +131,5 @@ Then open
 - `cache/failure/circuit_breakers.md` when everything fails at once
 - `cache/failure/dead_letters.md` when you build the list for what's set aside
 - `subjects/security.md` when private data could get into a log
+- `cache/screens/several_languages.md` when people read the message in more than one language
 - `cache/storage/audit_log.md` when you have to prove later who did what

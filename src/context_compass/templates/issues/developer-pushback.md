@@ -42,7 +42,7 @@ labels: ["cc-pushback"]
 ## If you still disagree
 
 - **What was tried, by which developer, and what it showed:**
-- **The decision ticket for the owner:** <link>
+- **What the owner was asked, and what they said:** <both sides, each in its own words. Then the owner's words, with the day>
 
 ## Settled
 

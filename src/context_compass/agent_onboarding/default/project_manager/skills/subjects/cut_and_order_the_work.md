@@ -14,7 +14,7 @@ Don't use it when
 
 Ask first
 - The owner: What do you need to be able to do first? What would make you accept it, and what stays outside?
-- The owner: How big should a piece be? Say what each size costs. Small pieces show mistakes earlier, but each one goes through the whole round of plan, check, patch, build and docs. Big pieces save rounds, but they're harder to check, and one late failure holds up everything in them.
+- The owner: How big should a piece be? Say what each size costs. Small pieces show mistakes earlier, but each one goes through the whole round of plan, check, patch, build and docs. Big pieces save rounds, but they're harder to check, and one late failure holds up everything in them. Leave the question out when the owner doesn't build software, and take small ones.
 - The owner, when everything is urgent: What happens, and to whom, if this comes a month later? Harm that grows while you wait goes first. Pressure isn't harm. Whenever something new takes the first place, show what it pushes out.
 - The developer and the architect: What could sink this plan? Which join have we never seen working? Owners don't always see what is hard, and developers don't always see what is worth most. Ask both.
 
@@ -26,7 +26,7 @@ The rules that make it what it is
 5. **Stay between two limits on size, and let the owner choose inside them.** Too big: nobody can check it as one complete change. Too thin: nobody could do a real job with it. Inside a big piece, build the riskiest join first, so that a wrong guess still shows early.
 6. **Put the biggest risk into the first pieces, as long as the answer can still change the plan.** If everything is already decided, an early test buys nothing. Mix in what the owner needs most. Risk isn't only technical. Perhaps nobody will want to use it. When the easy pieces go first, progress looks good while the danger waits.
 7. **Let a piece wait only for a result that it can't be finished without.** Test each wait with the table below.
-8. **Keep work on the same rule or the same files in one piece, or put the pieces one after the other.** The agents share one folder. Two open drafts of the same rule won't fit together. The same part alone is no clash.
+8. **Keep work on the same rule or the same files in one piece, or put the pieces one after the other.** The agents share one folder. Two open drafts of the same rule won't fit together. Look above all at the files that everything goes through, such as routes, settings, the list of packages or a numbered change to the database. The same part alone is no clash.
 9. **Plan the next pieces in detail, and leave the later ones rough.** The first ones show how fast the work really goes.
 
 Example, a parcel service. Cut by part: tables, price rules, screens, then the address service. After three tickets nobody can send a parcel, and the riskiest join is still untried. Cut as slices: a clerk sends one standard parcel inside the country, with the real address service. Then changes and cancellations. Then large parcels. Then customers do it online.
@@ -46,7 +46,7 @@ Try to remove a wait before you plan around it:
 - Give one developer the whole path.
 - Let one part decide the rule, and let the others ask it.
 - Make the interface stable, and test it from both sides.
-- Make the scarce thing available on demand, such as a test system that anybody can run.
+- Make the scarce thing available on demand, such as a test system that anybody can run (`cache/practices/a_place_to_try_it.md`).
 - Then watch the next similar piece. If it needs the same help at the same point, the wait is still there.
 
 When a piece gives nobody anything new, say what it is, and don't report it as a result:
@@ -92,8 +92,8 @@ Done when
 - The owner has seen the order, and agreed to the size.
 
 Then open
-- `subjects/keep_work_flowing.md` next, to hand the pieces out.
+- `subjects/keep_work_flowing.md` next, to hand the pieces out, and `subjects/how_much_an_agent_can_carry.md` when you can't say whether a piece fits into one session.
 - `cache/risk_first/iterative_incremental.md` when the whole plan should grow in rounds.
-- `cache/risk_first/spiral.md` when one risk could end the whole effort.
+- `cache/risk_first/spiral.md` when one risk could end the whole effort, and `cache/language_models/a_language_model_inside.md` when that risk is how good a language model's answers are.
 - `cache/code/vertical_slices.md` when the code itself is organized by slices.
 - `cache/teams/cross_team_coordination.md` when another team owns a part of the path.

@@ -16,7 +16,7 @@ Use it when
 - The step is a lookup, a calculation or a fixed action. Use a function or a plain call.
 - One party sets the policy, and the legal next steps fit in a short table. Use a durable workflow: one worker that saves the state, the timers and the outcomes of each case.
 - The providers are known, and one rule picks between them. A workflow can ask them all at the same time.
-- The only reason is the word "agent" or a language model. A model can propose actions inside a plain workflow.
+- The only reason is the word "agent" or a language model. A model can propose actions inside a plain workflow. Open `cache/language_models/which_one_fits_call_workflow_or_agent.md`.
 - A permission, a way to ask for the status, or time is missing. No method makes that appear. Narrow the promise, or get what is missing.
 
 **The middle way.** A few real choices sit with others, but a short table still covers them. Then use the method on paper: write the dependencies, the roles and the protocols (what each message means, and in which order messages may come). Build them as a workflow of services. This is the stronger start for a small team with known providers.
@@ -86,11 +86,12 @@ It pays back when independent parties keep changing their own plans, and that do
 - **BDI** earns its place when several lasting goals compete, and the usable plans change with local facts. For one goal and a few events, a short state table does the same.
 - **Contract Net** earns its place when the parties know things that the asker doesn't, and nobody can say beforehand who will do it. When a known party is good enough, ask that party directly. It accepts or refuses, and there are no bids. This is called a directed contract.
 
-**When a language model plays a role:**
+**When a language model plays a role** (who decides, who checks and what happens without it is in `cache/language_models/a_language_model_inside.md`):
 - A role doesn't need one. Fixed rules that pick between real actions from local facts are enough.
 - The model proposes. Code around it enforces who may be asked, the single award, the time, and what may be shown.
 - Give it only the facts for its role, with references in place of names and addresses.
 - Its text settles nothing. A good explanation doesn't show that something happened.
+- When it reads what strangers write, it may obey them. Open `cache/language_models/text_from_outside.md`.
 - Several instances that read the same record are one witness. They can't find out what a lost reply said.
 - Write its belief as a claim with its origin, its scope, when it took effect and when it was seen. Write its intention as the chosen plan, the holder, and what reopens the plan.
 - Hold it against fixed rules and against a direct request, with the same guards, facts and time. Count the usable results before the cutoff, the wrong proposals that the guards caught, and the statuses that claimed too much.
@@ -248,4 +249,5 @@ So bidding earns nothing on this evening. It earns its place when only B or a ne
 - `cache/describing/state_machines.md`: the states and legal moves of one participant.
 - `subjects/rules_that_must_never_break.md`: the protected write.
 - `subjects/what_happens_when_it_fails.md`: lost replies and late requests.
+- `cache/language_models/what_it_remembers.md`: a language model plays a role, and its case outlives the conversation.
 - `cache/risk/formal_specification.md`: requests, closures and handovers can come in too many orders to walk through by hand.

@@ -83,7 +83,7 @@ The coding version has the same rules, with the same numbers and the same words.
 | 2 | A failure never travels as a success. | Retries, monitoring and caches read only the status. In GraphQL, they have to read the list of errors too |
 | 3 | Name things with nouns, and let the method say what happens to them. | For HTTP. With a verb in the address, every new verb needs a new address. The one exception is a custom method such as `:cancel`, if you chose that way for actions. Keep identifiers opaque (nothing to read in them), because callers rely on any structure that they can see |
 | 4 | A thing has one shape, in every reply that returns it. | Callers can use one model for it. Leave a field out only for callers who may not see it |
-| 5 | Every error has a stable type. Programs act on the type, and people read the text. | Wording changes, and gets translated |
+| 5 | Every error has a stable type. Programs act on the type, and people read the text. | Wording changes, and gets translated (`cache/screens/several_languages.md`) |
 | 6 | Page every list from the first release. | Also when it is short today. An old caller reads one reply, and never learns that there is more |
 | 7 | A page token says where to continue. It never gives access. | Tokens get copied. Check the permission on every page |
 | 8 | Everything that a caller may have to repeat is safe to repeat, by its method or by a key. | After a lost reply, the caller can't know whether it worked |
@@ -180,7 +180,7 @@ A checklist finds these. It doesn't find the two that matter most. Does the oper
 - **A breaking change that is numbered as a small one,** without a recorded exception.
 - **A framework's habits,** such as errors under status 200, or a description that gets generated and never reviewed.
 - **The word REST.** Most people mean things and HTTP methods. In full REST, callers follow links that the server sends, so they don't have to know rules like "can still be canceled". It pays only if the callers are written that way, and it doesn't go together with generated client code.
-- **A login scheme that is named in the contract.** Naming it doesn't make it strong enough for the data.
+- **A login scheme that is named in the contract.** Naming it doesn't make it strong enough for the data. What a login has to hold is in `cache/access/logins_and_sessions.md`.
 
 ## Example
 A shop adds pickup in the store. Such an order has no `address`, and `delivery` gets the new value `pickup`.
@@ -203,7 +203,7 @@ A shop adds pickup in the store. Such an order has no `address`, and `delivery` 
 ## Then open
 - `cache/contracts/contract_first.md` when callers can't change together with you, for the list of callers and what they expect.
 - `cache/failure/resilience.md` for timeouts and retries.
-- `cache/risk/threat_modelling.md` to decide who may see and do what.
+- `cache/access/roles_and_rights.md` to decide who may see and do what, and `cache/risk/threat_modelling.md` for who could misuse it.
 - `cache/contracts/event_driven.md` when nobody has to wait for an answer.
 - `cache/data/schema_evolution.md` when stored records change along with the contract.
 - `subjects/record_a_decision.md` for the style, and for every exception.

@@ -11,5 +11,5 @@ What it changes in cutting, ordering and starting the work
 - Start a piece when the one before it runs everywhere. A removal waits one release more.
 - Give the removal a ticket and a date on day one. The change closes with it.
 - Reports, imports and other companies move before the old form stops being written. Ask for their dates first.
-- An odd old value can stop the filling. Get the owner's answer early.
+- An odd old value can stop the filling. Ask the architect early to get the owner's answer.
 - With an agreed outage, fewer pieces are enough. The removal still comes last.

@@ -45,7 +45,7 @@ The developer works by rules 1 to 5 in the same words.
 
 ## How to run it with this team
 
-**Plan.** This is the order, because each line needs the ones above it. The alarm needs a number to ring, the backup needs the old records in it, and the page names all the others. What an agent builds is a piece in the plan. What the owner decides is a line on the service ticket.
+**Plan.** This is the order, because each line needs the ones above it. The alarm needs a number to ring, the backup needs the old records in it, and the page names all the others. What an agent builds is a piece in the plan. What the owner decides is a line on the plan ticket until the first day, and moves to the service ticket then. What somebody outside has to grant, such as an account at a store, was sent off on the first day of the plan (`cache/running/what_takes_weeks.md`).
 
 | When | What | Who sees to it | It's there when |
 | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ The developer works by rules 1 to 5 in the same words.
 
 - Plan two rehearsals or more. The first finds old values that nobody can explain, and only the owner can say what they mean.
 - Ask the owner before the first one whether customers' records may be copied for it, and what customers have to hear. What the law asks for isn't covered here.
-- Choose a day on which everybody on the list can be reached, with working days after it.
+- Choose a day on which everybody on the list can be reached, with working days after it, and soon after the week's AI budget has begun anew (`subjects/when_the_limit_is_reached.md`).
 - Write down beforehand what stops it: an old order without its new one, an alarm that reaches nobody, another version than the one that was tried, or somebody who sees what they shouldn't.
 - Everybody whose work changes does their first morning once, with made-up orders and a refusal among them.
 - Have the pause tried: no new orders, while the ones that are there can still be found, finished and paid back.
@@ -109,9 +109,11 @@ The developer works by rules 1 to 5 in the same words.
 ## Then open
 
 - `team/release_loop.md` for whose turn it is.
+- `cache/practices/a_place_to_try_it.md` for the test place that lines 5 to 7 need.
 - `working/let_somebody_try_it.md` for the try before the yes.
 - `cache/practices/which_one_fits_rolling_out_a_new_version.md` for who gets it first.
 - `subjects/tell_people.md` for what customers hear, and when.
 - `subjects/look_after_a_live_service.md` once people use it, or `cache/running/hand_it_over.md` when somebody else looks after it.
+- `cache/running/bring_people_along.md` when the owner's own people have to work with it.
 - `cache/running/switch_off.md` for the old one.
 - `cache/running/did_it_help.md` for the look afterward.

@@ -118,7 +118,7 @@ Each slice may decide for itself how it is built inside: a plain procedure, a sm
 8. **Write the contract** of each slice that matters.
 9. **Ask for the most important slice as the first piece.** It gets built through a real entry point, the real database and the shared rule, before any of the others.
 
-When the code is already there, read the code and not the folder names:
+When the code is already there, have a developer find this out. The code counts, and not the folder names:
 1. List the entry points: routes, jobs, message receivers and admin commands.
 2. Follow three requests to where their logic lives: a simple query, an ordinary command, and a command with a shared rule. Note every folder on the way.
 3. For every shared module, ask what it is for, and who would decide to change it.

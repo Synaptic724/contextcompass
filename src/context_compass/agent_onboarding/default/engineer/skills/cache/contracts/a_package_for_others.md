@@ -99,3 +99,5 @@ Then open
 - `subjects/contracts_between_parts.md`: to write a promise down so that a test can check it.
 - `cache/contracts/component_based.md`: when others provide a part that your package calls.
 - `cache/practices/release.md`: to publish it.
+- `cache/concurrency/python_without_the_gil.md`: people may also run it on Python without the GIL.
+- `cache/risk/licenses_of_free_code.md`: before others get it, for the code in it that isn't yours.

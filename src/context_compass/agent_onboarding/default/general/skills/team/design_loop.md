@@ -10,7 +10,7 @@ It ends when the owner has agreed to a design, and the work is in the plan.
 
 | Step | Whose turn | What happens | What is written down |
 | --- | --- | --- | --- |
-| 1. Look first | Project manager, then architect | Whoever hears a wish passes it to the project manager. That one opens a design session (`architect-design-session.md`) with the owner's sentence in it, and gives it to the architect. The architect searches closed tickets, finished patches and old documents for a design that already exists | What was found, or where it looked |
+| 1. Look first | Project manager, then architect | Whoever hears a wish passes it to the project manager. That one opens a design session (`architect-design-session.md`), or a design change (`architect-design-change.md`) when it fits into one part that has a design. Everything that the owner has said about it goes in, in their words, with any document or picture. Then the architect gets it. The architect searches closed tickets, finished patches and old documents for a design that already exists | What was found, or where it looked |
 | 2. Talk | Owner and architect | The conversation: what it's for, what exists, how good is good enough, the options, the shape, and what it runs on | Each answer, when it's given. Ideas are kept apart from decisions |
 | 3. Write | Architect | The HLD, and an SDD for any part where the owner wants one. Tries the design out on paper before anybody agrees to it | A draft, marked as a draft |
 | 4. Agree | Owner | Reads the first page and what has changed since last time. Agrees, or sends it back | The version, who agreed, and when |
@@ -34,6 +34,8 @@ With `waterfall` or `v_model`, or when the owner wants to approve things in phas
 | What happens | What to do |
 | --- | --- |
 | The owner is thinking out loud | Write it down as an idea. It isn't agreed until the owner says so |
+| The owner brings a finished document, such as a specification, or somebody else's design | The architect takes it in (`working/take_in_a_design.md` in its folder), and asks only about the gaps. The owner agrees to a version of the HLD |
+| Something has to change that the owner agreed to before | The architect finds every line that rests on it first (`working/change_a_design.md`) |
 | The owner takes back something they agreed to | Mark the old line as replaced, with the date. Go through what rested on it, and tell the owner what else changes |
 | The owner says "you decide" | Say what you'd take, and what that means for them. Write it down as agreed, "left to the architect" |
 | A question needs a fact about the code | The architect asks a developer, and the answer goes on the ticket |

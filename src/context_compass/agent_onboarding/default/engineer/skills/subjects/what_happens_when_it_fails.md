@@ -133,6 +133,6 @@ Then open
 - `cache/failure/idempotency_keys.md` to build either side of a key
 - `cache/failure/transactional_outbox.md` when a change has to start work elsewhere
 - `cache/failure/orchestrated_sagas.md` when two systems have to finish one job
-- `cache/failure/endpoints.md` when you receive messages or callbacks
+- `cache/failure/endpoints.md` when you receive messages or a webhook
 - `cache/failure/request_and_reply.md` when an answer comes later
 - `cache/failure/dead_letters.md` when messages can't be delivered or read

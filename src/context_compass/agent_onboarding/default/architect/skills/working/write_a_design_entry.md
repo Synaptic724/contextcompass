@@ -26,9 +26,9 @@ What an entry says
 - what it promises to whoever uses it
 - what they see when there's nothing, while it's still working, and when it fails
 - what must always hold, and who else may change the data
-- who may use it, and what it may use
+- who may use it, what it may use, and what it must use
 - how we'll know
-- which of it is built, which is agreed and not built yet, any known difference, and what the owner couldn't say
+- which of it is built (a developer or the design engineer tells you), which is agreed and not built yet, any known difference, and what the owner couldn't say
 - which methods and structure it uses, and any pattern that is fixed, with the promise it keeps
 - where the details are: contracts, events, use cases, tables of states, the word list
 - where the reason is written
@@ -44,9 +44,3 @@ Stop when
 Done when
 - A developer could say "this plan breaks that line". A line that no plan could ever break says nothing.
 - Everything that the developer has to build from is in the entry, or the entry says where it is.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

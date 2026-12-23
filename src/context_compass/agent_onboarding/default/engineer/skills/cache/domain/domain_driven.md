@@ -208,7 +208,7 @@ Hand over a list of:
 - every place where the code still disagrees with the design
 
 When you're fixing code that breaks many of these rules, keep this order:
-1. Stop the harm that's happening now, with the smallest change: take the private field out of the message, or add the version check or the constraint.
+1. Stop the harm that's happening now. That's an incident (`team/incident_loop.md`), and it takes the smallest change: take the private field out of the message, or add the version check or the constraint.
 2. Get the words agreed. You can't split a model before people agree on what its words mean.
 3. Move each rule to one place, with a test, and send every way in through it.
 4. Put a translation around each outside model, and add the import check, so that new code doesn't make it worse.

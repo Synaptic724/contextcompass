@@ -163,8 +163,9 @@ def test_the_new_roles_are_built_on_general_and_name_nothing_private():
     team_files = [p for p in PKG_ROOT.rglob("*")
                   if p.is_file() and classify(p.relative_to(PKG_ROOT).as_posix()) == "TEAM"]
     assert len(team_files) > 400
+    # A ticket number is private too, except for the one in the examples. Six digits are a color.
     private = re.compile(r"[A-Z]:\\|/home/\w|/Users/\w|https?://|[\w.+-]+@[\w-]+\.\w"
-                         r"|\b(?:\d{1,3}\.){3}\d{1,3}\b|(?<![\w&])#\d{2,}")
+                         r"|\b(?:\d{1,3}\.){3}\d{1,3}\b|(?<![\w&])#(?!214\b|[\da-f]{6}\b)\d{2,}")
     assert not [p.name for p in team_files if private.search(p.read_text(encoding="utf-8"))]
 
 

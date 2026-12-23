@@ -116,6 +116,7 @@ Then open
 - `cache/risk/risk_driven.md` for a lightweight review that follows the risks, if the project's `risk` setting allows it. Without it, the points above are enough for a small one.
 - `cache/judging/quality_scenarios.md` (architect only) to write the scenarios, their measures and their ranks, or to run a Quality Attribute Workshop.
 - `cache/judging/evolutionary_architecture.md` (architect and developer) to turn a measure into a fitness function and keep it honest.
+- `cache/judging/outside_review.md` (architect, project manager) when a customer, an auditor or an expert from outside looks at it.
 - `cache/judging/atam.md` (architect only) to run an ATAM, one of its shorter forms, or a review in its words.
 - `cache/judging/which_one_fits_checking_design_conformance.md` when the question is whether the code still follows the design.
 - `cache/risk/which_one_fits_how_much_design.md` when the question is how much to design at all.

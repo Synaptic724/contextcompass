@@ -4,8 +4,8 @@ Purpose
 - Keep the intended design as the reference for every change, and change it only by a decision, before the code changes.
 
 Use it when
-- A change would make a sentence in the design false.
-- The code and the design disagree, and someone has to say which one is wrong.
+- A change to the design reaches several parts, or can't be taken back. For a few lines, `working/change_a_design.md` is enough.
+- The code and the design disagree, and it's the design that has to change. While nobody knows which one is wrong, `cache/judging/conformance.md` comes first.
 - A developer shows with proof that the design doesn't fit.
 - You start a design, and have to decide how much of it to write down.
 - A promise was broken in use, and the quick fix is done or under way.

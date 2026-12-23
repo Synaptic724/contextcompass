@@ -109,7 +109,11 @@ Done when
 
 Then open
 - `subjects/security.md`: to build the protection that was missing
+- `cache/access/roles_and_rights.md`: a role, a list or an export showed too much
+- `cache/access/many_customers_in_one_system.md`: one customer has seen another's data
 - `cache/risk/threat_modelling.md`: nobody has looked at the other ways into this part
 - `cache/storage/audit_log.md`: the log that should have shown it doesn't exist
 - `cache/running/recovery.md`: a backup has to be put back
 - `cache/running/requests.md`: nobody closes the accounts of people who leave
+- `cache/access/keys_and_secrets.md`: a key or a password has leaked
+- `cache/access/logins_and_sessions.md`: the way in was the login, a reset or a stolen session

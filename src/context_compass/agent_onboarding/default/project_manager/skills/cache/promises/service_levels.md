@@ -104,6 +104,8 @@ You write it, and the owner sends it to the customer. It's best when both talk a
 
 ## Then open
 
+- `cache/running/sre.md` when the number should decide between new features and repairs.
+
 - `cache/promises/suppliers.md` when another company was part of a miss.
 - `subjects/look_after_a_live_service.md` for the rest of the monthly page.
 - `subjects/tell_people.md` for the words to the customers.

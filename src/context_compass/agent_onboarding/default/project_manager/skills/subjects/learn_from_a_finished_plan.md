@@ -10,6 +10,7 @@ Use it when
 
 Don't use it when
 - The plan is still running, and one piece is stuck. Open `subjects/keep_work_flowing.md`.
+- You want to know why the software failed, and not how the mistake got through. That's `cache/incidents/problem_management.md`.
 
 Ask first
 - Where did the last serious mistakes first show, and where could they have shown earlier?

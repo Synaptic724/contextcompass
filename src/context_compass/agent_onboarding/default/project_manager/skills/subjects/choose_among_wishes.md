@@ -46,7 +46,7 @@ Example, an online shop. The result is fewer calls that ask "Where is my parcel?
 The ranges overlap. So the cheap one goes first, somebody counts the calls for four weeks, and then the owner sees whether the page is still worth it.
 
 How to run it with this team
-- **Get ready.** The list stands on the service ticket, under "For the next version". Before the first release, it's on the plan ticket, under "Not in this plan". Mark what is owed, group the rest by result, and get ranges for the few at the top.
+- **Get ready.** The list stands on the service ticket, under "For the next version". Before the first release, it's on the plan ticket, under "Not in this plan". Before there is a plan, it's on the design session, under "Ideas, not agreed". Mark what is owed, group the rest by result, and get ranges for the few at the top.
 - **Show it.** One table like the one above, with what happens without each one, and your recommendation.
 - **After the choice.** The architect designs what was chosen. Start only what can be finished. The others stay on the list as "later" or "no", each with its reason.
 - **Look again** when a plan ends, or when somebody brings a new case.

@@ -30,7 +30,7 @@ Uses and entry points go into `src_architecture`, the map and the writers of dat
 - Every use that the map couldn't place, by name. "99% are mapped" is worth nothing if the rest writes the orders.
 - The known blind spots, and what covers them.
 
-**For each finding that the design entry doesn't name yet,** on a pushback ticket:
+**For each finding that the design entry doesn't name yet,** on its ticket. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback. Either way, write down:
 
 | Field | Example from a shop |
 | --- | --- |
@@ -86,7 +86,7 @@ Uses and entry points go into `src_architecture`, the map and the writers of dat
    - **Rule:** quote it from the current design. A vague rule can't be broken exactly, so send it back to the architect.
    - **History:** find the commit, the pull request and any decision. If nobody can find one, the design counts as what was meant.
    - **Harm:** name what the rule protects, and what has happened already.
-   - **Owner:** say who decides. That is the architect. When the rule protects something that people rely on, it is the owner too.
+   - **Owner:** say who decides. For a plain defect, nobody has to. Otherwise that is the architect. When the rule protects something that people rely on, it is the owner too.
 6. **Name the kind. You classify and recommend, and others decide.**
 
 | What you found | Kind | What follows |

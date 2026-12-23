@@ -113,4 +113,5 @@ Then open
 - `subjects/record_a_decision.md` for a clash that the owner has settled.
 - `cache/judging/quality_scenarios.md` when many people have a say, or the ranking is hard.
 - `cache/risk/attribute_driven.md` when the goals should drive the structure step by step.
-- `cache/promises/which_one_fits_slas_and_slos.md` when a customer wants the number as a promise.
+- `cache/promises/which_one_fits_slas_and_slos.md` when a customer wants it as a promise.
+- `cache/language_models/test_a_models_answers.md` when a model answers.

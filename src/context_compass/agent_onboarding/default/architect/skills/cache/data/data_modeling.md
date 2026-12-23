@@ -53,7 +53,7 @@ While you model, about each thing and each fact:
 | Who is right when two places disagree? | That one is the authority. The other holds a copy, or nothing |
 | What does it mean when this is empty? | One meaning. Two meanings are two facts |
 | What happens today when this rule is broken, and who notices? | How strictly it has to hold, and what a check should look for |
-| Who may see this? | Protected facts get a home of their own, and every access is logged |
+| Who may see this? (`cache/access/roles_and_rights.md`) | Protected facts get a home of their own, and every access is logged |
 
 ## What it costs
 - The cost comes first: the owner's time and a slower first release. The benefit comes with the second program and the first change of meaning.

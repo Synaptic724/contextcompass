@@ -20,6 +20,7 @@ Ask first
 | What ships on its own? | One program, one database, one release | Modular monolith (one program whose parts keep their code and data private): people change the same code for different business reasons, nobody can say which code owns a rule, or a later split is plausible |
 | | | One extracted service: one part has a measured need or a hard requirement that the others don't share |
 | | | Microservices: several teams each own a stable business area, have to ship or scale apart, and can run what they build |
+| Does one system serve several customers, branches or countries? | One system for all. Every record says whose it is | A part of its own, or an installation for each: their words differ, or they need their own place or release day |
 | What runs in its own process? | The one program does everything | A worker process from the same code and release: slow or heavy work starves the rest, or one has to go on when the other fails |
 | Where do heavy reads go? | To the main data | A read-only copy: reads were measured to be the problem, and readers can live with data that's a little behind |
 | How do parts reach each other? | A direct call through a public interface. For one known job that can wait, a row saved with the change, and a worker | An event, saved with the change: several parts react to the fact, and nobody needs their answer |
@@ -107,6 +108,7 @@ Done when
 
 Then open
 - `cache/deployment/which_one_fits_modular_monolith_or_microservices.md` for what ships on its own.
+- `cache/deployment/which_one_fits_one_system_or_one_for_each.md` for several customers, branches or countries.
 - `cache/extension/which_one_fits_plugins_or_configuration.md` for variations.
 - `cache/communication/which_one_fits_integrating_parts_of_a_system.md` for calls and events.
 - `cache/processing/which_one_fits_processing_and_coordination.md` for a job in steps.

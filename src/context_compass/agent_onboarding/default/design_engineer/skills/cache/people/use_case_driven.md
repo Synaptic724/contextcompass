@@ -21,4 +21,4 @@ What to write down, and what shows that the code has left it
   - A message goes out before the commit.
   - A timeout is shown as a refusal, or starts a new request.
   - A lookup creates something, or shows today's state as the old result.
-- Flag it with the number of the ending. If the case is clear, it is a defect for the developer. If the case doesn't say, it is a missing decision. Take it to the architect. If nothing shows what happened, write "not observed", and not "wrong".
+- Flag it with the number of the ending. If the case is clear, it is a defect for the project manager. If the case doesn't say, it is a missing decision. Take it to the architect. If nothing shows what happened, write "not observed", and not "wrong".

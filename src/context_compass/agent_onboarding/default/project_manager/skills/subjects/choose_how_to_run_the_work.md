@@ -82,4 +82,4 @@ Then open
 - `cache/risk_first/which_one_fits_deciding_what_to_build.md` when it isn't clear that the thing is worth building.
 - `cache/agile/which_one_fits_one_person_and_several_agents.md` when one person checks several agents.
 - `cache/managing/which_one_fits_project_governance.md` when it's unclear who may commit to the next step.
-- The cycle you chose: `cache/agile/scrum.md`, `cache/agile/xp.md`, `cache/agile/kanban.md`, `cache/agile/shape_up.md`, `cache/phased/waterfall.md`, `cache/phased/v_model.md`, `cache/phased/hybrid.md`, `cache/risk_first/spiral.md` or `cache/risk_first/evolutionary.md`. For short rounds with a gate, `cache/risk_first/iterative_incremental.md`.
+- The cycle you chose: `cache/agile/agile.md`, `cache/agile/scrum.md`, `cache/agile/xp.md`, `cache/agile/kanban.md`, `cache/agile/shape_up.md`, `cache/phased/waterfall.md`, `cache/phased/v_model.md`, `cache/phased/hybrid.md`, `cache/risk_first/spiral.md` or `cache/risk_first/evolutionary.md`. For short rounds with a gate, `cache/risk_first/iterative_incremental.md`.

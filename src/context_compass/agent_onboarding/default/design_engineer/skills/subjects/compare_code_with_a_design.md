@@ -4,7 +4,7 @@ Purpose
 - Find where the code has left the design, even where no import shows it, and say which kind of difference each one is.
 
 Use it when
-- You compare a pair: a design entry, and what the context docs and the code say about the same part.
+- `working/compare_a_pair.md` has found a real difference, and you have to say what kind it is.
 - The import check is green, and somebody concludes that the code follows the design.
 - The code and the design disagree, and nobody has settled which one is right.
 
@@ -76,9 +76,9 @@ What a break looks like
 
 - **The history decides, not the code.** The same line can be a defect, an unrecorded decision or an outdated design. Look in this order: the commit and its review, decisions (rejected ones too), the ticket, the people, chat. Chat shows that something was discussed, not that it was decided.
 - **Writing it on purpose isn't choosing otherwise.** Find out which rule the writer was leaving, and why. If neither the record nor the writer can name one, nobody chose.
-- **When there's no history,** the design is the intent. If a promise is being harmed now, the code goes back to the design, and the record says why. If not, hold. If the history turns up later, name the kind again.
+- **When there's no history,** the design is the intent. If a promise is being harmed now, tell the project manager at once, because that's an incident. The code goes back to the design, and the record says why. If not, hold. If the history turns up later, name the kind again.
 - **When an approved change does harm,** take it back to whoever approved it, with the harm. Don't undo it quietly, and don't write it into the design quietly.
-- **You classify and recommend.** A real difference goes into a pushback that quotes both sides. The architect confirms the kind. Ask the owner only when what the rule protects is at stake, such as stock or private data.
+- **You classify and recommend.** When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback. Name the line that the code breaks. In a pushback, quote both sides, and the architect confirms the kind. Ask the owner only when what the rule protects is at stake, such as stock or private data.
 
 Watch for
 - Changing the design to match the code. That approves whatever got built, accidents included.
@@ -96,4 +96,4 @@ Then open
 - `subjects/describe_a_structure.md` when the code side isn't written down yet.
 - `cache/judging/conformance.md` to turn a rule into a check that runs on every change.
 - `cache/judging/which_one_fits_checking_design_conformance.md` to choose between a look at one change, a check in the build, and a regular review.
-- `cache/describing/design_models_and_patches.md` when the design has to catch up.
+- `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md` when the design doesn't fit, or nobody can say which side is right.

@@ -16,7 +16,7 @@ Use it when
 - There is no design yet, only goals and a list of technologies. Nothing can be traced, and every finding turns into "decide this". Collect scenarios first.
 - One known question decides everything. Test that.
 - Only one part is in question, and it is half designed. Let the people who will use it try it out (ARID, below).
-- The team is small, changes are small and can be undone, and only the team relies on the result. Review the design yourselves in ATAM's words, and keep checks running.
+- The team is small, changes are small and can be undone, and only the team relies on the result. Review the design yourselves (`subjects/test_a_design.md`), and keep checks running.
 - Somebody wants an exact response time or uptime. ATAM shows what a quality depends on. It doesn't predict or measure it.
 - Somebody wants the fixes designed. ATAM locates risks. The fixes are design work that follows.
 

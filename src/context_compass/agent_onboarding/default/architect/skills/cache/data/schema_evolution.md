@@ -259,6 +259,7 @@ With a night outage, three releases are enough:
 - `cache/contracts/contract_first.md`: an API or a message format changes. The same three phases work there
 - `cache/deployment/modular_monolith.md`: several parts write the same tables, and each table needs one owner
 - `cache/storage/event_sourcing.md`: the data is a store of events
+- `cache/data/copies_that_meet_again.md`: devices save without a connection, and come back with an old form
 - `cache/describing/design_models_and_patches.md`: a sentence in the design becomes false
 - `cache/describing/decision_records.md`: write down which route was chosen, and why
 - `cache/practices/which_one_fits_release_frequency_and_control.md`: how often to release is still open

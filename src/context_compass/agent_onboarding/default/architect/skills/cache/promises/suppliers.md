@@ -105,5 +105,6 @@ What the law asks for isn't covered here, above all with data about people. The 
 - `cache/promises/service_levels.md` for the promise that rests on them.
 - `subjects/what_happens_when_it_fails.md` for what users get while a company is down.
 - `subjects/contracts_between_parts.md` for the part that talks to them.
-- `subjects/security.md` for the data that they get to see.
+- `cache/data/money_and_currencies.md` when they take payments for us.
+- `subjects/security.md` for the data that they get to see, and `cache/language_models/a_language_model_inside.md` when they run a language model for you.
 - `subjects/record_a_decision.md` for the choice.

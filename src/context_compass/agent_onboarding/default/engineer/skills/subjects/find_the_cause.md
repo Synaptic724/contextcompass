@@ -13,7 +13,7 @@ Use it when
 Don't use it when
 - It's doing harm right now. Stop the harm first (`team/incident_loop.md`), and save what that step would wipe out.
 - The cause is shown, and only the repair is missing. Open `subjects/testing.md`, and start with a test that fails.
-- It happened once, it's understood, and nothing would change. Write down which part failed. If it comes back, that line starts the pattern.
+- It happened once, it's understood, and nothing would change. Write down which part failed.
 
 What it looks like in code
 
@@ -24,7 +24,8 @@ When the same code gives different answers to the same input, something else goe
 | The clock | It's read inside a rule, or more than once for one decision |
 | Order that nobody chose | A loop over a `set`, or over rows from a query without `ORDER BY` |
 | Settings and shared values | A value at module level that is set at start-up, a cache that everybody shares |
-| The surroundings | Time zone, language, an environment variable |
+| The surroundings | Time zone, language, an environment variable. For a job: its account, its folder, where its output goes |
+| What it runs on | Versions and system (`cache/practices/the_same_everywhere.md`), or a supplier's test account (`cache/practices/a_place_to_try_it.md`). Compare both first |
 | Live data | An object that loads more rows when somebody reads an attribute |
 | Chance | A random choice that nobody writes down |
 
@@ -49,7 +50,7 @@ def test_one_slot_is_open_around_ten() -> None:
 The first version called `clock()` inside the loop, once for each slot. So one call could see two times, and that went wrong only when the hour changed in the middle of it. The test takes hold of the clock, and the first version failed it on every run.
 
 Rules
-- **Save first what will soon be gone.** That's the input that failed, the logs, the data as it is now, and the exact version. A restart or a second run can wipe out the only trace. Then you wait for the next failure.
+- **Save first what will soon be gone.** That's the input that failed, the logs, the data as it is now, and the exact version. A restart or a second run can wipe out the only trace. When it hangs: `cache/slow_or_stuck/a_process_that_hangs.md`.
 - **Follow one real case from what was owed to what arrived.** Look for it at every step. Search at the first one where it's missing or wrong. A step that says "done" speaks only for itself, and a green health check says nothing about the result.
 - **Count every time that it happened, and not only the reports.** Use the history of the runs, or the data. Reports show only what somebody noticed, so you misjudge how often it happens and what it costs.
 - **Compare the bad cases with similar good ones.** What is in both explains nothing. What is in every bad case and in no good one is a strong lead. It isn't the cause yet, because it can just come along with the real one.
@@ -112,7 +113,6 @@ When to push back
 - The ticket wants a retry or a restart. Show what that would hide.
 
 Watch for
-- There is no rival on the ticket, because the first answer looked obvious.
 - A log can leave cases out. Not in the log doesn't mean that it didn't happen.
 - Your test shows that it can happen this way. It doesn't show that every old case did.
 - Names and other private details stay off the ticket. In a public repository, so does a fault that somebody could use. Tell only the owner and the project manager.
@@ -127,6 +127,11 @@ Then open
 - `working/push_back_on_a_design.md` when the design can't keep its own promise
 - `subjects/errors_and_logs.md` when the code hid the failure
 - `subjects/make_it_faster.md` when it works, and is too slow
-- `cache/concurrency/shared_state_in_threads.md` when it needs two at once
+- `cache/running/what_runs_out.md` when it stopped from one minute to the next
+- `cache/concurrency/shared_state_in_threads.md` when it needs two at once, or `cache/storage/two_changes_at_once.md` in a database
 - `cache/running/monitoring.md` when nobody noticed
+- `cache/language_models/change_the_model.md` when a language model answers differently
+- `cache/data/files_in_and_out.md` for odd letters or lost zeros
 - `cache/incidents/repair_wrong_data.md` when it left wrong data behind
+- `cache/data/times_and_time_zones.md` when it's off by an hour or a day
+- `cache/data/money_and_currencies.md` when it's off by a cent, or a hundred times too high

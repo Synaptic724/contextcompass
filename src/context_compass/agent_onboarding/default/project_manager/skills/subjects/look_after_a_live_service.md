@@ -7,7 +7,6 @@ Use it when
 - People use what the team has built, and the tickets of the plan are closed
 - The service ticket has to be set up, or its last entry is old
 - The monthly page is due
-- Somebody asks "Do we need ITIL for this?", or any process at all
 
 Don't use it when
 - Only the people who build it use it, and it can't reach real people or real money. Then one line is enough: who looks, and what runs out by itself.
@@ -15,7 +14,7 @@ Don't use it when
 
 Ask first
 Fill in the ticket from the design and from "Running It" (`src_architecture.md`). Then ask the owner what is missing, one question at a time:
-1. **Who answers for it, from end to end (the service owner)?** One person. When two people name somebody different, or say "the team", it's nobody. Next to it: who signs and ends the contracts, who can reach each supplier, and who may accept that a promise isn't kept. One person can be all of these.
+1. **Who answers for it, from end to end (the service owner)?** One person. When two people name somebody different, or say "the team", it's nobody. Next to it: who signs and ends the contracts, who can reach each supplier, and who may accept that a promise isn't kept. Who can change each key stands in a list of its own (`cache/access/keys_and_secrets.md`). One person can be all of these.
 2. **What do people get, and what isn't part of it?** From the outside in, and in their words: "Order by two, and it leaves today."
 3. **Which one or two results matter most to them, and how would we see that they came?** A number without any experience behind it is a guess. Say so, and set a day on which you look at it again.
 4. **When do people need it, and when does somebody answer?** When the design doesn't say it, that's a question for the architect.
@@ -61,17 +60,7 @@ How to run it with this team
 
   The best test: give a fresh agent only the ticket, "Running It" and one made-up case. It says what it would do, from the first report to a customer who is served, and changes nothing. Where it has to ask you, a line is missing.
 - **Keep it small.** Enough is: one name, one place to turn to that somebody reads every day, one check of the main path from outside, one check of the result that people care about most, a list of the suppliers with a way to reach help, and one safeguard that somebody tries each year. With less than that, nobody really looks after it. When something was missed, add to that place, and nowhere else.
-- **When somebody wants a method,** ask which decision keeps going wrong:
-
-| What keeps going wrong | What helps |
-| --- | --- |
-| Nothing so far | No method. The service ticket is enough |
-| New versions go out while people can't finish their task | SRE (site reliability engineering): a goal that is measured, and a rule that holds back risky versions once it's missed. It works only when the owner backs that rule |
-| Reports wander between support, suppliers and developers | A few practices from ITIL 4: who has to take it, by when, and who tells the customer |
-| Several companies have to work the same way, or a customer wants proof | FitSM, for a scope that you name. Read first what exactly they ask for, and claim only what you really do |
-| Bringing many suppliers together is a full-time job | SIAM (service integration): somebody who does only that |
-| A supplier is slow, and every handover works | No method. Find a way around that supplier |
-
+- **When somebody wants a method or more process,** such as ITIL, open `cache/running/which_one_fits_how_much_process.md`. It starts from the last cases that went badly, and often ends at this ticket.
 - **When you close it,** after a year or with a new main version, ask the owner what they decided because of the page. Drop what nobody reads. Take over what is still owed, and every gap that was accepted.
 
 What changes for the other roles
@@ -82,7 +71,7 @@ What changes for the other roles
 Watch for
 - A supplier closes its ticket, and you take that for the end. Check whether customers are served again.
 - Work by hand that grows with every new customer. Write down how often it comes, before it doubles.
-- An agent that promises to keep an eye on it. When its session ends, nobody looks.
+- An agent that promises to keep an eye on it. When its session ends, nobody looks. What can run without one is in `cache/running/agents_outside_a_session.md`.
 
 Done when
 - Somebody who stands in can take a case to its end with the ticket and "Running It" alone.
@@ -91,8 +80,13 @@ Done when
 
 Then open
 - `cache/running/which_one_fits_who_looks_after_it.md`: nobody can be named, or somebody else takes it over
+- `cache/running/which_one_fits_how_much_process.md`: somebody asks for ITIL, or for any process at all
 - `cache/running/requests.md`: people keep asking for the same thing
+- `cache/running/what_runs_out.md`: something has a last day, or nobody has that list
+- `cache/running/a_bill_that_grows.md`: this month's bill is higher, and nobody can say why
 - `cache/promises/service_levels.md` and `cache/promises/suppliers.md`: the numbers, and what a supplier owes you
 - `cache/promises/which_one_fits_slas_and_slos.md` and `cache/promises/which_one_fits_certification.md`: a customer wants a number or a certificate
+- `cache/promises/a_customers_security_questions.md`: a customer sends questions about security, or last year's answers are due
 - `cache/incidents/problem_management.md`: the same failure comes back
 - `subjects/tell_people.md` and `subjects/what_it_costs.md`: for the page
+- `cache/language_models/change_the_model.md`: the software uses a language model, and the ticket has no last day for it

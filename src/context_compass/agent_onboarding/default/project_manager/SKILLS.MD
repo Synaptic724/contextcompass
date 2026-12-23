@@ -22,6 +22,8 @@ Required baseline skills
 - `agent_onboarding/default/project_manager/WORKFLOWS.MD`
 - `agent_onboarding/default/general/skills/team/team_rules.md`
 - `agent_onboarding/default/general/skills/team/documents.md`
+- `agent_onboarding/default/general/skills/team/talk_with_the_owner.md`
+- `agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md`
 - `agent_onboarding/default/project_manager/skills/working/get_a_piece_ready.md`
 - `agent_onboarding/default/project_manager/skills/working/find_what_is_stuck.md`
 - `agent_onboarding/default/project_manager/skills/working/keep_the_boards_and_the_schedule.md`
@@ -29,218 +31,185 @@ Required baseline skills
 - `agent_onboarding/default/project_manager/skills/subjects/keep_work_flowing.md`
 
 On-demand skills (lazy readset index)
+- `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md`
+  - Trigger: somebody says "stop", "wait", "undo that" or "put it back how it was".
+- `agent_onboarding/default/general/skills/team/help_with_the_app.md`
+  - Trigger: a question with buttons is about to come up, or the owner asks what to click, where an agent's
+    window is, or how to allow something for the night.
 - `agent_onboarding/default/general/skills/team/design_loop.md`
-  - Covers: from what the owner wants to an agreed design and planned work.
-  - Trigger: the owner wants something new, or another direction, and you hear about it or have a turn in
-    it.
+  - Trigger: the owner wants something new or another direction, and you have a turn in it.
 - `agent_onboarding/default/general/skills/team/build_loop.md`
-  - Covers: from a ticket to working code and true docs, step by step.
-  - Trigger: you take a turn on a design ticket for the first time in a session.
+  - Trigger: nobody knows whose turn comes next on a design ticket, a piece turns out too big, or the owner
+    wants to read every change before it goes in.
 - `agent_onboarding/default/general/skills/team/pushback_loop.md`
-  - Covers: settling it when the design and reality don't fit.
-  - Trigger: you find that the design doesn't fit, or a pushback ticket gives you the turn.
+  - Trigger: the design doesn't fit, nobody can say whether the design or the code is right, or a pushback
+    ticket gives you the turn.
 - `agent_onboarding/default/general/skills/team/recovery_loop.md`
-  - Covers: giving a part that was built without a design one that the owner confirmed.
-  - Trigger: a recovery ticket gives you the turn, or work is about to touch a part that has no design and
-    needs one.
+  - Trigger: work is about to touch a part without a design, or a recovery ticket gives you the turn.
 - `agent_onboarding/default/general/skills/team/release_loop.md`
-  - Covers: getting finished pieces to the people who use them, and seeing that they work there.
-  - Trigger: a release ticket gives you the turn, confirmed pieces are ready, or the first go-live is
-    planned.
+  - Trigger: confirmed pieces are ready for people, the first go-live is planned, or a release ticket gives
+    you the turn.
 - `agent_onboarding/default/general/skills/team/incident_loop.md`
-  - Covers: stopping the harm, getting people working again, and putting right what went wrong.
-  - Trigger: something that people use is broken now or does harm, an alarm goes off, or an incident ticket
+  - Trigger: something that people use is broken or does harm now, an alarm goes off, or an incident ticket
     gives you the turn.
 - `agent_onboarding/default/general/skills/team/running_loop.md`
-  - Covers: looking after software that people use: what comes in, what is due, and the next version.
-  - Trigger: people use what the team has built, something comes in from outside, or something on a service
-    ticket is due.
+  - Trigger: people use the software, and something comes in from outside or is due.
 - `agent_onboarding/default/general/skills/team/moving_loop.md`
-  - Covers: seeing what stopped, and getting it going again.
-  - Trigger: your schedule goes off, or somebody says that something is waiting, stuck or wrong.
+  - Trigger: your look finds something that `find_what_is_stuck.md` doesn't settle: two pieces that clash,
+    tests that are red for everybody, or an agent that did harm.
 - `agent_onboarding/default/general/skills/team/settings.md`
-  - Covers: what the `team`, `design` and `dev_cycle` settings allow, the names in them, and which ones
-    clash.
-  - Trigger: you are about to offer something more than the plain way, a ticket names something that the
-    config doesn't allow, or two settings seem to clash.
+  - Trigger: you're about to offer more than the plain way, a ticket and the config don't agree, or the
+    owner asks what so many agents and steps are for.
 - `agent_onboarding/default/project_manager/skills/working/close_a_plan.md`
-  - Covers: Make sure that a plan is really finished, and that the next one learns from it.
-  - Trigger: The last piece of a plan is confirmed or dropped.
+  - Trigger: the last piece of a plan is confirmed or dropped.
+- `agent_onboarding/default/project_manager/skills/working/guide_an_agent.md`
+  - Trigger: an agent does more than its ticket says, keeps asking, or never asks.
 - `agent_onboarding/default/project_manager/skills/working/let_somebody_try_it.md`
-  - Covers: Find out whether people can do their work with it, before it goes out.
-  - Trigger: A release is ready to be tried; or the owner knows the work only from reports or a tour. A
-    confirmed piece is enough for a try.
+  - Trigger: a release is ready, the owner asks whether it's good, or they know the work only from reports.
+- `agent_onboarding/default/project_manager/skills/working/look_back_at_the_week.md`
+  - Trigger: a week of a running plan is over.
+- `agent_onboarding/default/project_manager/skills/working/pass_on_a_rule.md`
+  - Trigger: the owner says "from now on", "always", "never" or "nobody does this without asking me".
+- `agent_onboarding/default/project_manager/skills/working/read_a_report.md`
+  - Trigger: an agent says "done", "fixed" or "tested", or a report sounds good and shows little.
 - `agent_onboarding/default/project_manager/skills/working/replan.md`
-  - Covers: Change the order of the work when something changed, and hold only what is really affected.
-  - Trigger: The design changed, something slipped, an agent is gone, or the owner wants something else
-    first.
+  - Trigger: a design change moves the order or a promised day, something slipped, or the owner wants
+    something else first.
 - `agent_onboarding/default/project_manager/skills/working/say_where_it_stands.md`
-  - Covers: Tell somebody in a few sentences where things stand, so that they can act on it.
-  - Trigger: The owner asks "Where are we?", or needs something to send to an investor or a customer; or
-    everything was fine each week, and now it suddenly isn't; or something has been "90 percent done" for
-    two weeks.
+  - Trigger: somebody asks "Where are we?" or "Why does it take so long?", or needs something to send to an
+    investor or a customer.
 - `agent_onboarding/default/project_manager/skills/working/start_an_agent.md`
-  - Covers: Bring a missing role into the team, with the owner's yes.
-  - Trigger: A required role isn't running, or a role has more work than it can carry.
+  - Trigger: a role is missing, or has more work than it can carry.
 - `agent_onboarding/default/project_manager/skills/working/stop_or_pause_a_plan.md`
-  - Covers: End a plan or put it on ice, so that nobody is left hanging, nothing goes on costing unnoticed,
-    and a stranger could pick it up.
-  - Trigger: The owner has decided to stop a plan, or to pause it "until the autumn"; or when that's still
-    open, use `cache/managing/which_one_fits_going_on_or_stopping.md` first.
+  - Trigger: the owner has decided to stop or pause a plan.
+- `agent_onboarding/default/project_manager/skills/working/take_over_a_project.md`
+  - Trigger: the team starts in a project that has code already, or tickets from before.
 - `agent_onboarding/default/project_manager/skills/working/turn_a_design_into_tickets.md`
-  - Covers: Cut an agreed design into ordered pieces that each give a result.
-  - Trigger: The owner has agreed to a design, and the design docs are written.
+  - Trigger: a design is agreed, and the design docs are written.
+- `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md`
+  - Trigger: a piece is "nearly done" again, or takes much longer than you expected.
+- `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md`
+  - Trigger: an agent is silent or gone, all of them have stopped at once, or your own last look was days
+    ago.
 - `agent_onboarding/default/project_manager/skills/working/when_the_owner_is_away.md`
-  - Covers: Keep the work going while the owner can't answer, without deciding anything for them.
-  - Trigger: The owner says "I'm away from Monday. Don't wait for me."; or an answer is overdue, and work is
-    waiting for it; or they're back, and ask what happened.
+  - Trigger: the owner is away or doesn't answer, or is back and asks what happened.
+- `agent_onboarding/default/project_manager/skills/subjects/a_yes_that_counts.md`
+  - Trigger: you need a yes to a release, a cost, a rule or a new date, get a short "ok" to several
+    questions, or the owner wants fewer of them.
 - `agent_onboarding/default/project_manager/skills/subjects/choose_among_wishes.md`
-  - Covers: Help the owner pick the next few things from a long list, so that what gets started also gets
-    finished.
-  - Trigger: There are more wishes than the team can build: "Here are my thirty wishes. What comes first?";
-    or a plan is finished, and the next version has to be chosen; or everything on the list is called
-    urgent.
+  - Trigger: there are more wishes than the team can build, or everything is urgent.
 - `agent_onboarding/default/project_manager/skills/subjects/choose_how_to_run_the_work.md`
-  - Covers: Pick the lightest way of working that fits what has been promised and what can still change.
-  - Trigger: You write the first plan, or the owner names a cycle such as Scrum or waterfall; or the present
-    way of working keeps failing in the same place.
+  - Trigger: you write the first plan, the owner names a cycle, or the present way keeps failing in the same
+    place.
 - `agent_onboarding/default/project_manager/skills/subjects/cut_and_order_the_work.md`
-  - Covers: Turn a design into pieces that each work from start to finish, in an order that shows the big
-    mistakes early.
-  - Trigger: You turn an agreed design into tickets; or tickets are named after parts, such as "database",
-    "rules" and "screens"; or several tickets are closed, and nobody can do anything new yet; or a
-    comparison with the code found many differences, and somebody asks where to start.
+  - Trigger: you turn a design into pieces, or tickets get closed and nobody can do anything new.
 - `agent_onboarding/default/project_manager/skills/subjects/forecasts_and_promises.md`
-  - Covers: Tell the owner in time that something will move, and never move a promise yourself.
-  - Trigger: You no longer expect what was promised: the date, the cost or the content; or a promise is in
-    danger, and the owner has to decide; or you replan, or somebody asks when it will be finished; or
-    somebody asks what could go wrong, or what you feared has happened.
+  - Trigger: somebody asks when it will be finished or what could go wrong, or a promise is in danger.
+- `agent_onboarding/default/project_manager/skills/subjects/how_much_an_agent_can_carry.md`
+  - Trigger: a piece looks too big for one agent, an agent asks for what was settled, a session is nearly
+    full, or somebody asks what a piece used.
 - `agent_onboarding/default/project_manager/skills/subjects/learn_from_a_finished_plan.md`
-  - Covers: Turn the mistakes of this plan into changes in the files that the next agents will open.
-  - Trigger: You're about to close a plan, finished or stopped; or the same kind of mistake has come back;
-    or a release went wrong, and it works again.
+  - Trigger: a plan closes, the same mistake is back, or a release went wrong.
 - `agent_onboarding/default/project_manager/skills/subjects/look_after_a_live_service.md`
-  - Covers: Set up the service ticket with the owner, look in a way that changes something, and notice when
-    nobody looks any more.
-  - Trigger: People use what the team has built, and the tickets of the plan are closed; or the service
-    ticket has to be set up, or its last entry is old; or the monthly page is due; or somebody asks "Do we
-    need ITIL for this?", or any process at all.
+  - Trigger: people use the software, and the service ticket has to be set up or looked at, or the monthly
+    page is due.
+- `agent_onboarding/default/project_manager/skills/subjects/several_plans_at_once.md`
+  - Trigger: a second plan starts while one is running, or two plans need the same agent.
 - `agent_onboarding/default/project_manager/skills/subjects/tell_people.md`
-  - Covers: Tell the people who use the software what they can do now, early enough to help them, and
-    nothing that isn't true.
-  - Trigger: Somebody asks what to tell the customers, because something that they were promised doesn't
-    work; or it works again, or an earlier message was wrong; or something wrong went out, such as a wrong
-    price; or a planned stop is coming, or a release changes how people work.
+  - Trigger: customers have to hear something: a fault, a wrong price, a stop or a change.
 - `agent_onboarding/default/project_manager/skills/subjects/what_it_costs.md`
-  - Covers: Tell the owner what the work will cost, how sure that is, and what they have got for the money
-    so far.
-  - Trigger: The owner asks "What will it cost me?" before they say yes; or somebody has a fixed amount and
-    asks what they get for it, or a customer wants a fixed price; or part of the money is spent, and
-    somebody asks whether you're halfway.
+  - Trigger: the owner or the architect asks what something costs, somebody has a fixed amount, or asks
+    whether you're halfway.
 - `agent_onboarding/default/project_manager/skills/subjects/when_it_breaks.md`
-  - Covers: Keep one picture, one pair of hands on the live system and nobody forgotten, from the first
-    report until everybody who was hit is settled.
-  - Trigger: People can't do what they were promised right now, or wrong data or wrong messages are going
-    out; or several agents want to help with the same fault; or it works again, and somebody asks whether
-    the incident can close.
+  - Trigger: something that people use is broken now, the owner says only "it doesn't work", or somebody
+    asks whether the incident can close.
+- `agent_onboarding/default/project_manager/skills/subjects/when_the_limit_is_reached.md`
+  - Trigger: the AI budget is used up or nearly gone, a week with a go-live is coming, or the owner wants a
+    cheaper model for a role.
+- `agent_onboarding/default/project_manager/skills/subjects/when_two_people_decide.md`
+  - Trigger: two people have a say and tell the team different things, or somebody new decides from now on.
 
 On-demand cache (lazy readset index)
+When a ticket, a design entry, the config or the owner names a method, open its file in the cache, and not
+the index. An index is for a question, and one skill from it is enough. An entry without a trigger opens
+only by a name.
 - `agent_onboarding/default/project_manager/skills/cache/domain/INDEX.md`
-  - Covers: Which words, rules and responsibilities belong together. 2 short notes.
-  - Trigger: a ticket or a design entry names one of these: `agent_oriented`, `domain_driven`.
+  - Covers: agent_oriented, domain_driven.
 - `agent_onboarding/default/project_manager/skills/cache/contracts/INDEX.md`
-  - Covers: What the other side may count on. 6 short notes.
-  - Trigger: a ticket or a design entry names one of these: `api_design`, `aspect_oriented`,
-    `component_based`, `contract_first`, `event_driven`, `service_oriented`.
+  - Covers: api_design, aspect_oriented, component_based, contract_first, event_driven, service_oriented.
 - `agent_onboarding/default/project_manager/skills/cache/data/INDEX.md`
-  - Covers: Which form keeps the result right, and how it may change. 5 short notes.
-  - Trigger: a ticket or a design entry names one of these: `data_centered`, `data_modeling`,
-    `data_oriented`, `schema_evolution`, `structured_analysis`.
+  - Trigger: a piece renames, splits or removes stored data, or changes a file that another system reads.
+  - Covers: data_centered, data_modeling, data_oriented, schema_evolution, structured_analysis.
 - `agent_onboarding/default/project_manager/skills/cache/people/INDEX.md`
-  - Covers: Whose outcome changes, and how anyone will know. 3 short notes.
-  - Trigger: a ticket or a design entry names one of these: `behavior_driven`, `use_case_driven`,
-    `user_centered`.
+  - Covers: behavior_driven, use_case_driven, user_centered.
 - `agent_onboarding/default/project_manager/skills/cache/risk/INDEX.md`
-  - Covers: Which claim has to hold, and which doubt has to be settled next. 7 short notes.
-  - Trigger: a ticket or a design entry names one of these: `attribute_driven`, `constraint_based`,
-    `formal_specification`, `model_driven`, `outside_rules`, `risk_driven`, `threat_modelling`.
+  - Trigger: a rule from a law or a contract, a package with an unclear license, a customer who asks which
+    free software is in it, or a piece that adds a role, an outside service or a new place for private data.
+  - Covers: attribute_driven, constraint_based, formal_specification, licenses_of_free_code, model_driven,
+    outside_rules, risk_driven, threat_modelling.
 - `agent_onboarding/default/project_manager/skills/cache/construction/INDEX.md`
-  - Covers: Which small step should shape the design next. 2 short notes.
-  - Trigger: a ticket or a design entry names one of these: `pattern_language`, `test_driven`.
+  - Covers: pattern_language, test_driven.
 - `agent_onboarding/default/project_manager/skills/cache/deployment/INDEX.md`
-  - Covers: What gets released, and what runs it. 3 short notes.
-  - Trigger: a ticket or a design entry names one of these: `micro_frontends`, `microservices`,
-    `modular_monolith`.
+  - Covers: micro_frontends, microservices, modular_monolith.
 - `agent_onboarding/default/project_manager/skills/cache/code/INDEX.md`
-  - Covers: Where a feature's code lives. 1 short note.
-  - Trigger: a ticket or a design entry names `vertical_slices`.
+  - Covers: vertical_slices.
 - `agent_onboarding/default/project_manager/skills/cache/dependencies/INDEX.md`
-  - Covers: What the business rules may depend on. 3 short notes.
-  - Trigger: a ticket or a design entry names one of these: `clean`, `hexagonal`, `onion`.
+  - Covers: clean, hexagonal, onion.
 - `agent_onboarding/default/project_manager/skills/cache/communication/INDEX.md`
-  - Covers: How the parts tell each other things. 1 short note.
-  - Trigger: a ticket or a design entry names `event_driven_architecture`.
+  - Trigger: a ticket adds or changes an event, or adds a reader.
+  - Covers: event_driven_architecture.
 - `agent_onboarding/default/project_manager/skills/cache/processing/INDEX.md`
-  - Covers: How work in steps is divided. 1 short note.
-  - Trigger: a ticket or a design entry names `pipes_and_filters`.
+  - Covers: pipes_and_filters.
 - `agent_onboarding/default/project_manager/skills/cache/extension/INDEX.md`
-  - Covers: Who supplies the extras. 1 short note.
-  - Trigger: a ticket or a design entry names `microkernel`.
+  - Covers: microkernel.
+- `agent_onboarding/default/project_manager/skills/cache/judging/INDEX.md`
+  - Trigger: somebody from outside wants to check the design, or has sent findings.
+  - Covers: outside_review.
 - `agent_onboarding/default/project_manager/skills/cache/storage/INDEX.md`
-  - Covers: Where rules live, and how data is saved and read. 2 short notes.
-  - Trigger: a ticket or a design entry names one of these: `cqrs`, `event_sourcing`.
+  - Covers: cqrs, event_sourcing.
 - `agent_onboarding/default/project_manager/skills/cache/agile/INDEX.md`
-  - Covers: Short rounds, with room to change. 3 "Which one fits?" skills and 5 on single methods, styles or
-    patterns.
-  - Trigger: a question about this comes up, such as several agents with one owner, or which practices to
-    take from XP; or the ticket or the config names one of these: `agile`, `kanban`, `scrum`, `shape_up`,
-    `xp`. Or the whole kind, `agile`.
+  - Trigger: drafts come in faster than one person can check them, or which practices to take.
+  - Covers: 3 "Which one fits?", agile, kanban, scrum, shape_up, xp.
 - `agent_onboarding/default/project_manager/skills/cache/phased/INDEX.md`
-  - Covers: Fixed phases, or a few fixed things. 1 "Which one fits?" skill and 3 on single methods, styles
-    or patterns.
-  - Trigger: a question about this comes up, such as a regulator, a fixed scope or a fixed price; or the
-    ticket or the config names one of these: `hybrid`, `v_model`, `waterfall`. Or the whole kind, `phased`.
+  - Trigger: a regulator, a fixed scope or a fixed price.
+  - Covers: 1 "Which one fits?", hybrid, v_model, waterfall.
 - `agent_onboarding/default/project_manager/skills/cache/risk_first/INDEX.md`
-  - Covers: The biggest doubt first, and whether to build something at all. 2 "Which one fits?" skills and 4
-    on single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as an idea that nobody has tested yet; or the ticket or
-    the config names one of these: `evolutionary`, `iterative_incremental`, `lean_discovery`, `spiral`. Or
-    the whole kind, `risk_first`.
+  - Trigger: an idea that nobody has tested, or whether to build it at all.
+  - Covers: 2 "Which one fits?", evolutionary, iterative_incremental, lean_discovery, spiral.
 - `agent_onboarding/default/project_manager/skills/cache/managing/INDEX.md`
-  - Covers: Who may commit money and people, and what to do when it slips. 4 "Which one fits?" skills and 3
-    on single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as what it costs, a list of risks, a forecast, who may
-    decide, a report, or whether to go on at all; or the owner or the plan names PM2 or PRINCE2.
+  - Trigger: who may decide, who follows a promise to its end, a list of risks, a date that nobody can
+    explain, or whether to go on.
+  - Covers: 4 "Which one fits?", pm2, prince2, project_management.
 - `agent_onboarding/default/project_manager/skills/cache/teams/INDEX.md`
-  - Covers: Several teams at once. 1 "Which one fits?" skill and 2 on single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as several teams on one product, or something that another
-    team or company controls; or the owner or the plan names Nexus, LeSS, SAFe or Team Topologies.
+  - Trigger: several teams on one product, or something that another company controls.
+  - Covers: 1 "Which one fits?", cross_team_coordination, team_topologies.
 - `agent_onboarding/default/project_manager/skills/cache/practices/INDEX.md`
-  - Covers: How code is joined, checked, protected and released, in any cycle. 4 "Which one fits?" skills
-    and 4 on single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as getting a version to people, who agrees to a change, a
-    library to update, a script that somebody runs by hand, a feature flag, a check that passes only
-    sometimes, or proof that a protection holds; or a ticket or a design entry names one of these: `ci_cd`,
-    `release`, `secure_development`, `trunk_based`.
+  - Trigger: getting a version to people, who agrees to it, a test place and what it costs, finished work
+    that waits to land, or proof that a protection holds.
+  - Covers: 4 "Which one fits?", a_place_to_try_it, ci_cd, release, secure_development, trunk_based.
 - `agent_onboarding/default/project_manager/skills/cache/running/INDEX.md`
-  - Covers: Who looks after it once people use it, and what keeps it that way. 1 "Which one fits?" skill and
-    5 on single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as the first go-live, noticing a fault before the
-    customers do, a backup that nobody has put back, a customer's request, handing it over, or switching it
-    off; or a ticket or a design entry names one of these: `did_it_help`, `hand_it_over`,
-    `open_for_the_first_time`, `requests`, `switch_off`.
+  - Trigger: the first go-live, a customer's request, whether it has helped, people who don't use it, how
+    long a store, a payment account or a domain's move takes, a domain that ends, a bill that doubled, an
+    agent at night, handing it over, or switching it off.
+  - Covers: 2 "Which one fits?", a_bill_that_grows, agents_outside_a_session, bring_people_along,
+    did_it_help, hand_it_over, itil, open_for_the_first_time, requests, sre, switch_off, what_runs_out,
+    what_takes_weeks.
 - `agent_onboarding/default/project_manager/skills/cache/incidents/INDEX.md`
-  - Covers: What is hurting people now, and what keeps it from coming back. 3 on single methods, styles or
-    patterns.
-  - Trigger: a ticket or a design entry names one of these: `problem_management`, `repair_wrong_data`,
-    `security_incident`.
+  - Trigger: wrong data to put right, somebody who got in, could get in or saw what they shouldn't, or a
+    fault that keeps coming back.
+  - Covers: problem_management, repair_wrong_data, security_incident.
 - `agent_onboarding/default/project_manager/skills/cache/promises/INDEX.md`
-  - Covers: What people may count on, and what follows when it falls short. 2 "Which one fits?" skills and 2
-    on single methods, styles or patterns.
-  - Trigger: a question about this comes up, such as 99.9% in a contract, a supplier that fails, raises its
-    price or has to deliver something, or a customer who asks for a certificate; or a ticket or a design
-    entry names one of these: `service_levels`, `suppliers`.
+  - Trigger: 99.9% in a contract, a supplier that fails, has to deliver or announces a change, a
+    certificate, SOC 2, a customer's list of security questions, or an old answer that's wrong now.
+  - Covers: 2 "Which one fits?", a_customers_security_questions, service_levels, suppliers.
 - `agent_onboarding/default/project_manager/skills/cache/existing/INDEX.md`
-  - Covers: What to do with what is already there, or with what could be bought. 2 "Which one fits?" skills.
-  - Trigger: a question about this comes up, such as a rewrite, an old system that nobody dares to touch, or
-    a product that does the same.
+  - Trigger: a rewrite, an old system that nobody dares to touch, a product that does the same, which
+    language or framework to take, or something new that everybody talks about.
+  - Covers: 3 "Which one fits?".
+- `agent_onboarding/default/project_manager/skills/cache/access/INDEX.md`
+  - Trigger: a key has leaked, nobody knows who can change one, or somebody who knew them leaves.
+  - Covers: keys_and_secrets.
+- `agent_onboarding/default/project_manager/skills/cache/language_models/INDEX.md`
+  - Trigger: an AI model does part of the work, somebody has to judge its answers, a prompt has to change
+    quickly, or its provider ends it.
+  - Covers: a_language_model_inside, change_the_model, test_a_models_answers.

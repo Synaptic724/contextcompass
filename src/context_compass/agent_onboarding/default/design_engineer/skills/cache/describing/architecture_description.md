@@ -87,7 +87,7 @@ Lockers -> Notices: send a pickup code        (not in design 1.2)
 4. Go through the other claims with the table below.
 5. Compare the names: views, glossary, context docs, code.
 6. Run the checks between the views, or read them through. Report what breaks to the architect. Don't repair a view yourself.
-7. Open a pushback for each real finding that the design entry doesn't name yet. Give its kind, its place in the code, the sentence in the design, and who has to decide.
+7. Report each real finding that the design entry doesn't name yet. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback. Give its kind, its place in the code, the sentence in the design, and who has to decide.
 
 | The design claims | Look at |
 | --- | --- |
@@ -122,7 +122,7 @@ The deeper level fits the level above when all four of these hold. Check the sam
 
 | What you see | What it is | What happens next |
 | --- | --- | --- |
-| A call in the code that the view doesn't draw | A divergence: a shortcut in the code, or a view that is incomplete | The architect decides which. Never add the arrow yourself |
+| A call in the code that the view doesn't draw | A divergence: a shortcut in the code, or a view that is incomplete | When nobody can say which, the architect decides. Never add the arrow yourself |
 | A drawn call that the code never makes | An absence. Harmless if the view only permits the call. A defect if a promise needs it, such as the call to the access log | If a promise needs it, the code gets fixed, not the design |
 | A part or a service in a view that the code doesn't have | Work that isn't built yet, or a proposal described as if it were accepted | Look for the decision. Without one, the architect takes it out |
 | Two views that can't both be true | An inconsistency. It can make a broken promise look kept | The architect decides which one is intended. Then the other view gets fixed, and the code too if it follows the wrong one |
@@ -139,7 +139,7 @@ Signs that the whole description has gone stale:
 ## Watch for
 
 - **A view states an intention. It is never proof that the system behaves that way.** Keep the evidence apart, and link to it.
-- **When the code and the design disagree, first decide which one is wrong.** That is a decision, and it isn't yours. If the code left an accepted intention, the code gets fixed. If the intention has to change, it changes by a decision, and the code follows. Never rewrite the intention to make finished code look right.
+- **When the code and the design disagree, first find out which one is wrong.** When that isn't plain, somebody has to decide it, and that isn't you. If the code left an accepted intention, the code gets fixed. If the intention has to change, it changes by a decision, and the code follows. Never rewrite the intention to make finished code look right.
 - An edit to the design in the same change as the code that it describes. That is how intent gets rewritten to fit the code. Ask who decided it.
 - Agreement that proves nothing. Documents can agree with each other completely and still be wrong about the system.
 - A script that passes. It sees only the rules that someone wrote down and the names that someone kept as data. It can't tell whether a table lists every protected item.

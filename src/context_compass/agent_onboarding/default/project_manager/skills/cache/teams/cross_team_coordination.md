@@ -103,7 +103,7 @@ The owner and the four roles are one team here, however many agents they use. Th
 | The method counts on | Here |
 | --- | --- |
 | One Product Owner who orders the work | The owner, or one person that the owner names. You prepare the order, and bring the choice. When two people set the priorities of one product, get that settled first |
-| People who talk as soon as something comes up | The two developers write to each other on the design ticket, with the failing example. Don't carry messages between them |
+| People who talk as soon as something comes up | The two developers write to each other on the design ticket, with the failing example. Don't carry messages between them. When the other side isn't on our tickets, the architect says what is needed, you put it into a few sentences, and the owner passes them on |
 | A daily look at the combined work | Your look at the open tickets. Ask what ran together since last time, and on which versions |
 | Integration work that comes first | A ticket that repairs the combined result goes before the tickets of a single team |
 | What people remember | The ticket. A worker that stops writes what was proposed, what really ran, what is still open and who can do it. The next one checks what already reached the outside before it tries again |
@@ -132,7 +132,7 @@ Find out which kind of crossing it is. That decides who can settle it.
 | Resource | A supplier's test account, and a slot to use it | The supplier, through the developer who works with it |
 | Release state | A new message may go out only when every reader understands it | Whoever releases, after a check of the running versions and the waiting messages |
 
-Put a record on the design ticket for each crossing:
+Put a record on the design ticket for each crossing, in part 1 under "What another team or company has to deliver". It lives longer than that ticket. When the ticket closes and both real parts haven't passed together yet, move the record to the release ticket:
 
 | Field | Example from a parcel service |
 | --- | --- |

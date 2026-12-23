@@ -30,7 +30,7 @@ What to write down
 - **Paths through data or events.** Two programs that share a database don't call each other, so the lists show both ends and not the way between them. When the order carries a promise, write the path in numbered steps, and say which writes are saved together.
 - **Copies.** Say how many copies of a program run in each environment, when that changes an answer. A lock in one program's memory protects nothing once a second copy runs.
 - **What it's based on.** The revision, what you left out and why, and what the lists can't show. Whatever you leave out can hide something, such as a business rule in a shared folder. Say whether each list is complete, or nobody knows what a missing line means.
-- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, and so does the list of who writes which data.
+- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, in its guide's twelve fields, and so does the list of who writes which data.
 - **No more than that.** For a small system, all of this fits on one page. Draw a picture only when the relationships are hard to follow in a table.
 
 In which words
@@ -102,6 +102,7 @@ Then open
 - `subjects/compare_code_with_a_design.md` to hold the lists against the design entries.
 - `cache/describing/c4.md` when the doc uses C4, or when you can't tell a running program from a part.
 - `cache/describing/structural_and_behavioral_views.md` when a path needs its order written out.
-- `cache/describing/design_models_and_patches.md` to write the patch before the next change.
+- `working/turn_a_plan_into_a_patch.md` to write the patch before the next change.
+- `subjects/describe_how_to_use_a_part.md` and `subjects/describe_the_tests.md` for those two.
 - `cache/describing/which_one_fits_an_unknown_structure.md` when nobody has named the structure, or only a folder's name suggests one.
 - The pattern's own skill, such as `cache/deployment/modular_monolith.md`, before you write its name.

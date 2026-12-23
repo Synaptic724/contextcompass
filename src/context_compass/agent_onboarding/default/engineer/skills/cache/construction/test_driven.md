@@ -189,7 +189,7 @@ The architect has the first nine in the same words.
 
 - **Break the code on purpose.** Swap `<=` and `<`, or put the old fixed value back. If no test fails, the tests are blind there.
 - **Take a limit from both sides, and in both orders.** Two reservations may touch: one ends as the next begins. Test a new one right after an old one, and a new one right before an old one. One order alone misses half of the mistakes.
-- **Build cases that sit on the limit.** A property test (one general rule, many generated cases) can miss it, unless you generate cases right at the limit. A covered line doesn't show it either.
+- **Build cases that sit on the limit.** A property test (one general rule, many generated cases) can miss it, unless you generate cases right at the limit (`cache/construction/tests_that_make_up_cases.md`). A covered line doesn't show it either.
 - **Start from a known state, and read back over a new connection.** If the data was already there, code that writes nothing can pass.
 - **Check a refusal twice:** the reply, and that the earlier data is unchanged. Close every other way out in the test data, or the code will rightly say yes.
 - **Break one rule at a time.** Two independent rules need two cases, each with everything else free.

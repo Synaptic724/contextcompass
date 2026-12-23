@@ -12,7 +12,7 @@ Use it when
 
 **Never tell a law or a standard from memory.** What you remember can be an old edition, and it sounds as sure as the right one. This skill doesn't say what any of them asks for, either. When the owner asks "what do we have to do?", answer:
 
-"I can't tell you what the law asks for. I can list which data we keep, who sees it and where it goes. With that list, somebody qualified can say which texts count. Until then, I protect it like any private data. Once we have a text, I turn each rule in it into a promise that we can check."
+"I can't tell you what the law asks for. I can list which data we keep, who sees it and where it goes. With that list, somebody qualified can say which texts count: a lawyer, and for data about people also your country's data protection authority. Until then, I protect it like any private data. Once we have a text, I turn each rule in it into a promise that we can check."
 
 The **trail** leads from a rule to its proof: rule, part, check, and result with its version. Professionals call it traceability, and the table a traceability matrix.
 
@@ -140,6 +140,7 @@ A parcel service takes a photo at each delivery. A large shop signs a contract, 
 
 ## Then open
 - `cache/promises/which_one_fits_certification.md` when somebody asks for a certificate
+- `cache/judging/outside_review.md` when somebody from outside looks at the design
 - `cache/phased/which_one_fits_regulated_or_fixed_scope_delivery.md` when an outside approval shapes the work
 - `subjects/security.md` to protect the data, and to decide who has to look
 - `cache/data/deleting_personal_data.md` when a rule is about deleting

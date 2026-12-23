@@ -12,6 +12,7 @@ Use it when
 ## Don't use it when
 - Only the new version is at fault, and the data is whole. Go back to the old version (`cache/practices/release.md`).
 - Only some records are wrong. A backup would also wipe out everything that was right since then. Repair those records (`cache/incidents/repair_wrong_data.md`).
+- Only one customer needs old data back, and others share the database. Copy theirs out of the backup (`cache/access/many_customers_in_one_system.md`).
 
 ## What it looks like in code
 A rehearsal gives two numbers. Here is one at a cinema that sells its seats online:
@@ -83,12 +84,20 @@ The architect works by the same rules in the same words, except for number 6.
 | 7. **A backup counts once somebody has put it back.** | It can be built wrong, or fail on the day. Reading the script finds the first at best | The first rehearsal is the real loss |
 
 ## Steps
+Set up the copies
+
+- **How often** follows from how much may be lost. The time until the copy has arrived counts too. For minutes, the database's log is copied all the time (point-in-time recovery). PostgreSQL sends only full pieces of it, so set `archive_timeout` too.
+- **With the database's own tool.** A file that is copied while somebody writes can be half old, half new. Check whether the rights and the settings are in it.
+- **Three copies, on two kinds of storage, one of them elsewhere.** A second database that follows the first isn't one: it repeats every deletion.
+- **Whoever runs the live system can't delete all of them.** Some services delete the copies together with the database. Keep the key that opens them elsewhere too.
+- **Kept by age, and for longer than a mistake can go unnoticed.** With a fixed number, bad copies push out the last good one.
+
 Rehearse it
 
 One developer does it, and another agent watches and keeps the times. Whoever built it is the least likely to see its gaps.
 
 1. Take both limits from the design: how long it may be gone, and how much may be lost. If they're missing, ask the architect.
-2. Use a test system that can't reach anybody. Put stand-ins in place of the mail and payment providers, and let them count what arrives.
+2. Use a test system that can't reach anybody (`cache/practices/a_place_to_try_it.md`). Put stand-ins in place of the mail and payment providers, and let them count what arrives.
 3. Make a backup while a refund and a reminder are still open. Then let both go out, place a few more orders, and take a right away from one user. Now take the database away, and write down the time.
 4. Put the backup back by the steps in "Running It" (`src_architecture.md`), and note where they're wrong.
 5. Order as a test customer, and look at the saved order. Write down the time, and add what noticing and deciding would take.
@@ -103,7 +112,7 @@ It's an incident, so `team/incident_loop.md` says whose turn it is. Putting a ba
 
 1. Switch off everything that sends, pays or runs by the clock, before the data comes back.
 2. Save what the restore will wipe out, even when it's damaged.
-3. Put the backup back. Set every open row to "ask first". Find the newest record.
+3. Put the backup back. Set every open row to "ask first". Raise every counter for new numbers well above the last one that anybody has seen, or two orders get the same number. Find the newest record.
 4. Compare the rights with today's list.
 5. List what is missing, orders and refunds. Compare with records outside, such as the payment provider's list and the log of confirmation mails. Start some time before the backup, so that a hole in it shows too. Block the seats that those orders hold.
 6. Let people order. Follow the first real order until it's saved and seen.

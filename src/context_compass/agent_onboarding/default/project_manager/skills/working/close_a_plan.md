@@ -12,9 +12,10 @@ Steps
 3. Check that every pushback and decision is settled, and written where it belongs. What changes a promise belongs in the design.
 4. Check that nothing still says "not built yet" by mistake, and that finished patches are in `completed/`.
 5. Give everything that is left over a ticket, and somebody who has it.
-6. Hold what was promised against what came. Say who looks whether it really helped, and when: a person who stays, with the day in their own calendar, and the number from before. Ask the architect whether the design is still right, now that the plan is finished.
+6. Hold what was promised against what came. Say who looks whether it really helped, and when: a person who stays, with the day in their own calendar, and the number from before (`cache/running/did_it_help.md`). Ask the architect whether the design is still right, now that the plan is finished.
 7. Look back (`subjects/learn_from_a_finished_plan.md`). What went wrong more than once, and which file should change so that it doesn't happen again? The project's own files get changed by whoever keeps them. A file that Context Compass ships is the owner's: write a proposal on a ticket. The plan can close once that ticket is there.
-8. Take the plan off the schedule, and bring your two comments on the boards up to date. When people use the result, the service ticket says who looks after it from now on. They have to know, and agree.
+8. Ask each agent what it knows that stands nowhere yet, and have it written where the next one will look. Nobody may have uncommitted changes left. Settle with the owner who stays. The others mark their own comment as gone, and their sessions get closed.
+9. Take the plan off the schedule, and bring your two comments on the boards up to date. When people use the result, the service ticket says who looks after it from now on (`subjects/look_after_a_live_service.md`). They have to know, and agree. When nobody can be named, open `cache/running/which_one_fits_who_looks_after_it.md`.
 
 Write down
 - The close-out ticket.
@@ -24,9 +25,3 @@ Stop when
 
 Done when
 - Nothing is left that only you remember.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

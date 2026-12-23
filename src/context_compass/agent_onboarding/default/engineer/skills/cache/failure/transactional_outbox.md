@@ -149,7 +149,9 @@ Hand over
 
 ## Then open
 - `cache/failure/idempotency_keys.md` for receivers that recognize a repeat
+- `cache/storage/two_changes_at_once.md` when several workers take rows from the same table
 - `cache/failure/retries.md` for the attempts of the relay
+- `cache/failure/mail_that_arrives.md` when what goes out is a mail
 - `cache/failure/dead_letters.md` for rows that were set aside
 - `cache/failure/publish_and_subscribe.md` when several receivers need the same event
 - `cache/failure/choreographed_sagas.md` when the receivers answer with events of their own

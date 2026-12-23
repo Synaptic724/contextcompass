@@ -146,4 +146,5 @@ The design fixes that this relation is deferred, and for how long. The form, the
 - `cache/storage/identity_map.md`: a deferred load can reach an object that is being edited.
 - `cache/storage/data_mapper.md`: the mapper arranges the deferred load.
 - `cache/storage/which_one_fits_separate_reads_and_writes.md`: the list wants a shape of its own.
+- `cache/slow_or_stuck/slow_queries.md`: only one query is left, and that one is slow.
 - `cache/objects/proxy.md`: the stand-in also controls access or calls another system.

@@ -6,14 +6,14 @@ Purpose
 Use it when
 - Two or more threads use the same value in memory, and at least one of them changes it.
 - A count is sometimes one too low, or the last item gets sold twice, and nobody can make it happen again.
-- You turn off the GIL (the lock that Python itself puts around running code), or somebody says that the GIL protects a value.
+- Somebody says that the GIL (the lock that Python itself puts around running code) protects a value.
 - You're about to write `self.count += 1` or `if key not in self.cache:` in an object that threads share.
 
 Don't use it when
 - Nothing that the threads share ever changes. Hand each thread its input, and put the results together after all of them have ended. That's the plain way, and it needs no guard.
 - The value is in a database, or a second process changes it too. A lock in memory reaches only its own process. Open `subjects/rules_that_must_never_break.md`.
 - The work is `asyncio` tasks that wait side by side in one thread. Open `cache/concurrency/task_scopes.md`.
-- You want to know what Python without the GIL still guarantees, such as for a single call on a shared list. That isn't covered here. Nothing below counts on the GIL, and your code shouldn't either. Guard the value.
+- You want to run it on Python without the GIL, or to know what that still guarantees for a single call. Open `cache/concurrency/python_without_the_gil.md`. Nothing below counts on the GIL, and your code shouldn't either. Guard the value.
 
 What it looks like in code
 - Take the first way that fits:
@@ -91,7 +91,7 @@ def test_two_buyers_want_the_last_lamp() -> None:
 ```
 
 - Take the lock out once. Then put it around the change alone. The test has to fail both times.
-- The test pauses inside the check. It doesn't force the case where the lock is let go between the check and the change. Read the code for that: both stand in one `with` block.
+- The test pauses inside the check. It doesn't force the case where the lock is let go between the check and the change. The shaken test in `cache/concurrency/test_threaded_code.md` finds that one too, with the GIL and without it.
 - Check the answers and what's left. Two buyers can hear yes while the count looks right.
 - Test each fact of the rule alone, such as two orders that share only one item.
 - When something is created on its first use, let four threads meet at a `Barrier` before the first call. All four have to get the same object.
@@ -106,7 +106,7 @@ What a break looks like
 
 When to push back
 - **The design lets callers ask first and act later.** Show the test with the forced order. Propose one operation that decides, acts and says how it went.
-- **Two parts hold the facts of one rule, each with its own lock.** Show the order that breaks it. The architect says which part takes the whole step. Taking both locks at once isn't covered here.
+- **Two parts hold the facts of one rule, each with its own lock.** Show the order that breaks it. The architect says which part takes the whole step. When a step really has to take both locks, open `cache/concurrency/several_locks.md`.
 - **The service runs as several processes.** Show the setting. The rule needs a guard where the value is saved.
 - **The lock keeps people waiting.** Bring waits measured under the expected load.
 

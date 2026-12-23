@@ -84,7 +84,7 @@ Where things live:
 | The numbered requirements | Sections 1 and 2 of the HLD, with a version of their own. The architect writes them |
 | The gate plan, and the log of changes | The plan ticket |
 | Each gate | A decision ticket, with its evidence |
-| The links from requirement to check, and the results | `tests_components.md`, which the design engineer keeps |
+| The links from requirement to check, and the results | `tests_architecture.md`, which the design engineer keeps |
 
 ### Plan
 
@@ -199,7 +199,7 @@ Write each ticket as an assignment against one version:
 ### Look
 
 1. Start with what waits for a review or an answer. That queue sets the date.
-2. Run the trace check. The **trace** is the set of links from each requirement to its part, its checks and their results. The design engineer keeps it in `tests_components.md`.
+2. Run the trace check. The **trace** is the set of links from each requirement to its part, its checks and their results. The design engineer keeps it in `tests_architecture.md`.
 3. Compare each outside dependency with the plan. One that has slack today joins the critical path when it slips far enough.
 4. Report five things:
    - what is finished, against the plan

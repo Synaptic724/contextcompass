@@ -31,6 +31,6 @@ labels: ["cc-health-check"]
 
 - [ ] Every claim in the sample was checked by opening the code
 - [ ] The indexes and the graph are up to date
-- [ ] Each part still matches its design, or the design already says where it doesn't, or there is a pushback ticket
+- [ ] Each part still matches its design, or the design already says where it doesn't, or there is a ticket for it
 - [ ] No private details are in any document
 - [ ] There is a ticket for each thing that was wrong: <links>

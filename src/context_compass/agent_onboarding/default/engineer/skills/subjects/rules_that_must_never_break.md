@@ -139,8 +139,10 @@ Done when
 - The tests for two at once, a repeat and a crash pass on the real database.
 
 Then open
+- `cache/storage/two_changes_at_once.md`: what your database really does, and how it refuses
 - `cache/failure/idempotency_keys.md`: when a repeat can do harm
 - `cache/failure/transactional_outbox.md`: when a change has to reach another part
+- `cache/data/copies_that_meet_again.md`: when a device saves without a connection
 - `cache/storage/functional_core.md`: to keep deciding apart from saving
 - `cache/risk/formal_specification.md`: when there are more orders than you can test
 - `subjects/what_happens_when_it_fails.md`: for lost replies and outside services

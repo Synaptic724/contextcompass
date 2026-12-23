@@ -245,6 +245,7 @@ A parcel service has one website. Customers change a delivery on their phones. D
 - `cache/contracts/api_design.md` for the server interface that several versions use at the same time
 - `cache/data/schema_evolution.md` when a contract has to grow and shrink
 - `cache/screens/screen_patterns.md` for the inside of one part
+- `cache/screens/built_from_components.md` for where the pages of one part are put together
 - `cache/failure/resilience.md` for limits on waiting, and for fallbacks
 - `subjects/security.md` when a part handles sensitive data
 - `subjects/record_a_decision.md` when the choice is made

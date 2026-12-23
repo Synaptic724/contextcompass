@@ -157,3 +157,4 @@ Bring the proof, and propose something:
 - `cache/failure/rate_limiting.md`: work can wait, but the provider has a limit
 - `cache/failure/load_shedding.md`: work can't wait, and you have to refuse some
 - `cache/failure/transactional_outbox.md`: the items are messages that follow a save
+- `cache/slow_or_stuck/memory_that_grows.md`: every queue has its limit, and the memory still grows

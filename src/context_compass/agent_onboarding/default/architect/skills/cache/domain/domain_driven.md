@@ -163,7 +163,7 @@ You come back to these as you learn. The order is for the first time through.
 13. Let a developer try the core model in code early, and let what they find change it. Pass on the owner's sentences and examples, and not only the rules. A model that's just handed over loses what the talks taught.
 
 When there's code already, and several things are wrong at once, put the work in this order:
-1. Stop the harm that's happening now, with the smallest change: take a private field out of a message, or add a version check or a constraint. Don't wait for the redesign.
+1. Stop the harm that's happening now. That's an incident (`team/incident_loop.md`), and it takes the smallest change: take a private field out of a message, or add a version check or a constraint. Don't wait for the redesign.
 2. Draw the map as it is, and agree the words. It's cheap, and you can't split a model before people agree on what its words mean.
 3. Give each rule one place and a test, and send every way in through it.
 4. Stop the spread: put a translation around each outside model.

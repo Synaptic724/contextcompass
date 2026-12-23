@@ -7,7 +7,20 @@ Use it when
 - The config, a design entry or a ticket names more than one method, structure or pattern
 - Two skills want different things
 
-**Nobody reads all of them.** The design entry already says what must stay true. A method only tells you how to get there. So open the ones whose question your piece touches: one or two for most pieces, and never more than three. When a piece seems to need more, it's too big. Ask the project manager to cut it.
+**For one piece of work, nobody reads all of them.** The design entry already says what must stay true. A method only tells you how to get there. So open the ones whose question your piece touches: one or two for most pieces, and seldom more than three. When a piece seems to need more, it's often too big. Ask the project manager whether it can be cut.
+
+## Look wide, choose, go deep
+
+While a design is worked out, it's the other way around. The architect needs to see everything before anybody can choose:
+
+1. **Look.** For every question that the config leaves open, and that this system really has, open the category's `INDEX.md`, and then its "Which one fits?". Now you know what there is, and where each one works best.
+2. **Choose.** Where the plain way settles a question, say so, and offer nothing more. For the others, show the owner two or three that fit, with the plain way beside them, what each one costs, and your recommendation. The owner picks. Everything else closes again.
+3. **Go deep.** Open the whole design version of everything that was chosen, also when that's more than three. From here on, you design by their rules. Each one names at its end what it works with, and that opens the next ones.
+4. **Hand it on.** What was chosen stands in the design entry, with its category, and the project manager copies it to the ticket. That opens the coding version for the developer, the docs version for the design engineer, and the planning version for the project manager.
+
+A name that is `locked` skips the first two steps. For the development cycle, the project manager goes the same way.
+
+## Who decides what
 
 Each category answers one question. That's why methods from different categories can be on at the same time.
 
@@ -47,6 +60,11 @@ Patterns, such as a repository or a retry, work inside these. The developer choo
 | `domain_driven` and `functional` | The object says whether it may change. A pure function says whether the change fits. One operation saves it |
 | `contract_first` and `component_based` | The contract is complete first. Then the part behind it can be swapped |
 | `domain_driven` and `test_driven` | Identity, ownership and what is saved together are settled with the architect. The tests shape the rest |
+| `hexagonal`, `onion` and `clean` | They answer one question, and the same code can satisfy all three. Use the name whose words make the disputed decision visible |
+| `event_sourcing` and `cqrs` | Two decisions: what the truth is, and what people read from. Each works alone. Together they bring the duties of both |
+| `event_sourcing` and a duty to delete | Settle it before the first event is saved |
+| `microservices` and one save | What has to hold at the same moment stays in one service. Two that share a table can't be released apart |
+| `microservices` and one team | Modules in one program, until one part has a need that was measured, or a hard requirement from outside |
 | `event_driven_architecture` and direct calls | The part that owns the data decides by request. What it has saved tells the others. One piece of work gets started in one way only |
 
 **One action is saved once,** whatever the methods are called. Two operations that each save are two actions, and the design has to allow what people see in between.
@@ -55,7 +73,8 @@ Patterns, such as a repository or a retry, work inside these. The developer choo
 
 | You are | Open |
 | --- | --- |
+| Working out a design | "Which one fits?" for every open question, then the whole design version of everything that was chosen |
 | Planning a piece | "Rules" and "Steps" of the one to three that it touches |
 | Checking a plan | "Rules" and "What to look for in a plan" of the same ones |
 | Making a small fix | Only the one that the broken line comes from |
-| Back after a compaction | Only what the ticket in your hand needs |
+| Back after a compaction | Everything from your start again, then the documents that your ticket names, and the methods by the row above that you were in |

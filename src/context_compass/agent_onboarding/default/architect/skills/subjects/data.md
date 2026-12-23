@@ -22,12 +22,12 @@ Ask first
 | What is still the same thing after it moves, is renamed or changes hands? | What identifies it |
 | Can there be none? How would you notice that you don't know? | Whether an empty list may mean "none" |
 | What will somebody ask about the past? | Which facts keep history. What wasn't saved is gone |
-| Whose local time counts? When the clocks change, does "24 hours before" mean 24 hours, or the same time the day before? | Which moment is meant |
+| Whose local time counts, also after the clocks change? | Which moment is meant (`cache/data/times_and_time_zones.md`) |
 | How long is it kept, and what has to be deleted one day? | What happens to everything that points at it |
 | Which broken rule would do real harm? Is it about two rows, a range of time or a count? | Which rules need more than a check on one row |
 | Is every combination allowed, or only some? | Whether a fact about three things can be split into pairs. "Ali teaches math" and "Ali teaches ninth grade" don't say that Ali teaches math in ninth grade |
 | Who is right when two answers differ? | The authority for each fact. It can be another system |
-| Is each line rounded, or only the total? Which way does half a cent go? | Which total is right |
+| Which amount was agreed, and where is it rounded? | Which total is right (`cache/data/money_and_currencies.md`) |
 
 What it costs
 - Time from somebody who knows what the facts mean, before the first screen works.

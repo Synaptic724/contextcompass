@@ -93,5 +93,7 @@ Then open
 - `cache/storage/event_sourcing.md` when the detail would stand in events.
 - `cache/running/recovery.md` for backups, and for what a restore has to do.
 - `cache/promises/suppliers.md` when a supplier gets any of it.
+- `cache/language_models/what_it_remembers.md` when an assistant remembers something about people.
+- `cache/language_models/answers_from_your_own_documents.md` when a search index holds files about people.
 - `cache/risk/outside_rules.md` when a law or a contract is behind it.
 - `subjects/data.md` for everything else that a stored fact needs.

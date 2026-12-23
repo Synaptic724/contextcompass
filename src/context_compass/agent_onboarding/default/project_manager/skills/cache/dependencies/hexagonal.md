@@ -10,4 +10,4 @@ What it changes in cutting, ordering and starting the work
 - A new adapter (the code behind a port) disturbs nobody while the port stays the same. Make it its own ticket. For storage or a provider, it's done when it passes the port's contract tests, plus a race test for each promise about simultaneous requests.
 - A new, changed or removed port is a design change. Send it to the architect first. Then count every adapter of that port as part of the work.
 - Start with one thin path, from the real entry point to the real storage.
-- In old code, stop new breaks first. Then fix what can hurt someone now.
+- In old code, fix what can hurt someone now first. Then stop new breaks.

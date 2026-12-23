@@ -21,7 +21,7 @@ When nobody can be named, hold back the part that needs somebody. The rest can o
 These sound like an answer, and aren't one:
 - **"The plan is closed."** Closing the work and answering for the result are two decisions.
 - **"We open it step by step."** That says who gets the new version first. One team can do every step of it.
-- **"An agent watches it."** It looks only while its session is open. It can't hold a contract, or accept a risk for the owner.
+- **"An agent watches it."** It looks only while its session is open. It can't hold a contract, or accept a risk for the owner. What can run without a session is in `cache/running/agents_outside_a_session.md`, for the project manager and for the developer.
 
 ## Ask first
 

@@ -14,6 +14,7 @@
 ```text
 <!-- cc-board: AGENT_NAME -->
 **AGENT_NAME** | project_manager | active | last checked 2026-01-31 14:05, next look 2026-01-31 18:00
+- #<ticket> started <day and time>, <your own turn on it>
 
 **Ready to start**
 - #<ticket> for <role, or agent>

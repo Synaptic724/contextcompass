@@ -5,7 +5,7 @@ Purpose
 
 Use it when
 - Two places show different numbers under one name, and each is right in its own way.
-- The owner wants one report over several parts, such as orders, stock and working hours.
+- A report over several parts is agreed, and somebody has to say what each number in it counts.
 - Somebody will decide something by a number: a bonus, a target, whether a change helped.
 
 Don't use it when
@@ -86,6 +86,8 @@ Done when
 Then open
 - `subjects/business_rules_and_words.md` when the word means two things in other places too.
 - `cache/storage/which_one_fits_separate_reads_and_writes.md` when reports slow the work down.
+- `cache/data/which_one_fits_one_report_from_several_systems.md` when the numbers come from several systems.
 - `cache/storage/which_one_fits_history_or_current_state.md` when people keep asking what was known at a past date.
 - `subjects/goals_that_can_be_checked.md` when the number is a goal.
 - `cache/promises/service_levels.md` when it's promised to somebody.
+- `cache/data/money_and_currencies.md` when it adds up amounts, above all in several currencies.

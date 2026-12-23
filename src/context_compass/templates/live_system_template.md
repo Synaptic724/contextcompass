@@ -23,7 +23,7 @@ When something does harm, and the owner hasn't answered for <minutes>, the devel
 | <switch a part off> | |
 | <go back to the version before, when that one can read today's data> | |
 
-Claude Code asks, or stops, before it changes a live system, and this file doesn't change that. So the owner also allows the command for each step in Claude Code's own settings, and somebody tries it once by day. A step without a day doesn't count at night. Agents never change those settings themselves.
+Claude Code asks, or stops, before it changes a live system, and this file doesn't change that. So the owner also allows the command for each step in Claude Code's own settings, and somebody tries it once by day. The steps are in `agent_onboarding/default/general/skills/team/help_with_the_app.md`. A step without a day doesn't count at night. Agents never change those settings themselves.
 
 Each step goes on the incident ticket, and the owner looks at it within a day.
 

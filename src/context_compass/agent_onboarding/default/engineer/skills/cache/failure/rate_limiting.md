@@ -12,6 +12,7 @@ Use it when
 
 ## Don't use it when
 - You want to limit how much is in progress. That's a concurrency limit, and a share of permits does it.
+- You want to limit what it costs, and not how fast it goes: `cache/running/a_bill_that_grows.md`.
 - There is one sender, and a fixed pace meets the quota and the deadlines. Send one item every so often. That needs no saved tokens and no coordination.
 - More work arrives than the allowance lets through, for good. A limiter then only moves the problem into a line that keeps growing. Tell the architect.
 
@@ -133,7 +134,7 @@ So a bucket with the numbers of the contract can break a limit of 8 in any secon
 ## Watch for
 - The age that counts. Measure it from the original due time of the oldest work that is due and not finished. Include work that is claimed, put off or unknown. Count future work separately.
 - An allowance that slow calls never reach. The number of workers is then the real limit.
-- Limits for each caller of your service. They need a reliable way to know who is calling, and a rule for how long counters are kept.
+- Limits for each caller of your service, or for each customer in a system that they share (`cache/access/many_customers_in_one_system.md`). They need a reliable way to know who is calling, and a rule for how long counters are kept.
 - Two limits for the same thing. When there are fewer senders, or the contract changes, take one away.
 
 ## Done when

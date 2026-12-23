@@ -79,3 +79,4 @@ A small team often needs no more than this: one good measure close to the user, 
 - `cache/promises/suppliers.md` when the promise rests on another company.
 - `cache/running/monitoring.md` for a check that tells a person when a case goes wrong.
 - `subjects/keep_work_flowing.md` for the rule that puts repairs first.
+- `cache/running/sre.md` when the owner wants an error budget that can hold a feature.

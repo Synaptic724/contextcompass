@@ -4,7 +4,7 @@ Purpose
 - Find out which proof the other side really needs, before anybody promises a certificate.
 
 Use it when
-- A customer's purchasing department asks whether we're certified.
+- A customer won't sign without a certificate, or the owner asks whether one would pay. When they only ask or send a list, `cache/promises/a_customers_security_questions.md` (project manager) comes first.
 - Somebody says "certified by spring", or a contract names a standard.
 - One customer after the other wants to check how the service is run.
 - The same conflict over risk or money keeps coming back, and nobody may settle it.
@@ -17,7 +17,7 @@ The options
 - **Get that certified.** An independent body examines it, and confirms it in writing for the services and the time that the certificate names.
 - **Let a board decide about risks.** COBIT 2019 is a framework for this. The leaders of an organization choose goals, set limits for risk and money, and see whether managers act on them. It answers "who decides?". With a single owner, that's already settled.
 
-If the customer names another standard, the questions below stay the same. What that standard asks for stands only in its own text.
+If the customer names another standard, the questions below stay the same. What that standard asks for stands only in its own text. What SOC 2 and ISO/IEC 27001 show, and what they don't, is in the project manager's `cache/promises/a_customers_security_questions.md`.
 
 Ask first
 

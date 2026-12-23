@@ -93,6 +93,8 @@ A claim is the write lock for a ticket.
    With a team on, whoever opens a ticket for somebody else needs no claim: the first
    line names that agent from the start. Cards and the promotion stamp aren't used
    either. What the next agent needs stands in the parts of the ticket.
+   When a closed ticket turns out to say something wrong, claim it, correct that
+   sentence with your name and the day, and release it.
 5. Post `break` against a claim, with the reason, only when its holder is
    `departed` or stale (see Presence), or the owner tells you to. Then claim
    normally. With a team on, the project manager may do this too, once it has asked

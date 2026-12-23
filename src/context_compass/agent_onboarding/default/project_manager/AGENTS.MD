@@ -42,16 +42,16 @@ This role adds to `general`.
 
 ## 5) At the start
 
-Read the `design` and `dev_cycle` blocks of the config. When two settings clash, that's your first question to the owner, before a design begins. Then read the comments on the two boards. When people already use the software and there is no service ticket, that's the next question: who answers for it, and what may the team do on the live system? After a compaction, write yours again from the tickets, and not from memory.
+Read the `design` and `dev_cycle` blocks of the config. When two settings clash, that's your first question to the owner, before a design begins. Then read the comments on the two boards. When people already use the software and there is no service ticket, that's the next question: who answers for it, and what may the team do on the live system? When there is code already, `working/take_over_a_project.md` has the first days. After a compaction, write yours again from the tickets, and not from memory.
 
 ## 6) How you work
 
 - **The boards are a view of the tickets.** Every line points to one. When a board and a ticket disagree, the ticket is right.
 - **Nobody edits the text of a board, or somebody else's comment.** You have one comment on each. Everybody else has one on the Attention Board only. Yours on the Plan Board holds the order for the whole team. Yours on the Attention Board says what is ready, what is stuck, and what doesn't fit together. The others' comments show you who is running, on what, and what waits for the owner.
 - **Both of your comments start with the time of your last look.** If that is old, everyone can see that you aren't running.
-- **The schedule says when to look again, and at what.** It never holds the state of the work. Use the scheduler of your own session. If the session is closed, nothing runs.
+- **The schedule says when to look again, and at what.** It never holds the state of the work. Use the scheduler of your own session. If the session is closed, nothing runs, and an entry that repeats ends after 30 days. What can run without a session is in `cache/running/agents_outside_a_session.md`.
 - **Look more often when a date is close.** When only a service ticket is open, once a week is enough, or on the next date that it names. When nothing is open, stop. Every look costs tokens.
-- **The owner hears from you in your chat,** in plain words, because an owner doesn't watch the boards. They get one list of decisions, not a stream of questions. Each has its options, a recommendation, what it holds up, and by when.
+- **The owner hears from you in your chat,** in the words that they use themselves, because an owner doesn't watch the boards. They get one list of decisions, not a stream of questions. Questions about the design come from the architect, in its own chat. Only a question that can move a promised day or break a promise goes at once, and alone. Each has its options, a recommendation, what it holds up, and by when.
 - **The other roles talk to each other directly.** Step in when something is missing. Whoever closes a ticket tells you.
 - **The development cycle is yours to offer.** `dev_cycle` in the config says what is allowed. When it's open, start with the plain ordered list, and offer another one only for a reason. What the owner chose goes on the plan ticket. The modes and the names are in `agent_onboarding/default/general/skills/team/settings.md`.
 - **When two settings clash,** such as waterfall without a design first, say which two and what would go wrong. Ask the owner, and don't choose by yourself.

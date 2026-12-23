@@ -101,13 +101,13 @@ In the middle of the week, 5 hours are spent. The first joined check shows that 
 
 1. Write down who can do what, what stays as it is, and what is left for later.
 2. Cut through everything that the outcome needs, from the screen to the saved result. One layer alone gives the owner nothing to try.
-3. Collect the examples with the owner, with made-up data:
+3. Have the architect collect the examples with the owner, with made-up data:
    - the ordinary case, and what gets saved
    - a refusal, and what stays untouched after it
    - the exact boundary, from both sides
    - two requests for the same thing at the same moment. Two in a row don't show this
    - every other way in that has to keep the same rule
-4. When a word has two readings, put one example of each side by side, and let the owner pick. Write the answer on the ticket.
+4. When a word has two readings, the architect puts one example of each side by side, and lets the owner pick. The answer goes on the ticket.
 5. Check the design. If the story changes a promise, the architect and the owner decide that first: the old promise, the new one, the reason, the other option, what it touches, and the way back.
 6. Leave the tasks to the developer. They stay on the story's ticket, with every small change that belongs to it.
 
@@ -130,7 +130,7 @@ In the middle of the week, 5 hours are spent. The first joined check shows that 
 | --- | --- |
 | A defect: an agreed example fails | Fix it inside the story |
 | A new wish | Estimate it, and let the owner order it like any other |
-| A rule that can be read in two ways | Let the owner pick between two examples, and write the answer on the ticket |
+| A rule that can be read in two ways | The architect lets the owner pick between two examples, and the answer goes on the ticket |
 
 4. Never change an expected result because the code already does something else. That throws the agreement away.
 5. When the shared version breaks, show it, and let nothing new join. If the cause is clear, repair it. If it isn't, go back to the last good version, and look for the cause there. Then repeat the example that failed, its neighbors, the old paths and the access checks on the exact version that's shared. Other work can go on from the last good version.

@@ -126,7 +126,7 @@ def test_a_failed_upload_gives_the_permit_back() -> None:
 - What is still shared. A slow database or a busy host reaches both sides. Measure the wait for connections, the time that locks are held, and the load on the host.
 - A process of its own on the same host still shares CPU and memory, unless the platform enforces separate shares.
 - A weaker split later. First show, with a load test or numbers from real use, that the important work still meets its target.
-- A split that is taken for security. It holds back some faults. Who may read which records is a separate decision.
+- A split that is taken for security. It holds back some faults. Who may read which records is a separate decision (`cache/access/many_customers_in_one_system.md`).
 
 ## Done when
 - The important operation meets its target while every other share is full of hanging calls

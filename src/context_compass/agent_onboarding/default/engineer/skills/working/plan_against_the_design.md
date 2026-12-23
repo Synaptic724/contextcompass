@@ -10,29 +10,25 @@ Open first
 - **Your guardrails:** the design entries on the ticket, what their line "Details" points to, and the part's entry in `tests_components_design.md`. They say what must stay true.
 - **What you can build on:** the context docs of your own part, and of every part that yours will use. They say what is there now, and how to use it. When they don't say that, send the design engineer a docs request, and go by the code until it's answered.
 - Then the code that you'll change, whole. For a part that you only use, its public way in is enough.
-- The coding version of the methods whose question this piece touches. One or two are usual, and three is the most. For a small fix, only the one that the broken line comes from.
+- The pages on your list whose trigger fits the ticket, and the coding version of the methods whose question this piece touches. Open them before you write part 2, because they say what belongs in it, such as the endings of a new call. One or two are usual, and more than three are rare. For a small fix, only the one that the broken line comes from.
 
 Steps
 1. Write what has to stay true, in your own words. It comes from the design entry. Where there is none, it comes from the context docs and the tests.
 2. Read the code you'll change, whole. When a file says that it's generated, plan the change in its source, and not in the file (`cache/risk/model_driven.md`).
-3. Say what will change, in which files, and which line of the design it serves. Name each part that yours will use, and what you rely on there. Say too what the context docs will have to say differently, or "nothing". Code that carries out a recorded decision names the decision's number in its docstring, above all when it looks odd without it. Otherwise the next agent tidies it away.
-4. Say how we'll know that it works: a test that fails today.
-5. Look for open tickets that list the same files, and for those that change a part that yours uses. Read their patch. Until that ticket is finished, the context docs describe the old behavior, and the patch says what will be true.
-6. Write down what the design doesn't say. Plan the rest to the end, mark what waits for the answer, and leave the question to the architect.
-7. Look at whether the code already keeps the design. A plain slip in the lines that you change anyway goes along: name it here, and in the hand-over. Anything else is a pushback (`working/push_back_on_a_design.md`).
+3. Find who relies on what you change: callers, tests, other programs, build files, and guides that show it. They belong to your scope, however many files they are in. Search for its name, and for the text that it writes or prints. When a list gets one more value, search for a value that stands in it already. Every place that knows that one has to know the new one.
+4. Say what will change, in which files, and which line of the design it serves. Name each part that yours will use, and what you rely on there. Say too what the context docs will have to say differently, or "nothing". Code that carries out a recorded decision names it in its docstring, by its number or its date, above all when it looks odd without it. Otherwise the next agent tidies it away. Before you plan a new helper, look for one that does it already, in this part and in the shared modules. Search for what it does, and not for the name that you would give it.
+5. Say how we'll know that it works: a test that fails today. When nothing may change for anybody, as in a cleanup, it's the recorded cases that still end the same.
+6. Look for open tickets that list the same files, and for those that change a part that yours uses. Read their patch. Until that ticket is finished, the context docs describe the old behavior, and the patch says what will be true.
+7. Write down what the design doesn't say. Plan the rest to the end, mark what waits for the answer, and leave the question to the architect. What nobody outside the part can notice isn't a gap. Decide it yourself.
+8. Look at whether the code already keeps the design. A plain slip in the lines that you change anyway goes along: name it here, and in the hand-over. When the design is right and the code breaks it somewhere else, that's a defect: tell the project manager. Only when the design doesn't fit, or nobody can say which side is right, is it a pushback (`working/push_back_on_a_design.md`).
 
 Write down
-- Part 2 of the ticket.
+- Part 2 of the ticket. One line for each line of the design that you touch: what is true today, and what will be true. How the code does it stays out. A page is enough, also for a large piece.
 
 Stop when
-- The change rests on something that the code or the design says differently. That part waits for the pushback.
+- You can't say what will change without trying it. Try it in a copy outside the project, throw that code away, and plan with what you learned.
+- The change rests on something that the code or the design says differently. That part waits until it's settled.
 - Another ticket has the same files. The project manager settles which one goes first.
 
 Done when
 - The architect can check it without opening the code.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

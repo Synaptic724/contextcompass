@@ -11,7 +11,7 @@ Use it when
 
 ## Don't use it when
 
-- **Something live does harm right now.** Start with `team/incident_loop.md`. From here, you only need "When it fails live".
+- **Something live does harm right now.** `team/incident_loop.md` and `subjects/when_it_breaks.md` come first. "When it fails live" adds only what is special about a release.
 - **Nobody depends on it yet.** Install it, and look. But a test place that can write to real people, or move real money, counts as live.
 - **The change hasn't landed, or its package isn't checked.** That is `cache/practices/ci_cd.md`.
 - **Only for rule 4: the old copy stops before the new one starts.** Then nothing runs twice.
@@ -142,7 +142,7 @@ Ask this for each field that the new version writes, and for the waiting jobs to
 1. Write the entry above. List everything that is in the package, also what nobody has mentioned.
 2. Compare the test place with the live one: the limits of each account at a supplier, the clock and its time zone, the settings, the load. A test account can accept what the live one refuses. Write down each difference that stays.
 3. Let the new version write something in the test place before you take it back there. Then use the older version on those records.
-4. Do the risky task on the device and by the path that people use. It can work on a desktop and fail on every phone.
+4. Do the risky task on the device and by the path that people use. It can work on a desktop and fail on every phone. For a web page, do it once more in a page that was open before the new version came. It still runs the old files, asks for others that may be gone, and talks to the new server.
 5. Ask for the yes to go back together with the yes to install. Each one names its own action. Otherwise you ask for it while people wait.
 
 **Go live** (only with the owner's yes for this action, or a line in `special_instructions/live_system.md` that covers it)
@@ -203,6 +203,7 @@ The tests for landing are in `cache/practices/ci_cd.md`. A release adds these:
 | The switch can't read its list | Everybody keeps what was allowed before | A new feature that opens for everybody when a store is down |
 | Somebody outside the group, by every way in | The old behavior | A group that leaks |
 | Both copies run on the same data | Each job runs once, and each message goes out once | Work without a switch of its own |
+| A page that was open before the release goes on | Its files are still there under their old address. The server answers it, or refuses in words that the page can show | "It's broken until I press Ctrl+F5" |
 | The longest message and the largest order, against the limits of the live account | Accepted in full | A test account that is kinder than the live one |
 | The same checks with the clock and the time zone of the live system | The same times | Messages that are an hour off |
 
@@ -214,7 +215,7 @@ The tests for landing are in `cache/practices/ci_cd.md`. A release adds these:
 | The new group and the old group are equally bad | What they share: a queue, a database, a provider | Go by the absolute limit. Hold until you know the cause |
 | "Rollback complete", and odd results go on | The version and settings of each worker, and the jobs that were waiting | Move the last process over. Then go through the effects |
 | The totals are right, and single customers complain | Each case by its number, through every step | Find the one that was lost and the one that was doubled |
-| It works for you, and people keep calling | The device and the path that they use | Do their task on that device, at the public address |
+| It works for you, and people keep calling | The device and the path that they use | Do their task on that device, at the public address. When you don't have one: `cache/screens/in_somebodys_browser.md` |
 
 ## When to push back
 
@@ -246,8 +247,10 @@ The tests for landing are in `cache/practices/ci_cd.md`. A release adds these:
 - `cache/practices/which_one_fits_rolling_out_a_new_version.md`: when it's open who gets it first.
 - `cache/practices/which_one_fits_approving_changes.md`: when nobody has settled who may say yes.
 - `cache/practices/ci_cd.md`: for the package, its checks, and old and new versions that share data.
+- `cache/practices/a_place_to_try_it.md`: when there is no test place, or it could reach a customer.
 - `cache/practices/trunk_based.md`: when you build, test or remove a feature flag.
 - `cache/data/schema_evolution.md`: when stored data changes its form.
+- `cache/storage/stored_answers.md`: for what a browser keeps, and for how long.
 - `cache/failure/idempotency_keys.md`: for the keys of messages and requests.
 - `subjects/when_it_breaks.md`: when it has become an incident.
 - `cache/incidents/repair_wrong_data.md`: when records have to be put right.

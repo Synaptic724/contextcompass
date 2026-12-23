@@ -9,7 +9,7 @@ Use it when
 
 What to write down, and what shows that the code has left it
 - **The deciding part.** Write which part decides each protected change, and every route that leads to it. The code has left it when a handler, a job, an import or a script makes that change itself.
-- **Who may do it, for which task.** Write the task and the relationship, not only the role. The code has left it when it asks only for a role, or checks only in the browser.
+- **Who may do it, for which task.** Write the task and the relationship, not only the role. The code has left it when it asks only for a role, or checks only in the browser. What to write about all the rights together is in `cache/access/roles_and_rights.md`.
 - **Each crossing.** Write which data goes in which direction, what the receiver may rely on and what it checks. The code has left it when a valid message from outside counts as permission.
 - **What leaves.** Write the exact fields for each outside service, log, export and backup, and who can read them there. The code has left it when a message is built from the whole record, or when a new field or copy appears.
 - **What enforces it.** Write whether it is a check on the server, an account with its own grants, or only a module boundary. The code has left it when a job can do more than the design gives it. Imports can't show that. Look at what the account can do.

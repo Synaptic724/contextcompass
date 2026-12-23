@@ -10,7 +10,7 @@ Use it when
 - Work has to get past a short fault without a person starting it again
 
 ## Don't use it when
-- The refusal is permanent, such as an address that doesn't exist. It will be refused again.
+- The refusal is permanent, such as an address that doesn't exist. It will be refused again. So is a language model's refusal, and that one comes back as a success (`cache/language_models/a_language_model_inside.md`).
 - A scheduled job already makes one safe attempt in each run, and the next run is soon enough. That is the plain way for work that can wait.
 - An earlier attempt may have worked, and you can't make a repeat safe. Keep the work as "unknown" and ask the other side.
 - Repeats recover little, or they finish after the work has stopped being useful.
@@ -172,4 +172,5 @@ def test_silence_stops_work_that_cannot_be_repeated() -> None:
 - `cache/failure/idempotency_keys.md` to make a repeat safe
 - `cache/failure/circuit_breakers.md` when a fault lasts and calls keep coming
 - `cache/failure/rate_limiting.md` when repeats share an allowance
+- `cache/running/a_bill_that_grows.md` when each repeat costs money
 - `cache/failure/dead_letters.md` for work whose attempts are spent

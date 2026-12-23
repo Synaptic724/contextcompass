@@ -6,7 +6,7 @@ Purpose
 Use it when
 - The owner asks "Where are we?", or needs something to send to an investor or a customer.
 - Everything was fine each week, and now it suddenly isn't.
-- Something has been "90 percent done" for two weeks.
+- "Why is this taking so long?"
 
 Steps
 1. Ask who will read it, and what they'll do with it. Then take one of the three forms.
@@ -16,6 +16,7 @@ Steps
 5. Name every answer from outside that nobody has confirmed, also when the rest looks fine. That's how "all fine" turns bad in a day.
 6. Keep apart what you saw, what you expect and what you recommend. When a date moves, name the old one too. For what you don't know, say when you will.
 7. Give it to the owner in the chat. The second and third form go out only when the owner sends them.
+8. When they ask why it takes so long, say what the last few pieces waited for, and for how long (`subjects/keep_work_flowing.md`). Then the next thing that they can use, and its day. When it waited for them, name the open question, and leave the blame out. When it's the steps themselves, open `team/settings.md`.
 
 The three forms
 - **For the owner:** what people can do now, what comes next, what isn't confirmed, and the decision, or "none needed".
@@ -28,6 +29,13 @@ The three forms
 - **For somebody who was promised something:** what changes for them, what still holds, what they can do, and when they hear more. Leave out the team's troubles.
   > Online pickups in your town start on March 19, not on March 14. Pickups that you have ordered stay as they are, and you can go on ordering by phone. We'll write again on March 17.
 
+Without being asked
+- Settle it with the owner when the plan starts: on which day do they want to hear from you? It goes in the schedule.
+- At once: harm, a promise that will move, or a question that stops a piece.
+- When it's there: something that they can try, or something that has gone live.
+- On the agreed day: the form for the owner, also when nothing has moved. Then it says why.
+- Nothing else. Whoever gets a message for every turn stops reading them.
+
 Write down
 - On the plan ticket: which form went to whom, and when. Private names stay off it.
 
@@ -37,9 +45,3 @@ Stop when
 
 Done when
 - The reader can say what works now, what comes next, and what is wanted from them.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

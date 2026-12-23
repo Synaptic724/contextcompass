@@ -26,6 +26,7 @@ One model is enough for most systems. Split only the part where screens and rule
 These look like a separate read model, but aren't:
 - Picking or renaming a few fields for a screen. That is option 1.
 - A read replica, which is a copy of the same database. It moves load, but the model stays shared. It can lag too.
+- An answer that is kept for a while, and used again (`cache/storage/stored_answers.md`). That's the smaller step, before any of the options here.
 - Methods that either answer or change something, inside one model. That is cheap and worth doing early, because it keeps every option open.
 
 ## Ask first
@@ -119,8 +120,10 @@ It clashes:
 
 ## Then open
 - `cache/storage/cqrs.md`: options 2 to 5, for the architect and the developer.
+- `cache/storage/which_one_fits_choosing_a_database.md`: option 5, and nobody has said which kind of store.
 - `cache/domain/which_one_fits_structuring_business_logic.md`: one model fits, and the hard part is the rules.
 - `cache/storage/enterprise.md`: one model fits, and the architect decides where rules and storage work belong.
 - `cache/storage/lazy_load.md`: a list sends one query for each row, for the developer.
 - `cache/failure/transactional_outbox.md`: changes feed option 4 or 5, for the developer.
 - `cache/storage/which_one_fits_history_or_current_state.md`: somebody wants the history of events to be the record of truth.
+- `cache/data/which_one_fits_one_report_from_several_systems.md`: the numbers are in several systems.

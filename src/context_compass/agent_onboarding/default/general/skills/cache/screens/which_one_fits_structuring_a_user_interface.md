@@ -103,3 +103,4 @@ Then open
 - Web MVC or desktop MVC, as the developer: `cache/screens/mvc.md`. For the notices of desktop MVC, also `cache/objects/observer.md`.
 - Passive View or Supervising Controller, as the developer: `cache/screens/mvp.md`.
 - MVVM, as the developer: `cache/screens/mvvm.md`.
+- Whichever it is, when somebody names React, Vue, Svelte, Angular or the like: `cache/screens/built_from_components.md`, for the architect and for the developer.

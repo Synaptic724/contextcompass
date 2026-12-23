@@ -4,7 +4,7 @@ Purpose
 - Take messages off a channel so that a crash loses nothing and a repeat does no harm, and keep messaging out of the business code.
 
 Use it when
-- You write code that takes messages from a channel: a worker, a callback handler or a subscriber.
+- You write code that takes messages from a channel, or calls from an outside service (a webhook).
 - The effect of a message must not happen twice, such as a charge, a refund or a text to a customer.
 - A worker calls an outside provider, and can crash before it writes down the result.
 - Business code builds messages or provider requests itself.
@@ -40,8 +40,8 @@ A callback that is stored first, and a receiver that is safe against crashes and
 import sqlite3
 
 SCHEMA = """
-    CREATE TABLE returned_parcel (message_id TEXT PRIMARY KEY, customer TEXT, cents INTEGER);
-    CREATE TABLE processed (message_id TEXT PRIMARY KEY);
+    CREATE TABLE returned_parcel (message_id TEXT PRIMARY KEY NOT NULL, customer TEXT, cents INTEGER);
+    CREATE TABLE processed (message_id TEXT PRIMARY KEY NOT NULL);  -- without it, SQLite takes an empty one
     CREATE TABLE account (customer TEXT PRIMARY KEY, cents INTEGER);
 """
 
@@ -99,12 +99,25 @@ An effect at an outside provider can't be in your transaction. Work in this orde
 4. After a crash, call again with the same key. A provider that honors keys returns the first result, and doesn't act again.
 5. When the provider has no keys but can say what became of a request, ask before you call again. An empty lookup is not permission to send. Call again only when the first call can't still arrive, and nobody else is sending. Otherwise it stays unknown, and the design says what follows.
 
+## A call from an outside service (a webhook)
+Check it, store it, answer, and work afterward.
+
+1. **Check the bytes as they came,** before the framework parses the body. The signature covers them, often with a time and an identifier. A body that was read and written again has other spaces, and fails the check. Don't switch the check off then. Of several signatures, one that fits is enough. `cache/access/keys_and_secrets.md` has the comparison. An empty secret lets anybody in.
+2. **Look at its age at the door.** Five minutes are usual. It's the time of this attempt, so each repeat has a new one. When no time is signed, as at GitHub, the stored identifier has to stop a replay. But there it's in a header that nobody signed, so a stranger can change it. Store the signature too. When a known one comes under a new identifier, set the call aside, and ask the service.
+3. **When they sign nothing,** ask for a password, over HTTPS. Then the call is only a hint. Read its number, and ask the service.
+4. **Refuse only what fails the check.** A kind or a field that you don't know gets a good answer, and is set aside where somebody sees it. So does an unknown number, because a call can overtake the answer to your own request. When the fault is yours, answer 500. After a 400, some services never call again. Count the refusals: your own wrong secret looks like an attack.
+5. **Ask before you move money or give a right.** The call says that something happened, and not how things stand now.
+6. **Some calls never come.** A job regularly asks the service for everything since the last time, and hands it to the same code. The identifier keeps it from counting twice.
+7. **Look up how fast to answer, how long they repeat, and when they give up.** As of December 2026, Slack waits 3 seconds. GitHub never repeats by itself, Shopify does for 4 hours and then drops the subscription, and Stripe for 3 days. After a longer stop, run that job by hand.
+
+Tests: a wrong sender, a changed byte, an old time, the same call twice, the same call under a new identifier, an old one after a new one, an unknown kind, and one that never came.
+
 ## Rules
 - **Acknowledge or delete a message only after its effect commits.** Why: until then, the message is the only thing that remembers the work. What breaks: a consumer that acknowledges on receipt loses the message when it crashes. Look for settings that acknowledge automatically.
 - **Make every receiver idempotent, or record the processed message in the same transaction as the effect.** Idempotent means that a second run changes nothing. Why: a repeat can come at any time. What breaks: the effect without the record is done again. The record without the effect is lost work.
 - **Look for the duplicate inside that same transaction.** Why: a crash or a second worker fits into any gap. What breaks: two workers both see "not processed yet", and both do the work.
 - **Where the provider honors idempotency keys, send one key for each logical request, and the same key with every retry.** Why: no transaction of yours covers the provider. What breaks: a key that is made inside the retry loop. Each attempt looks like a new request.
-- **Store a callback first, answer at once, and work on it afterward.** Why: the provider gets a quick answer, and a crash loses nothing. What breaks: the work runs before the answer, the answer gets lost in a crash, and the provider calls again. Check who sent it before you act on it. If it brings protected data, store it with the part that guards that data, and put a reference in the channel.
+- **Store a callback first, answer at once, and work on it afterward.** Why: the provider gets a quick answer, and a crash loses nothing. What breaks: the work runs before the answer, the answer gets lost in a crash, and the provider calls again. Check who sent it before you store it, and refuse it when that fails. If it brings protected data, store it with the part that guards that data, and put a reference in the channel.
 - **Keep messaging behind a Messaging Gateway.** Why: business code then says what it wants, and a test needs no provider. What breaks: when business code builds provider requests, every change at the provider touches it.
 - **Give each endpoint one channel and one direction.** Why: it either sends or receives, and only it changes when the channel changes. An application that uses several channels has several endpoints. What breaks: one worker for many channels has to change whenever any of them does.
 - **Add Competing Consumers only where the order doesn't matter.** Otherwise, keep related messages with one consumer, or check the current state before acting. Why: two workers finish in any order. What breaks: "accepted" and "canceled" for one pickup go to two workers, and the cancellation is done first.

@@ -11,7 +11,7 @@ Use it when
 
 | Kind | The question it answers | Written by | Read by |
 | --- | --- | --- | --- |
-| **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. Others open the sections that a design entry names |
+| **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. The project manager also reads "For the owner" and section 1, for what was promised. Others open the sections that a design entry names |
 | **Design docs** | What must each part do? | The architect, from the HLD and SDD | Developers and the design engineer |
 | **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer |
 | **Patches** | What will the context docs say once this change is in? | The design engineer | The developer who builds it, and the architect |
@@ -19,10 +19,12 @@ Use it when
 | Kind | Where |
 | --- | --- |
 | HLD, SDD and design docs | `system_docs/design/`: `hld.md`, `sdd_<part>.md`, and the four design docs, each with its `_index.md` |
-| Decisions with a record of their own | `system_docs/design/decisions/`, with an `INDEX.md`. Until there are several, they stand in the HLD |
+| Decisions | What only one part has to know stands in its design entry, with the reason. What several parts build on, or what the owner agreed to, stands in the HLD. When there are many, each gets a record of its own in `system_docs/design/decisions/`, with an `INDEX.md` |
 | Context docs | `system_docs/` |
 | Patches | `system_docs/patches/active/<patch_id>/`, and `system_docs/patches/completed/` afterward. A ticket names a patch by its id, so nothing breaks when it moves |
 | What the project manager writes, such as promises, gates, limits and the rules of a cycle | The plan ticket, and the service ticket once people use the software. No document of its own |
+| What people read to use the software, such as the help text, the README, guides and examples | Next to the code that it explains. The developer keeps it, and changes it in the same commit |
+| The owner's own rules for every agent, and a few lines on who the owner is | The project's `special_instructions/`, which every agent reads at its start. The project manager writes the rules down once the owner has said them. In `the_owner.md`, whoever hears something new adds a line |
 
 ## Design docs and context docs come in pairs
 
@@ -33,11 +35,11 @@ Use it when
 | `tests_architecture_design.md` | `tests_architecture.md` | Which kind of promise is proven how |
 | `tests_components_design.md` | `tests_components.md` | The check for each promise of a part, with its expected results |
 
-- **Each has an index.** Read the index, and open the section that you need. Nobody reads a whole one at the start.
+- **Each has an index.** Read the index, and open the section that you need. Nobody reads a whole one at the start. The HLD and an SDD have none, so go by their headings.
 - **A part has the same name on both sides, and that name is the link.** Nobody keeps a list of links, and a design can be written before there is any code.
 - **A design doc says what must stay true.** It leaves files, classes and lines to the context doc. Otherwise the two say the same thing twice, and drift.
 
-**When a pair disagrees,** neither side is simply out of date. The context doc is right about what the code does, and the design doc is right about what it should do. So nobody edits the difference away. If the design entry already names it, as "not built yet" or as a known difference, it's work for the project manager to plan. Anything else is a pushback.
+**When a pair disagrees,** neither side is simply out of date. The context doc is right about what the code does, and the design doc is right about what it should do. So nobody edits the difference away. If the design entry already names it, as "not built yet" or as a known difference, it's work for the project manager to plan. So is a plain defect: the design is right, and the code breaks it. When the design doesn't fit, or nobody can say which side is right, it's a pushback.
 
 ## Where the details go
 
@@ -53,7 +55,7 @@ An entry fits on a page. A method often adds more: a contract with its outcomes,
 
 - **A patch is written before the code.** It says what will be true afterward: which parts change, how they behaved before, how they behave after, and what must hold. The developer's plan is something else: it says what the developer is going to do. A change to the design itself is a design change, and belongs to the architect.
 - **It's needed when the context docs will have to say something else, or something more.** Line numbers, indexes and the graph are brought up to date without one. So is a new test for a promise that is already there.
-- **It holds only the parts that apply.** A change inside one component needs that component's patch and nothing else.
+- **It holds only what applies.** Each file follows its form, and leaves out every section in which nothing changes.
 - **It says why,** who decided, and what else was considered. In a small patch that is a line each.
 - **When the code lands,** the design engineer corrects whatever came out differently, merges it into the context docs, and moves it to `completed/`. It stays there as the record of what changed and why.
 
@@ -80,9 +82,10 @@ Documents say structure: "the billing database", never its address. This goes fo
 | **Structure** | Parts, promises, who may use what, "the billing database", "the mail job's account" | Any document |
 | **Private details** | Hostnames, IP addresses, internal URLs, real account names, paths on one machine | The folder that `private_details.folder` names, outside every repository, with a subfolder for each project |
 | **Secrets** | Passwords, keys, tokens | A password manager, or the system's own store. Never a file |
+| **People's data** | A customer's name, address, order or message, also in an example, a log line or a screenshot | It stays where it is. Make the example up. On a ticket, a number that leads to the case is enough |
 
 - **Each private detail has a name,** such as `billing-db`. Documents use the name, and the private folder says what it stands for. For a secret, it only says where to find it.
 - **Look a name up only when a task needs it,** and never copy the value into any of these.
 - **In a public repository, a fault that somebody could use** stays in the private folder until it's repaired. The ticket only says that there is one.
 - **If that folder turns out to be inside a git repository,** stop, say so, and write nothing there.
-- **If a secret gets out, tell the owner at once.** Only they can replace it. Deleting isn't enough, because git keeps it in the history and in every clone.
+- **If a secret gets out, tell the owner at once.** Only they can replace it. Deleting isn't enough, because git keeps it in the history and in every clone. The steps: `cache/access/keys_and_secrets.md` (developer, project manager).

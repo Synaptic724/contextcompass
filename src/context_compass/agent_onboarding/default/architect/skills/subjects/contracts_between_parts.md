@@ -22,6 +22,7 @@ Ask first
 | What does the person have to know before this interaction ends? | The final result: a call to the part that decides. "We have your request": a saved job, and a way to check on it |
 | What has to be true at the same moment? | It stays in one commit, inside one part. Only what may come later can become a job or an event |
 | Does the reader need the latest state, or every step? | The latest: let it ask the part that owns the data. Every step: kept events, or a history it can query |
+| When it's a file: is it everything, or only what has changed? What does it mean when a row is missing? How much waits when one row is bad? | What gets ended, what stays, and how many may end at once before somebody looks. One bad row holds up itself, its group or the whole file |
 | What may the other side see, and what may it keep? | See but not keep: send an identity, and let it ask. Keep: say how old the copy may get, and how corrections and deletions reach it |
 | If nobody can tell whether a lost request worked, which is worse: twice, or not at all? | The owner chooses. If neither will do, find a supplier that can tell |
 

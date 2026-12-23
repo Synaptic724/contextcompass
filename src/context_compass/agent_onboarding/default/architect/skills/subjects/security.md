@@ -31,20 +31,20 @@ What it costs
 How it shapes the parts
 - A trust boundary is a place where control, rights or the way a claim is checked changes. It can run through the middle of one program.
 - The part that receives an outside message only passes on a request. It never decides.
-- When the design relies on keeping two parts apart, give each its own account and database rights. A module or table name keeps nothing apart.
+- When the design relies on keeping two parts apart, give each its own account and database rights. A module name keeps nothing apart.
 - Work that waits for an outside service runs apart from the main work, so an outage doesn't stop both.
 - The access log is private too. Writing and reading it are separate rights.
 
 Rules
-- **One place enforces each rule, and every route goes through it.** That place is the part that owns the data, even when everything runs in one program.
+- **One place enforces each rule, and every route goes through it.** That place is the part that owns the data, even when everything runs in one program. Who may call at all is checked at the door, once for all calls.
 - **Check the action, the record and the reason, not only the role.** A driver is real staff, and has no reason to open a stranger's parcel.
 - **Proof of who sent it isn't proof of who decided.** A verified message shows that the provider sent it. Who decided, about which record, and whether that's still current each need their own proof.
-- **Refuse when the proof is missing, old or unclear, and give the person another way to finish.** This is failing closed. Say which actions it covers and what goes on as usual.
+- **Refuse when the proof is missing, old or unclear, and give the person another way to finish.** Say which actions it covers and what goes on as usual.
 - **When every access has to be recorded, no record means no access.** This also stops people who need the data, so the owner decides which work may go on.
 - **A repeat changes nothing the second time.** Promise this wherever a click or a message can arrive twice.
 - **Everything new starts with the least: no rights, no private fields, switched off.** Say who may open it up.
 - **Send and log only what the purpose needs.** Count the metadata, and what the receiver keeps. Give each message its own reference, because a lasting customer number lets others connect them.
-- **Give each running part only the rights that it needs.** This is least privilege. It also covers jobs, deployment and restoring a backup.
+- **Give each running part only the rights that it needs.** It also covers jobs, deployment and restoring a backup.
 - **A second layer counts only when it fails for a different reason.** Two checks that trust the same unproven claim fail together.
 
 Steps
@@ -106,8 +106,12 @@ Done when
 Then open
 - `cache/risk/threat_modelling.md` when the owner names the method, or a flow needs a full pass
 - `cache/risk/outside_rules.md` when a law, a contract or a certifier asks for something
+- `cache/promises/a_customers_security_questions.md` when a customer asks how their data is protected
 - `cache/practices/which_one_fits_secure_development_effort.md` when it's unclear how much proof is enough
 - `subjects/rules_that_must_never_break.md` when several people can act at once
 - `subjects/what_happens_when_it_fails.md` when an outside service can be down or late
-- `subjects/record_a_decision.md` when the owner picked an option or accepted a risk
+- `cache/access/which_one_fits_signing_in.md` when people have to log in
+- `cache/access/roles_and_rights.md` for roles
+- `subjects/record_a_decision.md` when the owner chose or accepted a risk
 - `subjects/data.md` for how long each thing is kept, and what has to be deleted
+- `cache/language_models/text_from_outside.md` when a language model reads what strangers write

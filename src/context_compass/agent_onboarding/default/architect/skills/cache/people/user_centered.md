@@ -266,4 +266,5 @@ A parcel service lets customers send a parcel to a pickup point instead of their
 - `subjects/contracts_between_parts.md` when parts have to tell done, refused and not known yet apart
 - `subjects/what_happens_when_it_fails.md` for lost answers and repeated requests
 - `cache/screens/screen_patterns.md` when the interaction is settled, and the screen needs a structure
+- `cache/screens/how_it_looks.md` when the interaction is settled, and the owner has to agree to a look
 - `cache/describing/design_models_and_patches.md` when a promise that's already agreed has to change

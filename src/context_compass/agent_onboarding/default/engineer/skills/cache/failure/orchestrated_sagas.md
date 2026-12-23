@@ -166,3 +166,4 @@ Hand over
 - `cache/failure/transactional_outbox.md` for commands that must go out after a commit
 - `cache/describing/state_machines.md` to write the states and their transitions down
 - `cache/failure/choreographed_sagas.md` when the parts react to each other instead
+- `cache/language_models/what_it_remembers.md` when a language model picks the steps

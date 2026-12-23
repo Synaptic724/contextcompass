@@ -210,4 +210,5 @@ A parcel goes to an address that nobody with authority chose [OR]
 - `cache/describing/state_machines.md`: when it matters in which state an action is still allowed
 - `cache/failure/integration.md`: when an outside service sends or receives messages
 - `subjects/what_happens_when_it_fails.md`: when you decide what keeps working in an outage
+- `cache/language_models/text_from_outside.md`: when a language model reads what strangers write
 - `cache/practices/which_one_fits_secure_development_effort.md`: when the question is how much security work the whole process needs

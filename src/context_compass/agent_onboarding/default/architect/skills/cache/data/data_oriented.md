@@ -6,7 +6,7 @@ Purpose
 Use it when
 - The same simple work runs over many rows: a report, an import, a batch job, a busy screen, a cache or a simulation.
 - A target for time or memory is missed, or will be missed as the data grows.
-- Someone proposes a cache, a summary table, an in-memory index, packed columns or another "faster" layout.
+- Someone proposes a summary table, an in-memory index, packed columns or another "faster" layout. For a cache, open `cache/storage/stored_answers.md`.
 - An operation reads protected fields that it doesn't need.
 - The owner names data-oriented design, or an entity component system (a framework that keeps each kind of data in arrays and runs each step over whole arrays).
 

@@ -6,7 +6,6 @@ Purpose
 Use it when
 - You build either side of a call, a message or a file between two programs.
 - You rename, remove or reuse a field, a value or a status that something else reads.
-- You write a retry, or handle a time-out.
 - You put another supplier behind an interface that is in use.
 
 Don't use it when
@@ -57,7 +56,7 @@ The words in bold are the same in the design version.
 7. **Never change what a published field, value or status means. A new meaning gets a new name.** No type or schema check sees it. "Confirmed" starts to include "waiting for payment", and the old app says that all is settled.
 8. **A new version asks for no more and promises no less.** Old callers keep sending the old request, and act on the old answer. For a new supplier, matching types prove nothing. Ask which valid requests it refuses, and which promised results get lost.
 9. **Save a job or an event in the same commit as the change it comes from.** A crash between two commits loses the message, or announces what never happened. So write the message to a table in that commit, and let a sender pass it on (transactional outbox). It may pass it on twice.
-10. **Each check has one owner. The side that faces the outside checks everything that comes in.** Refuse a request field you don't know, because ignoring it hides a typo. Ignore an answer field you don't know, so that the provider can add one.
+10. **Each check has one owner. The side that faces the outside checks everything that comes in.** Refuse a request field you don't know, because ignoring it hides a typo. Ignore an answer field you don't know, so that the provider can add one. A webhook counts as an answer. If you refuse it for a new field, nothing comes through any more.
 
 | | Safe | Breaks a reader |
 | --- | --- | --- |
@@ -103,9 +102,13 @@ Done when
 - The contract's version moved if a promise was added or broken, and only then.
 
 Then open
-- `subjects/what_happens_when_it_fails.md` when no reply came, for each case of what to do next.
+- `cache/contracts/connect_to_another_system.md` when nobody knows the other system yet.
+- `subjects/what_happens_when_it_fails.md` when no reply came.
 - `cache/failure/idempotency_keys.md`, `cache/failure/timeouts.md` and `cache/failure/retries.md` when you build the repeat.
-- `cache/failure/messages_and_channels.md` when the parts talk through messages.
-- `cache/failure/transactional_outbox.md` and `cache/communication/event_driven_architecture.md` when you send or read events.
+- `cache/failure/messages_and_channels.md` for messages.
+- `cache/failure/transactional_outbox.md` and `cache/communication/event_driven_architecture.md` for events.
 - `cache/data/schema_evolution.md` when stored data changes too.
+- `cache/data/files_in_and_out.md` when it's a file.
 - `cache/contracts/api_design.md` for a web API.
+- `cache/data/money_and_currencies.md` when an amount goes to a payment service.
+- `cache/language_models/tools_for_a_model.md` when the caller is a language model.

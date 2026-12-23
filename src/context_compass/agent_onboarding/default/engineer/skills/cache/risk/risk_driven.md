@@ -8,7 +8,7 @@ Use it when
 - You are about to write "the tests cover it" about a rule that has to hold in every case.
 - Two callers can look at the same thing and then change it.
 - Your change adds a writer, a reader of protected data, a copy or a second database to a part that has a "holds while" in its design. That is what a judgment about a risk depends on.
-- Your code depends on an outside system that nobody here has called yet.
+- A risk on the ticket rests on an outside system that nobody here has called yet. To get to know one, open `cache/contracts/connect_to_another_system.md` first.
 - You want to add a retry, a backup or a fallback to make a risk go away.
 
 ## Don't use it when

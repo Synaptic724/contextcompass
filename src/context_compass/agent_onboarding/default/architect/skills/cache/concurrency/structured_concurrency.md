@@ -12,7 +12,7 @@ Use it when
 ## Don't use it when
 - One thing at a time makes the deadline. A loop with a saved status for each item, and a deadline on each outside call, answers what really causes incidents: did the provider take it, and did the save go through? It's easier to read, and for modest volumes it's enough.
 - The steps have to happen in order, or there's only one thing to wait for.
-- The work computes instead of waiting. Overlapping it on one event loop gains nothing.
+- The work computes instead of waiting. Overlapping it on one event loop gains nothing. For threads that really compute side by side, open `cache/concurrency/python_without_the_gil.md`.
 - The volume is only expected. Don't design a pipeline for it.
 
 Once work does overlap, the rules below aren't extras. A scope, a stop that gets passed on, a deadline on each outside call and a bound on each queue cost about a line each.

@@ -4,10 +4,11 @@ Purpose
 - Publish and handle events so that a crash, a repeat, a delay, the wrong order or an old version can't lose or double an effect
 
 Use it when
-- The design ticket says that the part uses `communication/event_driven_architecture`, or you are about to publish or handle an event
+- An event goes from one program to another. Inside one program, `cache/contracts/event_driven.md` is enough
+- The design ticket says that the part uses `communication/event_driven_architecture`
 - You change what an event carries or what it means
 - Something didn't happen, happened twice, or happened for a thing that was canceled
-- An outside service calls you when something happened on its side (a webhook). It repeats, comes out of order and changes its shape like any other event
+- An outside service calls you (a webhook), and several parts of your system react to it. When only one does, `cache/failure/endpoints.md` is enough
 
 ## Don't use it when
 

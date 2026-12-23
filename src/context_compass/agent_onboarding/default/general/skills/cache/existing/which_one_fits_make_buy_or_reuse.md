@@ -7,7 +7,7 @@ Use it when
 - Somebody asks: "There's a service that does this for 40 a month. Why are we building it?"
 - Step 5 of the design conversation needs a finished product among the options.
 - A salesperson or a product page says that it does everything.
-- Somebody is about to write what every business needs, such as payments, messages or signing in.
+- Somebody is about to write what every business needs, such as payments or messages. For signing in, begin with `cache/access/which_one_fits_signing_in.md`.
 - A contract is about to renew, the price goes up, or a supplier gives something up.
 
 The options
@@ -65,7 +65,7 @@ How to find out whether a product fits
 4. A must names the result, and not the way there. When a supplier gets there in another way, try that way too. A person who answers within the hour can be as good as an interface.
 5. Write beside each answer how you know it: tried, or read in the terms. What a salesperson or a product page says is neither.
 6. Read the terms with the six questions in the architect's `cache/promises/suppliers.md`. A supplier can keep every promise in them while your customers get nothing.
-7. Free packages go through the same door. What you take has to meet the same goals as what you make, security too.
+7. Free packages go through the same door. What you take has to meet the same goals as what you make, security too. Whether you may take it at all is in `cache/risk/licenses_of_free_code.md` (project manager, developer).
 
 What each one costs
 
@@ -110,5 +110,6 @@ Then open
 - `subjects/business_rules_and_words.md` to tell what is special from what everybody has (architect)
 - `cache/existing/which_one_fits_rewrite_repair_or_replace.md` when the product takes the place of something old
 - `cache/deployment/which_one_fits_what_runs_it.md` when you make it: what it's built with, and where it runs
+- `cache/existing/which_one_fits_choosing_a_technology.md` when you make it, and the language, the framework or a big library is still open
 - `subjects/record_a_decision.md` to write it down (architect)
 - `cache/managing/project_management.md` for the purchase, and `subjects/what_it_costs.md` for the sum (project manager)

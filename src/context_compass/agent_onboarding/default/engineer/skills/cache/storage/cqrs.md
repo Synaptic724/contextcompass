@@ -6,7 +6,7 @@ Purpose
 Use it when
 - The design entry or the design ticket says that this part uses CQRS.
 - A command is about to look at a list, a search or a report before it decides.
-- You are about to add a read table, a view, a search index, a cache, a replica, or a process that keeps one up to date.
+- You are about to add a read table, a view, a search index, a replica, or a process that keeps one up to date. For a cache, open `cache/storage/stored_answers.md`.
 - A list shows what is gone or hides what is free, and you have to fix it.
 - A query is about to change something.
 - A client has to handle a timeout, a retry or a late answer to a change.
@@ -389,4 +389,5 @@ A wrong list is no reason to let the command look at the list. Repair the list.
 - `subjects/rules_that_must_never_break.md`: to choose the guard for a rule
 - `cache/storage/event_sourcing.md`: the design says that the write side stores events
 - `cache/judging/conformance.md`: to check the imports in the build
+- `cache/language_models/answers_from_your_own_documents.md`: the second store is an index that a language model searches
 - `cache/storage/which_one_fits_separate_reads_and_writes.md`: you doubt that the split is worth it

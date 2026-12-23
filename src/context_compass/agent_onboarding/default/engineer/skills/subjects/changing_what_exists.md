@@ -78,7 +78,7 @@ Build
 
 4. Put tests around the old code first (characterization tests). Enter where its real caller enters. Try normal, refused, missing and outdated input. Plant a bug on purpose to see whether the tests catch it.
 5. If the code fetches something that a test has to control, pass that one thing in (a seam). Then test the real wiring once too, because two correct parts can still be wired wrong.
-6. Do one refactoring, run the tests that reach this code, commit. If they stay red for more than a few minutes, go back and take a smaller step. The whole suite runs once, on the commit that you hand over.
+6. Do one refactoring, run the tests that reach this code, commit. When nobody knows which ones do, record it once, in Python with `pytest --cov=<package> --cov-context=test` and `coverage json --show-contexts`. What runs on import, such as a constant, belongs to no test there. If they stay red for more than a few minutes, go back and take a smaller step. The whole suite runs once, on the commit that you hand over.
 7. If it's too big for one commit, put the new form beside the old one, move the callers one by one, and delete the old one last. For data, first send every read and write through one place (Encapsulate Variable).
 8. Stop when the coming change is easy. Write other ideas down.
 9. Then add the new behavior, starting with a test that fails.

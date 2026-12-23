@@ -18,8 +18,12 @@ labels: ["cc-design-change"]
 ## The change
 
 - **It says now:**
-- **It will say:**
+- **It will say:** <When nobody knows yet: what the design has to settle, with the case in which it came up>
 - **Why:**
+
+## What the owner was asked
+
+<Only when it's theirs to say: the case, the options with what each one costs, and your recommendation. Then their answer, in their words, with the day>
 
 ## Who agreed
 

@@ -42,7 +42,7 @@ Where each one works best
 - Best for a known set of inputs, enough time, or steps that need each other's results. Often a single wait is all there is.
 - Keep a deadline on every slow or remote call. Otherwise one that hangs uses up the time of all the others.
 - It stops fitting when independent waits add up past a real deadline, or when a slow channel keeps an unrelated one waiting too long.
-- Overlapping helps only with waiting. Work that computes holds up everything else on the same event loop.
+- Overlapping helps only with waiting. Work that computes holds up everything else on the same event loop. When the computing itself should run side by side, open `cache/concurrency/python_without_the_gil.md` (developer, architect).
 
 **Callbacks and futures**
 - Best at the edge, where a provider or a toolkit calls you. Also for one completion, through an interface that already works that way.

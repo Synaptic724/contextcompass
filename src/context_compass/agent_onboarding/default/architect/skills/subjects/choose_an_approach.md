@@ -16,7 +16,7 @@ Don't use it when
 Ask first
 - The plain way is always one of the answers: a short requirement with examples, one named operation, and a check of the real result. Where people compete for the same thing, the operation has a guarded write. That's a write that can't go through on facts that have changed since the decision.
 - Ask for one part at a time. Several rows can be true, and many parts need none.
-- The table has the most common unknowns. Contracts, data, agents, threats, hard constraints, formal proof, generated code and pattern languages aren't in it. For those, open the `INDEX.md` of their category.
+- The table has the most common unknowns. Contracts, data, agents, threats, hard constraints, formal proof, generated code and pattern languages aren't in it. For those, open the `INDEX.md` of their category. When somebody wants an AI in the product, open `cache/language_models/which_one_fits_call_workflow_or_agent.md`.
 
 | Ask | Lead with | The plain way is enough when |
 | --- | --- | --- |

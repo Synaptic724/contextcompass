@@ -31,6 +31,16 @@ Both limits are the owner's numbers, and no standard sets them. A law or a contr
 - **Today's list of who may get in exists outside the backup.**
 - **Working by hand doesn't need what has failed.** What both ways need, such as the sign-in service, is a failure of its own, and gets its own answer.
 
+The two limits decide how to copy. Take the cheapest way that keeps both:
+
+| Lost at most | Gone at most | The way |
+| --- | --- | --- |
+| A day | Hours to a day | A copy every night |
+| Minutes | Hours | A full copy, and the database's log copied all the time |
+| Seconds | Minutes | A second system that follows along and takes over. It repeats every deletion, so it needs copies too |
+
+At least one copy is where nobody who runs the live system can delete it. The owner also says how long copies stay: longer than a mistake can go unnoticed. Until then, people who were deleted are still in them.
+
 While it's down:
 
 | People want | They get | Because |
@@ -72,7 +82,7 @@ The developer works by the first six in the same words.
 - A plan that nobody has tried. It only shows that somebody has thought about it.
 
 ## Example
-A small cinema sells its seats online. The owner says: gone for an hour at most, and 15 minutes of sales lost at most. The nightly backup can't keep the second limit, so the design asks for one every ten minutes, and the owner hears what that costs. While it's down, the box office writes down wishes and promises no seat. Afterward, the payment provider's list shows which sales are missing. Their seats are blocked before the sale opens again, and refunds wait until the provider has been asked.
+A small cinema sells its seats online. The owner says: gone for an hour at most, and 15 minutes of sales lost at most. The nightly backup can't keep the second limit, so the design asks for the database's log to be copied all the time, and the owner hears what that costs. While it's down, the box office writes down wishes and promises no seat. Afterward, the payment provider's list shows which sales are missing. Their seats are blocked before the sale opens again, and refunds wait until the provider has been asked.
 
 ## Done when
 - The owner has named both limits, and knows what they cost.

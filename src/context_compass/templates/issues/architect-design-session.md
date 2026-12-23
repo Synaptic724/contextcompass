@@ -13,7 +13,7 @@ labels: ["cc-design-session"]
 
 ## What the owner wants
 
-<Their own sentence. Then what it's for, who uses it, what goes wrong today, what must never happen, what is left out>
+<Everything that they have said about it so far, in their own words, with the day: the wish, the reason, dates, money, who else it touches, and a link to any document. Then what it's for, who uses it, what goes wrong today, what must never happen, what is left out>
 
 **Looked for an earlier design in:** <closed tickets, finished patches, old documents, and what was there>
 

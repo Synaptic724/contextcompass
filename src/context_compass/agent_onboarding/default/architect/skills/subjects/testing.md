@@ -118,3 +118,4 @@ Then open
 - `cache/people/behavior_driven.md` when several people each hold a piece of the rule, or the owner names this method
 - `cache/construction/which_one_fits_tests_and_object_responsibilities.md` when it isn't clear what to start with: a test, the objects or plain code
 - `cache/risk/formal_specification.md` when an "always" needs more than examples
+- `cache/language_models/test_a_models_answers.md` when a language model writes the answer, and there is no single right one

@@ -11,6 +11,7 @@ Use it when
 
 Don't use it when
 - The result isn't decided. A test would turn your guess into a rule. Ask the architect, and go on with the settled cases.
+- A model answers: `cache/language_models/test_a_models_answers.md`.
 - The rule and the call are already clear. Then skip the small steps, but not the tests. Write the whole rule after the first failure, and keep the examples that could disprove it.
 
 What it looks like in code
@@ -35,7 +36,7 @@ def test_the_coupon_comes_off_first() -> None:
 
 - The two examples differ in one fact. Their results are typed in from the design.
 - Code that forgets the coupon passes the first test and fails the second.
-- Both also pass with `>` in place of `>=`. Only an example at exactly 50.00 catches that.
+- Both pass with `>` in place of `>=`. Only an example at exactly 50.00 catches that, or a search (`cache/construction/tests_that_make_up_cases.md`).
 
 A stand-in (test double) takes the place of a real part in a test. This one keeps state, which makes it a fake. It refuses what the real stock refuses.
 
@@ -92,7 +93,7 @@ Steps
 3. Build: write the next test, and watch its assertion fail.
 4. Build: write the least code that passes. Then add the example that a shortcut gets wrong.
 5. Build: clean up, with the same tests passing before and after.
-6. Hand over: commit, check the commit out somewhere clean, and run the tests there.
+6. Hand over: commit, then test a clean copy (`cache/practices/git_in_one_folder.md`).
 7. Hand over: write down the commit, what ran, what failed, what was skipped, and what stays open.
 
 Start differently for a bug or inherited code:
@@ -116,7 +117,7 @@ What a break looks like
 - Two customers both get a "yes" for the last item. The check and the change aren't under one guard.
 - The run is green, but the test that matters was skipped. Or it stopped before its assertion. Neither is an answer.
 - A test passes and fails on the same commit. Find out why. Running it until it passes hides the problem.
-- A caller asks which version it got, for example with `isinstance`. The two don't keep the same promise.
+- A caller asks which version it got. The two don't keep the same promise.
 
 When to push back
 - Two cases need different results, and the call in the design can't tell them apart. Show both.
@@ -131,7 +132,7 @@ Watch for
 - A number without its unit. A weight of 500 passes as grams and as pounds. Check it where it's shown.
 - A free choice turned into a promise. The test at the edge demands one result where the design accepts two.
 - Many stand-ins for one test. Look at how the parts are cut before you add another one.
-- A suite so slow that nobody runs it. Measure the wait for a machine apart from the tests. If the wait is most of it, cutting tests barely helps. Move what tests a rule below the web and the database. Keep the slow ones for what only the real thing can show, such as two requests at once. They run in a later stage, on the same commit, and still have to pass.
+- A suite so slow that nobody runs it. Measure the wait for a machine apart from the tests. Move what tests a rule below the web and the database. Keep the slow ones for what only the real thing can show. They run later, on the same commit, and still have to pass.
 
 Done when
 - You saw each new test fail, or you know the wrong version that it catches.

@@ -108,7 +108,7 @@ The project manager works by rules 1 to 5 in the same words.
 
 **Rehearse**
 
-4. Ask the owner whether you may copy the real records. What the law asks for isn't covered here. Then take a fresh copy, with the odd ones, in a place that can't reach customers or money.
+4. Ask the owner whether you may copy the real records. What the law asks for isn't covered here. Then take a fresh copy, with the odd ones, in a place that can't reach customers or money (`cache/practices/a_place_to_try_it.md`).
 5. Move, stop half way, move again, compare. Correct the script and start over with a fresh copy, until a run needs no correction. Take the time of that run.
 6. Go back twice: once before the first new order, and once after it.
 
@@ -149,4 +149,5 @@ Shutting the old one, moving, opening the new one and going back each take the o
 - `cache/running/recovery.md` for the backup and `cache/running/monitoring.md` for the check from outside, both before the first customer.
 - `cache/data/schema_evolution.md` for checking a whole file before you load it, and for large tables.
 - `cache/failure/idempotency_keys.md` for the request keys that come along.
+- `cache/failure/mail_that_arrives.md` when the new one sends mail under the company's domain.
 - `cache/running/switch_off.md` for the old one, later.

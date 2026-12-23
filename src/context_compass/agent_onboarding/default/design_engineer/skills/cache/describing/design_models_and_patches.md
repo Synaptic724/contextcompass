@@ -4,8 +4,7 @@ Purpose
 - Keep the context docs a true record of the code at one commit, and show where the code and the design have parted.
 
 Use it when
-- The code and the design disagree, and you have to say what kind of disagreement it is.
-- You write a patch before a change, or update the context docs after one.
+- You write a patch that touches several parts, or aren't sure what belongs in the design, what in the context docs and what in the patch. For a small patch, `working/turn_a_plan_into_a_patch.md` is enough. For one difference, `subjects/compare_code_with_a_design.md` is.
 - Someone wants the design edited so that it matches the code.
 - A check reports a break, or has never reported one.
 - Code has no design, and someone has to write down what it does.
@@ -57,7 +56,7 @@ tests_components, Payments: adds the test that a callback leaves a receipt and a
 Checks: the search for writers of orders now expects only Orders.
 ```
 
-**For every real disagreement that the design entry doesn't name yet, a finding on a pushback ticket**
+**For every real disagreement that the design entry doesn't name yet, a finding on a ticket.** When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback.
 
 ```text
 Difference 12: Payments writes the orders table itself
@@ -69,7 +68,7 @@ History: came in five weeks ago, with "make the failing payment callback work". 
   no design change. The review doesn't mention the rule
 Harm so far: 31 orders, none with a receipt or a log entry
 Kind: implementation defect
-Decides: the architect (the kind), the owner (the missing log entries)
+Decides: the owner, about the missing log entries. The defect itself goes to the project manager
 Settled when: the search finds only Orders, and a test shows the receipt and the log entry
 ```
 
@@ -141,7 +140,7 @@ Take the cheapest check that can see the kind of relationship that your rule is 
 
 **What the finding is**
 
-Answer these in order. You classify and recommend. The architect confirms.
+Answer these in order. You classify and recommend. In a pushback, the architect confirms the kind.
 
 1. **Is the evidence sound?** Check the commit, the extraction and the mapping of code to parts. A wrong mapping looks just like a real break.
 2. **Which design version applies, and what exactly does it say?** Quote the sentence and the decision. A vague rule can't be broken precisely.
@@ -151,8 +150,8 @@ Answer these in order. You classify and recommend. The architect confirms.
 
 | Kind | The sign | What you do |
 | --- | --- | --- |
-| **Implementation defect** | The design is current and right. The code left it, and nobody chose that: a mistake, a rule that nobody knew, a side effect | It goes to the developer, without a design change. Name the check that would have caught it |
-| **Design flaw** | The design is current, but wrong, too loose, or silent where it matters. It can't keep one of its own promises, even when the code follows it | Take the sentence and the proof to the architect. If the code broke a promise too, send that part to the developer |
+| **Implementation defect** | The design is current and right. The code left it, and nobody chose that: a mistake, a rule that nobody knew, a side effect | It goes to the project manager, without a design change. Name the check that would have caught it |
+| **Design flaw** | The design is current, but wrong, too loose, or silent where it matters. It can't keep one of its own promises, even when the code follows it | Take the sentence and the proof to the architect. If the code broke a promise too, that part goes to the project manager |
 | **Design out of date** | Someone with the right to decide approved the change, that is on record, and only the design lags | Take the approval to the architect, for a small catch-up change |
 | **Unrecorded decision** | The departure is deliberate, but nobody with the right to decide did, or it left no record | Ask whoever owns the part to decide now. Yes and no both get recorded |
 | **Evidence error** | The check misread the code: a wrong mapping, a bad extraction, a false match | Get the check repaired, and run it again. Write down what went wrong |

@@ -111,6 +111,7 @@ Done when
 - You wrote down the expected results before you opened the code.
 - Every path that the change touches has been read, or stands on the list of what hasn't.
 - Each finding has a case, and the ticket names the commit that you read and ran.
+- With a finding, the builder has the turn again. Without one, it goes to the design engineer.
 
 Then open
 - `subjects/testing.md` when a test can't fail, or a rule has none

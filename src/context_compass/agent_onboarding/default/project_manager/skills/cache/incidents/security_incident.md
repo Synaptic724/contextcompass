@@ -89,3 +89,4 @@ Then open
 - `cache/practices/secure_development.md`: the repair has to be planned and proven
 - `cache/promises/suppliers.md`: the fault was a supplier's
 - `cache/running/requests.md`: nobody closes the accounts of people who leave
+- `cache/access/keys_and_secrets.md`: a key has leaked, and somebody has to change it

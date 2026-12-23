@@ -4,7 +4,7 @@ Purpose
 - Keep the reason for every choice that matters, so that nobody later obeys it or undoes it blindly.
 
 Use it when
-- A choice that other work will rest on is being made, turned down, put off or replaced, and the code won't show why.
+- A choice needs the full form: several options are credible, people disagree, or it touches money, protected data or an outside contract. For a short record, `subjects/record_a_decision.md` is enough.
 - A plan or a pushback goes against an earlier choice, and you have to know whether that choice still holds.
 - Someone asks which rule applied to something that happened in the past.
 - You're recovering a design, and the code is surprisingly strict or odd with nothing to explain it.

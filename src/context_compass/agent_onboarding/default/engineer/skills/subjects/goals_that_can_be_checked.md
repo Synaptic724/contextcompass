@@ -132,3 +132,4 @@ Then open
 - `subjects/what_happens_when_it_fails.md` for a goal about an outage.
 - `cache/failure/watching_and_changing.md` to watch the live system.
 - `cache/judging/evolutionary_architecture.md` when such checks should guard the design in every build.
+- `cache/language_models/test_a_models_answers.md` when a language model writes the answers, and no two runs are the same.

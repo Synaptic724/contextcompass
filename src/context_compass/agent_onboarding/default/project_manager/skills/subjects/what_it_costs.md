@@ -4,12 +4,13 @@ Purpose
 - Tell the owner what the work will cost, how sure that is, and what they have got for the money so far.
 
 Use it when
-- The owner asks "What will it cost me?" before they say yes.
+- The owner asks "What will it cost me?" before they say yes. Or the architect asks for a range for each option of a design.
 - Somebody has a fixed amount and asks what they get for it, or a customer wants a fixed price.
 - Part of the money is spent, and somebody asks whether you're halfway.
 
 Don't use it when
 - The owner only decides whether to look into something. Then the size is enough, such as "hundreds, not thousands". Say what you don't know yet.
+- It's running already, and a bill came out higher than anybody expected: `cache/running/a_bill_that_grows.md`.
 
 Ask first
 - The owner: What will you decide with this number? To look into something, a rough one will do. To sign something, you need the real terms, what it costs when use grows, and what you still pay after you leave.
@@ -33,7 +34,7 @@ The rules that make it what it is
 1. **Give a range, and what it rests on.** Say what it covers, what it leaves out, where each number comes from, what you assumed, and the day. One confident number hides all of that.
 2. **Keep the quote, the budget and the forecast apart.** One is what somebody charges, one is what the owner can afford, and one is what the work will take. They can be three different numbers.
 3. **Two estimates that rest on the same guess are one estimate.** When two differ, find out what one of them left out. Don't take the middle.
-4. **Measure the AI budget.** Measure the first two or three pieces with the usage that each session shows, and estimate the rest from them. A loop's page, a form or a skill costs little. What costs is every start of an agent, and each turn on a ticket.
+4. **Measure the AI budget.** Measure the first two or three pieces with the usage that each session shows, and estimate the rest from them. Before that, give a range in pieces, such as "5 to 8", and say that nobody has measured one yet. A loop's page, a form or a skill costs little. What costs is every start of an agent, and each turn on a ticket. How to measure that in tokens is in `subjects/how_much_an_agent_can_carry.md`.
 5. **Give a firm number only after a few real pieces.** Before that, the work can take four times the estimate, or a quarter of it. When a customer wants a fixed price by Friday, offer two steps. The first is short, with a fixed time and price. It ends in software that runs and a clear list of what is needed. The price for the second comes after that. You give the cost, and the owner names the price.
 6. **Set money aside for what you can name,** such as a second test with a supplier. Set aside what it costs when it happens. A one in four chance of paying 800 dollars isn't covered by 200. For what nobody can foresee, the owner holds a separate amount. Neither one pays for new wishes.
 7. **Hold the spending against what has been accepted.** A piece counts when its agreed check has passed. Until then it counts as nothing, even when it's "almost finished". Repairing it doesn't make it count twice. This only works with small pieces, so give a long one steps that can each be checked.
@@ -59,7 +60,7 @@ The rules that make it what it is
 
 How to run it with this team
 - **Plan.** Get the monthly costs from the architect. They stand in section 6 of the HLD. Write the four sums on the plan ticket. The owner sees them before they agree to the plan.
-- **Look.** When a piece is accepted, write down what it used. After the second or third one, estimate the rest again. Tell the owner the new range, also when it's lower.
+- **Look.** When one of the first three pieces is accepted, write down what it used. After that, only when one took much more or less than you expected. After the second or third one, estimate the rest again. Tell the owner the new range, also when it's lower.
 - **Replan.** When the forecast crosses the limit, order nothing new. Show the owner the ways out: more money, a smaller version, waiting for an answer, or stopping.
 - **Close.** Put the first estimate, what was allowed and what was spent side by side, with the reasons. "300 less than you allowed" and "700 more than the first estimate" can both be true, so say both. The monthly costs go on the service ticket, with whoever pays them.
 
@@ -80,6 +81,7 @@ Done when
 Then open
 - `subjects/forecasts_and_promises.md` when the forecast crosses the limit.
 - `subjects/choose_among_wishes.md` when there are more wishes than money.
+- `subjects/when_the_limit_is_reached.md` when the AI budget ends before the week does, or the owner wants a cheaper model for a role.
 - `cache/managing/which_one_fits_going_on_or_stopping.md` when the new total makes somebody ask whether to go on.
 - `cache/promises/suppliers.md` before anybody signs with a supplier.
 - `cache/managing/project_management.md` when several people spend money, and it's released step by step.

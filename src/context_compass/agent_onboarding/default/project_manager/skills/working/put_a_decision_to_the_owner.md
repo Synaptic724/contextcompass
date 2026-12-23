@@ -4,28 +4,34 @@ Purpose
 - Get an answer that only the owner can give, before it's too late to be useful.
 
 Use it when
-- Only the owner can answer: what the system is for, something they agreed to, something the design doesn't say that changes what somebody was promised or sees, starting an agent, or a disagreement that a trial didn't settle.
+- Only the owner can answer, and it's about dates, order, money, people, a release or starting an agent.
+- A question about the design got no answer in the architect's chat. Otherwise the architect asks those itself, because the owner may want to ask back.
 
 Steps
-1. Check that it's really the owner's. Could another role answer it? How the parts keep a promise is the architect's to say.
+1. Check that it's really the owner's. When two people have a say, whose is it (`subjects/when_two_people_decide.md`)? Could another role answer it? How the parts keep a promise is the architect's to say.
 2. Ask one question that can be answered in a sentence.
 3. Give two or three real options, what each one gives and costs, and a recommendation.
 4. Say what is waiting for it, and when it stops being useful to decide.
 5. Tell the owner in your chat, in plain words. A message wakes an agent, and not an owner. Several questions go in one list, with the most urgent first.
-6. When the answer comes, write it down in the owner's words, on this ticket and on every ticket that was waiting.
+6. When the answer comes, write it down in the owner's words, on this ticket and on every ticket that was waiting. When it's about money, a release or something that can't be undone, when one "ok" stands under several questions, or when they want fewer of them, open `subjects/a_yes_that_counts.md` first.
 7. When the answer changes what the design says, give this ticket to the architect. It writes the answer into the design, says on each waiting ticket what that means for the plan, and closes this one. Nobody builds on the answer before that. Otherwise close it yourself, and tell whoever was waiting.
 
+When you need the owner to do something
+- Some things only they can do or get: open an account and accept its terms, sign, pay, buy the domain, type a password, bring texts and photos, name the people who try it, or call somebody who may decide.
+- List these when you make the plan, each with its piece and its day. Whatever takes somebody outside weeks goes out first, also when its piece comes last (`cache/running/what_takes_weeks.md`).
+- Ask for one thing at a time: what it's for, what it costs, where to do it, step by step, and what they'll see when it worked.
+- An account belongs to the owner or their company, on an address that stays when a person leaves. Never to an agent or a helper.
+- No password and no key comes through the chat or a ticket. Say where it goes (`cache/access/keys_and_secrets.md`).
+- It's there once a developer has used it. Until then, the piece goes on with a stand-in, or waits.
+
+When you only need a fact
+- Such as a date, a name or how many there are: ask in the chat, without a ticket and without options. The question stands under "Waiting for the owner" on the board until the answer is on the ticket that needs it.
+
 Write down
-- The decision ticket, and its line under "Waiting for the owner" in your comment on the Plan Board.
+- The decision ticket, and its line under "Waiting for the owner" in your comment on the Plan Board. What they have to do stands on the plan ticket under "From the owner", and in the same place on the board.
 
 Stop when
 - The owner is thinking out loud. That isn't an answer yet.
 
 Done when
 - The waiting work goes on.
-
-The same in every working skill
-- Take the ticket before you write on it, and read what was added since the last turn.
-- Find a document's section through its index, and open only that section.
-- When you're done, fill in your part, change the three lines at the top, let go of the ticket, and message the next agent. When you close a ticket, tell the project manager, and name what is left over.
-- When something is missing, send it back with the question. Don't fill the gap with a guess.

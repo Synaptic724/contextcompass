@@ -133,6 +133,7 @@ The sample treats every case as separate. People who come up more than once make
 
 ## Then open
 - `working/put_a_decision_to_the_owner.md` to bring the answer to the owner.
+- `cache/running/bring_people_along.md` when people keep the old way beside it.
 - `cache/running/switch_off.md` when it has to go.
 - `subjects/what_it_costs.md` for what it costs each month.
 - `cache/risk_first/evolutionary.md` when every step of a plan gets measured like this.

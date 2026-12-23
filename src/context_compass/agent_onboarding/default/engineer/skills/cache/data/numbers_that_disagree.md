@@ -11,6 +11,7 @@ Use it when
 Don't use it when
 - Wrong data is being written right now, or people can't do what they were promised. Stop that first, with `team/incident_loop.md`.
 - There is only one number, and it looks wrong. That's `subjects/find_the_cause.md`.
+- Both stand on one screen, and a reload makes them agree. Then one display wasn't drawn again: `subjects/structure_a_screen.md`.
 
 What it looks like in code
 
@@ -110,7 +111,10 @@ Done when
 
 Then open
 - `cache/storage/cqrs.md` when the wrong one is a model for reading.
+- `cache/data/which_one_fits_one_report_from_several_systems.md` when the wrong one is a copy that several systems feed.
 - `cache/storage/event_sourcing.md` when the source is a history of events.
 - `cache/incidents/repair_wrong_data.md` when the source is wrong.
 - `cache/running/monitoring.md` to turn that regular check into an alarm.
 - `subjects/data.md` when a copy has no source, refresh or owner.
+- `cache/data/times_and_time_zones.md` when one of the two counts days by another clock.
+- `cache/data/money_and_currencies.md` when they are a few cents apart.

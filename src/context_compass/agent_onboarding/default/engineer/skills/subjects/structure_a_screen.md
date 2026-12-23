@@ -77,7 +77,7 @@ Start with a plain handler. Take a pattern when the second live display or the t
 | Dependent fields or several layouts, in a toolkit that binds reliably | MVVM | Bindings |
 
 Rules
-1. **Keep the draft apart from the accepted value. A refusal keeps the draft.** A half-typed date isn't an order. If a refusal clears the field, people type everything again.
+1. **Keep the draft apart from the accepted value. A refusal keeps the draft.** A half-typed date isn't an order. If a refusal clears the field, people type everything again. A sign-in that has run out and a lost connection count as refusals. Afterward the draft is still there, and only for the person who typed it.
 2. **The model decides at the write.** Somebody else can take the last item after the screen drew it as free. A grayed-out button protects nothing.
 3. **Match every answer to the question it answers.** Keep one counter for each kind of question. Raise it, and clear the old answer, when any input of that question changes. Otherwise Tuesday's times show up under Wednesday. When several requests all count, such as moving two orders, match by an id for each request instead.
 4. **An answer holds for its inputs, at one version of the data.** When the accepted data changes elsewhere, show the new value, keep the draft and check it again. Never apply the draft to the new value by yourself. The person chose it against the old one.
@@ -93,7 +93,7 @@ Steps
 2. Trace one input from the keyboard to every display. Trace it again when it's refused, when it's answered late, when somebody else's change overtakes it, and when the screen closes halfway.
 3. Take the smallest structure that covers the traces. Say how current each display has to be, and what brings it up to date.
 4. **Build.** Start with the model, the draft and the handler. Add the guards, and the pattern last.
-5. **Hand over.** Say which displays update by themselves and which wait for a reload. Say what you didn't check, such as real phones.
+5. **Hand over.** Say which displays wait for a reload, and what you didn't check, such as real phones (`cache/screens/in_somebodys_browser.md`).
 
 Tests that prove it
 
@@ -139,5 +139,8 @@ Done when
 Then open
 - `cache/screens/which_one_fits_structuring_a_user_interface.md` when two structures seem to fit.
 - `cache/screens/mvc.md`, `cache/screens/mvp.md` or `cache/screens/mvvm.md` for the one you chose.
+- `cache/screens/built_from_components.md` when it's built in React, Vue, Svelte, Angular or the like.
+- `cache/screens/how_it_looks.md` before you write a color or a distance.
 - `cache/objects/observer.md` when you write the notices yourself.
+- `cache/data/copies_that_meet_again.md` when the screen has to save without a connection.
 - `cache/concurrency/cancellation_and_timeouts.md` when requests have to stop with the screen.

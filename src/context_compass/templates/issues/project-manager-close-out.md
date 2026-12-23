@@ -35,9 +35,9 @@ labels: ["cc-close-out"]
 
 ## What we learned
 
-| What went wrong more than once | The file that changed, or the proposal to the owner |
-| --- | --- |
-| | |
+| What went wrong more than once | The file that changed, or the proposal to the owner | The next piece that will show whether it helped |
+| --- | --- | --- |
+| | | |
 
 ## Done when
 
@@ -47,4 +47,5 @@ labels: ["cc-close-out"]
 - [ ] Nothing in the design docs still says "not built yet" by mistake
 - [ ] Finished patches are in the completed folder
 - [ ] The schedule has nothing left for this plan
+- [ ] Every agent that isn't needed any more has written down what only it knew, and is closed
 - [ ] The project manager's comments on both boards are right

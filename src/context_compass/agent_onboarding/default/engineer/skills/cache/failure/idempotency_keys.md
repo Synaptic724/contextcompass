@@ -157,3 +157,4 @@ Hand over
 - `cache/failure/transactional_outbox.md` when the obligation has to be sent after the commit
 - `cache/failure/orchestrated_sagas.md` when the effect undoes an earlier step
 - `cache/failure/endpoints.md` for the receiving end of a message
+- `cache/language_models/tools_for_a_model.md` when a language model makes the call

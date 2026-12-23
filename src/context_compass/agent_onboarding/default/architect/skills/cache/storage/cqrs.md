@@ -9,7 +9,7 @@ Use it when
 - Code that only reads repeats part of a rule, such as checking for overlaps again to work out what is free.
 - One object has grown a version for each screen, code picks fields by who is asking, or lists load whole objects to show a few fields.
 - Measurements show that reads slow down changes, even with an index and a narrower query.
-- Somebody proposes a stored list, a search store, a cache or a read replica.
+- Somebody proposes a stored list, a search store or a read replica. For a cache, open `cache/storage/stored_answers.md`.
 - The owner names CQRS, or a part already has it and you have to check it, change it or take it out.
 
 ## Don't use it when
@@ -22,7 +22,7 @@ A sign from "Use it when" is weak on its own. Several together are strong. Somet
 | --- | --- |
 | One slow query | An index, or a narrower query with only the fields it needs |
 | One screen needs its own shape | One function or view that builds it from the same tables. That is CQRS in its cheapest form, and it needs nothing else |
-| Reads load the main database, and a small delay is fine | A read replica, or a cache with a short expiry. A replica is not a read model: it copies the tables as they are |
+| Reads load the main database, and a small delay is fine | A read replica, or a cache with a short expiry (`cache/storage/stored_answers.md`). A replica is not a read model: it copies the tables as they are |
 | One class mixes questions and changes | Separate the methods. A question changes nothing, and a change reports only its own outcome. That costs almost nothing, and makes a later split easier |
 | A screen needs data from several parts | One query that joins them, inside one program |
 | More screens are expected | Wait for the third screen that needs its own shape, or the first one with a privacy need |

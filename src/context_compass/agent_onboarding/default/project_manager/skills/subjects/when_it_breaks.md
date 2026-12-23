@@ -13,6 +13,10 @@ Don't use it when
 - Nobody lost what they were promised. When a release is taken back before anybody was hit, its own ticket is enough.
 - Somebody is in a hurry, and no harm grows with time: a date that slipped, a busy week, or "just do it". That's an ordinary change, and it can still go fast.
 
+When the owner says only "it doesn't work"
+- Ask three things, one after the other: "What did you want to do? What do you see now? A photo of the screen is fine. When did it last work?" Look yourself meanwhile, and don't ask for a browser, a log or steps.
+- **Somebody is standing there:** begin with a sentence that the owner can say right now, with only what is sure, such as "I can see that you ordered. I'm finding out about the payment, and you'll hear from us today." Then say what to write down: name, number, amount, time, and how they paid. They take no second payment, and promise no money back yet. Say when they hear more from you.
+
 Do this first
 1. **Write one sentence: who can't do what, since when, and how we know.** Not "The server is down", but "Customers who pay by card get an error, since 10:05 at the latest. Two of them called."
 2. **Sort it with the table.** When you can't see yet how far it goes, sort it higher for now, and look again soon.

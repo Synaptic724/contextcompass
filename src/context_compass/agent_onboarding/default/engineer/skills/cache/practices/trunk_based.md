@@ -107,7 +107,7 @@ The old record shows the fault: the new text says "to None". Next you fix it, ch
 **2. Only landing counts.**
 - Why: when you pull the line into your branch, you see the work of the others. They still don't see yours. The time that your change waits for its review counts too, because everyone goes on without it.
 - Do: ask for a needed review early, while the change is small. Land it, and delete the branch.
-- In this team, one shared folder is on one branch. Switching it switches it for everyone. So commit small changes straight to the shared line. Use a short branch only when the project gives you a separate copy to work in.
+- In this team, one shared folder is on one branch. Switching it switches it for everyone. So commit small changes straight to the shared line. Use a short branch only in a separate copy, for example when the owner wants a pull request for every change (`cache/practices/git_in_one_folder.md`).
 - What breaks: you feel up to date, and nobody knows how your code works with theirs.
 
 **3. Check the combination that will land, then the commit that landed.**

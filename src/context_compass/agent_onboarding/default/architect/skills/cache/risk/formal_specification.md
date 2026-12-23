@@ -31,7 +31,7 @@ Use it when
 | Is there a time in the promise? By when, and measured where? | A rule about business time can go into the model. Whether the system is on time has to be measured |
 | Who decides when the promise can't be kept as it is worded? | Who gets asked when a check fails |
 
-| Find out from the code, the developer or the provider | What the answer decides |
+| Ask the developer or the provider | What the answer decides |
 | --- | --- |
 | Who or what writes this data? Count imports, jobs, admin screens, scripts and other services | The writers in the model |
 | What is the smallest change that happens completely or not at all? | The steps of the model |

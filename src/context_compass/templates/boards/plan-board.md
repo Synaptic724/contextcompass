@@ -17,7 +17,7 @@
 2. <a piece without a ticket of its own>, #<plan ticket>
 
 **Waiting for the owner**
-- #<ticket> since <day and time>: <the question in a few words, and until when an answer helps>
+- #<ticket> since <day and time>: <the question, or what they have to do or get, in a few words, and until when it helps>
 ```
 
 - **Waiting for the owner:** only what stands on no agent's line on the Attention Board. Those are mostly decision tickets, and the tickets of an agent that has left.

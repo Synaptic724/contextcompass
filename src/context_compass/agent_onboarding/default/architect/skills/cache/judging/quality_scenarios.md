@@ -14,7 +14,7 @@ Use it when
 
 ## Don't use it when
 
-- Nothing is disputed, the list of goals is short, and nothing outside the team depends on them. A plain list of requirements is enough.
+- One owner decides, and there are only a few goals. `subjects/goals_that_can_be_checked.md` is enough. When nothing is disputed either, and nothing outside the team depends on them, a plain list of requirements does the job.
 - It is a throwaway prototype, or a tool that somebody builds for themselves.
 - The quality belongs to one feature, and no design choice depends on it. Put an acceptance criterion on that feature. Come back when the quality cuts across features, as availability and privacy do.
 - It is a constraint, such as "card numbers never enter our system". That decision is already made. The design respects it and doesn't trade it against anything. Write it down with what is fixed. It can still get a check.

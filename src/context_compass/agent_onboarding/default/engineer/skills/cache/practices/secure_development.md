@@ -5,7 +5,7 @@ Purpose
 
 Use it when
 - The ticket asks for proof that a protection holds in the exact build that ships, or it names SSDF.
-- You add or update an outside component.
+- You add an outside component. For a new version of one that you have, `cache/practices/update_a_library.md` comes first.
 - You change a setting, a default or a build instruction.
 - You fix a reported weakness.
 
@@ -356,4 +356,5 @@ When the code has only drifted from an agreed rule, fix the code. When the rule 
 - `subjects/what_happens_when_it_fails.md` - when the outside service can be slow or down
 - `subjects/testing.md` - to build the cases above into the tests
 - `cache/practices/ci_cd.md` - to run the checks on each build and move the same build forward
+- `cache/risk/licenses_of_free_code.md` - when the question about a component is its license
 - `cache/practices/which_one_fits_secure_development_effort.md` - when the amount of process doesn't fit the risk

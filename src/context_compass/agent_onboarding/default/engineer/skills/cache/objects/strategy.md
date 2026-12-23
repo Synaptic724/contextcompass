@@ -136,5 +136,7 @@ def test_a_tie_does_not_depend_on_the_input_order() -> None:
 ## Then open
 - `cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`: a function or a table might be enough.
 - `cache/data/functional.md`: the rule has to give the same answer again from recorded facts.
+- `cache/objects/bridge.md`: two things vary, each on its own, and the classes come in pairs.
+- `cache/objects/chain_of_responsibility.md`: nobody can tell beforehand which rule a request belongs to.
 - `cache/objects/state.md`: the answer depends on what has happened to the object.
 - `cache/objects/template_method.md`: a framework expects subclasses.
