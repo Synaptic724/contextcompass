@@ -10,7 +10,7 @@ import sys
 
 import pytest
 
-from conftest import PKG_ROOT, REPO_ROOT, TOOLS, run_tool
+from conftest import PKG_ROOT, REPO_ROOT, TEAM_ONLY_ROLES, TOOLS, run_tool
 
 pytestmark = pytest.mark.integration
 
@@ -27,7 +27,9 @@ def test_standalone_report_counts_real_tokens_and_every_route(tmp_path):
     result = run_tool(TOOLS / "token_report.py", "--root", PKG_ROOT, "--role", "engineer", "--out-dir", out)
     assert result.returncode == 0, result.stdout + result.stderr
     report = json.loads((out / "report.json").read_text())
-    assert len(report["routes"]) == len(report["roles"]) * 3 * 3 * 2  # backends x transports x events
+    without_a_team = set(report["roles"]) - TEAM_ONLY_ROLES
+    assert {row["role"] for row in report["routes"]} == without_a_team
+    assert len(report["routes"]) == len(without_a_team) * 3 * 3 * 2  # backends x transports x events
     assert all(row["status"] == "resolved_declarations" for row in report["routes"])
     row = next(row for row in report["files"] if row["path"] == "AGENTS.MD")
     expected = len(tiktoken.get_encoding("o200k_base").encode_ordinary((PKG_ROOT / "AGENTS.MD").read_bytes().decode("utf-8")))

@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import pytest
 
-from conftest import PKG_ROOT
+from conftest import PKG_ROOT, TEAM_ONLY_ROLES
 from reading_routes import (CHAT_TRANSPORTS, COMMUNICATIONS, RouteError, configured_backends,
                             registry, requirements)
 
@@ -27,7 +27,8 @@ def flat(path):
 
 
 def eager(role, ticket, communication, event="onboard"):
-    result = requirements(PKG_ROOT, registry(PKG_ROOT), role, ticket, communication, event, [])
+    result = requirements(PKG_ROOT, registry(PKG_ROOT), role, ticket, communication, event, [],
+                          team="on" if role in TEAM_ONLY_ROLES else "off")
     return result["role_chain"], {item["path"] for item in result["required"]}
 
 
