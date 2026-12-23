@@ -112,6 +112,7 @@ _ROLES = "agent_onboarding/default/"
 TEAM_PATHS: tuple[str, ...] = (
     _ROLES + "architect/",
     _ROLES + "project_manager/",
+    _ROLES + "general/TEAM_SKILLS.MD",
     _ROLES + "general/skills/team/",
     _ROLES + "general/skills/cache/",
     _ROLES + "engineer/TEAM_SKILLS.MD",

@@ -37,6 +37,7 @@ READING_MODES = ("lean", "full")
 # Each heading prefix maps to every (dimension, value) pair that must hold.
 # `boards` is derived from the ticket backend: only github_issues keeps the
 # boards on GitHub; every other backend uses the local board files.
+ENTRY_IN_A_TEAM = ENTRY[:3]          # the team's list for `general` says what counts in place of the rest
 CONDITIONS = {
     "local backend": (("ticket", "local"),),
     "github codex plugin": (("ticket", "github_codex_plugin"),),
@@ -314,8 +315,10 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
     entry_text = read_text(root, "AGENTS.MD")
     def locate(label):
         return next((i for i, line in enumerate(entry_text.splitlines(), 1) if line.startswith(label)), None)
+    in_a_team = any(value["path"] == GENERAL + TEAM_LIST for value in manifests.values())
     required = [{"path": path, "reason": "Runtime entrypoint", "source": "AGENTS.MD",
-                 "line": locate("## Onboarding Gate"), "state": "baseline", "if_exists": False} for path in ENTRY]
+                 "line": locate("## Onboarding Gate"), "state": "baseline", "if_exists": False}
+                for path in (ENTRY_IN_A_TEAM if in_a_team else ENTRY)]
     if event == "reonboard":
         required.append({"path": GENERAL + "skills/compaction_requirements.md",
                          "reason": "Recovery entrypoint", "source": "AGENTS.MD", "line": locate("## Compaction Directive"),

@@ -12,6 +12,7 @@ Skill classes (non-negotiable)
   adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+  For a small fix, that is only the skill that the broken line comes from.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them.
 - **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
@@ -46,7 +47,6 @@ Required baseline skills
 - `agent_onboarding/default/engineer/skills/subjects/testing.md`
 
 Baseline project documents (read every one that exists)
-- `system_docs/system_docs_read_first.md`
 - `system_docs/src_architecture_index.md`
 - `system_docs/src_components_index.md`
 - `system_docs/design/src_architecture_design_index.md`
@@ -62,29 +62,9 @@ Every system document that you don't read at the start, such as:
 - `system_docs/tests_components.md`
 
 On-demand skills (lazy readset index)
-- `agent_onboarding/default/engineer/skills/context_protocol.md`
-  - Covers: navigating the system documents to the code worth opening.
-  - Trigger: before you read or slice `src_architecture.md`, `src_components.md`,
-    `src_graph.md` or their indexes. At onboarding this fires whenever
-    `system_docs/src_architecture.md` exists.
 - `agent_onboarding/default/engineer/skills/src_graph_usage.md`
   - Covers: reading the generated source graph through its index.
   - Trigger: before you read `src_graph_index.md` or slice `src_graph.md`.
-- `agent_onboarding/default/engineer/skills/patch_framework_gating.md`
-  - Covers: the patch gates for system-impacting changes.
-  - Trigger: the task changes architecture or component boundaries, lifecycle
-    behavior, policy or gating behavior, or cross-component contracts, or it
-    requires updating `src_architecture.md`, `src_components.md` or `src_graph.md`.
-- `agent_onboarding/default/engineer/skills/patch_artifact_consumption.md`
-  - Covers: consuming architecture, component and code-description patches during
-    implementation.
-  - Trigger: `patch_framework_gating.md` applies to the task, or the task points at
-    a patch under `system_docs/patches/active/`.
-- `agent_onboarding/default/engineer/skills/testing_discipline.md`
-  - Covers: test-value ranking, unit-first rules, when integration tests are required,
-    the coverage policy, and fixing base code found while testing.
-  - Trigger: before you write, change or review tests, or report test or coverage
-    results.
 - `agent_onboarding/default/engineer/skills/system_orientation.md`
   - Covers: explaining this repository's workflow and documents to the user.
   - Trigger: the user asks how the system works or how to interact with it, or

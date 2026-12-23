@@ -90,6 +90,9 @@ A claim is the write lock for a ticket.
 3. `review` and `support` claims say what you are doing. Any number may be open,
    and none grants the body.
 4. Release before a handoff. Closing the issue releases every claim on it.
+   With a team on, whoever opens a ticket for somebody else needs no claim: the first
+   line names that agent from the start. Cards and the promotion stamp aren't used
+   either. What the next agent needs stands in the parts of the ticket.
 5. Post `break` against a claim, with the reason, only when its holder is
    `departed` or stale (see Presence), or the owner tells you to. Then claim
    normally. With a team on, the project manager may do this too, once it has asked
@@ -136,6 +139,7 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - With a team on, your role stands after your name, as in
   `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Only the project
   manager keeps a comment on the Plan Board. The forms are in `templates/boards/`.
+  A ticket stays on your line for as long as you still have a step in it.
 
 Wherever Context Compass names a local board, use its GitHub form:
 

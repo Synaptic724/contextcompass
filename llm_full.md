@@ -299,6 +299,9 @@ After any context compaction or handoff, apply the bootstrap before these recove
 - Complete the Project Instructions Bootstrap immediately after `AGENTS.MD`:
   re-read and resolve `context_compass/special_instructions/` before applying
   anything below.
+- Look at `team.enabled` in the config. With a team on, read
+  `agent_onboarding/default/general/TEAM_SKILLS.MD` now. It says which of the files
+  below you still read.
 - Re-read `agent_onboarding/default/general/skills/execution_contract.md` in
   full, applying resolved project replacements/waivers within their stated scope.
 - Read `config/context_compass_config.yaml` and resolve the ticket backend with
@@ -353,6 +356,9 @@ Before any tooling, edits, or execution:
 - Complete the Project Instructions Bootstrap immediately after `AGENTS.MD`:
   read and resolve `context_compass/special_instructions/` before applying
   anything below.
+- Look at `team.enabled` in the config. With a team on, read
+  `agent_onboarding/default/general/TEAM_SKILLS.MD` now. It says which of the files
+  below you still read.
 - Read `agent_onboarding/default/general/skills/execution_contract.md` in full,
   applying resolved project replacements/waivers within their stated scope.
 - Do not perform duplicate end-of-onboarding rereads of `AGENTS.MD` or
@@ -885,7 +891,7 @@ from the files themselves, which is the only reason it can be trusted.
 | --- | --- |
 | manifest_version | 1.0.0 |
 | package_version | 3.0.0 |
-| files | 1093 |
+| files | 1094 |
 
 ## Lane policy
 
@@ -908,7 +914,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | class | files | cleanup | update |
 | --- | --- | --- | --- |
 | PACKAGE | 375 | restore | replace |
-| TEAM | 615 | restore once a team is on | add and replace once a team is on |
+| TEAM | 616 | restore once a team is on | add and replace once a team is on |
 | RESET | 26 | keep listed, remove unlisted | leave alone |
 | INSTANCE | 72 | never touched | never touched |
 | LIVE | 4 | reset managed block | swap managed block |
@@ -919,7 +925,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | path | class | sha256 |
 | --- | --- | --- |
 | `.gitattributes` | PACKAGE | `9ff348d31ff5f0941a76321a0ef45d47acb5bd218c3febffd3885f453ea325ef` |
-| `AGENTS.MD` | PACKAGE | `628bc4447fd4925584d2e0910376161975dccf9705740f8783e066703c2f3846` |
+| `AGENTS.MD` | PACKAGE | `c2f078eaf32a86adea27f359b2dbcb80f9e5ed385f6df59a7c3989c3095da9c9` |
 | `agent_onboarding/default/architect/AGENTS.MD` | TEAM | `f623ea2c8f5c3cb5a46985b088cf17885dcc1e2832fea212b39c68264672d693` |
 | `agent_onboarding/default/architect/README.md` | TEAM | `24457dd401160d98074242be5b698a8e23b4eafbf9c2f80f7644f7b165996107` |
 | `agent_onboarding/default/architect/SKILLS.MD` | TEAM | `d5f8087948bdd494e618dc10310b40a7d33c1c9fff26ba139f28225a0a1ec604` |
@@ -1184,7 +1190,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/working/take_a_hand_over.md` | TEAM | `62eac3ad95491f64f8e0e8e585aa2f09daadb8355259aad4ec64e60af6002d4b` |
 | `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md` | TEAM | `d33a93ae96b26394c6b4ad795b88f9517551d02f3022521cff80a78c65ac86c0` |
 | `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md` | TEAM | `68fcfe0a8f62a98c91e0bcc618ee7a577da2588cc6ca2f846eb83888f01637bd` |
-| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | TEAM | `4b64ae99a810296b83954a87cb7d9fc923ba8aaa2fa343908507e4379fa0431f` |
+| `agent_onboarding/default/design_engineer/TEAM_SKILLS.MD` | TEAM | `0e0361f2828c669314a4c7a945bb483182594105cdfaa1ec81a7351a58c5b396` |
 | `agent_onboarding/default/design_engineer/WORKFLOWS.MD` | PACKAGE | `b05c817b49933c7b71cf0f4c7d6e32a3dfd109cd69109d83c1ffe9111563218f` |
 | `agent_onboarding/default/design_engineer/workflows/README.md` | PACKAGE | `6bcd77f00c6b1254c2ca6fe2cd5a50e9b251e5c4dd97d5b19a3040d75e485dd3` |
 | `agent_onboarding/default/developmental_editor/AGENTS.MD` | PACKAGE | `10248c89d24b1eadb95e0ca8ea6d037c4b96bf759931eb27334662003260ffba` |
@@ -1421,7 +1427,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md` | TEAM | `ed25b10e0d1a19d6f89e5afd20d6c9b4b1f768e724e2b4a6aa63d76bea79f9fe` |
 | `agent_onboarding/default/engineer/skills/working/stop_or_pause_a_plan.md` | TEAM | `c1b685ff944b0b2cbbc39dec38163c1a572dfc18f1270128dd1e31ccfadbdf1e` |
 | `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | TEAM | `ef9f1d3697c988cb33e5304772f80eac9627780616de8d7d98103522afbffd81` |
-| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | TEAM | `7e23a61c80127abd9635588688e93143b22da44d3deec184833bad3b399a2da5` |
+| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | TEAM | `26fb1cf5f2ad8634fb138438c6d0c2942ea84f01161e9652a9564543fd964525` |
 | `agent_onboarding/default/engineer/WORKFLOWS.MD` | PACKAGE | `2804d7032d8a718304193ad9fc237e75537e3f778360703b34a3f0383d5c2599` |
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
 | `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `b8ef7b2ec81f2d99acfb1444eda1a571a8249149bdd3f53390e3161ab37ab65b` |
@@ -1507,7 +1513,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `90412bcdd0e8f5b663802aacc5903edd042f8ae9a9609194b4cb53bf1d5f245a` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `f9ef1dfb9686c3e549aa2c75e215f67f3689553902d73c815d4d489cac5eae90` |
 | `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `255d0a17b0c30233637ec82f32999dc636fd2adb3ce4a8ae6ed86d50cc8f379f` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
@@ -1547,6 +1553,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | TEAM | `c4769e2f8b87ad677975144d6209cc3e5e05a8f99630a361b34fdda6334e676c` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -1939,7 +1946,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `NOTICE` | PACKAGE | `8f903e125dc5d0d04da8a086f3501255a4aa7c7430c7b826ba6a5f9a7e0c696a` |
 | `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
 | `README.md` | PACKAGE | `556cc45bb210585a0d9def34a3595af9261a1627e633eb16fb85167b9fb00325` |
-| `SKILLS.MD` | PACKAGE | `d457364fe0f7842944de744a3250803e4376c2187fbef8c0155d93fe2d84aa16` |
+| `SKILLS.MD` | PACKAGE | `49672ca60288232e20dbaf7f94356d2672d55110e91d3ac8b749328829c39aab` |
 | `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `system_docs/patches/active/README.md` | RESET | `f0d1e1f0716475bb4e14ad38ae0f8fbb2dcd5a4b4c00d3e366bb38d961dc383b` |
@@ -1953,8 +1960,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `templates/design_entry_template.md` | TEAM | `7066b33eaea5e83edf91d7049619e02dc7e7ce4823154972be875f4fcd21b36b` |
 | `templates/epic_template.md` | PACKAGE | `560344360d3579b90dda1f6a26dea5c6d375316f1f7d1fb6f726dab0d21f6708` |
 | `templates/github_issues_attention_board.md` | PACKAGE | `ef5a53af6ab6335b184e16b97353b2d7f69c29353c8920d8db409db7bf994497` |
-| `templates/github_issues_header.md` | PACKAGE | `eae17e4000afe6fdf9db7cf1206b0b1089afe8b6f97531af51828cd8a800927f` |
-| `templates/github_issues_plan_board.md` | PACKAGE | `53e83682b41674cd17bcbdea0626670fb1d19211fb49b028a3b40bdd7666336b` |
+| `templates/github_issues_header.md` | PACKAGE | `e650d2a6dfe125a7b5de48fc96da8520b87f8cd7dd55fa2da1a6d1d713ead126` |
+| `templates/github_issues_plan_board.md` | PACKAGE | `4be49848fc484dc8043c1a821c689ebb789ca23bb87049bd5fee7664889fe4af` |
 | `templates/hld_template.md` | TEAM | `2f2964a48b769838e1e9c0ec8b52b4a38269fe200845a24f9a2855c8660cb2d3` |
 | `templates/issues/architect-design-change.md` | TEAM | `7f5d4c8ff9f29e44e281943209717d61463e9b980099c85f4bbfb831e9444aef` |
 | `templates/issues/architect-design-session.md` | TEAM | `01944163055b90609958da169fa7c106a459ff5abb6fce759872ddec79a70ebe` |
@@ -1996,8 +2003,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/build_llm_full.py` | PACKAGE | `09156b3945b826b625ecb5ba7bc0f7168cb74c83d8da6032af88aa19b3b7faa8` |
 | `tools/cleanup_context_compass.py` | PACKAGE | `fec21132acb6dd88f439094a0968a2f77ac3bed639c72d4550a28c804233c726` |
 | `tools/migrate_boards.py` | PACKAGE | `14ff0166908e20fc6768fcb42e77ec81048ff34afecedc93fb729bb9487f06fa` |
-| `tools/package_manifest.py` | PACKAGE | `edae63f1c00f75bb82e54832bdb66992a35d3b3a7e7128c7e4b50d7254b90329` |
-| `tools/reading_routes.py` | PACKAGE | `71aae2562b730a40ebe2b9fb1128b8fe91f3a8f501ffbb60c16e06a9a8c82754` |
+| `tools/package_manifest.py` | PACKAGE | `416fa8a4bf9b5016a7369b585cb88719137e9c18d1b35b035b3d4474a0a674d0` |
+| `tools/reading_routes.py` | PACKAGE | `8f1ee6f95187aaa70bc390f256845afb256c9934c74757e2285763d9a95599ba` |
 | `tools/system_documents/index_document.py` | PACKAGE | `b17bcea2f4cb527fe5daf23b1e022099210ebdc9ca5c665bd09f21f94bb75753` |
 | `tools/system_documents/python/assemble_graph.py` | PACKAGE | `3edd275ed237f458cf6802e2e5e93227b146fad9607b0db52eb8680575fb5ea4` |
 | `tools/system_documents/python/extract_graph.py` | PACKAGE | `79b00b4156461276bcc5fe1ac0fb4f918cc3ebeb186fa423b2349798c2f76c1c` |
@@ -2960,7 +2967,8 @@ readset*: read in full at onboarding and at recovery. Its On-demand sections are
 its *lazy readset*, written as an index the agent holds from onboarding. Each
 lazy entry is the usual path line followed by two indented sub-items: `Covers:`
 (what the file is for, in one line) and `Trigger:` (the request, state or action
-that loads it). Sub-items never change the entry line itself. When a trigger
+that loads it). Sub-items never change the entry line itself. In a team's lists,
+`Covers:` is left out when the file's name says it. When a trigger
 fires, read that whole file before acting in its scope. Self-directed reads
 belong to neither set: they have no trigger and are read when the work needs them.
 `reading.mode` in config chooses how the lazy readset loads: `lean`, the default,
@@ -7733,6 +7741,7 @@ Skill classes (non-negotiable)
   adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+  For a small fix, that is only the skill that the broken line comes from.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them.
 - **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
@@ -13148,6 +13157,7 @@ Skill classes (non-negotiable)
   adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+  For a small fix, that is only the skill that the broken line comes from.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them.
 - **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
@@ -13182,7 +13192,6 @@ Required baseline skills
 - `agent_onboarding/default/engineer/skills/subjects/testing.md`
 
 Baseline project documents (read every one that exists)
-- `system_docs/system_docs_read_first.md`
 - `system_docs/src_architecture_index.md`
 - `system_docs/src_components_index.md`
 - `system_docs/design/src_architecture_design_index.md`
@@ -13198,29 +13207,9 @@ Every system document that you don't read at the start, such as:
 - `system_docs/tests_components.md`
 
 On-demand skills (lazy readset index)
-- `agent_onboarding/default/engineer/skills/context_protocol.md`
-  - Covers: navigating the system documents to the code worth opening.
-  - Trigger: before you read or slice `src_architecture.md`, `src_components.md`,
-    `src_graph.md` or their indexes. At onboarding this fires whenever
-    `system_docs/src_architecture.md` exists.
 - `agent_onboarding/default/engineer/skills/src_graph_usage.md`
   - Covers: reading the generated source graph through its index.
   - Trigger: before you read `src_graph_index.md` or slice `src_graph.md`.
-- `agent_onboarding/default/engineer/skills/patch_framework_gating.md`
-  - Covers: the patch gates for system-impacting changes.
-  - Trigger: the task changes architecture or component boundaries, lifecycle
-    behavior, policy or gating behavior, or cross-component contracts, or it
-    requires updating `src_architecture.md`, `src_components.md` or `src_graph.md`.
-- `agent_onboarding/default/engineer/skills/patch_artifact_consumption.md`
-  - Covers: consuming architecture, component and code-description patches during
-    implementation.
-  - Trigger: `patch_framework_gating.md` applies to the task, or the task points at
-    a patch under `system_docs/patches/active/`.
-- `agent_onboarding/default/engineer/skills/testing_discipline.md`
-  - Covers: test-value ranking, unit-first rules, when integration tests are required,
-    the coverage policy, and fixing base code found while testing.
-  - Trigger: before you write, change or review tests, or report test or coverage
-    results.
 - `agent_onboarding/default/engineer/skills/system_orientation.md`
   - Covers: explaining this repository's workflow and documents to the user.
   - Trigger: the user asks how the system works or how to interact with it, or
@@ -20314,6 +20303,106 @@ system documents, which has no trigger; the states are defined in
 
 --- END OF FILE: context_compass/agent_onboarding/default/general/SKILLS.MD ---
 
+--- START OF FILE: context_compass/agent_onboarding/default/general/TEAM_SKILLS.MD ---
+
+# TEAM_SKILLS.MD - general
+
+Purpose
+- Say what every role reads from the shared layer in a project with a team.
+- This list takes the place of `SKILLS.MD`, next to it, while `team.enabled` is `true`. It is short, because the team's own pages say the rest.
+
+Inheritance
+- `INHERITS_SKILLS_FROM: none`
+
+Skill classes (non-negotiable)
+- **Baseline** sections are read in full at onboarding and at recovery.
+- **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+- You MUST NOT claim that a file was read unless it was actually read.
+
+Orders that don't count in a team
+- Everybody still starts with `AGENTS.MD`, `special_instructions/`, the config and `SKILLS.MD`, and then reads the list of each role in the chain.
+- Other pages, such as `AGENTS.MD`, still tell you to read files that aren't on this list. In a team, don't open them for that. This is what counts in their place:
+
+| Files | What counts in a team |
+| --- | --- |
+| `execution_contract.md`, `policy_skills.md`, `agent_stance.md`, `general.md` | `AGENTS.MD`, `general/AGENTS.MD` and `team_rules.md` |
+| `work_tracking_backend.md`, `agent_communication_backend.md` | Nothing to choose: GitHub Issues, and Claude Code's own messages |
+| `self_certification.md`, `user_approved_certification.md`, `onboarding_summary.md`, `career_selection.md` | "Before any code is written" in `team_rules.md` |
+| `agent_session_state.md`, `agent_lifecycle.md`, `agent_lifecycle_and_heartbeat.md` | "Presence" in `github/issues_backend.md` |
+| `ticketing.md`, `ticket_design.md`, `ticket_microcycle.md`, `active_documentation.md`, `reactive_documentation.md` | "Tickets" in `team_rules.md`, and the form of each ticket |
+| `active_pointerboard.md` | "The boards in this mode" in `github/issues_backend.md` |
+| `context_compaction.md`, `context_gold.md`, `context_window_budget.md`, `memory_management.md` | "Rules that count everywhere", below |
+| `agent_identity.md`, `configuration_standards.md`, `repo_topology.md` | Your name and role at the start of what you write, the config, and `team/documents.md` |
+
+Rules that count everywhere
+- **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
+- **Never weaken a test, or move a failure somewhere else,** to call something finished.
+- **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
+- **After a compaction, what you remember doesn't count.** Open it again.
+- **No claim about speed without a measurement.**
+- **Follow the project's own conventions, and invent none.** Before you change a folder, read its own `AGENTS.MD` or `AGENTS.override.md`, if there is one.
+- **Read a function or a class to its end** before you say what it does.
+- **Keep session ids off the tickets.**
+
+The attestation
+- In a team, this form counts, and not the one in `compaction_requirements.md`. Post it when your reading is done, before your first write. After a compaction, the first word is `REONBOARD`.
+
+```text
+ONBOARD: COMPLETE
+AGENT_NAME: <your name>
+ROLES:
+- general: <one rule from here that changes what you do>
+- <your role>: <one rule from it that changes what you do>
+RESUMING: <ticket and next action, only after a compaction>
+NO_ACTION_TAKEN_YET: true
+```
+
+Shared baseline skills
+- `agent_onboarding/default/general/AGENTS.MD`
+- `agent_onboarding/default/general/skills/team/team_rules.md`
+- `agent_onboarding/default/general/skills/github/issues_backend.md`
+- `agent_onboarding/default/general/skills/claude_internal_communication.md`
+- `agent_onboarding/default/general/skills/unknowns_gate_reference.md`
+- `agent_onboarding/default/general/skills/security_and_secrets.md`
+
+On-demand skills (lazy readset index)
+- `agent_onboarding/default/general/skills/compaction_requirements.md`
+  - Covers: what to read again after a compaction or a handoff, and in which order.
+  - Trigger: a compaction or a handoff has happened.
+- `agent_onboarding/default/general/skills/harness_custom_instructions.md`
+  - Covers: whether the owner's personal instructions lead back to Context Compass after a compaction.
+  - Trigger: they don't name Context Compass, or somebody wants to change them.
+- `agent_onboarding/default/general/skills/harness_custom_instructions_setup.md`
+  - Covers: the form and the steps for setting them up.
+  - Trigger: the owner wants them set up or changed.
+- `agent_onboarding/default/general/skills/github/issues_setup.md`
+  - Covers: the labels, the header issue and the two boards.
+  - Trigger: there is no `cc-header` issue, one of the two `cc-board` issues is missing, a label that one of the
+    team's forms uses is missing, or the header's version is older than this install's.
+- `agent_onboarding/default/general/skills/github/migration.md`
+  - Covers: moving file tickets into GitHub Issues.
+  - Trigger: the owner asks for it.
+- `agent_onboarding/default/general/skills/package_upgrade.md`
+  - Covers: upgrading or repairing the `context_compass/` install without losing project work.
+  - Trigger: the owner asks to upgrade, repair or check it, or you review the plan of an upgrade.
+- `agent_onboarding/default/general/skills/mrp_policy.md`
+  - Covers: how much the first version of something has to hold.
+  - Trigger: the architect and the owner settle what the first version holds, or somebody wants to cut it down.
+- `agent_onboarding/default/general/WORKFLOWS.MD`
+  - Covers: the shared workflows, such as turning in tickets, cleaning up, and creating a role or a workflow.
+  - Trigger: the owner asks for one of them.
+- `agent_onboarding/default/general/skills/role_local_workflows.md`
+  - Covers: which rules a role or a workflow has to follow.
+  - Trigger: before you create or change one.
+- `agent_onboarding/default/general/skills/context_management.md`
+  - Covers: context packs that several tickets use.
+  - Trigger: a ticket or the owner asks for one.
+- `agent_onboarding/default/general/skills/llm_full_usage.md`
+  - Covers: reading the copy of the whole package through its index.
+  - Trigger: you are about to read `llm_full.md`, or to build it again.
+
+--- END OF FILE: context_compass/agent_onboarding/default/general/TEAM_SKILLS.MD ---
+
 --- START OF FILE: context_compass/agent_onboarding/default/general/WORKFLOWS.MD ---
 
 # WORKFLOWS.MD - general
@@ -23111,6 +23200,9 @@ A claim is the write lock for a ticket.
 3. `review` and `support` claims say what you are doing. Any number may be open,
    and none grants the body.
 4. Release before a handoff. Closing the issue releases every claim on it.
+   With a team on, whoever opens a ticket for somebody else needs no claim: the first
+   line names that agent from the start. Cards and the promotion stamp aren't used
+   either. What the next agent needs stands in the parts of the ticket.
 5. Post `break` against a claim, with the reason, only when its holder is
    `departed` or stale (see Presence), or the owner tells you to. Then claim
    normally. With a team on, the project manager may do this too, once it has asked
@@ -23157,6 +23249,7 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - With a team on, your role stands after your name, as in
   `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Only the project
   manager keeps a comment on the Plan Board. The forms are in `templates/boards/`.
+  A ticket stays on your line for as long as you still have a step in it.
 
 Wherever Context Compass names a local board, use its GitHub form:
 
@@ -42370,6 +42463,11 @@ Context Compass agents coordinate in GitHub Issues in `<REPOSITORY>`
 
 ## Rules every agent follows
 
+With a team on (`team.enabled: true`), the team's own rules replace some of this page:
+`agent_onboarding/default/general/skills/team/team_rules.md`. Tickets have the labels of
+the team's forms, their first three lines say where they stand, and only the project
+manager keeps a comment on the Plan Board.
+
 - Posting a comment never overwrites anyone. Event comments are never edited.
 - Each agent keeps one comment on each board and one card on each ticket it works
   on, marked with its own name, and edits only those.
@@ -42399,7 +42497,7 @@ section exactly as the owner writes it.
 
 --- START OF FILE: context_compass/templates/github_issues_plan_board.md ---
 
-What each agent does next, in order. Every agent keeps one comment below and updates it; this text stays as it is.
+What each agent does next, in order. Every agent keeps one comment below and updates it; this text stays as it is. With a team on, only the project manager keeps one, and it holds the order for everybody.
 
 ```text
 <!-- cc-board: AGENT_NAME -->
@@ -45814,6 +45912,7 @@ _ROLES = "agent_onboarding/default/"
 TEAM_PATHS: tuple[str, ...] = (
     _ROLES + "architect/",
     _ROLES + "project_manager/",
+    _ROLES + "general/TEAM_SKILLS.MD",
     _ROLES + "general/skills/team/",
     _ROLES + "general/skills/cache/",
     _ROLES + "engineer/TEAM_SKILLS.MD",
@@ -46215,6 +46314,7 @@ READING_MODES = ("lean", "full")
 # Each heading prefix maps to every (dimension, value) pair that must hold.
 # `boards` is derived from the ticket backend: only github_issues keeps the
 # boards on GitHub; every other backend uses the local board files.
+ENTRY_IN_A_TEAM = ENTRY[:3]          # the team's list for `general` says what counts in place of the rest
 CONDITIONS = {
     "local backend": (("ticket", "local"),),
     "github codex plugin": (("ticket", "github_codex_plugin"),),
@@ -46492,8 +46592,10 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
     entry_text = read_text(root, "AGENTS.MD")
     def locate(label):
         return next((i for i, line in enumerate(entry_text.splitlines(), 1) if line.startswith(label)), None)
+    in_a_team = any(value["path"] == GENERAL + TEAM_LIST for value in manifests.values())
     required = [{"path": path, "reason": "Runtime entrypoint", "source": "AGENTS.MD",
-                 "line": locate("## Onboarding Gate"), "state": "baseline", "if_exists": False} for path in ENTRY]
+                 "line": locate("## Onboarding Gate"), "state": "baseline", "if_exists": False}
+                for path in (ENTRY_IN_A_TEAM if in_a_team else ENTRY)]
     if event == "reonboard":
         required.append({"path": GENERAL + "skills/compaction_requirements.md",
                          "reason": "Recovery entrypoint", "source": "AGENTS.MD", "line": locate("## Compaction Directive"),

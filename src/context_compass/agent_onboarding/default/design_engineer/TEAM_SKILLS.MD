@@ -12,6 +12,7 @@ Skill classes (non-negotiable)
   adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+  For a small fix, that is only the skill that the broken line comes from.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them.
 - **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.

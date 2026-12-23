@@ -14,12 +14,16 @@ pytestmark = pytest.mark.unit
 
 DEFAULT = "agent_onboarding/default/"
 NEW_ROLES = {"architect", "project_manager"}
-TEAM_LISTS = [DEFAULT + name for name in ("architect/SKILLS.MD", "project_manager/SKILLS.MD",
+TEAM_LISTS = [DEFAULT + name for name in ("architect/SKILLS.MD", "project_manager/SKILLS.MD", "general/TEAM_SKILLS.MD",
                                           "engineer/TEAM_SKILLS.MD", "design_engineer/TEAM_SKILLS.MD")]
-# In a team the design engineer writes the documents, so a developer does not read how to.
-HANDED_OVER = {"system_docs/src_architecture.md"} | {DEFAULT + "engineer/" + name for name in (
-    "skills/documentation_standards.md", "skills/staleness_protocol.md", "skills/system_document_build.md",
-    "skills/src_graph_generation.md", "policies/ctx_autonomy_rubric.md", "policies/ctx_autonomy_policy.md")}
+# In a team the design engineer writes the documents, so a developer does not read how to. The last four
+# describe work without a team, and the team's own pages say something else.
+NOT_IN_A_TEAM = {"system_docs/src_architecture.md", "system_docs/system_docs_read_first.md"} | {
+    DEFAULT + "engineer/" + name for name in (
+        "skills/documentation_standards.md", "skills/staleness_protocol.md", "skills/system_document_build.md",
+        "skills/src_graph_generation.md", "policies/ctx_autonomy_rubric.md", "policies/ctx_autonomy_policy.md",
+        "skills/context_protocol.md", "skills/patch_framework_gating.md", "skills/patch_artifact_consumption.md",
+        "skills/testing_discipline.md")}
 
 
 def lists(role, team, reading_mode="lean"):
@@ -72,9 +76,9 @@ def test_without_a_team_no_role_is_sent_to_a_teams_files_or_pays_for_their_lists
         assert not re.search(r"skills/(team|cache|subjects|working)/", text), path
 
 
-def test_a_developers_list_for_a_team_lacks_only_what_the_design_engineer_does():
+def test_a_developers_list_for_a_team_lacks_only_what_a_team_replaces():
     """The list is a second one, so a skill that is added to the first is easily forgotten here."""
-    assert entries(DEFAULT + "engineer/SKILLS.MD") - entries(DEFAULT + "engineer/TEAM_SKILLS.MD") == HANDED_OVER
+    assert entries(DEFAULT + "engineer/SKILLS.MD") - entries(DEFAULT + "engineer/TEAM_SKILLS.MD") == NOT_IN_A_TEAM
     order, eager, _ = lists("engineer", "on")
     assert order == ["general", "engineer"]
     assert DEFAULT + "engineer/TEAM_SKILLS.MD" in eager and DEFAULT + "engineer/SKILLS.MD" not in eager
@@ -105,7 +109,17 @@ def test_the_architect_keeps_to_the_design_docs_and_a_developer_reads_both():
 def test_a_role_built_on_engineer_follows_its_list_for_a_team():
     order, eager, _ = lists("synaptic_python_developer", "on")
     assert order == ["general", "engineer", "synaptic_python_developer"]
-    assert DEFAULT + "engineer/skills/team_developer.md" in eager and not HANDED_OVER & eager
+    assert DEFAULT + "engineer/skills/team_developer.md" in eager and not NOT_IN_A_TEAM & eager
+
+
+def test_the_shared_list_for_a_team_names_every_file_that_it_leaves_out():
+    """`AGENTS.MD` still orders most of them. An agent has to find out here that the order doesn't
+    count, and a file that is added to the shared layer later has to be kept or named."""
+    text = (PKG_ROOT / DEFAULT / "general/TEAM_SKILLS.MD").read_text(encoding="utf-8")
+    alone, together = lists("general", "off")[1], lists("general", "on")[1]
+    left_out = {path for path in alone - together if path.startswith(DEFAULT)} - {DEFAULT + "general/SKILLS.MD"}
+    assert len(left_out) > 20 and DEFAULT + "general/skills/execution_contract.md" in left_out
+    assert not {path for path in left_out if path.rsplit("/", 1)[1] not in text}
 
 
 @pytest.mark.parametrize("team", ["off", "on"])

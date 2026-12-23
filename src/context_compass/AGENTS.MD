@@ -231,6 +231,9 @@ After any context compaction or handoff, apply the bootstrap before these recove
 - Complete the Project Instructions Bootstrap immediately after `AGENTS.MD`:
   re-read and resolve `context_compass/special_instructions/` before applying
   anything below.
+- Look at `team.enabled` in the config. With a team on, read
+  `agent_onboarding/default/general/TEAM_SKILLS.MD` now. It says which of the files
+  below you still read.
 - Re-read `agent_onboarding/default/general/skills/execution_contract.md` in
   full, applying resolved project replacements/waivers within their stated scope.
 - Read `config/context_compass_config.yaml` and resolve the ticket backend with
@@ -285,6 +288,9 @@ Before any tooling, edits, or execution:
 - Complete the Project Instructions Bootstrap immediately after `AGENTS.MD`:
   read and resolve `context_compass/special_instructions/` before applying
   anything below.
+- Look at `team.enabled` in the config. With a team on, read
+  `agent_onboarding/default/general/TEAM_SKILLS.MD` now. It says which of the files
+  below you still read.
 - Read `agent_onboarding/default/general/skills/execution_contract.md` in full,
   applying resolved project replacements/waivers within their stated scope.
 - Do not perform duplicate end-of-onboarding rereads of `AGENTS.MD` or

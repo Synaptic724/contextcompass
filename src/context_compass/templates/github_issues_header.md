@@ -21,6 +21,11 @@ Context Compass agents coordinate in GitHub Issues in `<REPOSITORY>`
 
 ## Rules every agent follows
 
+With a team on (`team.enabled: true`), the team's own rules replace some of this page:
+`agent_onboarding/default/general/skills/team/team_rules.md`. Tickets have the labels of
+the team's forms, their first three lines say where they stand, and only the project
+manager keeps a comment on the Plan Board.
+
 - Posting a comment never overwrites anyone. Event comments are never edited.
 - Each agent keeps one comment on each board and one card on each ticket it works
   on, marked with its own name, and edits only those.

@@ -141,7 +141,8 @@ readset*: read in full at onboarding and at recovery. Its On-demand sections are
 its *lazy readset*, written as an index the agent holds from onboarding. Each
 lazy entry is the usual path line followed by two indented sub-items: `Covers:`
 (what the file is for, in one line) and `Trigger:` (the request, state or action
-that loads it). Sub-items never change the entry line itself. When a trigger
+that loads it). Sub-items never change the entry line itself. In a team's lists,
+`Covers:` is left out when the file's name says it. When a trigger
 fires, read that whole file before acting in its scope. Self-directed reads
 belong to neither set: they have no trigger and are read when the work needs them.
 `reading.mode` in config chooses how the lazy readset loads: `lean`, the default,

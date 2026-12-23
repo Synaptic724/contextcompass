@@ -144,6 +144,9 @@ python context_compass/tools/package_manifest.py --root context_compass --check
    recovery reminder to your tool's custom instructions as described below. If
    you skip that setup, remind the agent yourself.
 
+Context Compass assumes a context window of at least 1M tokens. In Claude Code, type
+`/autocompact 1m` once, because its own default compacts much earlier.
+
 ### Set up recovery once
 
 During onboarding, the agent checks whether your personal custom instructions
