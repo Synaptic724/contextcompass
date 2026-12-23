@@ -37,6 +37,7 @@ Each agent has a window of its own (a session), and works only while it's open. 
 | Phone | The Claude app, "Code". Only with Remote Control, which the owner switches on, and while the computer is on. They can answer questions there too | In that list |
 
 - **A new window:** in the app "+ New", with the same folder and "Worktree" off. In a terminal, a second window in the same folder, and `claude -n architect_1`. Give them the first sentence to paste.
+- **The whole team under one header:** in the desktop app, they point at a heading in the list at the side, click the icon "Group and sort" that appears, and group by "Folder". In an older version, it's the icon "Filter", and then "Group by". Then all sessions of a project stand together. One of your tools can do that too, once they want it.
 - **Who waits for a click?** Look yourself first. In the desktop app, one of your tools lists the sessions with their state. For those in a terminal, `claude agents --json` prints it, under `waitingFor`.
 
 ## "How do I allow it for the night?"

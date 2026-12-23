@@ -64,8 +64,7 @@ contextcompass token-report --role engineer --reading-mode full --out-dir contex
 ```
 
 `--team on|off` does the same for a team of roles, which changes what `engineer` and
-`design_engineer` read. A team's files have to be installed to be counted. While they
-aren't, the report names the roles it left out.
+`design_engineer` read. `architect` and `project_manager` are only counted with a team on.
 
 ## What The Numbers Mean
 

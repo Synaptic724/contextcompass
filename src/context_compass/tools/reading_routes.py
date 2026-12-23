@@ -6,8 +6,7 @@ import pathlib
 import re
 import json
 
-from package_manifest import MANIFEST_NAME, parse
-from team_setting import TEAM_STATES, TeamSettingError, team_from_yaml
+from team_setting import TEAM_ROLES, TEAM_STATES, TeamSettingError, team_from_yaml
 from ticket_backend import BACKENDS, backend_from_yaml, BackendConfigError
 
 
@@ -15,8 +14,8 @@ class RouteError(ValueError):
     """A declaration cannot safely establish a reading route."""
 
 
-class RoleNotInstalled(RouteError):
-    """A role whose files arrive only once the project has a team."""
+class RoleNeedsATeam(RouteError):
+    """A role that only works in a team, in a project that has none."""
 
 
 GENERAL = "agent_onboarding/default/general/"
@@ -89,12 +88,14 @@ def registry(root: pathlib.Path) -> dict:
         name, path, parent, user_defined, selectable, readme = cells
         path = relative_path(root, path)
         twin = next((other for other in result if other.casefold() == name.casefold()), None)
-        # A project may have its own role under a name that a team would bring. While the
-        # team's role is not installed, the project's own one counts.
-        if twin and arrives_with_a_team(root, path):
+        # A project may have a role of its own under the name of one that only a team uses.
+        # The project's own counts, and `chain` refuses it once a team is on.
+        in_place_of = None
+        if twin and path in TEAM_ROLES:
+            result[twin]["in_place_of"] = path
             continue
-        if twin and arrives_with_a_team(root, result[twin]["path"]):
-            del result[twin]
+        if twin and result[twin]["path"] in TEAM_ROLES:
+            in_place_of = result.pop(twin)["path"]
             twin = None
         if twin or not re.fullmatch(r"[A-Za-z0-9_-]+", name):
             raise RouteError(f"Invalid or duplicate registered role: {name}")
@@ -105,7 +106,8 @@ def registry(root: pathlib.Path) -> dict:
         paths.add(path.casefold())
         result[name] = {"path": path, "parent": None if parent == "-" else parent,
                         "reads_readme": readme == "yes", "user_defined": user_defined == "yes",
-                        "selectable_after_onboarding": selectable == "yes", "line": number}
+                        "selectable_after_onboarding": selectable == "yes", "line": number,
+                        "in_place_of": in_place_of}
     if not result:
         raise RouteError("The role registry is empty")
     return result
@@ -183,13 +185,6 @@ def manifest(root: pathlib.Path, path: str) -> dict:
             "entries": entries, "sections": sections}
 
 
-def arrives_with_a_team(root: pathlib.Path, path: str) -> bool:
-    """True for a file this install does without because the project has no team."""
-    listed = root / MANIFEST_NAME
-    return (not (root / path).is_file() and listed.is_file()
-            and parse(listed.read_text(encoding="utf-8")).get(path, ("", ""))[0] == "TEAM")
-
-
 def chain(root: pathlib.Path, roles: dict, name: str, team: str = "off") -> tuple[list[str], dict]:
     """The roles to read, parent first, and what each one declares.
 
@@ -206,9 +201,11 @@ def chain(root: pathlib.Path, roles: dict, name: str, team: str = "off") -> tupl
             raise RouteError(f"Role inheritance cycle at {role}")
         visiting.add(role)
         row = roles[role]
-        if arrives_with_a_team(root, row["path"]):
-            raise RoleNotInstalled(f"The {role} role arrives with a team: "
-                                   "set team.enabled to true, then run the upgrade")
+        if team == "off" and row["path"] in TEAM_ROLES:
+            raise RoleNeedsATeam(f"The {role} role works in a team: set team.enabled to true")
+        if team == "on" and row["in_place_of"]:
+            raise RouteError(f"A team needs its own {role} role, and the project has one of its own under that "
+                             "name: rename the project's, or set team.enabled to false")
         for_a_team = str(pathlib.PurePosixPath(row["path"]).with_name(TEAM_LIST))
         if team == "on" and (root / for_a_team).is_file():
             value = manifest(root, for_a_team)

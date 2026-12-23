@@ -351,7 +351,8 @@ where an upgrade keeps it, and create the `SKILLS.MD` it points to.
 ### A team of four roles
 
 Several Claude Code agents can work on one project as a team. It is off until you say
-yes: the first agent asks you once, and tells you what it gives you and what it costs.
+yes: set `team.enabled: true` in the config, or let the first agent ask you. It asks
+once, and tells you what a team gives you and what it costs.
 
 | role | extends | what it does in a team |
 | --- | --- | --- |
@@ -361,9 +362,8 @@ yes: the first agent asks you once, and tells you what it gives you and what it 
 | `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
 
 A team needs `github_issues` and `claude_internal_communication`, at least four agents
-that run at the same time, and more tokens. Its roles, skills and ticket forms ship with
-every version and arrive only in a project that wants them: set `team.enabled: true`,
-then run `contextcompass upgrade --apply` once more. Without a team, nothing changes.
+that run at the same time, and more tokens. Its roles, skills and ticket forms are part
+of every install, and nobody reads them while the team is off.
 
 ### Fiction and editorial roles
 
@@ -716,8 +716,8 @@ than confidently hand back the wrong file.
 The package installs into repositories that agents actively write to, so the
 tooling is built around not destroying that work.
 
-- **Ownership classes.** Every shipped file is PACKAGE, TEAM, RESET, INSTANCE, LIVE
-  or CONFIG, recorded with its hash in a generated `MANIFEST.md` — derived from the
+- **Ownership classes.** Every shipped file is PACKAGE, RESET, INSTANCE, LIVE or
+  CONFIG, recorded with its hash in a generated `MANIFEST.md` — derived from the
   files themselves, so it cannot drift the way a hand-bumped stamp does.
 - **Nothing deletes authored work automatically.** Every tool that can remove
   something refuses without `--apply`, and the one that deletes authored prose

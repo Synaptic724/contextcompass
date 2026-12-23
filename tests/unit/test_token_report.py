@@ -240,7 +240,9 @@ def test_unsafe_skill_path_cannot_escape_root(report_root):
 
 def test_every_shipped_role_and_conditional_section_is_parsed():
     report = build_report(PKG_ROOT, fake_count, role="engineer")
-    assert len(report["routes"]) == len(registry(PKG_ROOT)) * len(TICKETS) * len(COMMUNICATIONS) * 2
+    without_a_team = set(registry(PKG_ROOT)) - {"architect", "project_manager"}
+    assert {r["role"] for r in report["routes"]} == without_a_team
+    assert len(report["routes"]) == len(without_a_team) * len(TICKETS) * len(COMMUNICATIONS) * 2
     assert all(r["status"] == "resolved_declarations" for r in report["routes"])
     route = selected(report)
     assert GENERAL + "skills/llm_full_usage.md" not in {p["path"] for p in route["paths"]}
@@ -343,11 +345,11 @@ def test_unrelated_output_marker_is_rejected_without_a_crash(report_root, tmp_pa
 
 @pytest.fixture
 def team_root(report_root):
-    """`report_root` for a project whose version ships a team that it has not installed."""
+    """`report_root` for a project that has a team's files, and hasn't switched the team on."""
     text = (report_root / "SKILLS.MD").read_text(encoding="utf-8")
     architect = "agent_onboarding/default/architect/SKILLS.MD"
     write(report_root / "SKILLS.MD", text + f"| `architect` | `{architect}` | `general` | no | yes | no |\n")
-    write(report_root / "MANIFEST.md", f"## Files\n\n| `{architect}` | TEAM | `{'0' * 64}` |\n")
+    write(report_root / architect, "- `INHERITS_SKILLS_FROM: roles/general/SKILLS.MD`\n")
     write(report_root / "roles/custom_role/TEAM_SKILLS.MD",
           "- `INHERITS_SKILLS_FROM: roles/general/SKILLS.MD`\n\nMy baseline contracts\n- `with_a_team.md`\n")
     write(report_root / "with_a_team.md", "team policy.\n")
@@ -370,18 +372,18 @@ def test_the_report_follows_the_team_setting_and_can_compare_the_other_one(team_
     assert "Team: `on` (configured: `off`)" in markdown(team)
 
 
-def test_a_role_that_comes_with_a_team_is_named_and_does_not_fail_the_report(team_root):
+def test_a_role_that_needs_a_team_is_named_and_does_not_fail_the_report(team_root):
     report = build_report(team_root, fake_count)
     assert {route["role"] for route in report["routes"]} == {"general", "engineer", "custom_role"}
     assert not any(route["status"] == "unresolved" for route in report["routes"])
-    assert any("architect role arrives with a team" in warning for warning in report["warnings"])
-    assert not any("not here yet" in warning for warning in report["warnings"])
-    with pytest.raises(RouteError, match="arrives with a team"):
+    assert any("architect role works in a team" in warning for warning in report["warnings"])
+    with pytest.raises(RouteError, match="works in a team"):
         build_report(team_root, fake_count, role="architect")
 
 
-def test_a_team_without_its_files_is_told_to_run_the_upgrade(team_root):
-    """The owner said yes and nobody ran the upgrade: a list of missing files alone does not say what to do."""
+def test_the_config_alone_counts_the_roles_of_a_team(team_root):
     config = (team_root / "config/context_compass_config.yaml").read_text(encoding="utf-8")
     write(team_root / "config/context_compass_config.yaml", config + "team:\n  enabled: true\n")
-    assert "Run the upgrade once more" in markdown(build_report(team_root, fake_count))
+    report = build_report(team_root, fake_count)
+    assert "architect" in {route["role"] for route in report["routes"]}
+    assert not any("works in a team" in warning for warning in report["warnings"])

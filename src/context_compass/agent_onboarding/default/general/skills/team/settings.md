@@ -38,7 +38,7 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 - **It needs** GitHub Issues, and Claude Code for every agent.
 - **Agents do less by themselves.** Developers don't edit the docs, and the project manager hands out the work.
 
-**When the owner says yes,** write `true`, and ask them to let the upgrade run once more. That brings the team's files. Then the project manager comes first, because that role brings in the others. Ask the owner whether it may be you, so that they go on talking to the agent that they know. With a yes, read that role's list from its beginning. When they don't want a team, write `false`.
+**When the owner says yes,** write `true`. Then the project manager comes first, because that role brings in the others. Ask the owner whether it may be you, so that they go on talking to the agent that they know. With a yes, read that role's list from its beginning. When they don't want a team, write `false`.
 
 **One thing in Claude Code belongs to it:** ask the owner to type `/autocompact 1m` once. Otherwise it summarizes long conversations early, and an agent loses the detail in the middle of a piece. The value is saved for that model, and counts in later sessions too.
 

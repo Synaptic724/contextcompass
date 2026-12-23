@@ -4,6 +4,11 @@ import re
 
 TEAM_STATES = ("off", "on")
 
+# These two work only in a team. Every install has them. While no team is on, they make
+# room for a role of the project's own that has the same name.
+TEAM_ROLES = ("agent_onboarding/default/architect/SKILLS.MD",
+              "agent_onboarding/default/project_manager/SKILLS.MD")
+
 
 class TeamSettingError(ValueError):
     """The team setting cannot be read without guessing."""

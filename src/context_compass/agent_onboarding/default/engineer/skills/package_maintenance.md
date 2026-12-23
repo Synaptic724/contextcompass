@@ -32,7 +32,6 @@ added, removed and changed paths without writing.
 | class | who owns it | cleanup | update |
 | --- | --- | --- | --- |
 | `PACKAGE` | the library | restore | replace |
-| `TEAM` | the library, for a project with a team | restore once they are there | left out until `team.enabled` is `true`, then replace |
 | `RESET` | the project (tickets, artifacts, system docs, project instructions) | reset mode only | never touched |
 | `INSTANCE` | the project (`agent_onboarding/user_defined/`) | never touched | never touched |
 | `LIVE` | shared: package block + project rows | block reset | block swapped |

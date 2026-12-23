@@ -45,10 +45,9 @@ Purpose
 | `synaptic_python_developer` | `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
 
-`architect` and `project_manager` come with a team. Their files are there only when
-`team.enabled` is `true`. Without a team, don't offer them. If your project has a role
-of its own under one of these names, that one counts. If `team.enabled` is `true` and
-the files are missing, the upgrade has to run once more.
+`architect` and `project_manager` work in a team of four roles. While `team.enabled` in the
+config isn't `true`, don't offer them. If your project has a role of its own under one
+of these names, that one counts. Rename it before you switch a team on.
 
 ### Your project's roles
 

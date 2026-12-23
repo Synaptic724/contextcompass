@@ -19,9 +19,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 _bytecode_setting = sys.dont_write_bytecode
 sys.dont_write_bytecode = True
 try:
-    from package_manifest import MANIFEST_NAME, parse, team_files_left_out  # noqa: E402
     from reading_routes import (  # noqa: E402
-        RoleNotInstalled, RouteError, TICKETS, COMMUNICATIONS, CHAT_TRANSPORTS, EVENTS, READING_MODES,
+        RoleNeedsATeam, RouteError, TICKETS, COMMUNICATIONS, CHAT_TRANSPORTS, EVENTS, READING_MODES,
         TEAM_STATES, registry, chain, configured_backends, configured_reading_mode, configured_team,
         relative_path, requirements,
     )
@@ -202,13 +201,10 @@ def build_report(root, counter, encoding="o200k_base", version="injected", role=
     specials = sorted(p for p, row in inventory.files.items()
                       if p.startswith("special_instructions/") and pathlib.PurePosixPath(p).suffix.lower() == ".md")
     routes, about_the_team = [], []
-    listed = root / MANIFEST_NAME
-    if team == "on" and listed.is_file() and team_files_left_out(parse(listed.read_text(encoding="utf-8")), root):
-        about_the_team.append("The team is on, but its files are not here yet. Run the upgrade once more to get them.")
     for name in roles:
         try:
             resolved, error = chain(root, roles, name, team), None
-        except RoleNotInstalled as exc:
+        except RoleNeedsATeam as exc:
             if name == role:
                 raise
             about_the_team.append(str(exc))

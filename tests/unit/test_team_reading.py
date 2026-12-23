@@ -5,8 +5,7 @@ import re
 import pytest
 
 import reading_routes
-from conftest import PKG_ROOT, write
-from package_manifest import classify
+from conftest import PKG_ROOT, is_a_teams, write
 from reading_routes import RouteError, chain, manifest, registry, requirements
 from team_setting import TeamSettingError, team_from_yaml
 
@@ -66,10 +65,10 @@ def test_the_shipped_config_asks_and_counts_as_no_team():
 
 @pytest.mark.parametrize("role", sorted(set(registry(PKG_ROOT)) - NEW_ROLES))
 def test_without_a_team_no_role_is_sent_to_a_teams_files_or_pays_for_their_lists(role):
-    """Those files are not there. And a role reads its whole list at every start, so
+    """Every install has those files. And a role reads its whole list at every start, so
     a team's entries in it would cost every project thousands of tokens."""
     order, eager, lazy = lists(role, "off")
-    assert not {p for p in eager | lazy if classify(p) == "TEAM"}
+    assert not {p for p in eager | lazy if is_a_teams(p)}
     assert not set(order) & NEW_ROLES
     for path in (registry(PKG_ROOT)[name]["path"] for name in order):
         text = (PKG_ROOT / path).read_text(encoding="utf-8")
@@ -126,7 +125,7 @@ def test_the_shared_list_for_a_team_names_every_file_that_it_leaves_out():
 
 @pytest.mark.parametrize("team", ["off", "on"])
 def test_every_listed_file_exists_and_a_full_read_opens_only_the_indexes_of_a_cache(team):
-    for role in registry(PKG_ROOT):
+    for role in set(registry(PKG_ROOT)) - (NEW_ROLES if team == "off" else set()):
         _, eager, lazy = lists(role, team)
         missing = {p for p in eager | lazy if not p.startswith("system_docs/") and not (PKG_ROOT / p).exists()}
         assert not missing, (role, sorted(missing))
@@ -161,7 +160,7 @@ def test_the_new_roles_are_built_on_general_and_name_nothing_private():
     roles = registry(PKG_ROOT)
     assert {roles[name]["parent"] for name in NEW_ROLES} == {"general"}
     team_files = [p for p in PKG_ROOT.rglob("*")
-                  if p.is_file() and classify(p.relative_to(PKG_ROOT).as_posix()) == "TEAM"]
+                  if p.is_file() and is_a_teams(p.relative_to(PKG_ROOT).as_posix())]
     assert len(team_files) > 400
     # A ticket number is private too, except for the one in the examples. Six digits are a color.
     private = re.compile(r"[A-Z]:\\|/home/\w|/Users/\w|https?://|[\w.+-]+@[\w-]+\.\w"

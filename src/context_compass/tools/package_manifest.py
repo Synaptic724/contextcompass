@@ -108,41 +108,9 @@ def check_manifest_compatible(text: str, source: str) -> str | None:
             f"newer format, and guessing would mean\n  acting on a partial reading of "
             f"what the install owns.")
 
-# Files that only a team of roles needs: hundreds of skills, and forms for its tickets
-# and boards. Every package contains them, and only a project that has switched the
-# team on installs them. `settings.md` is not one of them, because it explains the
-# switch to a project that has not decided yet.
-_ROLES = "agent_onboarding/default/"
-TEAM_PATHS: tuple[str, ...] = (
-    _ROLES + "architect/",
-    _ROLES + "project_manager/",
-    _ROLES + "general/TEAM_SKILLS.MD",
-    _ROLES + "general/skills/team/",
-    _ROLES + "general/skills/cache/",
-    _ROLES + "engineer/TEAM_SKILLS.MD",
-    _ROLES + "engineer/skills/cache/",
-    _ROLES + "engineer/skills/subjects/",
-    _ROLES + "engineer/skills/working/",
-    _ROLES + "engineer/skills/team_developer.md",
-    _ROLES + "design_engineer/TEAM_SKILLS.MD",
-    _ROLES + "design_engineer/skills/cache/",
-    _ROLES + "design_engineer/skills/subjects/",
-    _ROLES + "design_engineer/skills/working/",
-    _ROLES + "design_engineer/skills/team_design_engineer.md",
-    "templates/boards/",
-    "templates/issues/",
-    "templates/design_docs_template.md",
-    "templates/design_entry_template.md",
-    "templates/hld_template.md",
-    "templates/live_system_template.md",
-    "templates/sdd_template.md",
-)
-
 # Longest matching prefix wins. Order here is for reading, not for matching.
 CLASS_RULES: tuple[tuple[str, str], ...] = (
     ("", "PACKAGE"),                        # default
-    *((path, "TEAM") for path in TEAM_PATHS),
-    (_ROLES + "general/skills/team/settings.md", "PACKAGE"),
     ("tickets/", "RESET"),
     ("artifacts/", "RESET"),
     ("system_docs/", "RESET"),
@@ -278,29 +246,11 @@ def apply_eol(payload: bytes, eol: bytes) -> bytes:
     return normalized if eol == b"\n" else normalized.replace(b"\n", eol)
 
 
-def team_files_left_out(entries: dict[str, tuple[str, str]], root: pathlib.Path) -> dict[str, str]:
-    """A team's files that this install does without, as {path: sha256}.
-
-    A project without a team is complete without them, so their absence is not
-    damage. An install that has some of the team's roles or skills and lacks others is
-    damaged, and then nothing is excused: the answer is all of them or none. A form
-    that a project keeps for itself in `templates/` does not make a team.
-    """
-    team = {rel: digest for rel, (cls, digest) in entries.items() if cls == "TEAM"}
-    installed = any(rel.startswith("agent_onboarding/") and (root / rel).is_file() for rel in team)
-    return {} if installed else team
-
-
-def build(root: pathlib.Path, version: str, absent: dict[str, str] | None = None) -> str:
-    """The manifest of `root`. `absent` holds a team's files that are left out on purpose."""
+def build(root: pathlib.Path, version: str) -> str:
     rows = []
     for p in walk(root):
         rel = p.relative_to(root).as_posix()
         rows.append((rel, classify(rel), sha(p)))
-    if absent:
-        here = {rel for rel, _, _ in rows}
-        rows += [(rel, "TEAM", digest) for rel, digest in absent.items() if rel not in here]
-        rows.sort(key=lambda row: str(root / row[0]).upper())     # the order `walk` uses
 
     counts: dict[str, int] = {}
     for _, cls, _ in rows:
@@ -333,7 +283,6 @@ def build(root: pathlib.Path, version: str, absent: dict[str, str] | None = None
         "| class | files | cleanup | update |",
         "| --- | --- | --- | --- |",
         f"| PACKAGE | {counts.get('PACKAGE', 0)} | restore | replace |",
-        f"| TEAM | {counts.get('TEAM', 0)} | restore once a team is on | add and replace once a team is on |",
         f"| RESET | {counts.get('RESET', 0)} | keep listed, remove unlisted | leave alone |",
         f"| INSTANCE | {counts.get('INSTANCE', 0)} | never touched | never touched |",
         f"| LIVE | {counts.get('LIVE', 0)} | reset managed block | swap managed block |",
@@ -406,9 +355,7 @@ def main() -> int:
                 version = line.split("|")[2].strip()
                 break
 
-    absent = (team_files_left_out(parse(target.read_text(encoding="utf-8")), root)
-              if target.is_file() else {})
-    text = build(root, version, absent)
+    text = build(root, version)
 
     if args.check:
         if not target.is_file():
@@ -416,9 +363,7 @@ def main() -> int:
             return 1
         current = target.read_text(encoding="utf-8")
         if current == text:
-            print(f"OK: manifest is current ({len(parse(text)) - len(absent)} files"
-                  + (f"; the {len(absent)} files of a team are not installed" if absent else "")
-                  + ")")
+            print(f"OK: manifest is current ({len(parse(text))} files)")
             return 0
         old, new = parse(current), parse(text)
         added = sorted(set(new) - set(old))

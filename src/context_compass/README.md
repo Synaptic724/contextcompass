@@ -79,7 +79,7 @@ context_compass/
   agent_onboarding/
     default/                    ships with the package, replaced on upgrade
       new/  general/  engineer/  design_engineer/  platform_engineer/
-      architect/  project_manager/        only with a team
+      architect/  project_manager/        for a team of four roles
       qa_engineer/  security_engineer/  story_designer/  story_novel_artist/
       researcher/  draft_writer/  developmental_editor/  line_copy_editor/
       continuity_fact_checker/  proofreader/

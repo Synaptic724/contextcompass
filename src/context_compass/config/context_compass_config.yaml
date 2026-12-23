@@ -153,7 +153,6 @@ reading:
 #         work_tracking.backend: github_issues and
 #         agent_communication.backend: claude_internal_communication.
 #         An agent that finds another value there stops and says so.
-#         The first time, run the upgrade once more. It brings the team's files.
 # false - one agent or several work as they do without a team. The design and
 #         dev_cycle blocks below aren't read.
 # ask   - the first agent asks the owner once, and writes true or false here.

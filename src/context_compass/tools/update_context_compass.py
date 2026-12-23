@@ -50,10 +50,6 @@ WHAT IS NEVER TOUCHED
 
 WHAT GETS SPECIAL HANDLING
 
-    TEAM          a team's roles, skills and forms. A project gets them once its
-                  config says `team.enabled: true`, by running the same upgrade
-                  again. Until then they are counted and left out. From then on
-                  they are package files like any other.
     LIVE files    the boards. Only the text between MANAGED markers is swapped.
                   Routing rows are the install's, and survive.
     SKILLS.MD     the role registry. The package's table is replaced; rows for
@@ -75,17 +71,17 @@ from collections.abc import Collection
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from package_manifest import (  # noqa: E402
     MANIFEST_NAME, parse, is_permissive, check_manifest_compatible, check_manifest_whole,
-    sha_bytes, detect_eol, apply_eol, team_files_left_out,
+    sha_bytes, detect_eol, apply_eol,
 )
 from cleanup_context_compass import (  # noqa: E402
     swap_managed, carry_project_text, orphaned_user_regions, user_regions,
-    roles_in_the_way, taken_role_message,
+    roles_in_the_way, taken_role_message, yielding_roles,
 )
-from team_setting import TeamSettingError, team_from_yaml  # noqa: E402
+from team_setting import TeamSettingError  # noqa: E402
 
 
 def conform_text(new_bytes: bytes, install_path: pathlib.Path,
-                 left_out: Collection[str] = ()) -> tuple[bytes, list[str], list[str]]:
+                 yielding: Collection[str] = ()) -> tuple[bytes, list[str], list[str]]:
     """The new version's file, with the install's user regions carried across.
 
     Returns (bytes_to_write, carried_names, orphaned_names). Binary or undecodable
@@ -99,7 +95,7 @@ def conform_text(new_bytes: bytes, install_path: pathlib.Path,
     except (UnicodeDecodeError, ValueError):
         return new_bytes, [], []
     try:
-        merged, carried = carry_project_text(incoming, current, install_path.parent, left_out)
+        merged, carried = carry_project_text(incoming, current, install_path.parent, yielding)
         orphaned = orphaned_user_regions(incoming, current)
     except ValueError:
         # An unterminated region means we cannot tell where the install's text
@@ -215,17 +211,15 @@ def main() -> int:
     incoming = parse(incoming_text)
 
     # Both checks come before the plan, so neither can leave a half-changed install.
-    config = install / "config/context_compass_config.yaml"
     try:
-        team = team_from_yaml(config.read_text(encoding="utf-8")) if config.is_file() else "off"
+        yielding = yielding_roles(install)
     except TeamSettingError as exc:
-        print(f"ERROR: {config}: {exc}")
+        print(f"ERROR: the config of {install}: {exc}")
         return 2
-    team_files = [] if team == "on" else sorted(team_files_left_out(incoming, install))
-    taken = roles_in_the_way(new, install, team_files)
+    taken = roles_in_the_way(new, install, yielding)
     if taken:
         print(taken_role_message(taken))
-        if team == "on":
+        if not yielding:
             print("  Without a team the project keeps its own: that is `team.enabled: false`.")
         return 2
 
@@ -267,13 +261,10 @@ def main() -> int:
     live_conform: list[str] = []       # boards with regions: whole file updates
     unmigrated_live: list[str] = []    # boards without: managed block only
 
-    held = set(team_files)
     for rel, (cls, new_sha) in sorted(incoming.items()):
         p = install / rel
         old_sha = shipped.get(rel, (None, None))[1]
 
-        if rel in held:
-            continue                                   # only for a project with a team
         if cls == "RESET":
             continue                                   # the install owns these
         if cls == "INSTANCE":
@@ -390,7 +381,7 @@ def main() -> int:
     for rel in replace + added + conflict + live_conform:
         if not (install / rel).is_file() or not (new / rel).is_file():
             continue
-        _, c, o = conform_text((new / rel).read_bytes(), install / rel, held)
+        _, c, o = conform_text((new / rel).read_bytes(), install / rel, yielding)
         if c:
             would_carry.append((rel, c))
         if o:
@@ -405,8 +396,6 @@ def main() -> int:
     print(f"  conform  {len(conflict):>5}  package file you edited - will be conformed"
           f"{' (SKIPPED: --preserve-local)' if args.preserve_local else ''}")
     print(f"  added    {len(added):>5}  new files in this version")
-    if team_files:
-        print(f"  team     {len(team_files):>5}  a team's files, left out: this project has no team")
     print(f"  sweep    {len(gone):>5}  in a strict lane, not in the new version"
           f"{' (KEPT: --keep-retired)' if args.keep_retired else ' - will be REMOVED'}")
     print(f"  blocks   {len(blocks):>5}  managed blocks to swap in live files")
@@ -476,7 +465,7 @@ def main() -> int:
         src, dst = new / rel, install / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         eol = detect_eol(dst)          # BEFORE the write - the file is about to change
-        payload, carried, orphaned = conform_text(src.read_bytes(), dst, held)
+        payload, carried, orphaned = conform_text(src.read_bytes(), dst, yielding)
         if carried:
             carried_report.append((rel, carried))
         if orphaned:
@@ -526,9 +515,6 @@ def main() -> int:
           f"kept {len(keep)} local edits, "
           f"{'conformed' if conform else 'left'} {len(conflict)} edited package files, "
           f"swept {swept} retired")
-    if team_files:
-        print(f"         A team's {len(team_files)} files were left out. What they are for, and how to get them:")
-        print("         agent_onboarding/default/general/skills/team/settings.md")
     if carried_report:
         print(f"         user regions carried across in {len(carried_report)} file(s):")
         for rel, names in carried_report[:10]:

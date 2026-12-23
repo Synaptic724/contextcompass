@@ -109,7 +109,7 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "cleanup: reset stops protecting INSTANCE files",
         "tools/cleanup_context_compass.py",
-        '        if cls == "INSTANCE":\n            continue',
+        '        if cls == "INSTANCE":\n            continue          # the project\'s own work, in every mode',
         '        if False:\n            continue',
     ),
     (
@@ -182,7 +182,7 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "registry: a role the project added loses its registration",
         "tools/cleanup_context_compass.py",
-        "    merged, roles = keep_added_roles(merged, current, root, left_out)",
+        "    merged, roles = keep_added_roles(merged, current, root, yielding)",
         "    roles = []",
     ),
     (
@@ -349,16 +349,16 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "        if not hit:\n            continue",
     ),
     (
-        "team: an upgrade brings a team's files to every project",
-        "tools/update_context_compass.py",
-        "    team_files = [] if team == \"on\" else sorted(team_files_left_out(incoming, install))",
-        "    team_files = []",
+        "team: a project's own role loses its name to a team that is off",
+        "tools/cleanup_context_compass.py",
+        "    return () if team == \"on\" else TEAM_ROLES",
+        "    return ()",
     ),
     (
-        "team: an install that lost some of a team's files counts as one without a team",
-        "tools/package_manifest.py",
-        "    installed = any(rel.startswith(",
-        "    installed = all(rel.startswith(",
+        "team: a role that needs a team can be read without one",
+        "tools/reading_routes.py",
+        "        if team == \"off\" and row[\"path\"] in TEAM_ROLES:",
+        "        if False:",
     ),
     (
         "team: a role name that is taken no longer stops the upgrade",

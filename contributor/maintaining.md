@@ -70,7 +70,6 @@ alone does not establish what a tool may replace.
 | Class | Upgrade behavior to preserve |
 | --- | --- |
 | `PACKAGE` | Compare shipped, current, and incoming content; keep local edits when the package has not changed, otherwise conform with explicit reporting |
-| `TEAM` | A team's roles, skills and forms. Leave them out, and say so, until the project sets `team.enabled: true`; from then on the same as `PACKAGE` |
 | `RESET` | Leave installed tickets, artifacts, system docs, context management, and special instructions alone |
 | `INSTANCE` | Do not replace existing user-defined files or undo deliberate deletions; newly introduced missing files can be seeded |
 | `LIVE` | Update board structure while carrying `USER-DEFINED` regions intact; legacy boards need migration |

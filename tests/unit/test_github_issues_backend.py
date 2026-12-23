@@ -9,8 +9,7 @@ import re
 
 import pytest
 
-from conftest import PKG_ROOT
-from package_manifest import classify
+from conftest import PKG_ROOT, TEAM_ONLY_ROLES, is_a_teams
 from reading_routes import RouteError, boards_for, configured_backends, registry, requirements
 from ticket_backend import BACKENDS, ISSUE_BACKENDS, BackendConfigError, backend_from_yaml
 from ticket_design import bundle
@@ -66,7 +65,7 @@ def test_selector_accepts_github_issues_and_still_refuses_legacy_github():
     assert boards_for("local") == boards_for("github_codex_plugin") == "local"
 
 
-@pytest.mark.parametrize("role", sorted(registry(PKG_ROOT)))
+@pytest.mark.parametrize("role", sorted(set(registry(PKG_ROOT)) - TEAM_ONLY_ROLES))
 @pytest.mark.parametrize("event", ["onboard", "reonboard"])
 def test_github_issues_reads_no_local_board_and_loads_its_baseline(role, event):
     chain, eager, _ = route(role, "github_issues", "mailbox", event)
@@ -239,13 +238,13 @@ def test_the_comment_boards_exist_only_in_github_issues_mode():
     own = {BACKEND_SKILL, SETUP_SKILL, HEADER, ATTENTION, PLAN}
     named = []
     for rel, text in shipped_text():
-        exempt = rel in own or classify(rel) == "TEAM"
+        exempt = rel in own or is_a_teams(rel)
         for passage in re.split(r"\n\s*\n|\n(?=[-*] |\d+[.)] |\|)", text) if not exempt else ():
             if re.search(r"cc-board|Plan Board|Attention Board (?:comment|issue)|on the Attention Board", passage):
                 assert "github_issues" in passage, (rel, passage)
                 named.append(rel)
     assert named, "no shared document points at the boards, so this checked nothing"
-    for role in sorted(registry(PKG_ROOT)):
+    for role in sorted(set(registry(PKG_ROOT)) - TEAM_ONLY_ROLES):     # a team always uses github_issues
         for ticket in ("local", "github_codex_plugin"):
             _, eager, _ = route(role, ticket, "claude_internal_communication")
             assert not eager & own, (role, ticket)
