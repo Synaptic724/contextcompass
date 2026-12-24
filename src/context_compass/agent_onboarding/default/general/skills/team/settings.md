@@ -32,15 +32,16 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 
 **This is what a team means for the owner:**
 
-- **They get** a design that they agreed to, docs that stay true, and somebody who notices when work stops.
+- **They get** a design that says what they want, docs that stay true, and somebody who notices when work stops.
+- **They sign off every design** before anybody builds from it. For a small part, that's a page.
 - **It costs more.** At least four agents run, and each one uses part of the owner's AI budget while it works. A piece of work goes through up to eight steps, also a small fix.
-- **Old code gets a short design first,** which the owner confirms, before somebody changes it. `design.required_before_code` can switch that off.
+- **Old code gets a short design first,** and the owner signs it off, before somebody changes it. `design.required_before_code` can switch that off.
 - **It needs** GitHub Issues, and Claude Code for every agent.
 - **Agents do less by themselves.** Developers don't edit the docs, and the project manager hands out the work.
 
 **When the owner says yes,** write `true`. Then the project manager comes first, because that role brings in the others. Ask the owner whether it may be you, so that they go on talking to the agent that they know. With a yes, read that role's list from its beginning. When they don't want a team, write `false`.
 
-**One thing in Claude Code belongs to it:** ask the owner to type `/autocompact 1m` once. Otherwise it summarizes long conversations early, and an agent loses the detail in the middle of a piece. The value is saved for that model, and counts in later sessions too.
+**One thing in Claude Code belongs to it:** ask the owner to type `/autocompact 1m` once. Otherwise it summarizes long conversations early, and an agent loses the detail in the middle of a piece. The value is saved for that model only, and counts in later sessions too. So when a running agent gets another model, they type it again in its window. Or one line in their own `~/.claude/settings.json` settles it for every model: `"autoCompactWindow": 1000000`. It's missing when a window says "This session is on auto", or when an agent gets compacted again and again.
 
 **When a team gets too much for them,** ask which step they mean. Say what that step has found lately, which setting makes it lighter, and what they would lose. When the pieces only waited, say that first, because no setting helps with it. The owner decides, and nobody leaves out a step alone.
 
@@ -50,12 +51,25 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 
 | Value | What has to have a design before code changes |
 | --- | --- |
-| `part` | The part being changed. The first change to an old part gets it a short design entry, which the owner confirms. Other parts wait until someone touches them |
-| `whole` | The whole system. No code changes until the architect has worked the design out with the owner |
+| `part` | The part being changed. The first change to an old part gets it a short design entry, which the owner signs off. Other parts wait until someone touches them |
+| `whole` | The whole system. No code changes until the owner has signed off the design for all of it |
 | `new_only` | New parts. Code that is already there without a design carries on as it is |
-| `none` | Nothing. A design that exists is still followed |
+| `none` | Nothing. A design that is signed off is still followed |
 
 `part` is the default. **When a part has no design and doesn't need one,** the architect's check is a single line that says so. The context docs and the tests say what has to stay true. With `none`, the design loop only runs when the owner asks for it, and the developer still writes a plan.
+
+**Only what the owner has signed off counts as a design here.** A draft doesn't (`documents.md`, next to this file, under "When a design counts").
+
+## Whether the architect reads code
+
+`design.architect_reads_code`. When the line is missing, it counts as `true`.
+
+| Value | What it means |
+| --- | --- |
+| `true` | The architect may look into the code and the tests itself, above all to write a design or to recover one. The context docs and the source graph are its map: through the index, and only the section for the part in hand. It writes on the ticket what it has read, and on which commit |
+| `false` | It puts the question on the ticket, and a developer looks. The context docs stay closed to it |
+
+**It only reads, whatever stands here, and none of this at its start.** Code, tests and docstrings stay with the developers, and the context docs with the design engineer. Trying something out, looking at the live system and counting records are for a developer, too. With a single developer in the team, the project manager may name the architect as the second reader of a change, also with `false`.
 
 ## The four modes
 
@@ -110,8 +124,8 @@ Each setting is a layer. The outer ones decide when, the inner ones decide how: 
 | `kanban` | `part` | The same. Design is a stage with a limit of its own, like checking | Nothing |
 | `scrum` | `part` | The architect works one period ahead, on what the next goal needs. The owner looks at the end of each period | `whole`, because the design would be fixed before anybody has seen a result |
 | `xp` | `part` or `none` | A short entry for this week's stories. The tests shape the inside of the code | `whole` |
-| `shape_up` | `part` | Shaping is the design loop. What the owner bets on is the agreed design | `whole` and `none` |
-| `waterfall` | `whole` | The design loop runs once, for everything, and ends with the owner's yes. After that, a change to what the owner agreed to is a decision for the owner | `part`, `new_only` and `none` |
+| `shape_up` | `part` | Shaping is the design loop. The owner's bet signs off what the pitch promises | `whole` and `none` |
+| `waterfall` | `whole` | The design loop runs once, for everything, and ends with the owner's sign-off. After that, a change to what was promised is a decision for the owner | `part`, `new_only` and `none` |
 | `v_model` | `whole` | The same, and every promise gets its check when it's written | `part`, `new_only` and `none` |
 | `hybrid` | `part` | First the few things that are fixed, such as a promise to somebody outside. Then the rest, one part at a time | `none` |
 | `spiral` | `part` | Design goes first where the doubt is biggest. The next round starts when that is settled | `none` |

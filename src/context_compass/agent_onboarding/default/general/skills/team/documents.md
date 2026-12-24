@@ -13,7 +13,7 @@ Use it when
 | --- | --- | --- | --- |
 | **HLD and SDD** | What is this for, how is it shaped, and why? | The owner and the architect | The two of them. The project manager also reads "For the owner" and section 1, for what was promised, and the sections that its ticket names. Others open the sections that a design entry names |
 | **Design docs** | What must each part do? | The architect, from the HLD and SDD | Developers and the design engineer |
-| **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer. The project manager looks up single answers for the owner |
+| **Context docs** | What does the code do now? | The design engineer | Developers, and the design engineer. The architect uses them as a map, unless `design.architect_reads_code` is `false`. The project manager looks up single answers for the owner |
 | **Patches** | What will the context docs say once this change is in? | The design engineer | The developer who builds it, and the architect |
 
 | Kind | Where |
@@ -25,6 +25,18 @@ Use it when
 | What the project manager writes, such as promises, gates, limits and the rules of a cycle | The plan ticket, and the service ticket once people use the software. No document of its own |
 | What people read to use the software, such as the help text, the README, guides and examples | Next to the code that it explains. The developer keeps it, and changes it in the same commit |
 | The owner's own rules for every agent, and a few lines on who the owner is | The project's `special_instructions/`, which every agent reads at its start. The project manager writes the rules down once the owner has said them. In `the_owner.md`, whoever hears something new adds a line |
+
+## When a design counts
+
+**A design counts once the owner has signed it off.** That goes for the HLD, for each SDD, and for each entry in the four design docs, also for one that was recovered from the code.
+
+- **Until then it's a draft, and its top says so.** For `design.required_before_code`, it isn't a design yet. Nobody checks a plan against it or builds from it, and code that differs from it is no defect.
+- **Afterward its top says "signed off",** with the day and the ticket that has the yes. For a part, that's the first line of its entry, and its checks go with it. For the HLD, an SDD and the two docs about the whole system, it's at the top of the file, so look there too when you open only a section.
+- **One yes can cover several, when each one is named.** What wasn't named is still a draft. So a yes to the HLD signs off no entry.
+- **Only the owner signs off,** and never an agent. The architect asks them. The project manager asks at a gate, and when the architect gets no answer.
+- **It takes another yes** when a promise, a limit, or a rule that always holds is new or changes. The same goes for what people see, and for a contract, a boundary or a lifecycle rule that is in use. Until then the old line counts, and so does everything around it. The new one is a draft: a line waits on the ticket, and a whole section stands beside the old one, with "draft" in its heading.
+- **It takes no other yes** for a link, a clearer word, a ticket number, or a mark such as "not built yet". The same goes for how a promise is kept, unless the owner has chosen that themselves, such as a method. The architect settles it, with the reason, and the work goes on. The owner sees it with the next sign-off.
+- **A design from before this rule** says neither "signed off" nor "draft". The architect looks for the yes that was given to it, and writes "draft" where there is none. A piece that was under way before goes on in both cases. A new one waits for the sign-off.
 
 ## Design docs and context docs come in pairs
 

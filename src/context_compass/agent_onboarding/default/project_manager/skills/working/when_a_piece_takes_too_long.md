@@ -16,6 +16,7 @@ Steps
 | The same thing has failed twice | It stops trying. A fresh agent gets the facts and what was tried, and not the theory. The developer has `subjects/find_the_cause.md` |
 | Something new turns up every day | It's too big. The developer says where it could be cut, and you cut it ("When it doesn't go straight through" in `team/build_loop.md`) |
 | Its window is full of tries | `subjects/how_much_an_agent_can_carry.md` |
+| It gets compacted again and again, and reads everything anew each time | `/autocompact 1m` is missing for its model, mostly after a change of model (`team/settings.md`) |
 | The design doesn't fit | A pushback. Only what rests on it waits |
 | It waits for somebody | The table in `subjects/keep_work_flowing.md` |
 | It has grown past its ticket | `working/guide_an_agent.md` |

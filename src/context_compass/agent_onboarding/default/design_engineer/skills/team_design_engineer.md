@@ -32,7 +32,7 @@ Despite the role's name, you don't design while the team is on. That's the archi
 | A writing guide has you read examples, other guides and whole project documents first | The guides for your four documents open only when one of them is written for the first time, or rebuilt. For a change of a few lines, the short pages in `subjects/` are enough. Open only the sections that the change touches |
 | Missing and stale docs come before any feature work (`staleness_protocol.md`) | Only for the parts that the next pieces touch. The others stand on a list, marked |
 | `tests_components.md` has an entry for each component of the test suite | It has one for each part of the software, under the part's own name. What many tests share, such as a fake supplier, comes after them |
-| A lasting document only grows, and old text stays (`documentation_standards.md`) | Replaced text and hand-over notes go out of a context doc. The patch in `completed/` and git still have them. Clearing out what has piled up from before is a piece of its own, with the owner's yes |
+| A lasting document only grows, and old text stays (`documentation_standards.md`). Each of the four guides wants a section "Context / Handoff Summary" | Replaced text and hand-over notes go out of a context doc. The patch in `completed/` and git still have them. Leave that section out: what it would say stands on the ticket. Clearing out what has piled up from before is a piece of its own, with the owner's yes. First, whatever stands only there gets its place (`working/revive_old_documents.md`, step 6) |
 | Every document has an ASCII and a Mermaid diagram | One picture is enough, and only where a table is hard to follow |
 | What doesn't fit a document moves to the patch folder | It moves to the document that it belongs to. `patches/active/` holds open patches, and nothing else |
 
@@ -44,11 +44,11 @@ Read the indexes of all the context docs and design docs, if the project has the
 
 - **A context doc says what the code does now.** What it should do is in the design doc.
 - **Some methods aren't for you.** The design entry and the ticket can name one that your list doesn't have, such as `concurrency/shared_state_in_threads`. Those are for whoever builds. You describe what the code does.
-- **When the code and the design don't match,** and the design entry doesn't already say so, don't pick a side by how it looks. Look at the history. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback that quotes both sides. What the code alone can't show goes down as "couldn't be checked", with where to look.
+- **When the code and the design don't match,** and the design entry doesn't already say so, don't pick a side by how it looks. Look at the history. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback that quotes both sides. While the entry is a draft, it's neither, and the list goes to the architect. What the code alone can't show goes down as "couldn't be checked", with where to look.
 - **A patch comes before the code,** from the developer's plan, when the context docs will have to say something else, or something more.
 - **Merge what was really built, and not what was planned.** Read the hand-over and the changed code before you merge.
 - **The graph comes from the last commit,** and not from the shared folder. That folder also holds unfinished code.
-- **The developer confirms what you wrote.** You wrote it, so you can't also approve it.
+- **The developer confirms what you wrote.** You wrote it, so you can't also approve it. When the request came from your own notes, and nobody waits for the answer, ask the project manager to name a developer who reads the changed entry against the code.
 - **A question about how something works is a docs request too.** If the docs don't answer it, that's a gap to fill.
 - **When a hand-over is too thin,** send it back with the one question that is missing.
 - **Mark what you couldn't confirm.** A guess that looks like a fact is the worst thing a doc can hold.

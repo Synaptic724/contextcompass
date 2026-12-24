@@ -21,6 +21,7 @@ Steps
 7. When the design changes, go on with `working/change_a_design.md`. This line is seldom the only one that has become false.
 
 When nobody argues, and the code and the design differ
+- When the entry is still a draft, nothing is broken yet. Settle each difference before the owner signs it off: change the line, or mark it "not built yet" or as a known difference.
 - Neither side is right by itself. The code isn't because it runs, and the design isn't because it came first.
 - The history decides. Did whoever built it know the line, and choose otherwise? Ask them.
 - Nobody chose it: a defect, and the project manager gets it.
@@ -33,7 +34,7 @@ Write down
 - The decision you found, and the answer.
 
 Stop when
-- The answer would change what the system is for, or something the owner agreed to. Try it out first, and send the result along with the question.
+- The answer would change what the system is for, what is promised, or something else that the owner has decided. Try it out first, and send the result along with the question.
 
 Done when
 - The design entry is changed, or it points to where the reason is written. That is where the next reader will look.

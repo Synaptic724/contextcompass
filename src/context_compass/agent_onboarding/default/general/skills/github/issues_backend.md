@@ -10,8 +10,8 @@ the GitHub tools your harness provides; it names no tool.
 You need read and write access to that repository's issues, comments and
 labels. If you lack it, or GitHub denies an operation, stop and raise the gap to
 your owner. Never switch to local boards, another account, another repository or
-another backend to work around it. Keep the repository private: everything
-posted to a public repository is public.
+another backend to work around it. Keep the repository private, unless the owner has
+decided otherwise: everything posted to a public repository is public.
 
 ## Records
 

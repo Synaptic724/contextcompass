@@ -33,8 +33,9 @@ Orders that don't count in a team
 Rules that count everywhere
 - **What the code does, only the code proves,** and never a document, also not an approved one.
 - **What a rule in `special_instructions/` tells you to read or to do, you read and do,** also when this list says something else.
+- **When you open a page in a role's folder, Claude Code shows you the `AGENTS.MD` of that folder, too.** It counts for you only when it stands on your list.
 - **The box with which the app ends a turn is a message to the owner.** Use it. The state of the work still stands on the ticket.
-- **An UNKNOWN is settled by whoever may look.** The architect and the project manager don't read code. For them, a developer's answer on the ticket, with its evidence, meets the gate in `unknowns_gate_reference.md`.
+- **An UNKNOWN is settled by whoever may look.** The project manager doesn't read code, and the architect only while `design.architect_reads_code` in the config isn't `false`. For whoever may not look, a developer's answer on the ticket, with its evidence, meets the gate in `unknowns_gate_reference.md`.
 - **Never say that a test or a check ran unless it did.** Otherwise write "Not run", and why.
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.

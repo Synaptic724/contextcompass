@@ -1,6 +1,6 @@
 ---
 name: "Project manager · Plan"
-about: "Turn an agreed design into ordered work."
+about: "Turn a signed-off design into ordered work."
 title: "Plan: "
 labels: ["cc-plan"]
 ---
@@ -13,7 +13,7 @@ labels: ["cc-plan"]
 
 ## The design it comes from
 
-<Document and version, and when the owner agreed>
+<Document and version, and when the owner signed it off>
 
 ## What was promised
 

@@ -5,7 +5,7 @@ title: "Pushback: "
 labels: ["cc-pushback"]
 ---
 
-<!-- Structure only: no hostnames, passwords or other private details. Use the name of a private detail, never its value. Delete what doesn't apply. -->
+<!-- Structure only: no hostnames, passwords or other private details. Use the name of a private detail, never its value. Delete what doesn't apply. In a public repository, write the owner's answers plainly, without quotes from the chat. -->
 
 **Whose turn:** Architect, <agent>
 **Next:** <one action>

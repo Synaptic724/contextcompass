@@ -85,8 +85,8 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/architect/skills/working/write_the_hld_or_an_sdd.md`
   - Trigger: the purpose, the goals and the main parts are clear enough to write down.
 - `agent_onboarding/default/architect/skills/subjects/a_yes_that_counts.md`
-  - Trigger: the owner says yes at once or "you decide" again and again, wants everything, or gets tired of
-    questions.
+  - Trigger: you're about to ask for a sign-off. Or the owner says yes at once or "you decide" again and
+    again, wants everything, or gets tired of questions.
 - `agent_onboarding/default/architect/skills/subjects/changing_what_exists.md`
   - Trigger: something in use gets replaced, moves out, or changes its shape or its meaning. Or the code
     breaks the rules that the design is about to set.

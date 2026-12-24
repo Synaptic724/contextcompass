@@ -14,7 +14,7 @@ Steps
 5. Hold only the work that depends on it, and go on with the rest.
 6. Don't give in because the architect sounds sure. Change your mind for a reason you could write down.
 7. If you still disagree, agree on one test or example that would settle it for both of you. A developer runs it.
-8. If that doesn't settle it, or the owner agreed to that line, write your side in a sentence. The architect puts both to the owner, yours word for word.
+8. If that doesn't settle it, or it's about a promise, a limit, or a rule that always holds, write your side in a sentence. The architect puts both to the owner, yours word for word.
 9. When your plan is a different one afterward, it goes back to the architect. When it only got smaller, a line on the ticket is enough.
 
 Write down

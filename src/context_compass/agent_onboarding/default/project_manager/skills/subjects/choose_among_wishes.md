@@ -9,7 +9,7 @@ Use it when
 - Everything on the list is called urgent.
 
 Don't use it when
-- The wishes are pieces of a design that the owner has agreed to. Then only the order is open (`subjects/cut_and_order_the_work.md`).
+- The wishes are pieces of a design that the owner has signed off. Then only the order is open (`subjects/cut_and_order_the_work.md`).
 - Somebody can't do what they were promised. That isn't a wish, it's an incident (`team/incident_loop.md`).
 - The plan runs by `shape_up` or `evolutionary`. Each has its own way to choose.
 

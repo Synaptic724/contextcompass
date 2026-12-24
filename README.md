@@ -144,8 +144,16 @@ python context_compass/tools/package_manifest.py --root context_compass --check
    recovery reminder to your tool's custom instructions as described below. If
    you skip that setup, remind the agent yourself.
 
-Context Compass assumes a context window of at least 1M tokens. In Claude Code, type
-`/autocompact 1m` once, because its own default compacts much earlier.
+Context Compass assumes a context window of at least 1M tokens. Claude Code's own
+default compacts much earlier. One line in your own `~/.claude/settings.json` changes
+that for every model:
+
+```json
+"autoCompactWindow": 1000000
+```
+
+Or type `/autocompact 1m` in a session. That counts there and for this model only, so
+type it again when you switch an agent to another one.
 
 ### Set up recovery once
 
@@ -356,7 +364,7 @@ once, and tells you what a team gives you and what it costs.
 
 | role | extends | what it does in a team |
 | --- | --- | --- |
-| `architect` | `general` | works the design out with you, and checks each plan against it |
+| `architect` | `general` | works the design out with you, has you sign it off, and checks each plan against it |
 | `design_engineer` | `general` in a team | keeps the documents about the code true; the architect designs |
 | `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
 | `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
@@ -499,6 +507,7 @@ alone. Notable keys:
 | `artifacts.*` | store root, disposition defaults, ticket-link requirements |
 | `reading.read_loc_max` | chunk size for manual reads of large documents |
 | `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
+| `design.architect_reads_code` | with a team: `true` lets the architect read code to write a design; with `false`, it asks a developer |
 | `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods and cycles agents may offer |
 | `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 

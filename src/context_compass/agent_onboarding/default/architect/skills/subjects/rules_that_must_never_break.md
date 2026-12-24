@@ -20,7 +20,7 @@ Ask first
 | What must never happen, even once? What does it cost if it does? | Each answer is a rule of its own. Keeping one says nothing about the next |
 | Not even for a few seconds? | "Never" makes it an invariant, and that needs a guard. "A few minutes is fine" lets it catch up |
 | What counts? Do two bookings clash when one ends as the other starts? Does a canceled one count? | The meaning is the owner's decision. The code follows it exactly |
-| What else changes this data? An import, an admin screen, a nightly job, someone who fixes things by hand? | Each one is a writer, and the rule has to hold for it too. The owner may not know them all. Ask the developer too |
+| What else changes this data? An import, an admin screen, a nightly job, someone who fixes things by hand? | Each one is a writer, and the rule has to hold for it too. The owner may not know them all, so look in the code too |
 | Two people want the last one. What does the second one see, and what can they do next? | The second answer, and what it offers: `cache/storage/two_changes_at_once.md` |
 | The connection drops after they press the button. How do they find out what happened? | Whether the system has to recognize a repeat |
 | Is the data right today? | A rule only stays true if it starts true. Plan a check of old and imported data |

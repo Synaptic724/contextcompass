@@ -12,6 +12,6 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `event_driven_architecture.md` (11,409 tokens): Event-driven architecture: design version
+- `event_driven_architecture.md` (11,399 tokens): Event-driven architecture: design version
   - Decide for each connection whether a reaction follows an event or a call, and design the events so that nothing gets lost, doubled or forgotten.
   - Open it when: Several parts react to the same decision, and the list of reactions grows; or a reaction fails after the decision was saved. Then the caller either reports a failure for something that worked, or hides the error; or parts react to the same facts, but have to change, fail and catch up separately; or you find events in the code, and no design says who reacts to them.

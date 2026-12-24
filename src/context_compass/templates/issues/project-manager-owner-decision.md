@@ -5,7 +5,7 @@ title: "Decision: "
 labels: ["cc-owner-decision"]
 ---
 
-<!-- Structure only: no hostnames, passwords or other private details. Use the name of a private detail, never its value. Delete what doesn't apply. -->
+<!-- Structure only: no hostnames, passwords or other private details. Use the name of a private detail, never its value. Delete what doesn't apply. In a public repository, write the owner's answers plainly, without quotes from the chat. -->
 
 **Whose turn:** Owner
 **Next:** <one action>
@@ -13,11 +13,11 @@ labels: ["cc-owner-decision"]
 
 ## The question
 
-<One sentence that can be answered>
+<One sentence that can be answered. When it's about the design: the sentence that would stand there>
 
 ## Why it's yours
 
-<What the system is for · something you agreed to · it changes what somebody was promised or sees · a trial didn't settle it · outside the agreed design · starting an agent · a gate>
+<What the system is for · something you agreed to · it changes what somebody was promised or sees · a trial didn't settle it · outside the signed-off design · a design to sign off, with each document and entry by its name · starting an agent · a gate>
 
 ## Options
 

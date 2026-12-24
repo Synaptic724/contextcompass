@@ -107,6 +107,23 @@ def test_the_architect_keeps_to_the_design_docs_and_a_developer_reads_both():
         lists("engineer", "on")[1]
 
 
+def test_the_architect_may_read_code_unless_the_config_says_no():
+    """An upgrade adds no single line to a block that a project has already. So the pages have
+    to say what a missing line means, and not only what `true` and `false` do."""
+    shipped = (PKG_ROOT / "config/context_compass_config.yaml").read_text(encoding="utf-8")
+    assert re.search(r"^design:\n  required_before_code: .*\n  architect_reads_code: true ", shipped, re.M)
+    for page in ("architect/AGENTS.MD", "general/skills/team/settings.md"):
+        said = " ".join((PKG_ROOT / DEFAULT / page).read_text(encoding="utf-8").split())
+        assert "`design.architect_reads_code`" in said, page
+        assert re.search(r"architect_reads_code`[^|]{0,400}missing|missing[^|]{0,200}`true`", said), page
+
+
+def test_every_design_document_has_a_place_for_the_owners_sign_off():
+    for form in ("hld_template.md", "sdd_template.md", "design_entry_template.md"):
+        said = (PKG_ROOT / "templates" / form).read_text(encoding="utf-8").lower()
+        assert "signed off" in said and "draft" in said, form
+
+
 def test_a_role_built_on_engineer_follows_its_list_for_a_team():
     order, eager, _ = lists("synaptic_python_developer", "on")
     assert order == ["general", "engineer", "synaptic_python_developer"]

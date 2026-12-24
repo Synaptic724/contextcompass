@@ -1,10 +1,10 @@
 # Turn a design into tickets
 
 Purpose
-- Cut an agreed design into ordered pieces that each give a result.
+- Cut a signed-off design into ordered pieces that each give a result.
 
 Use it when
-- The owner has agreed to a design, and the design docs are written.
+- The owner has signed off a design, and the entries that the first pieces touch.
 
 Don't use it when
 - It's only one piece. Open its design ticket, and write there the promise, the day, and who puts it live. When it's meant to make something better, add the number today, and who looks on which day whether it changed (`cache/running/did_it_help.md`). When nobody has counted yet, that comes before the change. It needs no plan ticket of its own. When one is open, as in a project that you took over, the piece stands there.
@@ -27,7 +27,7 @@ Steps
 
 Settings that clash
 - `scrum`, `xp`, `shape_up` or `evolutionary` with `required_before_code: whole`. The design would be fixed before anybody has seen a result.
-- `waterfall` or `v_model` with anything but `whole`. Their phases rest on an agreed design.
+- `waterfall` or `v_model` with anything but `whole`. Their phases rest on a design that is signed off first.
 - `shape_up`, `hybrid` or `spiral` with `none`. Each of them needs some design before the work is agreed.
 Say which two clash and what would go wrong, and ask the owner. Don't choose by yourself.
 
@@ -36,6 +36,7 @@ Write down
 
 Stop when
 - Something isn't covered by the design. That goes to the architect.
+- A piece rests on a draft. It gets its place in the order, and starts after the sign-off.
 
 Done when
 - Everything on the list of step 2 is in a piece, or was left out on purpose.

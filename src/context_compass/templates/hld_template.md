@@ -4,14 +4,16 @@
 
 *Copy this file and replace the prompts. Delete these instructions. Write for the people who must agree on the system's boundaries and trade-offs. A link to a maintained record can replace repeated detail. Keep the reason beside each consequential choice. If a governing contract requires a section, explain any inapplicability there.*
 
+**Signed off:** {{Not yet: this is a draft. Or the version, the day, and the ticket with the owner's yes. Name each section that came later and is still a draft.}}
+
 ## For the owner
 
-{{One page, in the owner's words. What is it for, and who gets something out of it? What do they get first? What does it promise, and what will it never do? What does it run on, what does that cost each month, and who looks after it? Is there a day that somebody counts on, or a limit on money? Once there is a plan, its ticket has the days, and this page doesn't repeat them. What is still open? This page is what the owner agrees to. The rest says how that is kept.}}
+{{One page, in the owner's words. What is it for, and who gets something out of it? What do they get first? What does it promise, and what will it never do? What does it run on, what does that cost each month, and who looks after it? Is there a day that somebody counts on, or a limit on money? Once there is a plan, its ticket has the days, and this page doesn't repeat them. What is still open? This page is what the owner signs off. The rest says how that is kept.}}
 
 | Document control | Value |
 | --- | --- |
 | Identity and scope | {{Stable identifier, revision, effective boundary, change or release}} |
-| Status | {{Proposed / under review / accepted / superseded. State what is still open.}} |
+| Status | {{Draft, signed off or superseded. State what is still open.}} |
 | Prepared and maintained by | {{Authors and the person or role responsible for keeping it current}} |
 | Decision authority | {{Who decides each affected business promise, technical constraint and exception}} |
 | Decision record | {{Decision, date, exact revision, scope, conditions and link. Leave pending if unresolved.}} |

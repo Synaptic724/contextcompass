@@ -24,7 +24,7 @@ When something is open that the plain way doesn't settle.
 - `evolutionary_architecture.md` (11,438 tokens): Evolutionary architecture: design version
   - Keep the promises that matter true while the system changes: name each one, give it an owner and a check that can fail, and shape the parts so that the next change stays small.
   - Open it when: The system will change often, and some promises have to hold through every change; or everybody repeats a promise, such as "we never charge twice", and nothing would fail if it broke; or you know the next changes already, and have to decide which parts should be able to change alone; or somebody has to show that a rule holds all the time, such as logging every look at private data; or a quality gets worse one reasonable change at a time, and nobody decided it.
-- `outside_review.md` (4,360 tokens): Outside review: design version
+- `outside_review.md` (4,366 tokens): Outside review: design version
   - Give people from outside what they need to judge the design, and turn what they find into decisions.
   - Open it when: Somebody from outside wants to check the design: a customer's IT department before they sign, an auditor, or an expert whom the owner has asked; or they've sent findings, and there are sixty of them; or they've found nothing, and the owner asks whether that's good; or a plan changes something that they have looked at.
 - `quality_scenarios.md` (12,413 tokens): Quality attribute scenarios: design version

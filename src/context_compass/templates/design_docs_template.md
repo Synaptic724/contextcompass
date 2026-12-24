@@ -1,8 +1,11 @@
 <!-- How the four design docs are laid out. They sit in system_docs/design/, each with its own _index.md.
 The headings match the context docs, so the same index tool works for both. The architect writes them from the HLD and the SDDs.
-In a new design, the two about the whole system come first. -->
+In a new design, the two about the whole system come first.
+Those two say at their top whether the owner has signed them off. In src_components_design.md, each entry says it for itself, and its checks in tests_components_design.md go with it. -->
 
 # src_architecture_design.md: the whole system
+
+**Signed off:** <the day, and the ticket with the owner's yes. Or: not yet, this is a draft>
 
 ## Main parts
 <each part, what it owns and which data that is, and what it leaves to another. All parts stand here, also the ones that have no entry yet, with "not built yet" where that's true>
@@ -24,6 +27,8 @@ In a new design, the two about the whole system come first. -->
 <the lines of design_entry_template.md>
 
 # tests_architecture_design.md: how the promises get proven
+
+**Signed off:** <as above>
 
 ## Kinds of checks
 <which kind of promise is proven how, and where that check runs>

@@ -116,7 +116,7 @@ On-demand team skills (lazy readset index)
   - Trigger: a part gets a new name, is split or joined, or goes, or somebody searched for a word and found
     nothing.
 - `agent_onboarding/default/design_engineer/skills/working/revive_old_documents.md`
-  - Trigger: the documents are far behind the code, or contradict each other.
+  - Trigger: the documents are far behind the code, contradict each other, or are full of old notes.
 - `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md`
   - Trigger: the architect has said that a plan fits, or an open patch has to change.
 - `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md`

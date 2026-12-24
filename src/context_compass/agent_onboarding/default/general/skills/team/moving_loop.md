@@ -30,7 +30,7 @@ It ends when nothing is open. As long as people use the software, its service ti
 | Two tickets change the same rule or the same files, or one changes what the other counts on | Holds one until the other is finished, and says so on both |
 | An answer is missing that another role can give | Puts the two agents in touch |
 | Somebody says that something is wrong | Asks first whether it harms somebody now. Then it's `incident_loop.md`, at once. Otherwise sorts it with `working/take_in_what_comes.md` in its folder: an open ticket about the same thing gets the report, a fault that is back gets a ticket that asks why, and what the software offers already is a request. When it's none of these, opens a design ticket for it. The build loop finds out what really happens, and whether the design promised it. If it did, it's a small fix. If it didn't, it's something new, and the owner decides |
-| Work that no ticket lists | Asks who is doing it and why. It gets a ticket, or it stops. When it was the owner, it gets one, and a developer fills it in (`build_loop.md`) |
+| Work that no ticket lists | Asks who is doing it and why. It gets a ticket, or it stops. When it was the owner, it gets one, and a developer fills it in (`build_loop.md`). A changed design doc goes to the architect |
 | The tests are red for everybody | Asks one developer whether the last commit is red by itself, in a clean copy. If it is, that gets repaired before any new piece starts (`cache/practices/ci_cd.md`). If only the folder is red, it's somebody's unfinished change, and the open tickets list the files |
 | An agent's work was overwritten, or went into another one's commit | Stops both. Whoever lost it still has it in its window, and writes it down before anything else. Then one of them goes on, and the ticket says who |
 | A piece is finished, and people can't use it yet | It goes out with the next release (`release_loop.md`). When none is planned, opens the ticket for one, with the day that was promised |
@@ -38,7 +38,7 @@ It ends when nothing is open. As long as people use the software, its service ti
 | The owner's answer is overdue | Tells them once more what it holds up, and from which day that costs something. Moves work forward that doesn't need the answer |
 | An agent only did more than its ticket asked for | The extra leaves the commit. It gets a ticket of its own, or it goes (`working/guide_an_agent.md` in its folder) |
 | An agent did harm, such as deleting something that its ticket didn't name | Saves what is left, and tells the owner. Then asks what let it happen, such as access that it didn't need |
-| Only the owner can answer | About dates, order, money or people: adds it to the list of decisions, with the options and what it holds up, and tells the owner in the chat. About the design: the architect asks them, in its own chat |
+| Only the owner can answer | About dates, order, money or people: adds it to the list of decisions, with the options and what it holds up, and tells the owner in the chat. About the design, or a draft that waits for the sign-off: the architect asks them, in its own chat |
 | The owner has put it on hold | Leaves it on hold |
 
 A small fix that is moving needs nothing from this loop.

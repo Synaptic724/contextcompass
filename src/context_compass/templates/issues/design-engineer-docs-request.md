@@ -31,4 +31,4 @@ labels: ["cc-docs-request"]
 
 - [ ] The claim was checked against the code
 - [ ] The docs and their indexes are updated
-- [ ] Whoever asked has used the answer, and it's true
+- [ ] Whoever asked has used the answer, and it's true. When nobody else asked: a developer whom the project manager has named has read the changed entry against the code
