@@ -773,7 +773,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `8b23975770fc7c4752c8a989537231102efd38f15cc50010bb17064ff95e67dc` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `23c03decbc08405994e1726efa64751b6d79ff79f900d0f26eb75ea07b6d802a` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -974,7 +974,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md` | PACKAGE | `968e1d2e7252e29eed67911d78705f83a39e3289389740bd400584194ebaae82` |
 | `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md` | PACKAGE | `79d8bc85dc2907464690ce75e92cc6180c306d539ddfa06807fb410595b1e67b` |
 | `agent_onboarding/default/project_manager/skills/working/when_the_owner_is_away.md` | PACKAGE | `1f4f698450322b32f63ee895ee1e40525a33ac2ba1996918848f53b1e2a3ed11` |
-| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | PACKAGE | `77b3530c7839bcab404c761354d8b1c20acb3584711adfa3df6cf87982494339` |
+| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | PACKAGE | `412bbb3057de1c5f88d3a0386164dfc5983f45c1d663915131c29bf748015f86` |
 | `agent_onboarding/default/project_manager/workflows/README.md` | PACKAGE | `cc2664fad8fedb9c68dd1a049f88828a466fc8dbf233d794fc397e95f67aded1` |
 | `agent_onboarding/default/proofreader/AGENTS.MD` | PACKAGE | `ba8c794a089fc5893255d68fd86405b820870c10b030ef5db22835dde7f0cf91` |
 | `agent_onboarding/default/proofreader/behavioral_guidelines/proofreader_workflow.md` | PACKAGE | `71a4f70b4ad749f3dd4b7f4aa3f1413888ca5975044ad25cfdc5627c8aaea3c6` |

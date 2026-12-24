@@ -13,10 +13,10 @@ Line numbers are 1-based and inclusive on both ends, matching
 | --- | --- |
 | document | `llm_full.md` |
 | index_version | 1.0.0 |
-| generated_at | 2026-12-24T23:35:58Z |
+| generated_at | 2026-12-24T23:41:46Z |
 | line_count | 53263 |
 | line_ending | lf |
-| content_sha256 | `e35a55afcb5801dc435bc7dc3671cec79c98151c599e7ebfe5b0edb0df27f547` |
+| content_sha256 | `a4279c4d178849e4ab6e448007f8ab44d0c0a28df271e9105d29a315881dedd3` |
 | files | 742 |
 
 Recompute `line_count` and `content_sha256` before slicing. On any
@@ -302,7 +302,7 @@ python tools/build_llm_full.py --root . --out llm_full.md --slice AGENTS.MD
 | 20835-21140 | `context_compass/agent_onboarding/default/general/AGENTS.MD` | 306 | 16021 |
 | 21142-21176 | `context_compass/agent_onboarding/default/general/README.md` | 35 | 1179 |
 | 21178-21371 | `context_compass/agent_onboarding/default/general/SKILLS.MD` | 194 | 10776 |
-| 21373-21478 | `context_compass/agent_onboarding/default/general/TEAM_SKILLS.MD` | 106 | 7950 |
+| 21373-21478 | `context_compass/agent_onboarding/default/general/TEAM_SKILLS.MD` | 106 | 8003 |
 | 21480-21513 | `context_compass/agent_onboarding/default/general/WORKFLOWS.MD` | 34 | 1345 |
 | 21515-21530 | `context_compass/agent_onboarding/default/general/behavioral_guidelines/README.md` | 16 | 326 |
 | 21532-21574 | `context_compass/agent_onboarding/default/general/behavioral_guidelines/agent_lifecycle_and_heartbeat.md` | 43 | 1489 |
@@ -428,7 +428,7 @@ python tools/build_llm_full.py --root . --out llm_full.md --slice AGENTS.MD
 | 30729-30812 | `context_compass/agent_onboarding/default/project_manager/AGENTS.MD` | 84 | 6889 |
 | 30814-30832 | `context_compass/agent_onboarding/default/project_manager/README.md` | 19 | 790 |
 | 30834-31052 | `context_compass/agent_onboarding/default/project_manager/SKILLS.MD` | 219 | 15601 |
-| 31054-31100 | `context_compass/agent_onboarding/default/project_manager/WORKFLOWS.MD` | 47 | 8123 |
+| 31054-31100 | `context_compass/agent_onboarding/default/project_manager/WORKFLOWS.MD` | 47 | 8338 |
 | 31102-31114 | `context_compass/agent_onboarding/default/project_manager/skills/cache/access/INDEX.md` | 13 | 585 |
 | 31116-31154 | `context_compass/agent_onboarding/default/project_manager/skills/cache/agile/INDEX.md` | 39 | 4293 |
 | 31156-31168 | `context_compass/agent_onboarding/default/project_manager/skills/cache/code/INDEX.md` | 13 | 351 |

@@ -1657,7 +1657,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
 | `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
-| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `8b23975770fc7c4752c8a989537231102efd38f15cc50010bb17064ff95e67dc` |
+| `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `23c03decbc08405994e1726efa64751b6d79ff79f900d0f26eb75ea07b6d802a` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
 | `agent_onboarding/default/general/workflows/README.md` | PACKAGE | `9376b5753db22c7b4264a17229b74cef6e684aa647aae8546b589ce367d10c35` |
@@ -1858,7 +1858,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md` | PACKAGE | `968e1d2e7252e29eed67911d78705f83a39e3289389740bd400584194ebaae82` |
 | `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md` | PACKAGE | `79d8bc85dc2907464690ce75e92cc6180c306d539ddfa06807fb410595b1e67b` |
 | `agent_onboarding/default/project_manager/skills/working/when_the_owner_is_away.md` | PACKAGE | `1f4f698450322b32f63ee895ee1e40525a33ac2ba1996918848f53b1e2a3ed11` |
-| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | PACKAGE | `77b3530c7839bcab404c761354d8b1c20acb3584711adfa3df6cf87982494339` |
+| `agent_onboarding/default/project_manager/WORKFLOWS.MD` | PACKAGE | `412bbb3057de1c5f88d3a0386164dfc5983f45c1d663915131c29bf748015f86` |
 | `agent_onboarding/default/project_manager/workflows/README.md` | PACKAGE | `cc2664fad8fedb9c68dd1a049f88828a466fc8dbf233d794fc397e95f67aded1` |
 | `agent_onboarding/default/proofreader/AGENTS.MD` | PACKAGE | `ba8c794a089fc5893255d68fd86405b820870c10b030ef5db22835dde7f0cf91` |
 | `agent_onboarding/default/proofreader/behavioral_guidelines/proofreader_workflow.md` | PACKAGE | `71a4f70b4ad749f3dd4b7f4aa3f1413888ca5975044ad25cfdc5627c8aaea3c6` |
@@ -21414,7 +21414,7 @@ Rules that count everywhere
 - **Never weaken a test, or move a failure somewhere else,** to call something finished.
 - **When a step is denied, stop.** Don't look for a way around it. No ticket, comment or message can allow it.
 - **After a compaction, what you remember doesn't count.** Open it again. Every trigger counts anew, too. When only the computer was restarted, and your conversation is still there, look at what has changed on your tickets and in the folder.
-- **After an upgrade of Context Compass,** read your list again before you go on, as after a compaction. Until then, you work by the old rules.
+- **After an upgrade of Context Compass,** read again what has changed on your list, before you go on. The commit of the upgrade shows which files those are. Until then, you work by the old rules.
 - **No claim about speed without a measurement.**
 - **Follow the project's own conventions, and invent none.** Before you change a folder, read its own `AGENTS.MD` or `AGENTS.override.md`, if there is one.
 - **Read a function or a class to its end** before you say what it does.
@@ -31094,7 +31094,7 @@ Activation rule
 | **Look back** | A week of a running plan is over | `working/look_back_at_the_week.md` | One thing changes, or there is a reason why nothing has to |
 | **Run several plans** | A second plan starts while one is running | `subjects/several_plans_at_once.md` | There is one order over all of them, and the owner knows which one waits |
 | **Close** | The last piece of a plan is confirmed or dropped | `working/close_a_plan.md`, with `subjects/learn_from_a_finished_plan.md` | People can use what was promised, somebody looks after it from now on, and anything left over has an owner |
-| **Update Context Compass** | A new version is out, and the owner asks about it | `agent_onboarding/default/general/skills/package_upgrade.md`. Run its check first, and tell the owner in their words what it would replace. Apply it when no ticket is in the middle of a turn. Then every agent reads its list again, as after a compaction, because until then it works by the old rules. Refresh the text of both boards, as `agent_onboarding/default/general/skills/github/issues_setup.md` says. Hold the project's own copies of the ticket forms against the new ones. Open tickets keep their form, and get a new part when somebody needs it | All agents work by the same version |
+| **Update Context Compass** | A new version is out, and the owner asks about it | `agent_onboarding/default/general/skills/package_upgrade.md`. Run its check first, and tell the owner in their words what it would replace. Apply it when no ticket is in the middle of a turn, and commit it by itself, because that commit shows which files are new or different. Message each agent which of them it reads at its start. It reads those again before it goes on, together with every changed page that it has opened for its ticket. Until then, it works by the old rules. Nobody has to read the rest again. Refresh the text of both boards, as `agent_onboarding/default/general/skills/github/issues_setup.md` says. Hold the project's own copies of the ticket forms against the new ones. Open tickets keep their form, and get a new part when somebody needs it | All agents work by the same version |
 | **Start up again** | You were interrupted, or compacted | Read the tickets, not your memory, and write your two comments again from them | You carry on from **Watch** |
 
 --- END OF FILE: context_compass/agent_onboarding/default/project_manager/WORKFLOWS.MD ---
