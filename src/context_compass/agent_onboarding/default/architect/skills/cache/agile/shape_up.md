@@ -13,4 +13,4 @@ What changes for you
 - Draw a breadboard: places, actions and the lines between them. No finished screens. Settle what is expensive to reverse. Leave the rest to the developer.
 - Have a developer test each rabbit hole before the bet, or find a way around it. Say first which result would change the pitch.
 - Don't expect a full task list in the plan. Look for the hardest question, and for this rule: get one thin piece working end to end first.
-- Once the owner bets, write what the pitch promises into the design entry. When a bet changes a promise in the design, the design changes before the code, and the owner agrees.
+- Put into the pitch the sentences that will stand in the design entry. Then the owner's bet signs them off, and you write them into the entry. When a bet changes a promise in the design, the design changes before the code, and the owner agrees.

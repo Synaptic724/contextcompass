@@ -4,10 +4,12 @@
 
 *Copy this file and replace the prompts. Delete these instructions. Use the project's full name for SDD. A unit can be a module, object, function or service with a clear responsibility. Repeat a section per meaningful contract, not per source file. Keep conditional topics only when relevant or explain their exclusion if your project requires them.*
 
+**Signed off:** {{Not yet: this is a draft. Or the version, the day, and the ticket with the owner's yes. Name each section that came later and is still a draft.}}
+
 | Document control | Value |
 | --- | --- |
 | Identity | {{Document identifier, revision, software item, applicable release or configuration}} |
-| Status and authority | {{Proposed / under review / accepted / superseded. Author, maintainer, reviewers and who accepts each change.}} |
+| Status and authority | {{Draft, signed off or superseded. Author, maintainer, reviewers and who accepts each change.}} |
 | Effective decision | {{Exact agreed revision, decision date, conditions and evidence, or the outstanding question}} |
 | Upstream design | {{Versioned HLD and applicable sections, or the architectural decisions recorded below}} |
 | Related material | {{Requirements, glossary, interface contracts, decisions, predecessor, amendments and test design}} |

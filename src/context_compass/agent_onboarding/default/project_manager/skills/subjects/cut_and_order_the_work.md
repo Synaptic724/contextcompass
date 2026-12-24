@@ -4,7 +4,7 @@ Purpose
 - Turn a design into pieces that each work from start to finish, in an order that shows the big mistakes early.
 
 Use it when
-- You turn an agreed design into tickets.
+- You turn a signed-off design into tickets.
 - Tickets are named after parts, such as "database", "rules" and "screens".
 - Several tickets are closed, and nobody can do anything new yet.
 - A comparison with the code found many differences, and somebody asks where to start.

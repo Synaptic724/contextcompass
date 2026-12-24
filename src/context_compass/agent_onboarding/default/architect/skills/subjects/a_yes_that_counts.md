@@ -4,6 +4,7 @@ Purpose
 - Get answers that the design can rest on, also from an owner who is tired, in a hurry, or agrees to everything.
 
 Use it when
+- You're about to ask for the sign-off of a design.
 - "You decide." For the second time in a row.
 - "How many more questions?" Or each answer is shorter than the last one.
 - "I want all of it, and all of it is important."
@@ -22,6 +23,7 @@ What you hear, and what helps
 | "How many more?" | They want to see the end | Say how many could still change the design. Ask only the one that the first piece needs |
 | "All of it is important" | The wishes aren't cut small enough | For each one: "If it isn't ready the evening before, do you open anyway?" With a yes, it comes later. Often only a part of a wish is needed on the first day |
 | A yes at once | "Go on", and no more. People read about 240 words a minute, so after eleven seconds nobody has read your page | When one of the six from rule 1 is in it, say that this one is worth a minute, and go on with step 2. Otherwise nothing |
+| "You decide" or "just build it", when you ask for the sign-off | They trust you, or it's too much to read | One sentence for each document and each entry, by its name. Each of the six from rule 1 still gets its own question. Then one yes to all of them. Without a yes they stay drafts, and nobody builds from them |
 | Half a line from a professional | They know the subject. It still proves no more than anybody else's quick yes | A case at the edge in place of an explanation. Numbered questions that take one word |
 
 Rules
@@ -36,10 +38,12 @@ The project manager has the same seven in the same words.
 
 Steps
 1. Sort what is open. First comes what the first piece needs, and any of the six that it touches. For the rest, write down what you assume, who can settle it, and by which piece or day.
-2. For the yes to a version, tell three cases out of the design: an ordinary one, one that gets refused, and one that goes wrong. Ask what's wrong with them. Then ask for each of the six that is in it, one by one.
-3. End with two lines: what is agreed now, and which question comes next. The next day begins with those two lines, and not at the beginning.
+2. For the sign-off, tell three cases out of the design: an ordinary one, one that gets refused, and one that goes wrong. Ask what's wrong with them. Then ask for each of the six that is in it, one by one.
+3. Then say what the yes covers: each document with its version, each entry by its name, and what you've settled yourself since the last one. "That's the HLD, version 2, and the parts Orders and Refunds. Do you sign them off?" When they don't want a line, change it with them, or move it to "Still open", and ask for that entry once more. Until then it stays a draft. The others count.
+4. End with two lines: what is agreed now, and which question comes next. The next day begins with those two lines, and not at the beginning.
 
 What to write in the design
+- At the top of each document and each entry: "signed off", with the day and the ticket that has the yes.
 - With the version: each of the six, in the sentence that they said yes to, with the day.
 - "Left to the architect": the question, what you took, and what it means for them.
 - "Still open" in the entry: what you assume until somebody settles it.
@@ -56,11 +60,12 @@ Example
 - A pottery studio. The owner gets a page about booking courses, and answers "perfect" at once.
 - "Three cases, and you tell me what's wrong. Anna books the last place and pays. Ben comes a second later, and goes on the waiting list. Anna cancels the evening before, so Ben gets her place, and his card is charged."
 - "No! Nobody can come on such short notice. I call people myself."
-- That's money and a promise, so it gets its own sentence: "Nobody on the waiting list pays before you've called them. Yes?" The rest of the page keeps its quick yes.
+- That's money and a promise, so it gets its own sentence: "Nobody on the waiting list pays before you've called them. Yes?" After that comes one yes to the whole entry, by its name.
 
 Done when
 - Each of the six that is in the design has a sentence of its own, and the yes came after a case.
 - Everything else is agreed, left to the architect, or open with a day.
+- Each document and entry that the yes covers was named, and says so at its top.
 
 Then open
 - `working/hold_the_design_conversation.md` to go on.

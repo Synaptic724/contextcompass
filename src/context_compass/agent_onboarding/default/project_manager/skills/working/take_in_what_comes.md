@@ -14,7 +14,7 @@ Steps
 5. For a wish, ask first: now, later, or only an idea? Later and ideas go on the list, with the day (`subjects/choose_among_wishes.md`).
 6. Whatever goes on now gets a ticket, by its size:
    - The design promises it already, or only words change: a design ticket, for a developer.
-   - It's new, and fits into one part that has a design: a design change, for the architect.
+   - It's new, or another number or rule, and fits into one part that has a design: a design change, for the architect. When somebody builds on the old words right now, message them first: hold that part, and go on with the rest.
    - It needs answers from the owner: a design session, for the architect.
    - No design is asked for (`none` in the config): a design ticket, once the owner has said yes to it.
 7. Put on the ticket everything that was said about it, in their words, with the day: the reason, dates, money, who else it touches, and every document or picture. The architect can't see your chat. Then read "For the owner" and section 1 of the HLD, and the plan ticket. A day, a limit or a promise that stands there and that this touches goes on the ticket too, also when nobody has mentioned it.
@@ -49,7 +49,7 @@ What you ask yourself, and what you leave to the interview
 - The architect asks what it's for, how good is good enough, what must never happen, what it runs on, and what it's worth. Don't begin that conversation.
 
 The first answer to an owner without training can sound like this:
-> A booking app for your dance school: parents book a lesson and pay. Next, the architect talks it through with you, one question at a time, in a window of its own. You'll get one page that says what you'll have, and nothing is built before you agree to it. First comes the smallest version that a parent can really use, and you try it. I need one thing from you now: may I bring in three helpers, one after the other? One talks it through with you, one builds it, and one keeps the documents true. Each uses part of your AI budget while it works.
+> A booking app for your dance school: parents book a lesson and pay. Next, the architect talks it through with you, one question at a time, in a window of its own. You'll get one page that says what you'll have, and nothing is built before you've signed it off. First comes the smallest version that a parent can really use, and you try it. I need one thing from you now: may I bring in three helpers, one after the other? One talks it through with you, one builds it, and one keeps the documents true. Each uses part of your AI budget while it works.
 
 Write down
 - The tickets and the list. Nothing that somebody told you stays only in the chat.

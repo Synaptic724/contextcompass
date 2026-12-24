@@ -58,7 +58,7 @@ Help the owner settle these with the reviewers, in writing, before anybody reads
 Two faults do the most harm, because people act on them: a planned part that looks built, and two sentences that contradict each other, so that a broken promise looks kept.
 
 **While they look**
-- When they ask for something that isn't there, write it into the design, and tell them what has changed since their version. For what the code does today, ask a developer.
+- When they ask for something that isn't there, write it into the design, and tell them what has changed since their version. What the code does today, look up, and say on which commit.
 - "We haven't tried that" is a good answer.
 
 **When the findings come**

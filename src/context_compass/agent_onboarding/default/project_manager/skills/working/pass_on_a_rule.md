@@ -16,7 +16,7 @@ Steps
 | What every agent does, always | A file in the project's `special_instructions/` |
 | What may go live, or be done on the live system | `special_instructions/live_system.md` |
 | Methods, the cycle, or how much design comes first | The config |
-| What one part has to keep | The design. The architect writes it (`working/change_a_design.md` in its folder) |
+| What the software has to do, or one part has to keep | The design. The architect writes it (`working/change_a_design.md` in its folder). When the owner said it in the architect's chat, that's under way already |
 | Only this plan | The plan ticket |
 | Who decides, such as "from now on ask my daughter" | The list at the top of the HLD. Open `subjects/when_two_people_decide.md` first, because they may not mean every decision |
 

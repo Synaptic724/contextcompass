@@ -7,7 +7,7 @@ Use it when
 - A design ticket with your name on it is ready.
 
 Open first
-- **Your guardrails:** the design entries on the ticket, what their line "Details" points to, and the part's entry in `tests_components_design.md`. They say what must stay true.
+- **Your guardrails:** the design entries on the ticket, what their line "Details" points to, and the part's entry in `tests_components_design.md`. They say what must stay true. An entry counts once its top says "signed off". Otherwise tell the project manager. When the config asks for no design of this part, go on, by the context docs and the tests. When it does, wait for the sign-off, unless your piece was under way before designs needed one.
 - **What you can build on:** the context docs of your own part, and of every part that yours will use. They say what is there now, and how to use it. When they don't say that, send the design engineer a docs request, and go by the code until it's answered.
 - Then the code that you'll change, whole. For a part that you only use, its public way in is enough.
 - The pages on your list whose trigger fits the ticket, and the coding version of the methods whose question this piece touches. Open them before you write part 2, because they say what belongs in it, such as the endings of a new call. One or two are usual, and more than three are rare. For a small fix, only the one that the broken line comes from.

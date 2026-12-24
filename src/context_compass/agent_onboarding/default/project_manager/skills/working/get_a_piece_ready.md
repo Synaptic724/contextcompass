@@ -7,7 +7,7 @@ Use it when
 - A piece is next, and a developer is free or soon will be.
 
 Steps
-1. Does the part have the design that `design.required_before_code` in the config asks for? In a new project, does the design also say what it's built with and where it runs? Does the piece rest on a line under "Still open" in the entry? Then that question comes first.
+1. Does `design.required_before_code` in the config ask for a design of this part? Then is there one, and does its top say "signed off"? Nothing else counts. In a new project, does the design also say what it's built with and where it runs? Does the piece rest on a line under "Still open" in the entry? Then that question comes first.
 2. Is every role running?
 3. Is another open ticket changing the same rule or the same files, or something that this piece counts on? The rule shows in the lines of the design entry that each ticket names. The files stand in part 2 of the open tickets. When several pieces start together, first ask one developer which files each of them would touch. The ones that everything goes through are easily missed: routes, settings, the list of packages, a numbered change to the database. One piece adds those lines for all of them, before the others start. The same part alone is no clash.
 4. Is everything it needs really finished?
@@ -27,7 +27,7 @@ Write down
 
 Stop when
 - One of the five checks fails. The piece goes on hold with the reason, and the next one gets its turn.
-- The design is missing. For a fault whose cause nobody knows, let a developer find the cause first. That changes nothing, so it needs no design. For old code, open a recovery ticket (`architect-recover-design.md`) that names the piece, and give it to the architect. For a new part, ask the architect for its entry. When no part has a design yet, do that for the next two or three pieces at once, in order.
+- The design is missing. For a fault whose cause nobody knows, let a developer find the cause first. That changes nothing, so it needs no design. For old code, open a recovery ticket (`architect-recover-design.md`) that names the piece, and give it to the architect. For a new part, ask the architect for its entry. For a draft, or a top that says nothing, ask the architect what the sign-off waits for. Do that for the next two or three pieces at once, in order, so that the owner can sign them off together.
 - A role is missing. Then no piece can start: open `working/start_an_agent.md`.
 
 Done when

@@ -5,7 +5,7 @@ title: "Design change: "
 labels: ["cc-design-change"]
 ---
 
-<!-- Structure only: no hostnames, passwords or other private details. Use the name of a private detail, never its value. Delete what doesn't apply. -->
+<!-- Structure only: no hostnames, passwords or other private details. Use the name of a private detail, never its value. Delete what doesn't apply. In a public repository, write the owner's answers plainly, without quotes from the chat. -->
 
 **Whose turn:** Architect, <agent>
 **Next:** <one action>
@@ -18,7 +18,7 @@ labels: ["cc-design-change"]
 ## The change
 
 - **It says now:**
-- **It will say:** <When nobody knows yet: what the design has to settle, with the case in which it came up>
+- **It will say:** <The sentence that will stand there, because the owner signs off this one. When nobody knows yet: what the design has to settle, with the case in which it came up>
 - **Why:**
 
 ## What the owner was asked
@@ -27,7 +27,7 @@ labels: ["cc-design-change"]
 
 ## Who agreed
 
-<The owner, in their words, with the date. Or: it only changes how the parts keep a promise, so the architect decided>
+<The owner, in their words, with the date: that signs off the new lines. Or: it only changes how the parts keep a promise, so the architect decided, and the owner sees it with the next sign-off>
 
 ## What it affects
 
@@ -36,6 +36,6 @@ labels: ["cc-design-change"]
 ## Done when
 
 - [ ] What the owner decided is in the HLD or the SDD. With no HLD yet, this ticket is the record
-- [ ] The design doc is changed, and marked "not built yet" where that's true
+- [ ] The design doc is changed, and marked "not built yet" where that's true. Its top names this ticket, when the owner had to sign off
 - [ ] The design engineer has listed what in the code no longer matches, and corrected any open patch: <link, or nothing>
 - [ ] The project manager knows, and the affected tickets say so

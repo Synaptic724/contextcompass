@@ -15,6 +15,6 @@ When something is open that the plain way doesn't settle.
 - `layered.md` (9,203 tokens): Layered architecture: design version
   - Say what each layer decides, which layer may use which, and which skips are allowed, so that every rule has one home that all callers reach.
   - Open it when: Several callers need the same rules, and the rules, the screens and the storage change for different reasons; or one storage format, one way of showing things or one business rule changes for many requests at once; or an existing system has layers, and nobody can say which shortcuts are allowed.
-- `vertical_slices.md` (10,135 tokens): Vertical slices: design version
+- `vertical_slices.md` (10,130 tokens): Vertical slices: design version
   - Group the code by request, so that a feature change stays in one place, and the few rules that requests share have one home and one owner.
   - Open it when: Most of the changes that are coming are about one feature each, from its screen to its query; or the system answers many different requests, each with modest rules of its own; or one team makes a change from end to end; or in an existing system, every feature change crosses the same crowded packages.

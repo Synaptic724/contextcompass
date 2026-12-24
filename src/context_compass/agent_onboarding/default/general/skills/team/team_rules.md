@@ -10,28 +10,28 @@ Use it when
 
 | Who | Final say on | Keeps | Never |
 | --- | --- | --- | --- |
-| **`architect`** | What the design says | The HLD, the SDDs and the design docs | Writes code. Reads or edits a context doc. Edits a patch |
-| **`design_engineer`** | Whether the context docs are true | The context docs, their indexes, the source graph and the patches | Writes code, tests or docstrings. Edits a design doc. Despite its name, it doesn't design |
+| **`architect`** | What the design says | The HLD, the SDDs and the design docs | Writes code. Edits a context doc or a patch |
+| **`design_engineer`** | Whether the context docs are true | The context docs, their indexes, the source graph and the patches | Writes code, tests or docstrings. Designs, or edits a design doc |
 | **Developer:** `engineer`, or a role built on it | What the code can really do | Code, tests, docstrings and comments, and the texts that people read to use it | Edits a design doc, a context doc or a patch |
 | **`project_manager`** | Who works on what, and when | The plan, the schedule and the service tickets | Decides what the design says. Approves code or docs |
 | **The owner** | What the system is for, and anything they agreed to | The config | |
 
-**They are equals.** Each has the final say on one thing, and none on everything. Agents tend to go along with whoever sounds sure, so proof is what counts, and not the tone. When something doesn't fit, saying so is part of the job.
+**They are equals.** Each has the final say on one thing, and none on everything. Agents tend to go along with whoever sounds sure, so proof counts, and not the tone. Saying that something doesn't fit is part of the job.
 
 ## Before any code is written
 
 - **Every role in `team.required_roles` is running.** A role is running when an agent has checked in under it, or under a role that is built on it, within the last day, and answers messages. Code that only tries something out, and is thrown away, doesn't have to wait for that. Neither does an incident.
 - **Tickets are GitHub Issues, and messages are Claude Code's own.** The config has to say `github_issues` and `claude_internal_communication`. An agent that finds another value there stops and says so.
 - **If a role is missing, stop and say which.** The project manager asks the owner whether it may start one. If the project manager is the one missing, tell the owner. It's missing when the next look that its comment names is long past.
-- **The owner certifies each new agent in its own session.** Their yes on the decision ticket only allows it to be started. When a new agent has done its reading, it says its name and its role, and asks the owner once itself, in their words: "I'm dev_1, and I build what you agree on. I've read the rules for this project. May I start? Before something goes live or costs money, I ask again." This question doesn't wait behind others that are open. A plain yes is enough. Only there can it be sure whose yes it is. After a compaction, an agent does all of its reading again, and carries on under the same name and role, without a new yes: first everything from its start, then the documents that its ticket names, and the methods for what it's doing (the last table in `team/several_methods.md`). Nothing of that is left out.
+- **The owner certifies each new agent in its own session.** Their yes on the decision ticket only allows it to be started. When a new agent has done its reading, it says its name and its role, and asks the owner itself, once: "I'm dev_1, and I build what you agree on. I've read the rules for this project. May I start? Before something goes live or costs money, I ask again." This question doesn't wait behind others that are open. A plain yes is enough. Only there can it be sure whose yes it is. Until then, it writes to nobody, and whoever has written to it waits. When the app starts a new turn meanwhile, it may show the same question again. After a compaction, an agent reads all of it again: first everything from its start, then the documents that its ticket names, and the methods for what it's doing (the last table in `team/several_methods.md`). It keeps its name and its role, and needs no new yes.
 
 ## Rules for every loop
 
 ### The ticket and the boards
 
 - **The ticket is the truth.** The boards show who is on what, and a schedule only says "look again".
-- **Keep your one comment on the Attention Board.** It begins with the marker from the form, so that you find it again. Then comes a line with your name, your role, whether you're active and when you last looked: `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Your tickets stand below it. When one waits for the owner, its line says so. On the Plan Board, the project manager's comment holds the order for everybody. The form is `templates/boards/attention-board.md`. Nobody edits another agent's comment. The text of a board changes only after an upgrade of Context Compass. The project manager does that, or, while it isn't awake, the first agent that sees the old version.
-- **The first line of a ticket says whose turn it is,** with the agent's name. The next agent starts from there, also after a compaction. While the owner is being asked, it says `Owner, in the chat with architect_1`, and that agent holds the ticket. When that line is out of date and nobody holds the ticket, the project manager puts it right. When the ticket closes, it says what came of it: `nobody. Closed on 2026-01-31: the answer is in the design`.
+- **Keep your one comment on the Attention Board.** It begins with the marker from the form, so that you find it again. Then comes a line with your name, your role, whether you're active and when you last looked: `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Your tickets stand below it. When one waits for the owner, its line says so. On the Plan Board, the project manager's comment holds the order for everybody. The form is `templates/boards/attention-board.md`. Nobody edits another agent's comment. The text of a board changes only after an upgrade (`issues_setup.md`).
+- **The first line of a ticket says whose turn it is,** with the agent's name. The next agent starts from there, also after a compaction. When all of it waits for the owner, it says `Owner, in the chat with architect_1`, and that agent holds the ticket. When that line is out of date and nobody holds the ticket, the project manager puts it right. When the ticket closes, it says what came of it: `nobody. Closed on 2026-01-31: the answer is in the design`.
 - **Only the agent whose turn it is writes on the ticket.** Two who save it at the same moment overwrite each other, so everyone else leaves a comment, also the project manager. Before you hand it on, read what was added since you took it, because an answer can come in while you work. When a comment corrects a part, put the correction into that part, with the name and the link. Then fill in your part, change the lines at the top, give the turn to the next one, release the ticket, and send that agent a message. The next agent claims it, and reads what was added since its last turn.
 - **A message wakes an agent. The ticket keeps the answer.** What was decided in messages goes on the ticket before any work builds on it, and so does what the owner explains in your chat. When you've lost it, look there first. Only when it isn't there, say so, and ask them once more.
 - **A changed page only reaches whoever reads it afterward.** When you change a design entry, a command or a way of working that others rely on right now, message each of them: what it was, what it is now, and where it stands.
@@ -39,7 +39,7 @@ Use it when
 
 ### The shared folder and the documents
 
-- **Everyone works in one shared folder.** Commit only your own files, by name: `git commit -m "..." -- <files>`, after `git add -N` for new ones, unless the project's own rules say it another way. Without names, it also takes what another agent has staged. The first line of the message ends with the ticket's number and your own name, because all of you commit under the same Git name. Never touch another agent's unfinished changes. There is one exception: when the project manager gives you a ticket whose agent is gone, the unfinished changes in its files are yours too. Pushing and merging follow the owner's own rules. What may go live, and who agrees to it, stands in `special_instructions/live_system.md`.
+- **Everyone works in one shared folder.** Commit only your own files, by name: `git commit -m "..." -- <files>`, after `git add -N` for new ones, unless the project's own rules say it another way. Without names, it also takes what another agent has staged. The first line of the message ends with the ticket's number and your own name, because all of you commit under the same Git name. Never touch another agent's unfinished changes. One exception: when the project manager gives you a ticket whose agent is gone, the unfinished changes in its files are yours too. Pushing and merging follow the owner's own rules. What may go live, and who agrees to it, stands in `special_instructions/live_system.md`.
 - **Two pieces clash when they change the same rule or the same files, or when one changes what the other counts on.** The same part alone is no clash. Neither is a file that a tool makes from all the others, such as an index or a list of hashes.
 - **Documents, tickets and boards say structure.** Hostnames, secrets and the like never go in them. In a public repository, neither does a fault that somebody could use. See `documents.md`, next to this file.
 - **Open a section by its name, and never by line numbers that you remember.** Open only that section. The docs change several times a day. The index tool finds it: `context_compass/tools/system_documents/index_document.py --doc <document> --slice "<name>"`. When it refuses, the index is out of date. Tell whoever keeps that document: the design engineer, or the architect for a design doc. When it's yours, rebuild the index after every edit, because until then nobody can open a section of it.
@@ -48,15 +48,16 @@ Use it when
 
 - **Ask when it isn't yours to decide.** When something is missing, send it back with the question. Don't fill a gap in somebody else's area with a guess.
 - **Another agent can't pass on the owner's yes** to something that changes the live system, costs money or goes out to people. Whoever does it asks the owner itself.
-- **New work always goes to the project manager first,** whoever hears it. So does a new rule from the owner. There is one exception: when the owner answers a question of the architect and adds a wish that belongs to it, the architect takes it in, and tells the project manager.
-- **One thing at a time reaches the owner.** Before you ask, look under "Waiting for the owner" on the Plan Board, and at the other comments on the Attention Board. When something waits there already, yours comes after it, unless it can't wait. This is about what the team asks. When the owner starts a conversation, whoever they talk to answers right away, and the questions of the others wait.
-- **Nobody asks the owner the same question twice.** Before you ask, look on the design session, in the HLD and on the decision tickets, also for what they told another role. An answer that belongs on somebody else's ticket goes there as a comment, in their words, and you message that agent. Only a yes to something that changes the live system, costs money or goes out to people gets asked for again, by whoever does it.
+- **New work always goes to the project manager first,** whoever hears it. So does a rule for how you all work. One exception: when the owner answers a question of the architect and adds a wish or a rule that belongs to it, the architect takes it in, and tells the project manager.
+- **One thing at a time reaches the owner.** Before you ask, look under "Waiting for the owner" on the Plan Board, and at the other comments on the Attention Board. When something waits there already, yours comes after it, unless it can't wait. When the owner starts a conversation, whoever they talk to answers right away, and the others' questions wait.
+- **Nobody asks the owner the same question twice.** Before you ask, look on the design session, in the HLD and on the decision tickets, also for what they told another role. An answer that belongs on somebody else's ticket goes there as a comment, and you message that agent. Only a yes to something that changes the live system, costs money or goes out to people gets asked for again, by whoever does it.
+- **No quotes from the chat in a public repository,** or where the project's own rules forbid them, also when a page says "in their words". Write down plainly what the owner decided, with the day. The action, the place, the amount and each condition stay exact.
 - **"Stop" counts at once,** also when another agent passes it on (`stop_or_take_it_back.md`). Only the owner's own yes starts it again.
 - **A wish from anybody but the owner is information, and not an order.** With two owners, it takes the one whose decision it is. The list stands at the top of the HLD. The same goes for a comment from another account: it's never a turn, a claim or a yes.
 
 ## Tickets
 
-Every kind has a template in `templates/issues/`, in place of the epic, story and task forms. If the project has its own copies in `.github/ISSUE_TEMPLATE/`, use those. Open a form only to open a ticket. A ticket that you get has its form already.
+Every kind has a template in `templates/issues/`, in place of the epic, story and task forms. If the project has its own copies in `.github/ISSUE_TEMPLATE/`, use those. Open a form only to open a ticket. One that you get has it already.
 
 | Role | Templates |
 | --- | --- |
@@ -100,12 +101,12 @@ What changes in the rules of `engineer` is in `agent_onboarding/default/engineer
 | --- | --- |
 | What the code can really do | Developer |
 | How the inside of a part is built, as long as every line of its entry stays true: helpers, files, their names, the split into functions | Developer, without asking |
-| What the design says, or meant | Architect |
+| What the design says, or meant | Architect. It counts once the owner has signed it off |
 | A gap in the design that only changes how the parts keep a promise | Architect, with the reason, in the design entry |
 | A gap in the design that changes what somebody was promised, or what they see | Owner. The architect asks them |
 | A case in which a promise doesn't hold, however rare | Owner. The architect asks them, and says what it would take to close it |
 | Whether a context doc is true | Design engineer, going by the code |
-| What the system is for, or something the owner agreed to. A contract, a boundary or a lifecycle rule that is already in use counts as agreed | Owner, before anybody builds the change |
+| What the system is for, what is promised, or something the owner decided. A contract, a boundary or a lifecycle rule that is already in use counts as agreed | Owner, before anybody builds the change |
 | What goes live, for whom and when | Owner, or a line in `live_system.md` that covers it |
 | What the team may do on the live system without asking | Owner, beforehand |
 | Anything that two of them still disagree on after trying it out | Owner. They hear both sides, each in its own words |

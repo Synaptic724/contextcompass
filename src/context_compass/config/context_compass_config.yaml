@@ -171,6 +171,7 @@ team:
 # everywhere; none - the plain way. `names` stays empty for open and none.
 design:
   required_before_code: part # part, whole, new_only or none
+  architect_reads_code: true # true, or false: then a developer looks, and answers on the ticket
   methodologies:
     domain: {mode: open, names: []} # which words, rules and responsibilities belong together?
     contracts: {mode: open, names: []} # what may the other side count on?

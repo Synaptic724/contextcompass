@@ -15,6 +15,6 @@ What changes for you
 - Name the part that meets each requirement, what it relies on, and what happens when it fails.
 - Settle what others build around. If two builders would assume different things about something that users or a supplier can see, the design decides. The inside of a part can stay open.
 - The numbered requirements stand in sections 1 and 2 of the HLD, with a version of their own. When a trial changes what users get, they need a new one.
-- Number each version, and get the owner's yes before others rely on it: first for the requirements, then for the design.
+- Number each version, and get the owner's yes before others rely on it: first for the requirements, then for the design. The yes at the design gate signs off the HLD, each SDD and each entry, so the gate's ticket names every one of them.
 - In a developer's plan, look for behavior that no requirement asks for.
 - Go back to the first decision that turned out false, not to the start.
