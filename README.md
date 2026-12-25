@@ -508,6 +508,7 @@ alone. Notable keys:
 | `reading.read_loc_max` | chunk size for manual reads of large documents |
 | `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
 | `design.architect_reads_code` | with a team: `true` lets the architect read code to write a design; with `false`, it asks a developer |
+| `owner_sign_off.code_changes` | `true` lets a ticket that changes code close only after you have read that code; `false` by default |
 | `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods and cycles agents may offer |
 | `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 

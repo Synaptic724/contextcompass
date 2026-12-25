@@ -69,6 +69,8 @@ Provide a consistent planning and tracking workflow that uses structured tickets
     - Authorized agents close routine completed work after criteria, required tests and required
       reviews are satisfied, without another owner ping. Reserved owner decisions still wait.
       Missing authority or a required gate is a specific blocker.
+    - With `owner_sign_off.code_changes: true` in the config, a ticket that changes code the
+      project ships waits for the owner's read of it (`ticketing.md`, step 9).
     - A qualified independent reviewer may accept and close under shared `ticketing.md`.
       Apply its full-current-evidence and reserved-decision boundaries, not an extra author
       handback solely for closure.
@@ -252,6 +254,8 @@ Before moving a ticket to a completed folder:
       management is active for the ticket.
 - [ ] Acceptance criteria are explicitly met (not "mostly done").
 - [ ] Required tests/reviews and delegated acceptance or reserved-owner disposition are recorded.
+- [ ] With `owner_sign_off.code_changes: true`: the owner has read the code that changed, and
+      the ticket names the commit and the day of their yes.
 - [ ] Any new/changed behavior has been documented in the relevant C4/C3 docs.
 - [ ] Unknowns introduced during work are either resolved (with evidence) or
       recorded as **UNKNOWN** with investigation pointers.

@@ -278,6 +278,7 @@ It does not enumerate roles and is never consulted to resolve one.
 - `team`, `design` and `dev_cycle` for a team of four roles, which is off until the
   owner says yes,
 - `skills` for how much a team's role reads at the start,
+- `owner_sign_off` for a last read of the code by the owner before a ticket closes,
 - `private_details` for the folder outside every repository that holds what a
   team's documents must not name, such as hostnames.
 

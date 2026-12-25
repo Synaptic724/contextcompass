@@ -201,3 +201,10 @@ skills:
 # Never write a value here.
 private_details:
   folder: ~/.context_compass/private
+
+# A last read of the code by the owner, with a team and without one. Only the owner changes this.
+# true  - a ticket that changes code the project ships closes only after the owner has read that
+#         code and said yes in the chat. No other agent can give that yes, or pass it on.
+# false - tickets close as always. A missing line counts as false.
+owner_sign_off:
+  code_changes: false

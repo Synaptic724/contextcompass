@@ -86,6 +86,11 @@ Workflow rules
    - Authorized agents close routine completed work after criteria, required tests and required
      reviews are satisfied, without another owner ping. Reserved owner decisions still wait.
      Missing authority or a required gate is a specific blocker; do not infer acceptance.
+   - With `owner_sign_off.code_changes: true` in the config, the last read of the code is such a
+     reserved decision. A ticket that changes code the project ships closes only after the owner
+     has read that code. Give them the link to the commit, and ask for their yes in the chat. Then
+     write the commit and the day on the ticket. No agent can give that yes, or pass it on.
+     Tests or documents alone don't need it.
    - A qualified independent reviewer may accept and close directly when all ticket criteria
      and current-revision evidence are satisfied. No extra coordinator approval or author
      handback is needed solely for closure. A scoped PASS is not full-ticket acceptance.

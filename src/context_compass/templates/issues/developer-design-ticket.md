@@ -74,3 +74,4 @@ labels: ["cc-design-ticket"]
 
 - [ ] The developer has read the updated sections, and they are true
 - [ ] The architect has worked the design patch in, as far as this piece has built it, or has taken a repaired difference off the entry: <which lines, and what still waits. Or nothing to do>
+- [ ] The owner has read the code that changed: <the link to the commit, and the day of their yes. Only with `owner_sign_off.code_changes: true`, and when the piece changes code that the project ships. Otherwise take this line out>
