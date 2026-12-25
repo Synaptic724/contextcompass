@@ -184,8 +184,14 @@ problem), STOP and report it. Do NOT silently fall back to harness-only tracking
   role prompts, harness setup, role baselines, certification, or recovery
   defaults, read every Markdown document under
   `context_compass/special_instructions/`, including nested documents, and resolve this install's project
-  rules. This folder is read first so project requirements shape the defaults
-  below instead of arriving after them.
+  rules. The next point has the one exception. This folder is read first so project
+  requirements shape the defaults below instead of arriving after them.
+- **A folder in it with the name of a role is for that role only,** such as
+  `special_instructions/architect/`. The names are the ones in the registry table of
+  `SKILLS.MD`. If it's your role, you MUST read every Markdown document in it, as soon as you
+  know your role, and it has the same authority as the rest. If it isn't, leave the folder
+  out, also when your role is built on that one. `general/` and every other folder are for
+  all roles.
 - `context_compass/AGENTS.MD` grants this authority; project rules do not
   defeat it. Within an explicitly stated scope, a project replacement or
   waiver of a named onboarding or re-onboarding requirement prevails over the conflicting
@@ -310,6 +316,7 @@ After any context compaction or handoff, apply the bootstrap before these recove
   statements restate defaults and do not reinstate an overridden requirement.
   Use relative repo paths only.
 - Re-read `agent_onboarding/default/general/skills/compaction_requirements.md`.
+- Re-read `special_instructions/<your role>/` too, when there is such a folder.
 - With a team on (`team.enabled: true`), re-read the `TEAM_SKILLS.MD` files too, after
   the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4).
 - Re-read the roster and relevant setup Notes in
@@ -393,6 +400,8 @@ Before any tooling, edits, or execution:
 - Resolve the selected role to its `SKILLS.MD` path from the `SKILLS.MD`
   registry table. `SKILLS.MD` is the single role registry;
   `config/context_compass_config.yaml` does not enumerate roles.
+- Read every Markdown document in `special_instructions/<your role>/`, when there is such a
+  folder, before the role's own files.
 - Read the selected role `SKILLS.MD` and all inherited parent `SKILLS.MD`
   files in parent-first order, walking each file's `INHERITS_SKILLS_FROM`
   header.
@@ -886,7 +895,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 3.3.1 |
+| package_version | 3.4.0 |
 | files | 1234 |
 
 ## Lane policy
@@ -920,7 +929,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | path | class | sha256 |
 | --- | --- | --- |
 | `.gitattributes` | PACKAGE | `9ff348d31ff5f0941a76321a0ef45d47acb5bd218c3febffd3885f453ea325ef` |
-| `AGENTS.MD` | PACKAGE | `4dce67e5bf3ff244633c09e1e19eda686fb53280d345096d803ddf458f87478d` |
+| `AGENTS.MD` | PACKAGE | `eed6f53bf70960b5fc5b83559f798eddf2e301b2d3ebf7f495e91e270a298bf7` |
 | `agent_onboarding/default/architect/AGENTS.MD` | PACKAGE | `bee6d700a78c37fc55f96bed8d3225239d62c34a082c25aa694c51381ce2a1c7` |
 | `agent_onboarding/default/architect/README.md` | PACKAGE | `24457dd401160d98074242be5b698a8e23b4eafbf9c2f80f7644f7b165996107` |
 | `agent_onboarding/default/architect/SKILLS.MD` | PACKAGE | `8305f9f684071325d15392814e392eaef05eec23e938ff203f0b1a9c3b785654` |
@@ -1601,7 +1610,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/career_selection.md` | PACKAGE | `f6848776d7fdf1082f0b3da66cf781f0bede746b181c8006214106d718c153fe` |
 | `agent_onboarding/default/general/skills/claude_internal_communication.md` | PACKAGE | `b2abffa1514c3965a5edf1352311ab2abe6083558ce691a46b0c1ed00e3092c3` |
 | `agent_onboarding/default/general/skills/codex_mcp.md` | PACKAGE | `310707dafc126d4778ac0765e5789a29b249414eaff555ab7bc9bddb45208689` |
-| `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `fa2395176ba6c69dcc7c7d2ba5182b65bfcd9a6946f7e5ee8423e57c9f845e5e` |
+| `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `3e9727dad89b164ba1f18ba421e3ab666d6f621a0d0065f221e527ec518c08dd` |
 | `agent_onboarding/default/general/skills/configuration_standards.md` | PACKAGE | `abf610ca6633c14d309fe088dd1e6da793d7a8c8c2afd72b5a66c26a826b1276` |
 | `agent_onboarding/default/general/skills/context_compaction.md` | PACKAGE | `2d1b72abad44a3cbae80a06e61932fdcf3b5d780660b0b943de27106ec683889` |
 | `agent_onboarding/default/general/skills/context_gold.md` | PACKAGE | `704c7f93e56763bd7a6a76c95a6612a7726f1f28800317806f466a6db1d2699e` |
@@ -1633,7 +1642,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/self_certification.md` | PACKAGE | `f52b2d367fdbca0f6eb687be935235ba2e7566b6ebfa9fb6bb1f54995ba31aab` |
 | `agent_onboarding/default/general/skills/team/build_loop.md` | PACKAGE | `e12aa2a57f0ab0855e4df48ad635b27c5f4af76adbb4495564c54a9012a26ba8` |
 | `agent_onboarding/default/general/skills/team/design_loop.md` | PACKAGE | `5f10ff2e74340aa5e2ee96ec1e0a000c5f1c40a19b42b5ad0b36e9f7cf627fe8` |
-| `agent_onboarding/default/general/skills/team/documents.md` | PACKAGE | `d7af963a555b1093b5fd94d9a121d070779a8faafdc01745e05261acd32daa40` |
+| `agent_onboarding/default/general/skills/team/documents.md` | PACKAGE | `feaf2e93040b4a548829bd5a00e4a0fed632c3f08c277a4e7c4340443a24324e` |
 | `agent_onboarding/default/general/skills/team/help_with_the_app.md` | PACKAGE | `c6963ea4654d6985afbbcf2a0c87507a44d2dfab4435618f5b237d245b7ab1cf` |
 | `agent_onboarding/default/general/skills/team/incident_loop.md` | PACKAGE | `c7ae206b160ead814421d54f710b6e98132d2beb7950ea67dd053665db6d577e` |
 | `agent_onboarding/default/general/skills/team/moving_loop.md` | PACKAGE | `e9e5bf4939193912ac89d461d956ba925b3dd5557c418ec61a1e1f739c837be4` |
@@ -1843,7 +1852,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/working/keep_the_boards_and_the_schedule.md` | PACKAGE | `218e451e689f74f003299c03cb74cd68d01d7548c89fe17be4ccbcf28f402b16` |
 | `agent_onboarding/default/project_manager/skills/working/let_somebody_try_it.md` | PACKAGE | `7cb1087107f3c1858c99eacc826018eda434bfd83b8391a11464b9eab05c5f6e` |
 | `agent_onboarding/default/project_manager/skills/working/look_back_at_the_week.md` | PACKAGE | `a9a69163077c988410dd47f0c84b1a0ba94d59e544c9547dc0a929a9d5d9b194` |
-| `agent_onboarding/default/project_manager/skills/working/pass_on_a_rule.md` | PACKAGE | `6b7c45515782f5e203aac943f653346546082bc6e18c5f7670b033f25ac998ab` |
+| `agent_onboarding/default/project_manager/skills/working/pass_on_a_rule.md` | PACKAGE | `4e6dc3a01caad71861fcb6dd614c1f516b2936b4b8311460e7b29bad84a3e537` |
 | `agent_onboarding/default/project_manager/skills/working/put_a_decision_to_the_owner.md` | PACKAGE | `885a0a59d9cca5739dcf82703e81d59baaaffa08044bd3ab4e7affec7fa9a119` |
 | `agent_onboarding/default/project_manager/skills/working/read_a_report.md` | PACKAGE | `a78ef812a6d03005062cb7d03cded7a30b63f390681be87b1ec0e5d12559c659` |
 | `agent_onboarding/default/project_manager/skills/working/replan.md` | PACKAGE | `f06d0c8ac04667b7d7306e265b08119d2a05d43ab19764e76b85c4d04e38bf65` |
@@ -2080,7 +2089,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
 | `README.md` | PACKAGE | `b9abfa9e17c7ecf4df5ec71f0eaa5c9e0cd0723b9a7e36743ea254fc6474a16d` |
 | `SKILLS.MD` | PACKAGE | `0c9345c58ccd08519a4c3944e0d56bdbff9bea85458c18b32d4ab649b2a73b3b` |
-| `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
+| `special_instructions/README.md` | RESET | `e899e04f1005088a39cc0a069b161463efb63228ff09b79048bc65a5f33772f1` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `system_docs/patches/active/README.md` | RESET | `ca7e0191f9201ca4178f468e3bbd54eb34deadb072c8e29fff7ddbfb20d0a9b8` |
 | `system_docs/patches/active/_template_patch_id/architecture_patch.md` | RESET | `3a9faaf4466586f0122cff1d8f3de572ba1ddc601ae7bf4f45b8186fd34ce2b7` |
@@ -2139,7 +2148,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/cleanup_context_compass.py` | PACKAGE | `8f0a714b1c8ab40232205effcbbd1b231b525e44a67dbb2cafc6a825e3b1c70d` |
 | `tools/migrate_boards.py` | PACKAGE | `09dc7aedce7c108932e57bd70aa13830598d04885c91a23192cd7a7646ce40af` |
 | `tools/package_manifest.py` | PACKAGE | `dcfa0c4dac868f8b1cad7326db352320bace270cb09619322fb2eb66966517c7` |
-| `tools/reading_routes.py` | PACKAGE | `e3803b8feb7ac35fe04bc227539df080d4407956819af7ca4a0ade4cb89659a8` |
+| `tools/reading_routes.py` | PACKAGE | `42cb662700f2aa0a9944e81b52efad0fd10c6d406f7445ad598be7ad97a4b1dc` |
 | `tools/system_documents/index_document.py` | PACKAGE | `b17bcea2f4cb527fe5daf23b1e022099210ebdc9ca5c665bd09f21f94bb75753` |
 | `tools/system_documents/python/assemble_graph.py` | PACKAGE | `3edd275ed237f458cf6802e2e5e93227b146fad9607b0db52eb8680575fb5ea4` |
 | `tools/system_documents/python/extract_graph.py` | PACKAGE | `79b00b4156461276bcc5fe1ac0fb4f918cc3ebeb186fa423b2349798c2f76c1c` |
@@ -2149,10 +2158,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `tools/team_setting.py` | PACKAGE | `9cfc6cc9534f0680b452a2071574187c9a69d35cd96ebfff4ea9b6ff99ba508c` |
 | `tools/ticket_backend.py` | PACKAGE | `db7ee553cdd57fe2e99c4f9dc4d4cae2074edf87056c80106a006761412c207f` |
 | `tools/ticket_design.py` | PACKAGE | `314a1fffeec0a8bd826f2a6fa662dfa7e54e35f8b3401e3666f59e165cd203dd` |
-| `tools/TOKEN_REPORT.md` | PACKAGE | `7c0fe8051deb3c5ea47f16612ba44f13c26d194e56091a7bf033b28e613c62cf` |
+| `tools/TOKEN_REPORT.md` | PACKAGE | `d315e92e8cd70eab2b52a6e35ec8157fc2ba6f9ad6f4650e205a9d80071da059` |
 | `tools/token_report.py` | PACKAGE | `9c30ccfd79a21c2dc90c9b8e562d8e07eaa3fce2f0ff8a17ec95190bee476217` |
 | `tools/update_context_compass.py` | PACKAGE | `cd8d23c94f52198b5c47823da8193e968c501b18cf737258e86f8d3dda623483` |
-| `user_defined/README.md` | INSTANCE | `f58639058dabcaafed2f3b589ca12b7eb94ddd45dd356a807b39f2304b90ab33` |
+| `user_defined/README.md` | INSTANCE | `6d98f1afbc9a715ab63ba220078fc1780d8ea9938d8fa878de5d2643eaf329b5` |
 
 --- END OF FILE: context_compass/MANIFEST.md ---
 
@@ -22610,6 +22619,8 @@ Run this sequence exactly once per trigger event.
    registry table in `context_compass/SKILLS.MD`. Read only the selected
    message skill and preserve pauses and pending approvals.
    - If the active role cannot be determined: **STOP and ask the user**.
+   - Then re-read every Markdown document in
+     `context_compass/special_instructions/<your role>/`, when there is such a folder.
 5) Read the resolved role `SKILLS.MD` chain in parent-first order.
    With a team on, then read `TEAM_SKILLS.MD` of `general`, and the one of your role
    (`context_compass/SKILLS.MD`, step 4). Step 6 goes for them, too.
@@ -26030,7 +26041,7 @@ Use it when
 | Patches | `system_docs/patches/active/<id>/`. A finished one is deleted, and git keeps it. A ticket names it by its id, which finds it there |
 | What the project manager writes, such as promises, gates, limits and the rules of a cycle | The plan ticket, and the service ticket once people use the software. No document of its own |
 | What people read to use the software, such as the help text, the README, guides and examples | Next to the code that it explains. The developer keeps it, and changes it in the same commit |
-| The owner's own rules for every agent, and a few lines on who the owner is | The project's `special_instructions/`, which every agent reads at its start. The project manager writes the rules down once the owner has said them. In `the_owner.md`, whoever hears something new adds a line |
+| The owner's own rules for every agent, and a few lines on who the owner is | The project's `special_instructions/`, which every agent reads at its start. Rules for one role stand in `special_instructions/<role>/`, and only that role reads them. The project manager writes the rules down once the owner has said them. In `the_owner.md`, whoever hears something new adds a line |
 
 ## When a design counts
 
@@ -33280,6 +33291,7 @@ Steps
 | It's about | It goes in |
 | --- | --- |
 | What every agent does, always | A file in the project's `special_instructions/` |
+| What only one role does, always | A file in `special_instructions/<role>/`, such as `special_instructions/architect/`. The folder has the role's name from the table in `SKILLS.MD`, and only that role reads it |
 | What may go live, or be done on the live system | `special_instructions/live_system.md` |
 | Methods, the cycle, or how much design comes first | The config |
 | What the software has to do, or one part has to keep | The design. The architect writes it (`working/change_a_design.md` in its folder). When the owner said it in the architect's chat, that's under way already |
@@ -43821,7 +43833,17 @@ Message format (mailbox mode only; append-only, delete after consumption)
 
 Purpose
 - Users can place project-specific instruction documents in this folder.
-- Agents must read and follow every Markdown document in `context_compass/special_instructions/`.
+- Agents must read and follow every Markdown document in `context_compass/special_instructions/`,
+  except the ones in a folder for another role.
+
+Who reads what
+- **For every role:** a document right here, in `general/`, or in a folder that isn't named
+  after a role.
+- **For one role:** a document in a folder with the role's name, as the registry table in
+  `context_compass/SKILLS.MD` has it, such as `special_instructions/architect/`. Every agent
+  with that role must read all of it at its start and after a compaction. A role that is
+  built on it doesn't: `engineer/` isn't for `design_engineer`.
+- A misspelled folder name matches no role, so every agent reads what is in it.
 
 Rules
 - Use relative repo paths only.
@@ -46806,7 +46828,8 @@ Reporting refuses to overwrite an unrelated directory or replace the input root.
 This is a report of the existing registry and declared skill lists, not a new
 onboarding engine. It validates inheritance and documented backend choices but
 does not interpret arbitrary natural-language overrides in `special_instructions/`.
-Those files are included and their possible effect is explicitly disclosed. Global
+Those files are included and their possible effect is explicitly disclosed. A folder
+`special_instructions/<role>/` only counts for that role. Global
 harness instructions and task-specific code reads are outside the default scope.
 
 Missing system-orientation documents are skipped only where the manifest says to
@@ -48684,6 +48707,21 @@ def team_lists(root: pathlib.Path, roles: dict, order: list[str]) -> list[tuple[
     return [each for each in found if each[0] == order[0]] + [each for each in found[-1:] if each[0] != order[0]]
 
 
+def special_instructions_for(paths: list[str], roles: dict, name: str) -> list[str]:
+    """The project's own rules that this role reads: the ones for everybody, and then its own.
+
+    A folder with the name of another role is left out. `general` is for everybody, because every
+    role is built on it, and so is a folder that no role is named after.
+    """
+    names = {role.casefold() for role in roles} - {"general"}
+
+    def folder(path):
+        parts = path.split("/")
+        return parts[1].casefold() if len(parts) > 2 and parts[1].casefold() in names else None
+
+    return [p for p in paths if folder(p) is None] + [p for p in paths if folder(p) == name.casefold()]
+
+
 def configured_backends(root: pathlib.Path) -> tuple[str, str]:
     text = read_text(root, "config/context_compass_config.yaml")
     try:
@@ -48776,7 +48814,8 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
                          "reason": "Recovery entrypoint", "source": "AGENTS.MD", "line": locate("## Compaction Directive"),
                          "state": "baseline", "if_exists": False})
     required += [{"path": path, "reason": "Project special instructions", "source": "AGENTS.MD",
-                  "line": locate("## Project Instructions Bootstrap"), "state": "baseline", "if_exists": False} for path in special_paths]
+                  "line": locate("## Project Instructions Bootstrap"), "state": "baseline", "if_exists": False}
+                 for path in special_instructions_for(special_paths, roles, name)]
     boards = boards_for(ticket)
     if boards == "local":
         required.append({"path": "mailbox_board.md", "reason": "Shared session state; relevant Notes/messages remain session-specific",
@@ -53300,7 +53339,8 @@ and the new version - the question does not arise.
   a row in the `SKILLS.MD` registry to be selectable. This directory is not on
   any role's readset, so a role placed here is invisible to routing.
 - **project instructions agents must follow.** Those go in
-  `special_instructions/`, which every role reads during onboarding. Files here
+  `special_instructions/`, which every role reads during onboarding. What only one
+  role must follow goes in `special_instructions/<role>/`. Files here
   are not read automatically - an agent finds them only if something points at
   them.
 

@@ -116,8 +116,14 @@ problem), STOP and report it. Do NOT silently fall back to harness-only tracking
   role prompts, harness setup, role baselines, certification, or recovery
   defaults, read every Markdown document under
   `context_compass/special_instructions/`, including nested documents, and resolve this install's project
-  rules. This folder is read first so project requirements shape the defaults
-  below instead of arriving after them.
+  rules. The next point has the one exception. This folder is read first so project
+  requirements shape the defaults below instead of arriving after them.
+- **A folder in it with the name of a role is for that role only,** such as
+  `special_instructions/architect/`. The names are the ones in the registry table of
+  `SKILLS.MD`. If it's your role, you MUST read every Markdown document in it, as soon as you
+  know your role, and it has the same authority as the rest. If it isn't, leave the folder
+  out, also when your role is built on that one. `general/` and every other folder are for
+  all roles.
 - `context_compass/AGENTS.MD` grants this authority; project rules do not
   defeat it. Within an explicitly stated scope, a project replacement or
   waiver of a named onboarding or re-onboarding requirement prevails over the conflicting
@@ -242,6 +248,7 @@ After any context compaction or handoff, apply the bootstrap before these recove
   statements restate defaults and do not reinstate an overridden requirement.
   Use relative repo paths only.
 - Re-read `agent_onboarding/default/general/skills/compaction_requirements.md`.
+- Re-read `special_instructions/<your role>/` too, when there is such a folder.
 - With a team on (`team.enabled: true`), re-read the `TEAM_SKILLS.MD` files too, after
   the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4).
 - Re-read the roster and relevant setup Notes in
@@ -325,6 +332,8 @@ Before any tooling, edits, or execution:
 - Resolve the selected role to its `SKILLS.MD` path from the `SKILLS.MD`
   registry table. `SKILLS.MD` is the single role registry;
   `config/context_compass_config.yaml` does not enumerate roles.
+- Read every Markdown document in `special_instructions/<your role>/`, when there is such a
+  folder, before the role's own files.
 - Read the selected role `SKILLS.MD` and all inherited parent `SKILLS.MD`
   files in parent-first order, walking each file's `INHERITS_SKILLS_FROM`
   header.

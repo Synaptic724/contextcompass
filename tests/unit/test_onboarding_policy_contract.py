@@ -127,6 +127,18 @@ def test_default_token_and_name_are_preserved_and_missing_names_are_not_invented
         assert "default" in text, f"Normal certification must remain explicit in {relative}"
 
 
+def test_every_way_in_sends_a_role_to_its_own_folder():
+    """An agent knows its role only after the first sweep, and after a compaction it goes by the
+    recovery steps alone. Without the folder in both, the rules in it are skipped without a word."""
+    root = read("AGENTS.MD")
+    assert "is for that role only" in section(root, BOOTSTRAP)
+    folder = "special_instructions/<your role>/"
+    assert folder in root.split("## Onboarding Gate", 1)[1].split("\n## ", 1)[0]
+    assert folder in root.split("## Highest Priority Adherence", 1)[1].split("\n## ", 1)[0]
+    assert folder in read(GENERAL + "skills/compaction_requirements.md")
+    assert "For one role" in read("special_instructions/README.md")
+
+
 def test_folder_readme_does_not_ship_an_active_override():
     text = normalized(read("special_instructions/README.md"))
     assert "markdown" in text

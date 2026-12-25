@@ -2,7 +2,17 @@
 
 Purpose
 - Users can place project-specific instruction documents in this folder.
-- Agents must read and follow every Markdown document in `context_compass/special_instructions/`.
+- Agents must read and follow every Markdown document in `context_compass/special_instructions/`,
+  except the ones in a folder for another role.
+
+Who reads what
+- **For every role:** a document right here, in `general/`, or in a folder that isn't named
+  after a role.
+- **For one role:** a document in a folder with the role's name, as the registry table in
+  `context_compass/SKILLS.MD` has it, such as `special_instructions/architect/`. Every agent
+  with that role must read all of it at its start and after a compaction. A role that is
+  built on it doesn't: `engineer/` isn't for `design_engineer`.
+- A misspelled folder name matches no role, so every agent reads what is in it.
 
 Rules
 - Use relative repo paths only.

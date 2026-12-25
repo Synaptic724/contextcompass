@@ -118,7 +118,8 @@ Reporting refuses to overwrite an unrelated directory or replace the input root.
 This is a report of the existing registry and declared skill lists, not a new
 onboarding engine. It validates inheritance and documented backend choices but
 does not interpret arbitrary natural-language overrides in `special_instructions/`.
-Those files are included and their possible effect is explicitly disclosed. Global
+Those files are included and their possible effect is explicitly disclosed. A folder
+`special_instructions/<role>/` only counts for that role. Global
 harness instructions and task-specific code reads are outside the default scope.
 
 Missing system-orientation documents are skipped only where the manifest says to

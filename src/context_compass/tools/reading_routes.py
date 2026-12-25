@@ -230,6 +230,21 @@ def team_lists(root: pathlib.Path, roles: dict, order: list[str]) -> list[tuple[
     return [each for each in found if each[0] == order[0]] + [each for each in found[-1:] if each[0] != order[0]]
 
 
+def special_instructions_for(paths: list[str], roles: dict, name: str) -> list[str]:
+    """The project's own rules that this role reads: the ones for everybody, and then its own.
+
+    A folder with the name of another role is left out. `general` is for everybody, because every
+    role is built on it, and so is a folder that no role is named after.
+    """
+    names = {role.casefold() for role in roles} - {"general"}
+
+    def folder(path):
+        parts = path.split("/")
+        return parts[1].casefold() if len(parts) > 2 and parts[1].casefold() in names else None
+
+    return [p for p in paths if folder(p) is None] + [p for p in paths if folder(p) == name.casefold()]
+
+
 def configured_backends(root: pathlib.Path) -> tuple[str, str]:
     text = read_text(root, "config/context_compass_config.yaml")
     try:
@@ -322,7 +337,8 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
                          "reason": "Recovery entrypoint", "source": "AGENTS.MD", "line": locate("## Compaction Directive"),
                          "state": "baseline", "if_exists": False})
     required += [{"path": path, "reason": "Project special instructions", "source": "AGENTS.MD",
-                  "line": locate("## Project Instructions Bootstrap"), "state": "baseline", "if_exists": False} for path in special_paths]
+                  "line": locate("## Project Instructions Bootstrap"), "state": "baseline", "if_exists": False}
+                 for path in special_instructions_for(special_paths, roles, name)]
     boards = boards_for(ticket)
     if boards == "local":
         required.append({"path": "mailbox_board.md", "reason": "Shared session state; relevant Notes/messages remain session-specific",

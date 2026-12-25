@@ -182,6 +182,10 @@ package's `AGENTS.MD` to change a particular requirement.
 State which requirement changes, where the override applies, and what should
 happen instead. Everything you do not override remains in force. Later role or
 skill documents do not undo the override, and agents reload it after compaction.
+
+What only one role has to follow goes into a folder with the role's name, such as
+`context_compass/special_instructions/architect/`. Agents with that role must read it, and the
+others leave it out. Everything else in `special_instructions/` is for all of them.
 Conflicting project instructions need clarification rather than a filename-based
 winner. The shipped folder contains no active override; normal onboarding is
 unchanged until you add one.

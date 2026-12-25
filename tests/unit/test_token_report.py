@@ -372,6 +372,23 @@ def test_the_report_follows_the_team_setting_and_can_compare_the_other_one(team_
     assert "Team: `on` (configured: `off`)" in markdown(team)
 
 
+def test_a_folder_named_after_a_role_is_for_that_role_only(report_root):
+    """`custom_role` is built on `engineer`, and still doesn't read what the owner wrote for engineers."""
+    own = "special_instructions/"
+    for rel in ("rule.md", "general/all.md", "Custom_Role/deep/mine.md", "engineer/theirs.md", "enginer/typo.md"):
+        write(report_root / own / rel, "A rule.\n")
+    report = build_report(report_root, fake_count)
+
+    def reads(role):
+        return {p["path"][len(own):] for r in report["routes"] if r["role"] == role
+                for p in r["paths"] if p["path"].startswith(own)}
+
+    everybody = {"nested/custom.md", "rule.md", "general/all.md", "enginer/typo.md"}
+    assert reads("general") == everybody
+    assert reads("engineer") == everybody | {"engineer/theirs.md"}
+    assert reads("custom_role") == everybody | {"Custom_Role/deep/mine.md"}
+
+
 def test_a_role_that_needs_a_team_is_named_and_does_not_fail_the_report(team_root):
     report = build_report(team_root, fake_count)
     assert {route["role"] for route in report["routes"]} == {"general", "engineer", "custom_role"}
