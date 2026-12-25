@@ -143,6 +143,21 @@ def test_every_way_back_in_names_the_teams_lists():
     assert all("TEAM_SKILLS.MD" in text for text in (recovery, onboarding, steps))
 
 
+def test_a_developer_leaves_the_folder_of_a_patch_where_it_is():
+    """`patch_framework_gating.md` takes it out of `active/` when a piece closes. In a team, the design
+    in the same folder may not be built yet, and deleting the folder would take that along."""
+    said = (PKG_ROOT / DEFAULT / "engineer/skills/team_developer.md").read_text(encoding="utf-8")
+    patches = next(line for line in said.splitlines() if line.startswith("- **Patches:**"))
+    assert "folder stays" in patches and "patches/completed/" in patches
+
+
+@pytest.mark.parametrize("page", ["skills/context_gold.md", "skills/context_compaction.md",
+                                  "skills/compaction_requirements.md", "behavioral_guidelines/onboarding_summary.md"])
+def test_only_a_role_that_declares_it_reads_the_architecture_whole(page):
+    said = " ".join((PKG_ROOT / DEFAULT / "general" / page).read_text(encoding="utf-8").split())
+    assert re.search(r"(when the role|where it) declares one", said), page
+
+
 RANKS = re.compile(r"this page wins|(its|your role's) rules win|takes? (its|their|the) place|What this page replaces"
                    r"|(doesn't|don't) count (here|in a team)|replaces the rules", re.I)
 

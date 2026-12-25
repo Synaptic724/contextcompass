@@ -10,7 +10,8 @@ Re-entry ritual (required)
   1) Re-open `attention_board.md`.
   2) Re-open the active ticket(s) referenced there.
   3) Re-onboard/Onboard per `agent_onboarding/default/general/skills/compaction_requirements.md`.
-  4) Re-read the orientation set: `system_docs/src_architecture.md` plus
+  4) Re-read your role's orientation set, when the role declares one. For
+     `engineer` that is `system_docs/src_architecture.md` plus
      `src_architecture_index.md` and `src_components_index.md`. Compaction is
      when you lose the shape of the system, so this is the wrong place to skimp -
      and it is the narrative plus two maps, not the whole corpus.
