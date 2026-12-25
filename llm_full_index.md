@@ -13,10 +13,10 @@ Line numbers are 1-based and inclusive on both ends, matching
 | --- | --- |
 | document | `llm_full.md` |
 | index_version | 1.0.0 |
-| generated_at | 2026-12-25T13:56:15Z |
+| generated_at | 2026-12-25T15:30:07Z |
 | line_count | 53519 |
 | line_ending | lf |
-| content_sha256 | `19ef108e6d1966d2bbbad63553ed47db981b18bf615e760e04606bb3eea367e7` |
+| content_sha256 | `458cd16e18906fd5ff7ced9d395ad85c2e52f345da64bc6d5952d1b5bba7752f` |
 | files | 746 |
 
 Recompute `line_count` and `content_sha256` before slicing. On any
@@ -291,7 +291,7 @@ python tools/build_llm_full.py --root . --out llm_full.md --slice AGENTS.MD
 | 19793-19940 | `context_compass/agent_onboarding/default/engineer/skills/subjects/work_in_the_background.md` | 148 | 10386 |
 | 19942-20305 | `context_compass/agent_onboarding/default/engineer/skills/system_document_build.md` | 364 | 16513 |
 | 20307-20390 | `context_compass/agent_onboarding/default/engineer/skills/system_orientation.md` | 84 | 4133 |
-| 20392-20452 | `context_compass/agent_onboarding/default/engineer/skills/team_developer.md` | 61 | 9322 |
+| 20392-20452 | `context_compass/agent_onboarding/default/engineer/skills/team_developer.md` | 61 | 9122 |
 | 20454-20507 | `context_compass/agent_onboarding/default/engineer/skills/technical_expertise.md` | 54 | 2277 |
 | 20509-20733 | `context_compass/agent_onboarding/default/engineer/skills/testing_discipline.md` | 225 | 9574 |
 | 20735-20763 | `context_compass/agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | 29 | 1992 |
@@ -365,7 +365,7 @@ python tools/build_llm_full.py --root . --out llm_full.md --slice AGENTS.MD
 | 26908-26993 | `context_compass/agent_onboarding/default/general/skills/team/several_methods.md` | 86 | 6775 |
 | 26995-27033 | `context_compass/agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | 39 | 3165 |
 | 27035-27085 | `context_compass/agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | 51 | 4571 |
-| 27087-27226 | `context_compass/agent_onboarding/default/general/skills/team/team_rules.md` | 140 | 18399 |
+| 27087-27226 | `context_compass/agent_onboarding/default/general/skills/team/team_rules.md` | 140 | 18375 |
 | 27228-27304 | `context_compass/agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | 77 | 4080 |
 | 27306-27421 | `context_compass/agent_onboarding/default/general/skills/ticket_design.md` | 116 | 6354 |
 | 27423-27487 | `context_compass/agent_onboarding/default/general/skills/ticket_microcycle.md` | 65 | 3128 |

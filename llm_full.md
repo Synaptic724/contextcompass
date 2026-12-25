@@ -1514,7 +1514,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/subjects/work_in_the_background.md` | PACKAGE | `1637d8badca7768ec5dc8ca273534fa5a8b0b1d1350634c70a119c1307c61c92` |
 | `agent_onboarding/default/engineer/skills/system_document_build.md` | PACKAGE | `b53ca5318f8d695929014ce745e7ff3ffd343a0fda2c23a7354fa87a14220c1e` |
 | `agent_onboarding/default/engineer/skills/system_orientation.md` | PACKAGE | `6791c2395ed9764a735bb51b403d2f0d15d13bfd195fa4f5c648d56b3c3c935a` |
-| `agent_onboarding/default/engineer/skills/team_developer.md` | PACKAGE | `f50fb71d1f3fd40861d34df75b47ef0687e547d1b524de4cd4091400b874964d` |
+| `agent_onboarding/default/engineer/skills/team_developer.md` | PACKAGE | `b49a71cc1572fc703ec974c0579953cd8e5408f2005fe0fbe57e89c1f597088f` |
 | `agent_onboarding/default/engineer/skills/technical_expertise.md` | PACKAGE | `07f2979c10673b405581017aab541790153b66424a3e75ea0a841a5f832b9adf` |
 | `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `c07c2ecb962d2395527b3946c1bdc669610f6e7535eafa3befcae9d2f2472758` |
 | `agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | PACKAGE | `b7d14827308ce0eab9b4d1dd88dc5abcd7bc504c9e09131f5156fac24ce11a33` |
@@ -1649,7 +1649,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/team/several_methods.md` | PACKAGE | `eb521aeb09ffbac6770af73a05f89a5b2c445bbcfc7b50c6563914246254a259` |
 | `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | PACKAGE | `46da6c0c76293ebbbe7a79a3bf78471581ae9d83dfed7ab967bf8374bdd0f5b1` |
 | `agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | PACKAGE | `6e9998665c48c7e2fac01f1ef3c8f2091d2846f7fba21e5acf63a5f453cf4ad0` |
-| `agent_onboarding/default/general/skills/team/team_rules.md` | PACKAGE | `0f9ee60f73694d16e7353bf0936ed543de71ea56a65426a088e3c7c9d1ae9a02` |
+| `agent_onboarding/default/general/skills/team/team_rules.md` | PACKAGE | `db3d3407f351376da7210aef29e487a8288f4d766ccdb87bfeef953eebf5b4c9` |
 | `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `0c71c385160d4dfaea42f040d8489a5f206745647c7c1b5b24ebab0c4f3daef5` |
 | `agent_onboarding/default/general/skills/ticketing_skill_contract.md` | PACKAGE | `86154f6068b36af47999b50300a7760c628dfb1ea670a1bd8b78e774b20e309b` |
 | `agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | PACKAGE | `001ebf4aa2c927421c94beb93eb84d4d07878d3d1ab121c66b6a4671268d6937` |
@@ -20394,7 +20394,7 @@ Notes
 # The developer in a team
 
 Purpose
-- Say what changes for a developer when the team is on. Everything else in `engineer`, and in a role that is built on it, stays as it is. Where the two differ, this page wins. When a skill from `subjects/` or `cache/` wants something else than your role's own rules, such as how long a function may be or what becomes of a comment, your role's rules win, unless this page says otherwise.
+- Say what changes for a developer when the team is on. Everything else in `engineer`, and in a role that is built on it, stays as it is. When two rules don't fit together, ask the owner.
 
 Use it when
 - `team.enabled` is `true` in the config, and your role is `engineer` or one that is built on it
@@ -27165,7 +27165,7 @@ A ticket closes when its last box is ticked, or when the owner drops it. Then th
 
 ## What this page replaces
 
-The general rules hold here too, and so do those of your own role. Where one of these stands in the way, this page wins. The project's own rules in `special_instructions/` still come first.
+The general rules hold here too, and so do those of your own role and the project's own in `special_instructions/`. When two rules don't fit together, ask the owner.
 
 | The rule | Where it stands | With the team on |
 | --- | --- | --- |

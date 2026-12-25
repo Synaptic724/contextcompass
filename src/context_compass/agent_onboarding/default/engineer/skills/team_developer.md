@@ -1,7 +1,7 @@
 # The developer in a team
 
 Purpose
-- Say what changes for a developer when the team is on. Everything else in `engineer`, and in a role that is built on it, stays as it is. Where the two differ, this page wins. When a skill from `subjects/` or `cache/` wants something else than your role's own rules, such as how long a function may be or what becomes of a comment, your role's rules win, unless this page says otherwise.
+- Say what changes for a developer when the team is on. Everything else in `engineer`, and in a role that is built on it, stays as it is. When two rules don't fit together, ask the owner.
 
 Use it when
 - `team.enabled` is `true` in the config, and your role is `engineer` or one that is built on it

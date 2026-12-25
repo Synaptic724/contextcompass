@@ -77,7 +77,7 @@ A ticket closes when its last box is ticked, or when the owner drops it. Then th
 
 ## What this page replaces
 
-The general rules hold here too, and so do those of your own role. Where one of these stands in the way, this page wins. The project's own rules in `special_instructions/` still come first.
+The general rules hold here too, and so do those of your own role and the project's own in `special_instructions/`. When two rules don't fit together, ask the owner.
 
 | The rule | Where it stands | With the team on |
 | --- | --- | --- |
