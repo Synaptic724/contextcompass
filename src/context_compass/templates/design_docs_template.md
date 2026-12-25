@@ -16,7 +16,7 @@ In a new project they're empty at first, except for "Open questions", and grow w
 <the goals and rules that cover the whole system or belong to no single part, each with how we'll know>
 
 ## Methods and structure
-<what the owner chose for the whole system, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
+<the architecture and the methods that the owner chose for the whole system, each by its name and category, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
 
 ## Open questions
 <All questions about the design that nobody has answered yet, sorted by part, also for parts that are still a patch. A question is no design, so it needs no sign-off, and it can stand here before anything is built. It goes when it's answered, and the answer goes into a patch.>

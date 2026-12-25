@@ -123,6 +123,34 @@ def test_the_owners_last_read_of_the_code_is_off_until_they_want_it():
     assert "When the line is missing, it counts as `false`" in settings
 
 
+@pytest.mark.parametrize("role, listed, title, least", [
+    ("architect", "architect/SKILLS.MD", "Baseline training on architecture and methods", 20),
+    ("synaptic_python_developer", "engineer/TEAM_SKILLS.MD", "Baseline training on patterns and architecture", 14)])
+def test_architects_and_developers_know_what_there_is_before_the_first_question(role, listed, title, least):
+    """An architect who only opens a method when somebody names it never brings one up."""
+    found = manifest(PKG_ROOT, DEFAULT + listed)["entries"]
+    training = {e["path"] for e in found if e["section"] == title}
+    assert len(training) >= least and training <= lists(role, "on")[1]
+    assert not training & {e["path"] for e in found if e["state"] == "on_demand"}, "listed twice"
+    about = " ".join(sorted(training))
+    assert all(word in about for word in ("vertical_slices", "dependencies_inside", "business_logic", "/objects/", "patterns.md"))
+    assert not {p for p in lists("design_engineer", "on")[1] if "/cache/" in p}, "its reading is fine as it is"
+
+
+def test_the_architect_leads_with_names_and_the_design_and_the_config_keep_them():
+    """What an owner has chosen is lost when neither the design nor the config has a place for it."""
+    def said(rel):
+        return " ".join((PKG_ROOT / rel).read_text(encoding="utf-8").split())
+    agents = said(DEFAULT + "architect/AGENTS.MD")
+    assert "Lead the owner to an architecture" in agents and "Don't wait until the owner asks" in agents
+    assert "trade-offs" in agents and "pick several" in agents and "`prefer`" in agents
+    assert "### Architecture and methods" in said("templates/hld_template.md")
+    assert "## Architecture and methods" in said("templates/issues/architect-design-session.md")
+    settings, config = said(DEFAULT + "general/skills/team/settings.md"), said("config/context_compass_config.yaml")
+    for mode in ("open", "prefer", "choose", "locked", "none"):
+        assert f"| `{mode}` |" in settings and f"{mode} - " in config, mode
+
+
 DESIGN_PATCHES = {"architecture_design_patch_template.md": {"src_architecture_design.md"},
                   "component_design_patch_template.md": {"src_components_design.md", "tests_components_design.md"}}
 
@@ -202,7 +230,7 @@ def test_every_listed_file_exists_and_a_full_read_opens_only_the_indexes_of_a_ca
         missing = {p for p in eager | lazy if not p.startswith("system_docs/") and not (PKG_ROOT / p).exists()}
         assert not missing, (role, sorted(missing))
         _, full, _ = lists(role, team, reading_mode="full")
-        assert not {p for p in full if "/cache/" in p and not p.endswith("/INDEX.md")}, role
+        assert not {p for p in full - eager if "/cache/" in p and not p.endswith("/INDEX.md")}, role
 
 
 @pytest.mark.parametrize("path", TEAM_LISTS)

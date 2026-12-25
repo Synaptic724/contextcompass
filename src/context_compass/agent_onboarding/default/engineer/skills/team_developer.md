@@ -21,6 +21,7 @@ Use it when
 - **The docs about the code:** The design engineer writes them. Hand over what changed. The ticket stays open until they are updated and you have confirmed that they are true.
 - **A doc that is out of date:** Report it to the design engineer, with the code that shows it. Go by the code. When the part has no design, the doc may be the only place where the promise stands. Then tell the project manager first, because it can be the code that's wrong.
 - **Patches:** The design engineer writes the docs patch, and the architect the design patch. You read both before you build. Your plan on the ticket names the step and the check for each part of the two patches. Their folder stays when your piece closes: the design in it may still wait to be built. Whoever is last deletes it (`documents.md`, "Patches").
+- **Patterns and architecture:** You know the common ones from your start. Your plan names the one that the new code follows, with what varies, or says that a function is enough. The architecture is the one that the design names. When it doesn't fit the code, push back.
 - **Tests:** Run them on your commit, and write the result on the ticket.
 - **Your next ticket:** The project manager hands you one that is ready. When the cycle is `scrum` or `kanban`, you take the first one that is ready in the project manager's comment on the Plan Board. Without an order there, take the oldest.
 - **The design ticket** has eight parts, which are filled in along the way.

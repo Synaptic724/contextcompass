@@ -50,6 +50,16 @@ Only what the owner has said yes to, in their own words. "You decide" stands her
 
 **Recommended:** <which, why, and what would reverse it>
 
+## Architecture and methods
+
+What fits this kind of work, by name. The owner can pick several that go well together.
+
+| Question | Two or three that fit, and the plain way | Gives, costs, rules out | Goes well with | Chosen |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+**Recommended:** <which, why, and what would change it>
+
 ## Running it
 
 <What it's built with and where it runs. What that costs each month, and who looks after it. What has to be in it on the first day, and when the old way stops>
@@ -57,6 +67,7 @@ Only what the owner has said yes to, in their own words. "You decide" stands her
 ## Done when
 
 - [ ] The owner has signed off a named version of the HLD, and each SDD. With no HLD yet, they agree to the lines under "Agreed": <version, date>
+- [ ] The design names its architecture and its methods, each with the owner's yes and the reason
 - [ ] The owner has decided which parts get an SDD
 - [ ] The design patch is written: the whole, and a file for each part that the first pieces touch
 - [ ] The owner has signed off each file in it, and their tops say so: <names, date>

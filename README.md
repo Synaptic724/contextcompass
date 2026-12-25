@@ -368,7 +368,7 @@ once, and tells you what a team gives you and what it costs.
 
 | role | extends | what it does in a team |
 | --- | --- | --- |
-| `architect` | `general` | works the design out with you, has you sign it off, and checks each plan against it |
+| `architect` | `general` | works the design out with you, recommends an architecture and methods with their trade-offs, has you sign it off, and checks each plan against it |
 | `design_engineer` | `engineer` | keeps the documents about the code true; the architect designs |
 | `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
 | `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
@@ -513,7 +513,7 @@ alone. Notable keys:
 | `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
 | `design.architect_reads_code` | with a team: `true` lets the architect read code to write a design; with `false`, it asks a developer |
 | `owner_sign_off.code_changes` | `true` lets a ticket that changes code close only after you have read that code; `false` by default |
-| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods and cycles agents may offer |
+| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods, architectures and cycles agents lead with (`prefer`) or may offer at all |
 | `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 
 Config is merged key by key on upgrade. New keys arrive with their comments; a

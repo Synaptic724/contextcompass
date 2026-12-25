@@ -82,19 +82,21 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 
 **Offer it only to an owner who reads code.** Each ticket then waits for them, so say that too: when they are away, finished pieces pile up.
 
-## The four modes
+## The five modes
 
 Every category of methods and structures has its own mode, and so does the development cycle. A category that is left out counts as open.
 
 | Mode | What it means | `names` |
 | --- | --- | --- |
-| `open` | The agent offers whatever fits, with the plain way beside it. The owner chooses | Empty |
+| `open` | The agent leads with what fits this kind of work, by name, with the plain way beside it. The owner chooses | Empty |
+| `prefer` | What the owner has chosen before comes first. Something else comes beside it when it fits this work better, with the reason | The usual ones. The list grows with time |
 | `choose` | The same, but only from the list. Different parts of the system can get different ones | The few that are allowed |
 | `locked` | What is on the list is used, everywhere. Nobody offers anything else | The one that is fixed, or a few that belong together |
 | `none` | Nothing from this category. The plain way is enough | Empty |
 
 - **The config says what is allowed. The ticket says what is used.** What the owner chose goes in the HLD with the reason, and the cycle goes on the plan ticket. Every design ticket then names the cycle and what its part uses, and that opens the skills for them.
-- **An offer starts with what nobody knows yet.** Where the plain way settles it, nobody offers more. Where something stays open, the architect starts with the "Which one fits?" skill of that category, so that the owner hears where each one works best and what it costs. For the cycle, the project manager starts with the plain list.
+- **The architect brings it up, and doesn't wait to be asked.** For each question that this work has, it names two or three that fit, what each one gives, costs and rules out, and which of them go well together. The plain way stands beside them, so that the owner sees the difference. It recommends, and the owner picks one or several. For the cycle, the project manager does the same, and starts with the plain list.
+- **A list grows with what the owner chooses.** When they have picked something for the whole system, or the same name for a second part, the architect asks once: "Shall we lead with this from now on?" With a yes, it sets the category to `prefer` and adds the name. A name that has stopped fitting comes off in the same way. The lists of `choose` and `locked` only change when the owner says so.
 - **When something outside the list would fit better,** say what, why, and what the smallest exception would be. Go on with what the list allows until the owner answers.
 - **When the owner names a way of working that has no skill,** say so once. Ask which version of it they follow, and what they expect to see. What they answer is what was agreed, and the team's own loops go on underneath.
 - **When a locked one fits badly,** say so once, with the reason. The owner can keep it, make an exception for one part, or change it. An exception goes in the HLD.
@@ -121,7 +123,7 @@ The name in the config is also the name of the skill. The category is its folder
 
 **What the lists don't say:**
 
-- **The plain way is always allowed with `open` and `choose`.** `communication`, `processing` and `extension` have one name each, and it only says whether that style may be used. A direct call, one ordinary program and a setting need no permission. Layers count as a plain way for `dependencies`.
+- **The plain way is always allowed with `open`, `prefer` and `choose`.** `communication`, `processing` and `extension` have one name each, and it only says whether that style may be used. A direct call, one ordinary program and a setting need no permission. Layers count as a plain way for `dependencies`.
 - **`api_design`, `schema_evolution` and `threat_modelling` aren't rivals of the others.** They go with whatever is on, also with `locked`, when a part has an interface for others, changes stored data or needs protection.
 - **`agile`, `phased` and `risk_first`** in the list allow every name of their kind.
 

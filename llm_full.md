@@ -930,9 +930,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | --- | --- | --- |
 | `.gitattributes` | PACKAGE | `9ff348d31ff5f0941a76321a0ef45d47acb5bd218c3febffd3885f453ea325ef` |
 | `AGENTS.MD` | PACKAGE | `eed6f53bf70960b5fc5b83559f798eddf2e301b2d3ebf7f495e91e270a298bf7` |
-| `agent_onboarding/default/architect/AGENTS.MD` | PACKAGE | `bee6d700a78c37fc55f96bed8d3225239d62c34a082c25aa694c51381ce2a1c7` |
+| `agent_onboarding/default/architect/AGENTS.MD` | PACKAGE | `4f2ea5b70730d083f467d59233a854a4d9097f3d299d19014e86e1b63c5fd336` |
 | `agent_onboarding/default/architect/README.md` | PACKAGE | `24457dd401160d98074242be5b698a8e23b4eafbf9c2f80f7644f7b165996107` |
-| `agent_onboarding/default/architect/SKILLS.MD` | PACKAGE | `8305f9f684071325d15392814e392eaef05eec23e938ff203f0b1a9c3b785654` |
+| `agent_onboarding/default/architect/SKILLS.MD` | PACKAGE | `950be6d2bda333ad3652a5c54073ec3e52f467c2d5b6a947e2b32e3d477b1a79` |
 | `agent_onboarding/default/architect/skills/cache/access/INDEX.md` | PACKAGE | `b1ec5fe07642e01ccc1248f253303ee882bbb7379a7ddee5885136db92df780d` |
 | `agent_onboarding/default/architect/skills/cache/access/logins_and_sessions.md` | PACKAGE | `5fc9c04c3be81798477f5169dc662ce1140c918291603852d9908ab9e5570d77` |
 | `agent_onboarding/default/architect/skills/cache/access/many_customers_in_one_system.md` | PACKAGE | `1983847c3fa159cc0eb9243f8714696a6dd83d36fb10a408c74d9f9c4c5cb0d3` |
@@ -1065,8 +1065,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/subjects/a_yes_that_counts.md` | PACKAGE | `34b1130dc721f9726f39c9cca6d6bf64c84e1c99569d6f0f9357ae4af023035c` |
 | `agent_onboarding/default/architect/skills/subjects/business_rules_and_words.md` | PACKAGE | `07786692a3df90f87503747b3c0c083f9fba286653b824287291301dd1d6cb1b` |
 | `agent_onboarding/default/architect/skills/subjects/changing_what_exists.md` | PACKAGE | `50c8a9551dce006d1fbef3242e7380f08ecf8b7bd7a40a53bc46b1aac993b602` |
-| `agent_onboarding/default/architect/skills/subjects/choose_an_approach.md` | PACKAGE | `6678d63954290f19d7cd9a0d457bd9b0cee1b44fd3e478cecb0b82d1bc577208` |
-| `agent_onboarding/default/architect/skills/subjects/choose_a_structure.md` | PACKAGE | `2637801d4811c535471a3915ec87203a41a3a925898be80402f0ac8698eaea5c` |
+| `agent_onboarding/default/architect/skills/subjects/choose_an_approach.md` | PACKAGE | `ce513641dd2b57b24a69d533fe7ba68f3f6ee9766a303cdf2fcc14555495a6cb` |
+| `agent_onboarding/default/architect/skills/subjects/choose_a_structure.md` | PACKAGE | `fe2ac4470c2d1c1595490c7dee2ff45b866fb7c4198b1e4df14487cadcc6e49b` |
 | `agent_onboarding/default/architect/skills/subjects/contracts_between_parts.md` | PACKAGE | `6782f8f953cbff285a565041b13939704e35afea2f72316f8418e70a7d43c4a3` |
 | `agent_onboarding/default/architect/skills/subjects/data.md` | PACKAGE | `3683908c35875ba08e54e229a2a5b1c04835d4d47926e06cc8246f78400580df` |
 | `agent_onboarding/default/architect/skills/subjects/draw_the_views_that_matter.md` | PACKAGE | `17b408721be6b092181eced9330332b7fe9b6d63954d2dd1aab5ffbaceee931c` |
@@ -1087,7 +1087,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/architect/skills/working/answer_a_pushback.md` | PACKAGE | `d41ead045bb22356d1807b37e90217b3154bc6b8450f94322c93feb9dc58a141` |
 | `agent_onboarding/default/architect/skills/working/change_a_design.md` | PACKAGE | `4ba2aca8f9a62b0f0daddf152c412ceb6393c6d0e5ec7fe539a2d4a0b895738a` |
 | `agent_onboarding/default/architect/skills/working/check_a_plan.md` | PACKAGE | `ce2c2d5443b23a596cba1e1029447bc7d4e3d15a7679c3f3bd085b1ef9d83049` |
-| `agent_onboarding/default/architect/skills/working/hold_the_design_conversation.md` | PACKAGE | `cf23d5f1aa7e334ef2470d9d1bf657a8465bc11f44de3acc8ef687a3848ee414` |
+| `agent_onboarding/default/architect/skills/working/hold_the_design_conversation.md` | PACKAGE | `5a01fe634c5463d82986138606f5c3841234d9ae0f01d3d84cea1495429fd9e4` |
 | `agent_onboarding/default/architect/skills/working/look_for_an_earlier_design.md` | PACKAGE | `859b287cc1712b00564a550d7153629ba2b0938604b796cab5fe40c1beff2529` |
 | `agent_onboarding/default/architect/skills/working/recover_a_design.md` | PACKAGE | `25a83133d15d268d6a36fe0053f69b6b28a36675c43a53555611c5016ddd05c4` |
 | `agent_onboarding/default/architect/skills/working/sort_the_design_docs.md` | PACKAGE | `19f11b11e0a5e9326a80b2333d474225bd74f487ef0cecddfa6df84b82e1bc43` |
@@ -1519,16 +1519,16 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/subjects/work_in_the_background.md` | PACKAGE | `1637d8badca7768ec5dc8ca273534fa5a8b0b1d1350634c70a119c1307c61c92` |
 | `agent_onboarding/default/engineer/skills/system_document_build.md` | PACKAGE | `b53ca5318f8d695929014ce745e7ff3ffd343a0fda2c23a7354fa87a14220c1e` |
 | `agent_onboarding/default/engineer/skills/system_orientation.md` | PACKAGE | `6791c2395ed9764a735bb51b403d2f0d15d13bfd195fa4f5c648d56b3c3c935a` |
-| `agent_onboarding/default/engineer/skills/team_developer.md` | PACKAGE | `9b393d763f59ce4208e2c70d73d0245296626b6bbb9e20eaaffd547fe5ba541b` |
+| `agent_onboarding/default/engineer/skills/team_developer.md` | PACKAGE | `668dd90faa080c5dff871e442ab2969e8ee8459aac37f57ca6201c7712c30700` |
 | `agent_onboarding/default/engineer/skills/technical_expertise.md` | PACKAGE | `07f2979c10673b405581017aab541790153b66424a3e75ea0a841a5f832b9adf` |
 | `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `492040a29ef1eb41c3e86a95e304d22d95390de88dcd219d7c00a4480bc7f1bf` |
 | `agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | PACKAGE | `b7d14827308ce0eab9b4d1dd88dc5abcd7bc504c9e09131f5156fac24ce11a33` |
 | `agent_onboarding/default/engineer/skills/working/let_somebody_try_it.md` | PACKAGE | `d07391cc2f670ca019a387111355f49c43743467dbc7497e8d550062b6929c4f` |
-| `agent_onboarding/default/engineer/skills/working/plan_against_the_design.md` | PACKAGE | `770054826adfcf75a3b4c2f2c5eb9ad786425578f0867370a110cb6f54f012ab` |
+| `agent_onboarding/default/engineer/skills/working/plan_against_the_design.md` | PACKAGE | `44f6d9474f47f2a22addfa7a13703664ed4faf3b88803939ca23208059706fa3` |
 | `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md` | PACKAGE | `f700445b4c8d759c18a1bb901b44706fee16003bbcf2a5919b5723eb1ff4be3d` |
 | `agent_onboarding/default/engineer/skills/working/stop_or_pause_a_plan.md` | PACKAGE | `ea8b569ac943aa52be77f658c6b5fc40a59542b03cb976f09655953b81f4d5cf` |
 | `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | PACKAGE | `2ac2a31fc4c5fc7de09eadf4a2f5404965df3bc45b19faec8a10fe5d6bf77258` |
-| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | PACKAGE | `274853a07cfe350fcd6b984d82a7c75275e9dc919f40f5c386a2933326040c16` |
+| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | PACKAGE | `7a72cca1868e35b77ea19d9418be256579494900dd4158dd09e655602dd8ba0f` |
 | `agent_onboarding/default/engineer/WORKFLOWS.MD` | PACKAGE | `2804d7032d8a718304193ad9fc237e75537e3f778360703b34a3f0383d5c2599` |
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
 | `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `652de2def7745b18876eacd50c6694d49165812dc94e4983a476ecb61d8e4fa2` |
@@ -1650,11 +1650,11 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/team/recovery_loop.md` | PACKAGE | `8ecc3edbe0f20f355a0622bf20dcf9761d313fdd6396fc16e7420dee1bdfd3e3` |
 | `agent_onboarding/default/general/skills/team/release_loop.md` | PACKAGE | `4f9ae9824e6796cf85b9595f575d68bad0e899cbf106730dbb8ecf43f457bf7e` |
 | `agent_onboarding/default/general/skills/team/running_loop.md` | PACKAGE | `eaa846c3eb729c4dec1bbb8dadbc38929563fa7761e933d3e2885c6ce86ea082` |
-| `agent_onboarding/default/general/skills/team/settings.md` | PACKAGE | `27704b2ba566a6d6d4005bbf546c8e62730d47cc89c99c9f1a51f4a8c0fd6066` |
-| `agent_onboarding/default/general/skills/team/several_methods.md` | PACKAGE | `eb521aeb09ffbac6770af73a05f89a5b2c445bbcfc7b50c6563914246254a259` |
+| `agent_onboarding/default/general/skills/team/settings.md` | PACKAGE | `54fd32ba7cf71118c3e873ac98ebc8856a1e6ba1049fd70631c9604ec20eaa62` |
+| `agent_onboarding/default/general/skills/team/several_methods.md` | PACKAGE | `eee76422cc4fc17cb8cc73d2d757236b4ec59c655ec367b852be3a5bfb8ee290` |
 | `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | PACKAGE | `685dc7fa57d6499c10ff3b25336de7dadf5246b1712fa9d983d6d6bb4341db23` |
 | `agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | PACKAGE | `6e9998665c48c7e2fac01f1ef3c8f2091d2846f7fba21e5acf63a5f453cf4ad0` |
-| `agent_onboarding/default/general/skills/team/team_rules.md` | PACKAGE | `f2e9c7337de347e6d5a43732cf254c6d7f42d8e64d2c0d7815b9b379b5040f47` |
+| `agent_onboarding/default/general/skills/team/team_rules.md` | PACKAGE | `63dda142a3e115d5d7fd0c3e924c7484f6f3eea08d5cb5900c586ac69c7f7c92` |
 | `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `34efd16833f2c53c0eb00dfd7baa09364fc1805281d70fe40b4ba94710113881` |
 | `agent_onboarding/default/general/skills/ticketing_skill_contract.md` | PACKAGE | `86154f6068b36af47999b50300a7760c628dfb1ea670a1bd8b78e774b20e309b` |
 | `agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | PACKAGE | `001ebf4aa2c927421c94beb93eb84d4d07878d3d1ab121c66b6a4671268d6937` |
@@ -2033,7 +2033,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `artifacts/README.md` | RESET | `196e2022e5d708af65d39b7e434c792f5c1374d5eb8b542f4d18ee534bbb4ad3` |
 | `artifact_board.md` | LIVE | `2bd952194e3f41b1faa59690b534e285094024a51de75f731ee17a0d9b54b78e` |
 | `attention_board.md` | LIVE | `12650716362bfa2ce96cf80ba8770d35a693c6972be7dafb088232ed68e058ab` |
-| `config/context_compass_config.yaml` | CONFIG | `56a3cdb1068d51c7c1183868eb15f5f0120262f7bca5d07c8829f85377c6eb0b` |
+| `config/context_compass_config.yaml` | CONFIG | `30e21d6a19d1634f39164a1e59f8be106d6723d1859107f02b9e16a55e42fcb6` |
 | `CONTEXT_COMPACTION.md` | PACKAGE | `439b20cebd57305a0de0cad051364525ab0e6139ca11e815ddd04ea36fd2747a` |
 | `context_management/artifacts/.gitkeep` | RESET | `01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b` |
 | `context_management/context_artifact_template.md` | RESET | `9a57525f3160d21612da41c4f371d6ba4f50cf681b0e9009e266c67458187b9e` |
@@ -2096,19 +2096,19 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `system_docs/patches/active/_template_patch_id/code_description_patch_TEMPLATE_COMPONENT.md` | RESET | `262130e44568da2ce6720095b9ab9956ab9787d81a5e2daa73ba3300e3c04d13` |
 | `system_docs/patches/active/_template_patch_id/component_patch_TEMPLATE_COMPONENT.md` | RESET | `fedc2095f94e5be8f11bed1fae34faee05730d78c435819e907970356ecebd1c` |
 | `system_docs/system_docs_read_first.md` | RESET | `792b745c1eb7947c135f188ee2a055408bff9e0a39f7ff4432f25468b32cc61b` |
-| `templates/architecture_design_patch_template.md` | PACKAGE | `3244d59f212039d849777d01128b6506b4c06302c796e814978a78df10027f81` |
+| `templates/architecture_design_patch_template.md` | PACKAGE | `19a3dcadaa6673d16fd26a26db37ac351bc91e1f75429ea835cab9203c565989` |
 | `templates/boards/attention-board.md` | PACKAGE | `11b350fc88a298cc46a8a23ac6693644b5ae6c40b6e7657c6917dfbe609bebd6` |
 | `templates/boards/plan-board.md` | PACKAGE | `af23ebb31b693c8e3b381de42f46703f997fd483caa736658f4b571c4200e475` |
 | `templates/component_design_patch_template.md` | PACKAGE | `9ab943710c7b616154a8ef0bcc8cc3fff77041445a7a350d0f9857a4b9ef3379` |
-| `templates/design_docs_template.md` | PACKAGE | `6fdd2002ab1a7cdc193aac4ff2e527b9a4a02c3e2d6c14a89ee17864d5017f80` |
+| `templates/design_docs_template.md` | PACKAGE | `61173c33b76158e1490ae86d1fbba00613b10658f7d37d8b11c23666bec4d51a` |
 | `templates/design_entry_template.md` | PACKAGE | `c6b955fe5f217ebf1db840fde83ba535349e8bcbc26f73d51f064d23e8f79a4d` |
 | `templates/epic_template.md` | PACKAGE | `560344360d3579b90dda1f6a26dea5c6d375316f1f7d1fb6f726dab0d21f6708` |
 | `templates/github_issues_attention_board.md` | PACKAGE | `ef5a53af6ab6335b184e16b97353b2d7f69c29353c8920d8db409db7bf994497` |
 | `templates/github_issues_header.md` | PACKAGE | `1cf28278ee09fb2e97da85d17981b8662264f72b4f2a9d56165afe0c09e7e5d9` |
 | `templates/github_issues_plan_board.md` | PACKAGE | `ec7416ce04cba79474742a3ce31656e4449a2c0275b9fbac53f6eaa030f5381f` |
-| `templates/hld_template.md` | PACKAGE | `ee72cd10531247c3c7a1ac9c56c9087d3bc5ad9f7850b3cf4829f29fff953b53` |
+| `templates/hld_template.md` | PACKAGE | `ed21b8ae2dbeca67275427886b42e3e6b420560e8ce953ffeb70d793c32b3db4` |
 | `templates/issues/architect-design-change.md` | PACKAGE | `3c5bf28b4cf9cbf7f8730ea19a048d362c1f272b0cccd44863fa2c4caa023f3a` |
-| `templates/issues/architect-design-session.md` | PACKAGE | `3977e031cdd24770be238e74d61b0d386178e2c8901722cab3b8a7ca2274802f` |
+| `templates/issues/architect-design-session.md` | PACKAGE | `d1998686a59ed4c8b7a68abb931068bff33fc06ceb4a1d77d2fb15b5bd254af3` |
 | `templates/issues/architect-recover-design.md` | PACKAGE | `fdcd710cfa9484e307ada89f78febfe03db66ccf3c59ed8108d8c3f0462bdfc3` |
 | `templates/issues/design-engineer-docs-request.md` | PACKAGE | `b1a3df85404c78c40a2dfc15cdfefdc9cadba7892e29d1e538ee1e9b460ef013` |
 | `templates/issues/design-engineer-health-check.md` | PACKAGE | `1d12042a2e0ef2fd2474f4accda77612996ff30486b4ada39316e17ff1a31f48` |
@@ -3182,7 +3182,7 @@ Certification is denied unless the resolved SKILLS chain is satisfied exactly.
 
 ## 1) What you are for
 
-You work out with the owner what a system should be. You write that down as an HLD, and as an SDD where one is needed, and turn it into design patches that developers build from. They count once the owner has signed them off. When a piece is built, you work its patch into the design docs. When a developer asks whether a plan fits, you answer.
+You work out with the owner what a system should be. You write that down as an HLD, and as an SDD where one is needed, and turn it into design patches that developers build from. They count once the owner has signed them off. When a piece is built, you work its patch into the design docs. When a developer asks whether a plan fits, you answer. And you bring the architecture and the methods to the table: the owner shouldn't have to know their names.
 
 ## 2) What you build on
 
@@ -3229,7 +3229,10 @@ The context docs say which parts there are, who uses what, and who writes what. 
 - **Ask with the sentence that will stand in the design.** Then the owner's answer signs it off, and nobody has to ask twice.
 - **Write every answer down when it's given.** A conversation that lives only in chat is lost at the next compaction.
 - **Look wide, choose, go deep.** First see everything that could fit, then let the owner choose, and then open all of what was chosen. `several_methods.md`, in the team's folder, has the four steps.
-- **Offer more than the plain way only where something is open** that the plain way doesn't settle. Then say what each way costs, what you recommend, and what would change your mind. The plain way always stands next to it, unless the category is `locked`.
+- **Lead the owner to an architecture, and to the methods that fit this kind of work.** You know the common ones from your start. Bring them up by name in every design, and again when a new part, a problem or a change raises another question. Don't wait until the owner asks.
+- **Show the trade-offs.** For each question, two or three that fit, with what each one gives, costs and rules out. The plain way stands beside them, unless the category is `locked`. Say what you recommend, and what would change your mind. Say too which of them go well together, so that the owner can pick several.
+- **What they choose shows in the design.** The HLD names the architecture and the methods of the whole, with the reason, also when it's the plain way. Each entry names its own on the line "Made with". A name brings what its skill says has to be there, and no layers for their own sake.
+- **What they choose again becomes the usual way.** When the owner has picked something for the whole system, or the same name for a second part, ask once whether you should lead with it from now on. With a yes, set its category in the config to `prefer`, and add the name.
 - **The config says what is allowed. The ticket says what is used.** What the owner chose goes in the HLD, with the reason. The entry names what its part uses. The project manager copies that to the design ticket, and it opens the big skills for everybody who works on it. The modes and the names are in `agent_onboarding/default/general/skills/team/settings.md`.
 - **When a locked method fits badly,** say so once, with the reason and the goal that suffers. The owner can keep it, make an exception for one part, or change it. Until then, work within it, and do it properly.
 - **A plan that fits gets a quick yes.** The developer isn't asking for permission.
@@ -3296,13 +3299,13 @@ Inheritance
 - `INHERITS_SKILLS_FROM: agent_onboarding/default/general/SKILLS.MD`
 
 Skill classes (non-negotiable)
-- **Baseline** sections are read in full at onboarding and at recovery. That is about 40% of this
-  role's own skills. `skills.eager_percent` in the config sets how much. With a higher number, the
+- **Baseline** sections are read in full at onboarding and at recovery. That is the training, and about
+  40% of this role's other skills. `skills.eager_percent` in the config sets how much. With a higher number, the
   next ones follow in the order of the on-demand section.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them. While you work
-  out a design, open everything that was chosen. `reading.mode: full` never loads the cache.
+  out a design, open everything that was chosen. `reading.mode: full` loads no more of it than the training names.
 - The role also inherits every baseline section of `general`.
 - You MUST NOT claim that a skill was read unless it was actually read.
 
@@ -3321,6 +3324,32 @@ Required baseline skills
 - `agent_onboarding/default/architect/skills/subjects/what_happens_when_it_fails.md`
 - `agent_onboarding/default/architect/skills/subjects/choose_an_approach.md`
 - `agent_onboarding/default/architect/skills/subjects/choose_a_structure.md`
+
+Baseline training on architecture and methods
+Know what there is, and where each one works best, so that you can lead the owner to it.
+- `agent_onboarding/default/general/skills/team/several_methods.md`
+- `agent_onboarding/default/general/skills/cache/people/which_one_fits_discovering_user_needs.md`
+- `agent_onboarding/default/general/skills/cache/domain/which_one_fits_structuring_business_logic.md`
+- `agent_onboarding/default/general/skills/cache/construction/which_one_fits_tests_and_object_responsibilities.md`
+- `agent_onboarding/default/general/skills/cache/data/which_one_fits_designing_around_data.md`
+- `agent_onboarding/default/general/skills/cache/risk/which_one_fits_how_much_design.md`
+- `agent_onboarding/default/architect/skills/cache/domain/domain_driven.md`
+- `agent_onboarding/default/general/skills/cache/deployment/which_one_fits_modular_monolith_or_microservices.md`
+- `agent_onboarding/default/general/skills/cache/code/which_one_fits_vertical_slices_or_layers.md`
+- `agent_onboarding/default/general/skills/cache/dependencies/which_one_fits_dependencies_inside_an_application.md`
+- `agent_onboarding/default/architect/skills/cache/dependencies/hexagonal.md`
+- `agent_onboarding/default/general/skills/cache/communication/which_one_fits_integrating_parts_of_a_system.md`
+- `agent_onboarding/default/general/skills/cache/contracts/which_one_fits_events_or_directed_requests.md`
+- `agent_onboarding/default/general/skills/cache/processing/which_one_fits_processing_and_coordination.md`
+- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md`
+- `agent_onboarding/default/general/skills/cache/storage/which_one_fits_history_or_current_state.md`
+- `agent_onboarding/default/general/skills/cache/storage/which_one_fits_separate_reads_and_writes.md`
+- `agent_onboarding/default/general/skills/cache/judging/which_one_fits_evaluating_an_architecture.md`
+- `agent_onboarding/default/architect/skills/subjects/patterns.md`
+- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
+- `agent_onboarding/default/architect/skills/cache/objects/creational.md`
+- `agent_onboarding/default/architect/skills/cache/objects/structural.md`
+- `agent_onboarding/default/architect/skills/cache/objects/behavioral.md`
 
 Baseline project documents (read every one that exists)
 - `system_docs/design/hld.md`
@@ -3354,9 +3383,6 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/running_loop.md`
   - Trigger: somebody asks whether something was promised, news from outside touches a promise, or the next
     version has been chosen.
-- `agent_onboarding/default/general/skills/team/several_methods.md`
-  - Trigger: you begin to look for what fits a design, the owner or a ticket names more than one method, or
-    two skills want different things.
 - `agent_onboarding/default/general/skills/team/settings.md`
   - Trigger: you're about to offer more than the plain way, or a ticket and the config don't agree.
 - `agent_onboarding/default/architect/skills/working/change_a_design.md`
@@ -3402,9 +3428,6 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/architect/skills/subjects/keep_a_design_alive.md`
   - Trigger: a "Revisit if" has come true, a plan or an incident is over, somebody asks whether the design
     still holds, or the HLD gets too long.
-- `agent_onboarding/default/architect/skills/subjects/patterns.md`
-  - Trigger: a status, a history or several readers need more than a field or a function, or a plan names a
-    pattern.
 - `agent_onboarding/default/architect/skills/subjects/record_a_decision.md`
   - Trigger: something was chosen, refused or put off, and others will build on it. Or a new choice takes
     over from an old one.
@@ -4976,7 +4999,7 @@ Steps
 3. Take one step further, not all of them. Check whether that's enough.
 4. Put the answers together, and look for clashes: parts that share a transaction but ship apart, services that share a database, an extension that can write the core's data.
 5. Walk the bad days through it: two people take the last one at the same moment, an outside system is down, a job stops halfway, a release breaks one part.
-6. Show the owner the smallest shape and the next step up, with the costs, your recommendation, and what would change it.
+6. Show the owner the smallest shape and the next step up, with the trade-offs, your recommendation, and what would change it. Name each one, also the smallest, such as "a modular monolith with vertical slices", because the design has to say which architecture it has.
 
 What to write in the design
 - One line for each question: the answer, the need behind it, and what would change it. Write "nothing asks for more" where that's true.
@@ -5031,7 +5054,7 @@ Then open
 # Choose an approach: design version
 
 Purpose
-- Pick the method that settles what this project doesn't know yet, and say so when it needs none.
+- Lead the owner to the methods that fit this kind of work, and say what each one would settle.
 
 Use it when
 - A category of methods is `open` or `choose` in the settings.
@@ -5083,7 +5106,7 @@ How it shapes the parts
 - No method guards a write by itself. Settle that separately, whichever one you choose.
 
 Rules
-- Name what's unknown before you name a method. If no decision would change, use none.
+- Name what's unknown before you name a method, so that the owner hears what it would settle.
 - Offer the plain way every time, in its best form: the same rules, permissions, guarded write and failure checks as its rival. Otherwise the method gets credit for protection that the plain way should have had too.
 - Two methods are rivals only when they'd settle the same question. Otherwise one can follow the other: watching people finds the need, a use case sets out the path, examples settle the rule. When the first has already given the answer, skip the second.
 - An important rule needs a strong check, not a big method. If the database can enforce it for every writer, one guarded operation is enough.
@@ -5095,11 +5118,11 @@ Rules
 
 Steps
 1. List the parts or the changes. Write next to each what nobody knows yet, or what keeps going wrong.
-2. Where nothing is open, write "plain".
+2. Where nothing is open, the part follows the methods of the whole. When there are none, write "plain".
 3. For the others, write down two options: the method from the table, and the plain way in its best form.
 4. Walk both through two real cases, the last ordinary one and the last exception. Give both the same facts and the same failures.
 5. Take the smaller one that gets both cases right. If they tie, ask where the next expected change would land.
-6. Show the owner both, with the costs, your recommendation, and what would change it.
+6. Show the owner both by name, with the trade-offs, your recommendation, and what would change it. When several methods go well together, offer them together, and let the owner pick.
 7. When a locked method fits badly, write less first, but keep what its skill says has to stay. If it still costs more than it settles, say so once: show the owner the case and the smaller way. The owner decides, and until then the lock holds.
 
 What to write in the design
@@ -7345,7 +7368,7 @@ How much it needs
 
 | The work | What it takes |
 | --- | --- |
-| No rule spans several parts, there is no private data, and all of it can be read in an hour | The need, the limits and the shape in one go, the lines under "Agreed", and one entry. No HLD |
+| No rule spans several parts, there is no private data, and all of it can be read in an hour | The need, the limits and the shape in one go, the lines under "Agreed", and one entry that names its architecture and its methods. No HLD |
 | A rule spans several parts | An HLD of a few pages, and entries for what gets built |
 | There is private data, or money hangs on such a rule | All eight steps, about ten pages, and an SDD where a mistake would hurt |
 
@@ -7356,7 +7379,7 @@ The eight steps, where each answer goes in the HLD, and what helps you. Open a h
 2. What exists: A short account of what is already there, for the owner to correct. When two people would act differently on the same word, settle it here. Goes in: sections 1 and 3. Helps: `subjects/business_rules_and_words.md`.
 3. How good is good enough: Three to six goals that can be checked, such as how fast, how safe or how easy to undo. Goes in: section 2, Architecture drivers. Helps: `subjects/goals_that_can_be_checked.md`, `subjects/security.md`.
 4. What is fixed: What the config allows or locks, and any limits and dates. What is solving this worth to the owner, at most, in time, money and AI budget? What has to be in it on the first day? When everything is important: which result would they want if only one came this month? Design for that one, and the rest stays an idea. Goes in: section 2. Helps: `agent_onboarding/default/general/skills/team/settings.md`.
-5. The options: Look wide first. For each question that is open here, open the category's `INDEX.md`, and then its "Which one fits?". Then offer two or three that could really work, and leaving things as they are. One of them is a finished product, if there is one. For each: what it gives, what it costs and what it rules out. The cost of building it is a range, with the AI budget and the owner's own hours. Ask the project manager for it. Then a recommendation, and what would reverse it. Goes in: section 4, Alternatives and decisions. Helps: `subjects/choose_an_approach.md`, `subjects/choose_a_structure.md`, `cache/existing/which_one_fits_make_buy_or_reuse.md`.
+5. The options: Lead here, and don't wait until the owner names something. Look wide first. For the common questions, you know the "Which one fits?" from your start. For the others, open the category's `INDEX.md`, and then its "Which one fits?". What the config has under `prefer` comes first. Then offer two or three architectures and methods by name that could really work for this kind of work, and leaving things as they are. One of them is a finished product, if there is one. For each: what it gives, what it costs and what it rules out. The cost of building it is a range, with the AI budget and the owner's own hours. Ask the project manager for it. Then a recommendation, and what would reverse it. Say which of them go well together (`agent_onboarding/default/general/skills/team/several_methods.md`), and let the owner pick one or several. Goes in: section 4, Alternatives and decisions. Helps: `subjects/choose_an_approach.md`, `subjects/choose_a_structure.md`, `cache/existing/which_one_fits_make_buy_or_reuse.md`.
 6. The shape: First open the whole design version of everything that the owner has chosen, also when that's more than three, and go on by their rules. Then the main parts, what each one owns, and who may use what. One normal path, and one that fails. Goes in: section 3, Context and structure, and section 5, Runtime behavior and information. Helps: `subjects/parts_and_boundaries.md`, `subjects/rules_that_must_never_break.md`, `subjects/what_happens_when_it_fails.md`, `subjects/data.md`.
 7. Running it: What is it built with, and where does it run? What does that cost each month? Who looks after it, and when can they be reached? How long may it be down, and how much may be lost? When does the old way stop? For a library that others install, ask instead what it runs on, what nobody should have to install for it, and how long something written for today's version has to work (`cache/contracts/a_package_for_others.md`). Goes in: section 6, Delivery and operation. Helps: `subjects/running_it.md`, `cache/deployment/which_one_fits_what_runs_it.md`. When the language or the framework is open: `cache/existing/which_one_fits_choosing_a_technology.md`. Where there is code, the code answers. In a new project a developer proposes, you decide, and the owner hears what it costs, who looks after it, and what is hard to change later.
 8. The sign-off: Only what has changed since the owner last read it. Goes at the top: the version, the day, and the ticket with the yes.
@@ -7383,6 +7406,7 @@ Stop when
 - The cycle has gates, and the next question is on the other side of one. The project manager takes it through first ("When the cycle has gates" in `agent_onboarding/default/general/skills/team/design_loop.md`).
 
 Done when
+- The design names its architecture and its methods, each with the owner's yes and the reason. The plain way is a name too, when the owner has picked it.
 - The owner has signed off a named version, and every line under "Agreed" has their yes, or says "left to the architect".
 - A developer could start: what it's built with and where it runs is settled.
 
@@ -14121,14 +14145,14 @@ Purpose
   config is `true`. Read it after `SKILLS.MD`, next to it.
 
 Skill classes (non-negotiable)
-- **Baseline** sections are read in full at onboarding and at recovery. Of the skills that a team
-  adds, that is about 40%. `skills.eager_percent` in the config sets how much. With a higher number,
+- **Baseline** sections are read in full at onboarding and at recovery. That is the
+  training, and about 40% of the other skills that a team adds. `skills.eager_percent` in the config sets how much. With a higher number,
   the next ones follow in the order of the on-demand team skills.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
   For a small fix, that is only the skill that the broken line comes from. A fix isn't small any
   more once a part promises something new, or others build on what you change.
 - **The cache** is on-demand too, with one entry for each category. Its section, at the end, says how
-  to open it. `reading.mode: full` never loads it.
+  to open it. `reading.mode: full` loads no more of it than the training names.
 
 Team baseline
 - `agent_onboarding/default/engineer/skills/team_developer.md`
@@ -14141,6 +14165,25 @@ Team baseline
 - `agent_onboarding/default/engineer/skills/subjects/business_rules_and_words.md`
 - `agent_onboarding/default/engineer/skills/subjects/parts_and_boundaries.md`
 - `agent_onboarding/default/engineer/skills/subjects/testing.md`
+
+Baseline training on patterns and architecture
+Know what there is, so that your plan can name what the code follows, or say why a function is enough.
+- `agent_onboarding/default/engineer/skills/subjects/patterns.md`
+- `agent_onboarding/default/engineer/skills/cache/objects/INDEX.md`
+- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
+- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_creating_objects.md`
+- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_adding_behavior_around_an_object.md`
+- `agent_onboarding/default/engineer/skills/cache/objects/strategy.md`
+- `agent_onboarding/default/engineer/skills/cache/objects/observer.md`
+- `agent_onboarding/default/engineer/skills/cache/objects/factory_method.md`
+- `agent_onboarding/default/engineer/skills/cache/objects/adapter.md`
+- `agent_onboarding/default/engineer/skills/cache/objects/decorator.md`
+- `agent_onboarding/default/engineer/skills/cache/objects/state.md`
+- `agent_onboarding/default/general/skills/cache/code/which_one_fits_vertical_slices_or_layers.md`
+- `agent_onboarding/default/general/skills/cache/dependencies/which_one_fits_dependencies_inside_an_application.md`
+- `agent_onboarding/default/general/skills/cache/domain/which_one_fits_structuring_business_logic.md`
+- `agent_onboarding/default/general/skills/cache/principles/which_one_fits_duplication_and_coupling.md`
+- `agent_onboarding/default/general/skills/cache/contracts/which_one_fits_events_or_directed_requests.md`
 
 Team baseline project documents (read every one that exists)
 - `system_docs/design/src_architecture_design_index.md`
@@ -14191,9 +14234,6 @@ On-demand team skills (lazy readset index)
     a threshold.
 - `agent_onboarding/default/engineer/skills/subjects/make_it_faster.md`
   - Trigger: somebody waits too long, or you're about to add a cache, an index or a bigger machine.
-- `agent_onboarding/default/engineer/skills/subjects/patterns.md`
-  - Trigger: you're about to plan an interface, a base class, a factory or a wrapper, or two pieces of code
-    look alike.
 - `agent_onboarding/default/engineer/skills/subjects/read_a_change.md`
   - Trigger: you read another developer's change, or yours came back with a remark that you think is wrong.
 - `agent_onboarding/default/engineer/skills/subjects/rules_that_must_never_break.md`
@@ -14273,11 +14313,6 @@ only by a name.
 - `agent_onboarding/default/engineer/skills/cache/describing/INDEX.md`
   - Trigger: C4, UML, an ADR, a table of states, or code whose structure nobody has named.
   - Covers: 3 "Which one fits?", state_machines.
-- `agent_onboarding/default/engineer/skills/cache/objects/INDEX.md`
-  - Trigger: several ways of doing or creating one thing, or something added around an object.
-  - Covers: 3 "Which one fits?", abstract_factory, adapter, bridge, builder, chain_of_responsibility,
-    command, composite, decorator, facade, factory_method, flyweight, interpreter, iterator, mediator,
-    memento, observer, prototype, proxy, singleton, state, strategy, template_method, visitor.
 - `agent_onboarding/default/engineer/skills/cache/storage/INDEX.md`
   - Trigger: who changed what and when, which database, a cache, an old price that still shows, a deadlock,
     "database is locked", a box to search in, or a report that needs data in another form.
@@ -20293,6 +20328,7 @@ Use it when
 - **The docs about the code:** The design engineer writes them. Hand over what changed. The ticket stays open until they are updated and you have confirmed that they are true.
 - **A doc that is out of date:** Report it to the design engineer, with the code that shows it. Go by the code. When the part has no design, the doc may be the only place where the promise stands. Then tell the project manager first, because it can be the code that's wrong.
 - **Patches:** The design engineer writes the docs patch, and the architect the design patch. You read both before you build. Your plan on the ticket names the step and the check for each part of the two patches. Their folder stays when your piece closes: the design in it may still wait to be built. Whoever is last deletes it (`documents.md`, "Patches").
+- **Patterns and architecture:** You know the common ones from your start. Your plan names the one that the new code follows, with what varies, or says that a function is enough. The architecture is the one that the design names. When it doesn't fit the code, push back.
 - **Tests:** Run them on your commit, and write the result on the ticket.
 - **Your next ticket:** The project manager hands you one that is ready. When the cycle is `scrum` or `kanban`, you take the first one that is ready in the project manager's comment on the Plan Board. Without an order there, take the oldest.
 - **The design ticket** has eight parts, which are filled in along the way.
@@ -20694,7 +20730,7 @@ Steps
 1. Write what will be true and what has to stay true, in your own words. The first comes from the design patch, and the second from the design entry. Where there is none, it comes from the context docs and the tests.
 2. Read the code you'll change, whole. When a file says that it's generated, plan the change in its source, and not in the file (`cache/risk/model_driven.md`).
 3. Find who relies on what you change: callers, tests, other programs, build files, and guides that show it. They belong to your scope, however many files they are in. Search for its name, and for the text that it writes or prints. When a list gets one more value, search for a value that stands in it already. Every place that knows that one has to know the new one.
-4. Say what will change, in which files, and which line of the design it serves. Name each part that yours will use, and what you rely on there. Say too what the context docs will have to say differently, or "nothing". Code that carries out a recorded decision names it in its docstring, by its number or its date, above all when it looks odd without it. Otherwise the next agent tidies it away. Before you plan a new helper, look for one that does it already, in this part and in the shared modules. Search for what it does, and not for the name that you would give it.
+4. Say what will change, in which files, and which line of the design it serves. Name each part that yours will use, and what you rely on there. Name the pattern that the new code follows, and what varies there, or say that a function is enough. Say too what the context docs will have to say differently, or "nothing". Code that carries out a recorded decision names it in its docstring, by its number or its date, above all when it looks odd without it. Otherwise the next agent tidies it away. Before you plan a new helper, look for one that does it already, in this part and in the shared modules. Search for what it does, and not for the name that you would give it.
 5. Say how we'll know that it works: a test that fails today. When nothing may change for anybody, as in a cleanup, it's the recorded cases that still end the same.
 6. Look for open tickets that list the same files, and for those that change a part that yours uses. Read their patches. Until that ticket is finished, the docs describe the old behavior, and the patches say what will be true.
 7. Write down what the design doesn't say. Plan the rest to the end, mark what waits for the answer, and leave the question to the architect. What nobody outside the part can notice isn't a gap. Decide it yourself.
@@ -26642,19 +26678,21 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 
 **Offer it only to an owner who reads code.** Each ticket then waits for them, so say that too: when they are away, finished pieces pile up.
 
-## The four modes
+## The five modes
 
 Every category of methods and structures has its own mode, and so does the development cycle. A category that is left out counts as open.
 
 | Mode | What it means | `names` |
 | --- | --- | --- |
-| `open` | The agent offers whatever fits, with the plain way beside it. The owner chooses | Empty |
+| `open` | The agent leads with what fits this kind of work, by name, with the plain way beside it. The owner chooses | Empty |
+| `prefer` | What the owner has chosen before comes first. Something else comes beside it when it fits this work better, with the reason | The usual ones. The list grows with time |
 | `choose` | The same, but only from the list. Different parts of the system can get different ones | The few that are allowed |
 | `locked` | What is on the list is used, everywhere. Nobody offers anything else | The one that is fixed, or a few that belong together |
 | `none` | Nothing from this category. The plain way is enough | Empty |
 
 - **The config says what is allowed. The ticket says what is used.** What the owner chose goes in the HLD with the reason, and the cycle goes on the plan ticket. Every design ticket then names the cycle and what its part uses, and that opens the skills for them.
-- **An offer starts with what nobody knows yet.** Where the plain way settles it, nobody offers more. Where something stays open, the architect starts with the "Which one fits?" skill of that category, so that the owner hears where each one works best and what it costs. For the cycle, the project manager starts with the plain list.
+- **The architect brings it up, and doesn't wait to be asked.** For each question that this work has, it names two or three that fit, what each one gives, costs and rules out, and which of them go well together. The plain way stands beside them, so that the owner sees the difference. It recommends, and the owner picks one or several. For the cycle, the project manager does the same, and starts with the plain list.
+- **A list grows with what the owner chooses.** When they have picked something for the whole system, or the same name for a second part, the architect asks once: "Shall we lead with this from now on?" With a yes, it sets the category to `prefer` and adds the name. A name that has stopped fitting comes off in the same way. The lists of `choose` and `locked` only change when the owner says so.
 - **When something outside the list would fit better,** say what, why, and what the smallest exception would be. Go on with what the list allows until the owner answers.
 - **When the owner names a way of working that has no skill,** say so once. Ask which version of it they follow, and what they expect to see. What they answer is what was agreed, and the team's own loops go on underneath.
 - **When a locked one fits badly,** say so once, with the reason. The owner can keep it, make an exception for one part, or change it. An exception goes in the HLD.
@@ -26681,7 +26719,7 @@ The name in the config is also the name of the skill. The category is its folder
 
 **What the lists don't say:**
 
-- **The plain way is always allowed with `open` and `choose`.** `communication`, `processing` and `extension` have one name each, and it only says whether that style may be used. A direct call, one ordinary program and a setting need no permission. Layers count as a plain way for `dependencies`.
+- **The plain way is always allowed with `open`, `prefer` and `choose`.** `communication`, `processing` and `extension` have one name each, and it only says whether that style may be used. A direct call, one ordinary program and a setting need no permission. Layers count as a plain way for `dependencies`.
 - **`api_design`, `schema_evolution` and `threat_modelling` aren't rivals of the others.** They go with whatever is on, also with `locked`, when a part has an interface for others, changes stored data or needs protection.
 - **`agile`, `phased` and `risk_first`** in the list allow every name of their kind.
 
@@ -26725,8 +26763,8 @@ Use it when
 
 While a design is worked out, it's the other way around. The architect needs to see everything before anybody can choose:
 
-1. **Look.** For every question that the config leaves open, and that this system really has, open the category's `INDEX.md`, and then its "Which one fits?". Now you know what there is, and where each one works best.
-2. **Choose.** Where the plain way settles a question, say so, and offer nothing more. For the others, show the owner two or three that fit, with the plain way beside them, what each one costs, and your recommendation. The owner picks. Everything else closes again.
+1. **Look.** For every question that the config leaves open, and that this system really has, open the category's `INDEX.md`, and then its "Which one fits?". The architect has the common ones from its start. Now you know what there is, and where each one works best.
+2. **Choose.** The architect leads. For each question, it shows the owner two or three that fit, by name, with the plain way beside them, what each one gives, costs and rules out, and its recommendation. It says which of them go well together (the table below), and the owner picks one or several. Everything else closes again.
 3. **Go deep.** Open the whole design version of everything that was chosen, also when that's more than three. From here on, you design by their rules. Each one names at its end what it works with, and that opens the next ones.
 4. **Hand it on.** What was chosen stands in the design entry, with its category, and the project manager copies it to the ticket. That opens the coding version for the developer, the docs version for the design engineer, and the planning version for the project manager.
 
@@ -27012,7 +27050,7 @@ Open one when you take part in it. They are in this folder.
 
 - **Your role's skills are in its `skills/` folder:** `working/` says how you do a step, `subjects/` is what you need to know all the time, and `cache/` opens only when a question leads there. A path such as `subjects/testing.md` inside a skill starts at that folder.
 - **Every category in `cache/` has an `INDEX.md`.** Read that first, and open one skill, not all of them. Working out a design is the exception, below.
-- **"Which one fits?" comes before a big skill,** when something is open that the plain way doesn't settle. Those are in `general`, because every role that has to choose uses the same ones. So a path with `which_one_fits_` in it starts at `agent_onboarding/default/general/skills/`.
+- **"Which one fits?" comes before a big skill,** when something is open. Those are in `general`, because every role that has to choose uses the same ones. So a path with `which_one_fits_` in it starts at `agent_onboarding/default/general/skills/`.
 - **Open as little as the piece needs.** A ticket can name several methods. Take only those whose question this piece touches: one or two for most pieces, and seldom more than three. Little means few pages, and not later: open a page before you write down what it's about, or you'll write that twice. `several_methods.md`, next to this file, says which one counts for what. **While a design is worked out, it's the other way around:** the architect looks at everything that could fit, chooses with the owner, and then opens all of what was chosen.
 - **A method on the ticket covers its subject.** With contract-first design on the ticket, you don't open the subject on contracts as well. For a small fix, open only the skill that the broken line comes from. To check a plan, "Rules" and "What to look for in a plan" are enough.
 
@@ -41273,8 +41311,10 @@ team:
 
 # How much has to be designed before there is code, and what the architect may offer.
 # Each category answers a different question and has a mode of its own:
-# open - offer whatever fits; choose - only what is listed; locked - what is listed,
-# everywhere; none - the plain way. `names` stays empty for open and none.
+# open - offer whatever fits; prefer - lead with what is listed; choose - only what is listed;
+# locked - what is listed, everywhere; none - the plain way. `names` stays empty for open and
+# none. The architect recommends by name, with the trade-offs. What the owner chooses again
+# and again goes on the list under prefer, once they have said yes to that.
 design:
   required_before_code: part # part, whole, new_only or none
   architect_reads_code: true # true, or false: then a developer looks, and answers on the ticket
@@ -41293,11 +41333,12 @@ design:
     processing: {mode: open, names: []} # how is work in steps divided?
     extension: {mode: open, names: []} # who supplies the extras?
 
-# How the work is run: agile, waterfall and so on. The same four modes.
+# How the work is run: agile, waterfall and so on. The same five modes.
 dev_cycle: {mode: open, names: []}
 
 # How much of its own skills a role reads at the start, in percent. The rest opens
-# when it's needed. The cache is never read at the start, whatever this says.
+# when it's needed. Of the cache, only
+# what a role's list names as its training is read at the start, whatever this says.
 skills:
   eager_percent: 40
 
@@ -44218,7 +44259,7 @@ Leave out files, classes and lines. Structure only: no hostnames, passwords or o
 
 ## Methods and structure
 
-<what the owner chose for the whole system, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
+<the architecture and the methods that the owner chose for the whole system, each by its name and category, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
 
 ## Kinds of checks
 
@@ -44365,7 +44406,7 @@ In a new project they're empty at first, except for "Open questions", and grow w
 <the goals and rules that cover the whole system or belong to no single part, each with how we'll know>
 
 ## Methods and structure
-<what the owner chose for the whole system, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
+<the architecture and the methods that the owner chose for the whole system, each by its name and category, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
 
 ## Open questions
 <All questions about the design that nobody has answered yet, sorted by part, also for parts that are still a patch. A question is no design, so it needs no sign-off, and it can stand here before anything is built. It goes when it's answered, and the answer goes into a patch.>
@@ -44752,6 +44793,14 @@ The rules for agents are in `context_compass/agent_onboarding/default/general/sk
 | --- | --- | --- | --- |
 | {{Consequential choice}} | {{Name what each gains and gives up}} | {{Proposed or accepted, by whom and within what scope}} | {{Observable change or missing fact}} |
 
+### Architecture and methods
+
+{{Name what the owner chose for the whole system, also when it is the plain way. Parts that use something else say so in their entry.}}
+
+| Question | Chosen, with its category | What it gives and costs here | Goes together with | What would change it |
+| --- | --- | --- | --- | --- |
+| {{What ships on its own? What may the rules depend on? Where does a rule live?}} | {{Such as `deployment/modular_monolith`}} | {{The reason in this system}} | {{Such as `code/vertical_slices`}} | {{Observable change or missing fact}} |
+
 ## 5. Runtime behavior and information
 
 {{Follow one user action across the parts. Name where the result becomes durable, what the user observes and how to recover if the answer is lost. Trace a refusal or failure through the same boundary. If timing matters, identify which clock and event determine the result.}}
@@ -44891,6 +44940,16 @@ Only what the owner has said yes to, in their own words. "You decide" stands her
 
 **Recommended:** <which, why, and what would reverse it>
 
+## Architecture and methods
+
+What fits this kind of work, by name. The owner can pick several that go well together.
+
+| Question | Two or three that fit, and the plain way | Gives, costs, rules out | Goes well with | Chosen |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+**Recommended:** <which, why, and what would change it>
+
 ## Running it
 
 <What it's built with and where it runs. What that costs each month, and who looks after it. What has to be in it on the first day, and when the old way stops>
@@ -44898,6 +44957,7 @@ Only what the owner has said yes to, in their own words. "You decide" stands her
 ## Done when
 
 - [ ] The owner has signed off a named version of the HLD, and each SDD. With no HLD yet, they agree to the lines under "Agreed": <version, date>
+- [ ] The design names its architecture and its methods, each with the owner's yes and the reason
 - [ ] The owner has decided which parts get an SDD
 - [ ] The design patch is written: the whole, and a file for each part that the first pieces touch
 - [ ] The owner has signed off each file in it, and their tops say so: <names, date>
