@@ -18,7 +18,7 @@ Steps
 6. Look at the ticket again before you hand the patch on. An answer can come in while you write.
 
 How small a patch can be
-- Use the form (`component_patch_contracts.md`), and leave out every section in which nothing changes. A whole one, from a shop:
+- Use the form (`component_patch_contracts.md`). The sections in which nothing changes can share a line. A whole one, from a shop:
 
 ```text
 component_patch_stock.md, from commit 4f2c1a9
@@ -36,6 +36,7 @@ Failure modes
 Validation
   new:    `test_two_buy_the_last_one`, two at once on the real storage.
 Same line elsewhere: Orders, Inputs. "Stock reads the count first" goes.
+No change: interface, dependencies and order. Open questions: none.
 ```
 
 - Line numbers, indexes and the graph are brought up to date without a patch. New instructions for a language model take one, because they change what the code does (`cache/language_models/a_language_model_inside.md`).
@@ -43,7 +44,7 @@ Same line elsewhere: Orders, Inputs. "Stock reads the count first" goes.
 
 Write down
 - The docs patch in `system_docs/patches/active/<id>/`, and its folder on the ticket. The id is the ticket's number and a few words, such as `4_two_orders_at_the_same_moment`. When the design patch of this piece stands in another folder, name that one at the top. When it stands in this one, it's the architect's.
-- Its files: `component_patch_<part>.md` for each part. `architecture_patch.md` only when `src_architecture` will have to say something else, such as a boundary that moves, or a program, a job, an outside service or a way in that comes or goes, and `code_description_patch_<part>.md` only when the flow is hard to follow.
+- Its files: `component_patch_<part>.md` for each part. `architecture_patch.md` with what `src_architecture` will have to say differently, such as a boundary that moves, or a program, a job, an outside service or a way in that comes or goes. When that is nothing, one line in it says so. And `code_description_patch_<part>.md` only when the flow is hard to follow.
 
 Stop when
 - The plan is too vague to say what will be true. Or when your patch and the design don't fit together, which is a pushback.

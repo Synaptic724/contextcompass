@@ -23,7 +23,8 @@ Use it when
 - **Every role in `team.required_roles` is running.** A role is running when an agent has checked in under it, or under a role that is built on it, within the last day, and answers messages. Code that only tries something out, and is thrown away, doesn't have to wait for that. Neither does an incident.
 - **Tickets are GitHub Issues, and messages are Claude Code's own.** The config has to say `github_issues` and `claude_internal_communication`. An agent that finds another value there stops and says so.
 - **If a role is missing, stop and say which.** The project manager asks the owner whether it may start one. If the project manager is the one missing, tell the owner. It's missing when the next look that its comment names is long past.
-- **The owner certifies each new agent in its own session.** Their yes on the decision ticket only allows it to be started. When a new agent has done its reading, it says its name and its role, and asks the owner itself, once: "I'm dev_1, and I build what you agree on. I've read the rules for this project. May I start? Before something goes live or costs money, I ask again." This question doesn't wait behind others that are open. A plain yes is enough. Only there can it be sure whose yes it is. Until then, it writes to nobody, and whoever has written to it waits. When the app starts a new turn meanwhile, it may show the same question again. After a compaction, an agent reads all of it again: first everything from its start, then the documents that its ticket names, and the methods for what it's doing (the last table in `team/several_methods.md`). It keeps its name and its role, and needs no new yes.
+- **The owner certifies each new agent in its own session.** Their yes on the decision ticket only allows it to be started. When a new agent has done its reading, it says what it is there for, and writes out the two lines that certify it, so that the owner only has to send them: "I'm dev_1, and I build what you agree on. I've read the rules for this project. Before something goes live or costs money, I ask again. If I may start, please send me `AGENT_NAME: dev_1` and `CERTIFY: APPROVED`." This question doesn't wait behind others that are open. Only there can it be sure whose yes it is. Until then, it writes to nobody, and whoever has written to it waits. When the app starts a new turn meanwhile, it may show the same question again.
+- **After a compaction,** an agent reads all of it again: first everything from its start, then the documents that its ticket names, and the methods for what it's doing (the last table in `team/several_methods.md`).
 
 ## Rules for every loop
 
@@ -57,7 +58,7 @@ Use it when
 
 ## Tickets
 
-Every kind has a template in `templates/issues/`, in place of the epic, story and task forms. If the project has its own copies in `.github/ISSUE_TEMPLATE/`, use those. Open a form only to open a ticket. One that you get has it already.
+The team's kinds of tickets have their templates in `templates/issues/`. If the project has its own copies in `.github/ISSUE_TEMPLATE/`, use those. Open a form only to open a ticket. One that you get has it already.
 
 | Role | Templates |
 | --- | --- |
@@ -75,32 +76,21 @@ Every kind has a template in `templates/issues/`, in place of the epic, story an
 
 A ticket closes when its last box is ticked, or when the owner drops it. Then the reason goes at the top. Whoever closes one tells the project manager, and names what is left over. A question that is still open moves to the ticket that it touches next. When there is none, the project manager takes it. Only a service ticket stays open, for as long as people use the software. In between, nobody holds it.
 
-## What this page replaces
+## How the team shares the work
 
-The general rules hold here too. When your role is from `user_defined/`, its rules win over this page, and so do the project's own in `special_instructions/`. When something still isn't clear, ask the owner.
+- **Questions:** Ask the role that settles it. What only the owner can answer goes to one of two. The architect asks them about the design, in its own chat: what was promised, what somebody sees, which of two ways. The project manager asks about dates, order, money and people. The question and the answer stand on the ticket. A new dependency, or a sweep through many files, still needs the owner's yes.
+- **New work:** The project manager opens it. Every role opens its own kinds of tickets, such as a pushback.
+- **The docs about the code:** The design engineer updates them, from the ticket.
+- **Messages:** The owner has authorized the whole team to write to each other. Nobody can approve something for the owner.
 
-| The rule | Where it stands | With the team on |
-| --- | --- | --- |
-| A new agent asks which role to take, and waits for `AGENT_NAME` and `CERTIFY: APPROVED`. The same again after every compaction | `AGENTS.MD`, `compaction_requirements.md` | The project manager tells it its name and its role. The owner's one yes certifies it. After a compaction it reads again, posts the attestation, and carries on. Below it comes a sentence for the owner: what you go on with, and that they have nothing to do. When a question to them is still open, say which one instead |
-| "Ask the user", and "ask the owner" in a skill | In many files | Ask the role that settles it. What only the owner can answer goes to one of two. The architect asks them about the design, in its own chat: what was promised, what somebody sees, which of two ways. The project manager asks about dates, order, money and people. The question and the answer stand on the ticket. A new dependency, or a sweep through many files, still needs the owner's yes |
-| Epics, stories and tasks, with a contract, status fields, `## Route`, `## Notes` and a completion summary | `ticketing.md`, `workflow.md`, `issues_backend.md` | The forms above |
-| You find or open a ticket for your work, and close it when you're done | `general/AGENTS.MD`, `start_context_compass_work.md` | The project manager opens the work. Every role opens its own kinds, such as a pushback. A ticket closes when its last box is ticked |
-| Whoever does the work updates the docs | `workflow.md` | The design engineer does, from the ticket |
-| `src_architecture.md` is read again after a compaction | `context_gold.md`, `compaction_requirements.md` | Only the indexes that your role lists |
-| You write only to agents that the owner has authorized | `claude_internal_communication.md` | The owner has authorized the whole team to write to each other. Nobody can approve something for the owner |
-| Only the claim of an agent that has been away for a day may be broken | `issues_backend.md` | The project manager may also break one when it has asked, and had no answer by its next look |
-| Every agent keeps a comment on the Plan Board | `issues_backend.md` | Only the project manager does |
-| Be direct and technical | `AGENTS.MD` | Direct, always. Technical only with an owner who builds software for a living (`talk_with_the_owner.md`) |
-| When the user signals distrust: stop, name the rule, prove what you've read | `AGENTS.MD`, "Compliance Challenge Protocol" | That's for doubts about your reading. "You told me on Monday this was finished" is about the work. Look first. Then say in one sentence what is true now, and in the next what was wrong in the report. Name no rules |
-
-What changes in the rules of `engineer` is in `agent_onboarding/default/engineer/skills/team_developer.md`.
+How a developer works with the other three is in `agent_onboarding/default/engineer/skills/team_developer.md`.
 
 ## Who settles what
 
 | It's about | Who |
 | --- | --- |
 | What the code can really do | Developer |
-| How the inside of a part is built, as long as every line of its entry stays true: helpers, files, their names, the split into functions | Developer, without asking |
+| How the inside of a part is built, as long as every line of its entry stays true: helpers, files, their names, the split into functions | Developer, without asking the architect |
 | What the design says, or meant | Architect. It counts once the owner has signed it off |
 | A gap in the design that only changes how the parts keep a promise | Architect, with the reason, in the design entry |
 | A gap in the design that changes what somebody was promised, or what they see | Owner. The architect asks them |

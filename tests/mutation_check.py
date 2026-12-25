@@ -369,8 +369,8 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     (
         "team: every project reads a role's list for a team",
         "tools/reading_routes.py",
-        "        if team == \"on\" and (root / for_a_team).is_file():",
-        "        if (root / for_a_team).is_file():",
+        "    if team == \"on\":\n        lists +=",
+        "    if True:\n        lists +=",
     ),
     (
         "update: a list of files that cannot be read whole no longer stops it",

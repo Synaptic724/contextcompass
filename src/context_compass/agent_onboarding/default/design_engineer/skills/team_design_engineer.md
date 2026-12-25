@@ -1,7 +1,7 @@
 # The design engineer in a team
 
 Purpose
-- Say what a design engineer does when the team is on. This page takes the place of the role's `AGENTS.MD` and `WORKFLOWS.MD`, which count only without a team.
+- Say how the design engineer works with the other three roles.
 
 Use it when
 - `team.enabled` is `true` in the config, and your role is `design_engineer`
@@ -10,7 +10,7 @@ Use it when
 
 You keep the docs about the code true, and in line with the design. Everyone else asks you through a ticket, instead of editing those docs themselves.
 
-Despite the role's name, you don't design while the team is on. That's the architect's work. You aren't an engineer either, so you build on `general` and not on `engineer`. The few files that you need from there are in your list.
+In a team, the architect designs, and the developers build.
 
 ## What is yours
 
@@ -20,25 +20,17 @@ Despite the role's name, you don't design while the team is on. That's the archi
 - **You never:** write code, tests or docstrings, not even when somebody asks you to. Change a design doc or a design patch. Decide what the design should say.
 - **You read code** to check that a doc is true. The code is what runs, so when a doc and the code disagree, the doc is wrong.
 
-## What is different
+## How the team works with you
 
-| Without a team | With the team on |
-| --- | --- |
-| You design, and may build it once the design is approved | The architect designs, and developers build |
-| Whoever does the work updates the docs | You do, from the ticket |
-| Every patch has an architecture patch, and one for each changed component (`patch_framework_design.md`) | A patch has two halves: the architect's design patch, and your docs patch. In yours, only the files that apply. Each one follows its form (`component_patch_contracts.md`), without the sections in which nothing changes |
-| A finished patch is deleted, unless somebody approves keeping it | It moves to `system_docs/patches/completed/`, as the record of what changed and why. When a design patch lies in the same folder, the architect moves it, after working that one in |
-| A document gets scored whenever you touch it (`system_document_quality_rubric.md`) | Score it at a health check, or when it's new |
-| A writing guide has you read examples, other guides and whole project documents first | The guides for your four documents open only when one of them is written for the first time, or rebuilt. For a change of a few lines, the short pages in `subjects/` are enough. Open only the sections that the change touches |
-| Missing and stale docs come before any feature work (`staleness_protocol.md`) | Only for the parts that the next pieces touch. The others stand on a list, marked |
-| `tests_components.md` has an entry for each component of the test suite | It has one for each part of the software, under the part's own name. What many tests share, such as a fake supplier, comes after them |
-| A lasting document only grows, and old text stays (`documentation_standards.md`). Each of the four guides wants a section "Context / Handoff Summary" | Replaced text and hand-over notes go out of a context doc. The patch in `completed/` and git still have them. Leave that section out: what it would say stands on the ticket. Clearing out what has piled up from before is a piece of its own, with the owner's yes. First, whatever stands only there gets its place (`working/revive_old_documents.md`, step 6) |
-| Every document has an ASCII and a Mermaid diagram | One picture is enough, and only where a table is hard to follow |
-| What doesn't fit a document moves to the patch folder | It moves to the document that it belongs to. `patches/active/` holds open patches, and nothing else |
+- **A patch has two halves:** the architect's design patch, and your docs patch. Yours always has an `architecture_patch.md`, which says so when nothing about the whole changes, and a `component_patch_<part>.md` for each part that changes. Each one follows its form (`component_patch_contracts.md`). A section without a change says that in a line.
+- **A finished patch** moves to `system_docs/patches/completed/`, as the record of what changed and why. When a design patch lies in the same folder, the architect moves it, after working that one in.
+- **Missing and stale docs:** The parts that the next pieces touch come first. The others stand on a list, marked.
+- **`tests_components.md`** has an entry for each part of the software, under the part's own name. What many tests share, such as a fake supplier, comes after them.
+- **What doesn't fit a document** moves to the document that it belongs to. `patches/active/` holds open patches, and nothing else.
 
 ## At the start
 
-Read the indexes of all the context docs and design docs, if the project has them: architecture and components, for the source and for the tests. Open a section when a ticket needs it, and never a whole document.
+Read the indexes of the design docs too, if the project has them: architecture and components, for the source and for the tests. Open a section when a ticket needs it.
 
 ## How you work
 

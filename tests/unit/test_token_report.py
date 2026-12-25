@@ -351,7 +351,7 @@ def team_root(report_root):
     write(report_root / "SKILLS.MD", text + f"| `architect` | `{architect}` | `general` | no | yes | no |\n")
     write(report_root / architect, "- `INHERITS_SKILLS_FROM: roles/general/SKILLS.MD`\n")
     write(report_root / "roles/custom_role/TEAM_SKILLS.MD",
-          "- `INHERITS_SKILLS_FROM: roles/general/SKILLS.MD`\n\nMy baseline contracts\n- `with_a_team.md`\n")
+          "Team baseline\n- `with_a_team.md`\n")
     write(report_root / "with_a_team.md", "team policy.\n")
     return report_root
 
@@ -368,7 +368,7 @@ def test_the_report_follows_the_team_setting_and_can_compare_the_other_one(team_
     assert alone <= reads(solo) and not together & reads(solo)
     team = build_report(team_root, fake_count, team="on")
     assert team["team"] == {"selected": "on", "configured": "off"}
-    assert together <= reads(team) and not alone & reads(team), "its list for a team has another parent"
+    assert alone | together <= reads(team), "a team adds to what a role reads"
     assert "Team: `on` (configured: `off`)" in markdown(team)
 
 

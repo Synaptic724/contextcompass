@@ -91,8 +91,8 @@ A claim is the write lock for a ticket.
    and none grants the body.
 4. Release before a handoff. Closing the issue releases every claim on it.
    With a team on, whoever opens a ticket for somebody else needs no claim: the first
-   line names that agent from the start. Cards and the promotion stamp aren't used
-   either. What the next agent needs stands in the parts of the ticket.
+   line names that agent from the start. What the next agent needs stands in the
+   parts of the ticket.
    When a closed ticket turns out to say something wrong, claim it, correct that
    sentence with your name and the day, and release it.
 5. Post `break` against a claim, with the reason, only when its holder is
@@ -139,8 +139,9 @@ text stays as it is. You keep one comment on each board and edit it in place:
   Findings, decisions and blockers belong on the ticket.
 - When an agent has left for good, delete its comments on the owner's word.
 - With a team on, your role stands after your name, as in
-  `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. Only the project
-  manager keeps a comment on the Plan Board. The forms are in `templates/boards/`.
+  `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. On the Plan Board,
+  the project manager's comment holds the order for everybody. The forms are in
+  `templates/boards/`.
   When you hand a ticket on, take it off your line. It comes back with your next turn,
   and with the time at which that one started.
 

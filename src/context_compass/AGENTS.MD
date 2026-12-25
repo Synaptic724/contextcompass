@@ -231,9 +231,6 @@ After any context compaction or handoff, apply the bootstrap before these recove
 - Complete the Project Instructions Bootstrap immediately after `AGENTS.MD`:
   re-read and resolve `context_compass/special_instructions/` before applying
   anything below.
-- Look at `team.enabled` in the config. With a team on, read
-  `agent_onboarding/default/general/TEAM_SKILLS.MD` now. It says which of the files
-  below you still read.
 - Re-read `agent_onboarding/default/general/skills/execution_contract.md` in
   full, applying resolved project replacements/waivers within their stated scope.
 - Read `config/context_compass_config.yaml` and resolve the ticket backend with
@@ -288,9 +285,6 @@ Before any tooling, edits, or execution:
 - Complete the Project Instructions Bootstrap immediately after `AGENTS.MD`:
   read and resolve `context_compass/special_instructions/` before applying
   anything below.
-- Look at `team.enabled` in the config. With a team on, read
-  `agent_onboarding/default/general/TEAM_SKILLS.MD` now. It says which of the files
-  below you still read.
 - Read `agent_onboarding/default/general/skills/execution_contract.md` in full,
   applying resolved project replacements/waivers within their stated scope.
 - Do not perform duplicate end-of-onboarding rereads of `AGENTS.MD` or
@@ -332,8 +326,9 @@ Before any tooling, edits, or execution:
 - Read the selected role `SKILLS.MD` and all inherited parent `SKILLS.MD`
   files in parent-first order, walking each file's `INHERITS_SKILLS_FROM`
   header.
-  With a team on, `TEAM_SKILLS.MD` in a role's folder takes the place of its
-  `SKILLS.MD` when there is one.
+  With a team on (`team.enabled: true`), read
+  `agent_onboarding/default/general/TEAM_SKILLS.MD` after them. It names what your role
+  reads for working in a team.
 - Treat every path in every section a resolved `SKILLS.MD` marks as **baseline**
   as required unless an applicable project override changes that requirement.
   Sections marked `Local backend baseline` or `GitHub Codex plugin baseline`
@@ -408,9 +403,8 @@ Certification gating (default unless explicitly overridden):
 - If certification remains required and is missing, stop and request it before
   non-onboarding edits or tool use. A waiver does not waive other unmet requirements.
 - **With a team** (`team.enabled: true` in the config),
-  `agent_onboarding/default/general/skills/team/team_rules.md` applies too. It names
-  the rules that it replaces, in this file, in `general` and in `engineer`, and it
-  wins there. Project rules from the bootstrap still come first.
+  `agent_onboarding/default/general/skills/team/team_rules.md` says how the
+  roles work together.
 - **First actions after effective onboarding authorization, in order:**
   1. Write your check-in row on `mailbox_board.md` using the supplied `AGENT_NAME`.
      Update only your check-in row in that same check-in pass, following

@@ -19,8 +19,6 @@ Re-entry ritual (required)
        whenever a question needs them.
      - DO NOT force-read `system_docs/*` as a box-check, and equally do not skip
        a read because nobody asked. Read what the question needs; stop there.
-     - With a team on, re-read the indexes that your role lists instead of
-       `src_architecture.md`.
 
 Behavior
 - Update "Context / Handoff Summary" and `## Notes` in active tickets as you learn things.

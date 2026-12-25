@@ -87,11 +87,10 @@ not only the question to the user; they do not create unregistered roles.
    subject to any project role-prompt replacement resolved in the Project
    Instructions Bootstrap (`context_compass/AGENTS.MD`).
 3. Resolve the selected role to its `SKILLS.MD` path from the table.
-   With a team on (`team.enabled: true`), `TEAM_SKILLS.MD` in the same folder takes its
-   place when there is one, for every role in the chain. Its own
-   `INHERITS_SKILLS_FROM` says who comes before it.
 4. Read that `SKILLS.MD`, then walk `INHERITS_SKILLS_FROM` upward and read the
    whole chain **parent-first**.
+   With a team on (`team.enabled: true`), read `TEAM_SKILLS.MD` of `general` after it, and
+   then the one in your role's folder, or in that of the closest role it is built on.
 5. Treat the resolved chain as the routing manifest:
    - You MUST read every path in every section a `SKILLS.MD` in the chain marks
      as **baseline**. Roles name those sections differently - **Active skills**,

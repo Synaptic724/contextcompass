@@ -365,7 +365,7 @@ once, and tells you what a team gives you and what it costs.
 | role | extends | what it does in a team |
 | --- | --- | --- |
 | `architect` | `general` | works the design out with you, has you sign it off, and checks each plan against it |
-| `design_engineer` | `general` in a team | keeps the documents about the code true; the architect designs |
+| `design_engineer` | `engineer` | keeps the documents about the code true; the architect designs |
 | `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
 | `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
 

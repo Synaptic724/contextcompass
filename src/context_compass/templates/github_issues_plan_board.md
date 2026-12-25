@@ -1,4 +1,4 @@
-What each agent does next, in order. Every agent keeps one comment below and updates it; this text stays as it is. With a team on, only the project manager keeps one, and it holds the order for everybody.
+What each agent does next, in order. Every agent keeps one comment below and updates it; this text stays as it is. With a team on, the project manager's holds the order for everybody.
 
 ```text
 <!-- cc-board: AGENT_NAME -->

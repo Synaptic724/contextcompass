@@ -87,11 +87,11 @@ A patch is a folder with two halves, and each has its own writer. Nobody else to
 | `component_design_patch_<part>.md`, one for each part, with its checks | Architect | `src_components_design.md` and `tests_components_design.md` |
 | `architecture_design_patch.md`, only when something about the whole changes | Architect | `src_architecture_design.md` and `tests_architecture_design.md` |
 | `component_patch_<part>.md`, one for each part | Design engineer | `src_components.md` and `tests_components.md` |
-| `architecture_patch.md`, only when something about the whole changes | Design engineer | `src_architecture.md` and `tests_architecture.md` |
+| `architecture_patch.md`, which says so when nothing about the whole changes | Design engineer | `src_architecture.md` and `tests_architecture.md` |
 
 - **The first two are the design patch, and the last two the docs patch.** The design patch says what must be true, and the docs patch what the code will do. The developer's plan is something else: it says what the developer is going to do.
 - **The folder is called by its ticket:** the number, and a few words, such as `200_refunds`. The design patch gets the number of the design's ticket, and the docs patch that of the piece. Then the docs patch names the design's folder at its top. When both are written on the same ticket, they share one folder.
-- **Both are written before the code,** and hold only what applies. Each file follows its form, without the sections in which nothing changes. It says why, who decided, and what else was considered, in a line each when it's small.
+- **Both are written before the code,** and hold only what applies. Each file follows its form, and a section without a change says that in a line. It says why, who decided, and what else was considered, in a line each when it's small.
 - **A docs patch is needed when the context docs will have to say something else, or something more.** Line numbers, indexes and the graph are brought up to date without one. So is a new test for a promise that is already there. **A design patch is needed when the design will have to.** So a repair of a defect needs none.
 - **When the code lands,** the design engineer merges the docs patch into the context docs, corrected to what was really built. Once the developer has confirmed them, the architect works the design patch in. When nothing in a folder waits any more, whoever was last moves it to `completed/`, as the record of what changed and why.
 - **When several pieces build one design,** its folder stays in `active/` until the last one is built. After each piece, the architect works in what is there now, and the top of the file says which lines that is.
