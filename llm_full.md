@@ -886,7 +886,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 3.2.0 |
+| package_version | 3.2.1 |
 | files | 1234 |
 
 ## Lane policy
@@ -1510,9 +1510,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/subjects/work_in_the_background.md` | PACKAGE | `1637d8badca7768ec5dc8ca273534fa5a8b0b1d1350634c70a119c1307c61c92` |
 | `agent_onboarding/default/engineer/skills/system_document_build.md` | PACKAGE | `b53ca5318f8d695929014ce745e7ff3ffd343a0fda2c23a7354fa87a14220c1e` |
 | `agent_onboarding/default/engineer/skills/system_orientation.md` | PACKAGE | `6791c2395ed9764a735bb51b403d2f0d15d13bfd195fa4f5c648d56b3c3c935a` |
-| `agent_onboarding/default/engineer/skills/team_developer.md` | PACKAGE | `3e9ed81854263e56a3c2240caaefb51e51e0857c3eb10da90f2782a88b8f03d5` |
+| `agent_onboarding/default/engineer/skills/team_developer.md` | PACKAGE | `6978e5e2f62f91c12a1aa34a95194a95e1d1ef6b6893ed68b869fc8a879ec897` |
 | `agent_onboarding/default/engineer/skills/technical_expertise.md` | PACKAGE | `07f2979c10673b405581017aab541790153b66424a3e75ea0a841a5f832b9adf` |
-| `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `c07c2ecb962d2395527b3946c1bdc669610f6e7535eafa3befcae9d2f2472758` |
+| `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `492040a29ef1eb41c3e86a95e304d22d95390de88dcd219d7c00a4480bc7f1bf` |
 | `agent_onboarding/default/engineer/skills/working/hand_over_a_change.md` | PACKAGE | `b7d14827308ce0eab9b4d1dd88dc5abcd7bc504c9e09131f5156fac24ce11a33` |
 | `agent_onboarding/default/engineer/skills/working/let_somebody_try_it.md` | PACKAGE | `d07391cc2f670ca019a387111355f49c43743467dbc7497e8d550062b6929c4f` |
 | `agent_onboarding/default/engineer/skills/working/plan_against_the_design.md` | PACKAGE | `770054826adfcf75a3b4c2f2c5eb9ad786425578f0867370a110cb6f54f012ab` |
@@ -1524,7 +1524,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
 | `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `652de2def7745b18876eacd50c6694d49165812dc94e4983a476ecb61d8e4fa2` |
 | `agent_onboarding/default/general/behavioral_guidelines/agent_lifecycle_and_heartbeat.md` | PACKAGE | `f0f2bfa601181aae1d28faa082a35881703b8f383a1455c93853932dda7e78fd` |
-| `agent_onboarding/default/general/behavioral_guidelines/onboarding_summary.md` | PACKAGE | `e229422eefed4339a16a230e0919f6f6df399f510103f5b561c760c0d7faeac5` |
+| `agent_onboarding/default/general/behavioral_guidelines/onboarding_summary.md` | PACKAGE | `431fd5bf2d700f122e08ce11bdc75f9f34d3acbfa9ad8062b781ecac3ed4735c` |
 | `agent_onboarding/default/general/behavioral_guidelines/README.md` | PACKAGE | `4fc03023bb404a1cc141e818855797aece8c67ddd07ea3324fd042cf0ec71629` |
 | `agent_onboarding/default/general/behavioral_guidelines/work_intake_and_execution.md` | PACKAGE | `84b91a3e414e2c1d528be970604b8a950e16943e4ade7896efac7bca7ff3572b` |
 | `agent_onboarding/default/general/policies/policy_skills.md` | PACKAGE | `8bb02cbf1157ae9ad578fb4f000daf5a24d7276a05d3a945259d838b2e00f4d0` |
@@ -1604,7 +1604,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `fa2395176ba6c69dcc7c7d2ba5182b65bfcd9a6946f7e5ee8423e57c9f845e5e` |
 | `agent_onboarding/default/general/skills/configuration_standards.md` | PACKAGE | `abf610ca6633c14d309fe088dd1e6da793d7a8c8c2afd72b5a66c26a826b1276` |
 | `agent_onboarding/default/general/skills/context_compaction.md` | PACKAGE | `2d1b72abad44a3cbae80a06e61932fdcf3b5d780660b0b943de27106ec683889` |
-| `agent_onboarding/default/general/skills/context_gold.md` | PACKAGE | `1203682dbe6ed0311811b5034e8589a4eb3cf8a71b129ea76984ab89b3f3d0cc` |
+| `agent_onboarding/default/general/skills/context_gold.md` | PACKAGE | `704c7f93e56763bd7a6a76c95a6612a7726f1f28800317806f466a6db1d2699e` |
 | `agent_onboarding/default/general/skills/context_management.md` | PACKAGE | `31358d2607e52b19892970afa7b08cd3835416aa26decc5a377555a2a0f9d0cc` |
 | `agent_onboarding/default/general/skills/context_window_budget.md` | PACKAGE | `d3188124914b8ea1f5d2fb488207ca0720a02e5e61f6f54355a4db4693bf2346` |
 | `agent_onboarding/default/general/skills/execution_contract.md` | PACKAGE | `92b61c0d6c39e3eb49fa89fe972c1774b1f7dbc3ad0e3c6d50ed6a7742e6219a` |
@@ -20282,7 +20282,7 @@ Use it when
 - **The design:** Read the indexes of the design docs too: architecture, components, and `tests_components_design.md`, because the expected results are there. Open a section when you need it.
 - **The docs about the code:** The design engineer writes them. Hand over what changed. The ticket stays open until they are updated and you have confirmed that they are true.
 - **A doc that is out of date:** Report it to the design engineer, with the code that shows it. Go by the code. When the part has no design, the doc may be the only place where the promise stands. Then tell the project manager first, because it can be the code that's wrong.
-- **Patches:** The design engineer writes the docs patch, and the architect the design patch. You read both before you build. Your plan on the ticket names the step and the check for each part of the two patches.
+- **Patches:** The design engineer writes the docs patch, and the architect the design patch. You read both before you build. Your plan on the ticket names the step and the check for each part of the two patches. Their folder stays when your piece closes: the design in it may still wait to be built. Whoever is last moves it to `system_docs/patches/completed/`.
 - **Tests:** Run them on your commit, and write the result on the ticket.
 - **Your next ticket:** The project manager hands you one that is ready. When the cycle is `scrum` or `kanban`, you take the first one that is ready in the project manager's comment on the Plan Board. Without an order there, take the oldest.
 - **The design ticket** has eight parts, which are filled in along the way.
@@ -20535,7 +20535,7 @@ Rules for integration tests:
 AI agents **cannot truthfully confirm** repository-wide coverage levels (including the =95% target) unless the **user** runs the test suite and reports the result.
 
 * Agents must **not** claim coverage numbers.
-* If the user asks whether tests or coverage were run, the only valid answer is **"Not run."**
+* If the user asks whether coverage was run, the only valid answer is **"Not run."**
 
 #### Agent Policy: Prefer Test Density Now; Verify Coverage Later
 
@@ -21498,8 +21498,9 @@ Checklist (short form)
      when it is `github_codex_plugin`; use GitHub Issues for tickets and every
      board when it is `github_issues`.
    - Route from `attention_board.md` and resume from linked ticket notes.
-   - Orient from `system_docs/src_architecture.md` plus the architecture and
-     component indexes, then descend: index -> slice -> the code. Slice
+   - Orient from your role's orientation set, when the role declares one. For
+     `engineer` that is `system_docs/src_architecture.md` plus the architecture and
+     component indexes. Then descend: index -> slice -> the code. Slice
      `src_components.md` and `src_graph.md` through their indexes whenever the
      work needs them - your call, no permission required, and never whole.
    - Keep `attention_board.md` current for routing and ticket notes current for
@@ -22941,7 +22942,8 @@ Re-entry ritual (required)
   1) Re-open `attention_board.md`.
   2) Re-open the active ticket(s) referenced there.
   3) Re-onboard/Onboard per `agent_onboarding/default/general/skills/compaction_requirements.md`.
-  4) Re-read the orientation set: `system_docs/src_architecture.md` plus
+  4) Re-read your role's orientation set, when the role declares one. For
+     `engineer` that is `system_docs/src_architecture.md` plus
      `src_architecture_index.md` and `src_components_index.md`. Compaction is
      when you lose the shape of the system, so this is the wrong place to skimp -
      and it is the narrative plus two maps, not the whole corpus.

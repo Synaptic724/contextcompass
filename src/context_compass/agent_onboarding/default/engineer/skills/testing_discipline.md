@@ -159,7 +159,7 @@ Rules for integration tests:
 AI agents **cannot truthfully confirm** repository-wide coverage levels (including the =95% target) unless the **user** runs the test suite and reports the result.
 
 * Agents must **not** claim coverage numbers.
-* If the user asks whether tests or coverage were run, the only valid answer is **"Not run."**
+* If the user asks whether coverage was run, the only valid answer is **"Not run."**
 
 #### Agent Policy: Prefer Test Density Now; Verify Coverage Later
 

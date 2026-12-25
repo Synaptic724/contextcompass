@@ -28,8 +28,9 @@ Checklist (short form)
      when it is `github_codex_plugin`; use GitHub Issues for tickets and every
      board when it is `github_issues`.
    - Route from `attention_board.md` and resume from linked ticket notes.
-   - Orient from `system_docs/src_architecture.md` plus the architecture and
-     component indexes, then descend: index -> slice -> the code. Slice
+   - Orient from your role's orientation set, when the role declares one. For
+     `engineer` that is `system_docs/src_architecture.md` plus the architecture and
+     component indexes. Then descend: index -> slice -> the code. Slice
      `src_components.md` and `src_graph.md` through their indexes whenever the
      work needs them - your call, no permission required, and never whole.
    - Keep `attention_board.md` current for routing and ticket notes current for
