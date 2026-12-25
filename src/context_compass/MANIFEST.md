@@ -469,7 +469,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/failure/dead_letters.md` | PACKAGE | `84023bfd7d5ed64990a9ea33f61401d43a2b29abea002fd7502b8ec29bfe354c` |
 | `agent_onboarding/default/engineer/skills/cache/failure/endpoints.md` | PACKAGE | `5d2d3d75466bab0fb37e25ae9117f41b978c009fd893dba35cda2b328fb29cd2` |
 | `agent_onboarding/default/engineer/skills/cache/failure/idempotency_keys.md` | PACKAGE | `5f0b6d2661497c0ab20701b3f466d47a3d80eda75f8c663883c13812b56403ae` |
-| `agent_onboarding/default/engineer/skills/cache/failure/INDEX.md` | PACKAGE | `7ff1ea4b0d426adb00345f6e95c7578bfba1d5a0ac72549e798ba38ff1f8c56a` |
+| `agent_onboarding/default/engineer/skills/cache/failure/INDEX.md` | PACKAGE | `29aa2a66442f0154f61819ae5bd933f53f8ca84528e322e32bf1973b125df2a5` |
 | `agent_onboarding/default/engineer/skills/cache/failure/load_shedding.md` | PACKAGE | `004dd995985b71dc0012990ca61d35d89d6b557bda02bb7cb822815843b748b2` |
 | `agent_onboarding/default/engineer/skills/cache/failure/mail_that_arrives.md` | PACKAGE | `8b25112008315133533532c5873b44324c76d3357a77c73bec4f26d7abe621a0` |
 | `agent_onboarding/default/engineer/skills/cache/failure/messages_and_channels.md` | PACKAGE | `331f8d1aa6f0105cc49027993365dcec800cd0cedc1d364001ddac93b72d45b2` |
@@ -482,7 +482,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/failure/timeouts.md` | PACKAGE | `1425d408227774224ac7e20073e1f83ec685f2842ac91ba39901e730e61fcf3c` |
 | `agent_onboarding/default/engineer/skills/cache/failure/transactional_outbox.md` | PACKAGE | `619edaad7aa8adc56c53bd613aa5b60b566933f08b660500d514f4b90efa92d3` |
 | `agent_onboarding/default/engineer/skills/cache/failure/transformation.md` | PACKAGE | `4e80de24399935359df6f46ea2a75a08aeee22d8e0465e7fc9da677803a7544a` |
-| `agent_onboarding/default/engineer/skills/cache/failure/watching_and_changing.md` | PACKAGE | `537f65839504df46dfc4e6a0a00987e492a4d83780e37227e2f31ea57bbff405` |
+| `agent_onboarding/default/engineer/skills/cache/failure/watching_and_changing.md` | PACKAGE | `bda7bcea130f384903f2b8368e3896d054c54527c083f8f6bb915a6d524613c4` |
 | `agent_onboarding/default/engineer/skills/cache/incidents/INDEX.md` | PACKAGE | `cad280a39b24b22d4dabc49d702a000179cfd2a1904983e455f772b56113619b` |
 | `agent_onboarding/default/engineer/skills/cache/incidents/repair_wrong_data.md` | PACKAGE | `b0cc5adacf8031ec677a76c73bc2850a88f5175a89e5981369fc048e1738e0f1` |
 | `agent_onboarding/default/engineer/skills/cache/incidents/security_incident.md` | PACKAGE | `7d0f56732cb825afb8c8b2c36d65759032c89e3ec04a732476d9206fbf338632` |
@@ -544,8 +544,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/principles/information_hiding.md` | PACKAGE | `2a16c43aa9a655b09a874198867225a85fd4e14371dfc73641e699a783410833` |
 | `agent_onboarding/default/engineer/skills/cache/principles/refactoring.md` | PACKAGE | `5cff40eb5ed0b7607aaf6c62dc1b2839086502d28cc45b9d1249ae5e60c3d6fe` |
 | `agent_onboarding/default/engineer/skills/cache/principles/solid.md` | PACKAGE | `5f9556d2f0e456ba10b7dd28742dbc2172ec4be6db9e86e66a5eac460dc52b40` |
-| `agent_onboarding/default/engineer/skills/cache/processing/INDEX.md` | PACKAGE | `a5602785356565eb340773a3c1a3deecfdd2d953cdd6cc38d69ac6c7567f45ca` |
-| `agent_onboarding/default/engineer/skills/cache/processing/pipes_and_filters.md` | PACKAGE | `b98e0a91481127f507b8a41cf417b78a22dfa6d6f4320f44b915d2785288b9c1` |
+| `agent_onboarding/default/engineer/skills/cache/processing/INDEX.md` | PACKAGE | `f51016ea113bf8430f0ae6e643401e0c3194e3b0a5df5a09fed6b7085451e629` |
+| `agent_onboarding/default/engineer/skills/cache/processing/pipes_and_filters.md` | PACKAGE | `9e841df6a443466615e8861f95380a514eb73539d0213fd59ed497b4c1dae196` |
 | `agent_onboarding/default/engineer/skills/cache/promises/a_customers_security_questions.md` | PACKAGE | `633240503ae095a0b4ef6cba90da00ead9a6b2790b7fefeb7b4a297eadf693b9` |
 | `agent_onboarding/default/engineer/skills/cache/promises/INDEX.md` | PACKAGE | `0b2d5252e49fbaa5185cfa7dc842df6955544390a30e89b92cd3b85f8b205405` |
 | `agent_onboarding/default/engineer/skills/cache/risk/attribute_driven.md` | PACKAGE | `89f4b31416a056ed4153bd6fa346a64ccf9c9e4b4d8a994e31ba44b3bea9cad7` |
@@ -835,9 +835,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/access/INDEX.md` | PACKAGE | `013cd79758da726d484a2442eec8368e14f40db2fec398009ae48698eb45fc17` |
 | `agent_onboarding/default/project_manager/skills/cache/access/keys_and_secrets.md` | PACKAGE | `ad49640acaaf5cd87f065bfc2d7b084ce8d45c10ac633004ed5d10d078d782f4` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/agile.md` | PACKAGE | `ba43356acf7287d4e26188b807c9628cc2fd6ead297290fe19b8ed37cc49fdad` |
-| `agent_onboarding/default/project_manager/skills/cache/agile/INDEX.md` | PACKAGE | `80203cd0d59f66be0dac793edfd395668c5e6e4590fe7e118c9275fdad6790c3` |
+| `agent_onboarding/default/project_manager/skills/cache/agile/INDEX.md` | PACKAGE | `d42144ad2198395bda2a2e39097b67b9b074da9be9321aed7fd668f73c479e77` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/kanban.md` | PACKAGE | `57c29ab5c4f91f2c25d438553e8668daf4f7acc2bb90e53ca8ec6630455a7d83` |
-| `agent_onboarding/default/project_manager/skills/cache/agile/scrum.md` | PACKAGE | `384aa4aa173516614cd3a872d073f66881d88ea3f1bdf2bf27f3f2550025772d` |
+| `agent_onboarding/default/project_manager/skills/cache/agile/scrum.md` | PACKAGE | `566dc63e3fbb3d36b93608fdffb5751f16ced7aed91b553806b2a6fa70b5baae` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/shape_up.md` | PACKAGE | `80eb9bfe5f8bd9728f1d69b5ad78d00da9ea334e6ac0be6220c0cfb1a4377d93` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/xp.md` | PACKAGE | `096387981a3eb411750cd91e5365ee8a963082e53294051a9f1910643fb74fe5` |
 | `agent_onboarding/default/project_manager/skills/cache/code/INDEX.md` | PACKAGE | `572c6e9cb09f0cde218b07e1bf08fefcb6095313dc68eb06154a9bf8e94d444a` |
@@ -884,10 +884,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/language_models/change_the_model.md` | PACKAGE | `9efcba984cc1dd4fffb8ce1abeb7c1dbfae9dda2f3b254549ee8bcbbb95bdc5a` |
 | `agent_onboarding/default/project_manager/skills/cache/language_models/INDEX.md` | PACKAGE | `cb91a239b0b37205279e4630e5e250f14b774217f6d62ebb3cc498388ab207ca` |
 | `agent_onboarding/default/project_manager/skills/cache/language_models/test_a_models_answers.md` | PACKAGE | `856dba45888d3f6d5824901c306b98e4531f109312d0448e6c5189ed9f428b5f` |
-| `agent_onboarding/default/project_manager/skills/cache/managing/INDEX.md` | PACKAGE | `e64a0ee495bb31667e74e64c3f1260959af8fd01a90aad9db0ba4b3a4188a80d` |
+| `agent_onboarding/default/project_manager/skills/cache/managing/INDEX.md` | PACKAGE | `e2f975c22b738295ad4dc680eff06836d841b4e3f2550ada23a1c543805808dd` |
 | `agent_onboarding/default/project_manager/skills/cache/managing/pm2.md` | PACKAGE | `b4fd56aff70e2594557fc792b49a1a65e31c057933d06565a7ab558a1784fd19` |
 | `agent_onboarding/default/project_manager/skills/cache/managing/prince2.md` | PACKAGE | `f20a6edf5280689a9cccc24f22e6f78b8155479168ef946a81986b141ecca1c3` |
-| `agent_onboarding/default/project_manager/skills/cache/managing/project_management.md` | PACKAGE | `fc692ebf96af82312e305a376ff437378a06eee88051db09593ea3fa04973022` |
+| `agent_onboarding/default/project_manager/skills/cache/managing/project_management.md` | PACKAGE | `3a9267e03a5c16f7396b30b32878852adac78e891260b68317464ac7e0d42e8f` |
 | `agent_onboarding/default/project_manager/skills/cache/people/behavior_driven.md` | PACKAGE | `ad9e0be4c73fb3b71f91256888500bb425a771c7e27488c096023a73c3473d9e` |
 | `agent_onboarding/default/project_manager/skills/cache/people/INDEX.md` | PACKAGE | `476c3c8493d037c0b467aabb3695e54cc0ac8257d2de6377d06f02c410ebdcc4` |
 | `agent_onboarding/default/project_manager/skills/cache/people/user_centered.md` | PACKAGE | `67e7166b808af9164c28025bcab5152dbf51dfa9b0323a539e29369a09325f4b` |
@@ -918,8 +918,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/risk/risk_driven.md` | PACKAGE | `bf18b6e5f452269572a8ab51018e4925bbf20e13e3a8aa18d3fe7ee25d7fd9cf` |
 | `agent_onboarding/default/project_manager/skills/cache/risk/threat_modelling.md` | PACKAGE | `d5263d9ec4bebea339dbaf6d6e45ef6ec20ba5283ece702afaa59559381bde63` |
 | `agent_onboarding/default/project_manager/skills/cache/risk_first/evolutionary.md` | PACKAGE | `209b7ada19ae2400f3b59006a09d4d2bb4328ea7e41faea117d3d125de15b889` |
-| `agent_onboarding/default/project_manager/skills/cache/risk_first/INDEX.md` | PACKAGE | `3e2ad0461e1bf91453d79bdfc09ddb92d9d48c6d6faaf6c1b2629e027f9d62d9` |
-| `agent_onboarding/default/project_manager/skills/cache/risk_first/iterative_incremental.md` | PACKAGE | `d3dc030f694b7ca13a2cd9716dd1aab3f75852ababf46115da4ec7f823a4faa1` |
+| `agent_onboarding/default/project_manager/skills/cache/risk_first/INDEX.md` | PACKAGE | `70fbe16532023bcc9f74ab1a1d81ea8e6bec59523af5c0d3d19effd53af75696` |
+| `agent_onboarding/default/project_manager/skills/cache/risk_first/iterative_incremental.md` | PACKAGE | `aff908e6cd61a197e324825cca1e99f6ec4063684b34240ee10cef55fe951b4d` |
 | `agent_onboarding/default/project_manager/skills/cache/risk_first/lean_discovery.md` | PACKAGE | `435af11bb86fd94421829298e60c5b4b295c94ce83ef508bc7d9ee15371d27b8` |
 | `agent_onboarding/default/project_manager/skills/cache/risk_first/spiral.md` | PACKAGE | `783097295d85c59ba90044c4a5254c4589cb47a4e625c12ca1a7dfe1752d222c` |
 | `agent_onboarding/default/project_manager/skills/cache/running/agents_outside_a_session.md` | PACKAGE | `20611c32c438d54e7520dd2cc8cecb05f09ac73fd14f80940a106f2beb74ce89` |
@@ -927,8 +927,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/running/bring_people_along.md` | PACKAGE | `ceca465d8524c42611028653f620805de04398c7b71b6ea466afdad3fce46b56` |
 | `agent_onboarding/default/project_manager/skills/cache/running/did_it_help.md` | PACKAGE | `03719d6a7c8910eee546d7b35b10991c9acb3b2cf3db62e302d6a8fe66ad5107` |
 | `agent_onboarding/default/project_manager/skills/cache/running/hand_it_over.md` | PACKAGE | `0fef3bedea08d11508b3ce8b1d818bcde808fd4f11a9ea8bc4c73a00068d90b4` |
-| `agent_onboarding/default/project_manager/skills/cache/running/INDEX.md` | PACKAGE | `9afeaf2d982fb08474398f591068ab87bc283dd580c7c34c710101f2fa95b29c` |
-| `agent_onboarding/default/project_manager/skills/cache/running/itil.md` | PACKAGE | `e52db550c738d17e2852540ba6e67969390eedd9e1deb645ebd5c9f6de3f0736` |
+| `agent_onboarding/default/project_manager/skills/cache/running/INDEX.md` | PACKAGE | `76abc56e112b57a57494b48e833add419d56820296eb520c6cd27a80a8344f31` |
+| `agent_onboarding/default/project_manager/skills/cache/running/itil.md` | PACKAGE | `8973ce25b0b1d8bdd5ef361636d09f28f9510d558f14b359bb67cf00123d906b` |
 | `agent_onboarding/default/project_manager/skills/cache/running/open_for_the_first_time.md` | PACKAGE | `ed97e6fb5a2ebd938a5b3e2dd0996379ca9e05c1055f7670e44912880782a66e` |
 | `agent_onboarding/default/project_manager/skills/cache/running/requests.md` | PACKAGE | `687eea7dd2dd4fb8dc605694e8211c4729eb3909be6727ff04f03437059f5012` |
 | `agent_onboarding/default/project_manager/skills/cache/running/sre.md` | PACKAGE | `fd90906257167e11009c67b35d81b6ce0a42c5243fc60c1527dd68a07b26c45f` |

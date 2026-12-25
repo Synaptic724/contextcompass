@@ -13,10 +13,10 @@ Line numbers are 1-based and inclusive on both ends, matching
 | --- | --- |
 | document | `llm_full.md` |
 | index_version | 1.0.0 |
-| generated_at | 2026-12-25T12:07:11Z |
+| generated_at | 2026-12-25T13:56:15Z |
 | line_count | 53519 |
 | line_ending | lf |
-| content_sha256 | `7742f45ec8afc03d53dce02b16c68007dfc474bf862faecbca6b74dbfde816e4` |
+| content_sha256 | `19ef108e6d1966d2bbbad63553ed47db981b18bf615e760e04606bb3eea367e7` |
 | files | 746 |
 
 Recompute `line_count` and `content_sha256` before slicing. On any

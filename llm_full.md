@@ -1353,7 +1353,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/failure/dead_letters.md` | PACKAGE | `84023bfd7d5ed64990a9ea33f61401d43a2b29abea002fd7502b8ec29bfe354c` |
 | `agent_onboarding/default/engineer/skills/cache/failure/endpoints.md` | PACKAGE | `5d2d3d75466bab0fb37e25ae9117f41b978c009fd893dba35cda2b328fb29cd2` |
 | `agent_onboarding/default/engineer/skills/cache/failure/idempotency_keys.md` | PACKAGE | `5f0b6d2661497c0ab20701b3f466d47a3d80eda75f8c663883c13812b56403ae` |
-| `agent_onboarding/default/engineer/skills/cache/failure/INDEX.md` | PACKAGE | `7ff1ea4b0d426adb00345f6e95c7578bfba1d5a0ac72549e798ba38ff1f8c56a` |
+| `agent_onboarding/default/engineer/skills/cache/failure/INDEX.md` | PACKAGE | `29aa2a66442f0154f61819ae5bd933f53f8ca84528e322e32bf1973b125df2a5` |
 | `agent_onboarding/default/engineer/skills/cache/failure/load_shedding.md` | PACKAGE | `004dd995985b71dc0012990ca61d35d89d6b557bda02bb7cb822815843b748b2` |
 | `agent_onboarding/default/engineer/skills/cache/failure/mail_that_arrives.md` | PACKAGE | `8b25112008315133533532c5873b44324c76d3357a77c73bec4f26d7abe621a0` |
 | `agent_onboarding/default/engineer/skills/cache/failure/messages_and_channels.md` | PACKAGE | `331f8d1aa6f0105cc49027993365dcec800cd0cedc1d364001ddac93b72d45b2` |
@@ -1366,7 +1366,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/failure/timeouts.md` | PACKAGE | `1425d408227774224ac7e20073e1f83ec685f2842ac91ba39901e730e61fcf3c` |
 | `agent_onboarding/default/engineer/skills/cache/failure/transactional_outbox.md` | PACKAGE | `619edaad7aa8adc56c53bd613aa5b60b566933f08b660500d514f4b90efa92d3` |
 | `agent_onboarding/default/engineer/skills/cache/failure/transformation.md` | PACKAGE | `4e80de24399935359df6f46ea2a75a08aeee22d8e0465e7fc9da677803a7544a` |
-| `agent_onboarding/default/engineer/skills/cache/failure/watching_and_changing.md` | PACKAGE | `537f65839504df46dfc4e6a0a00987e492a4d83780e37227e2f31ea57bbff405` |
+| `agent_onboarding/default/engineer/skills/cache/failure/watching_and_changing.md` | PACKAGE | `bda7bcea130f384903f2b8368e3896d054c54527c083f8f6bb915a6d524613c4` |
 | `agent_onboarding/default/engineer/skills/cache/incidents/INDEX.md` | PACKAGE | `cad280a39b24b22d4dabc49d702a000179cfd2a1904983e455f772b56113619b` |
 | `agent_onboarding/default/engineer/skills/cache/incidents/repair_wrong_data.md` | PACKAGE | `b0cc5adacf8031ec677a76c73bc2850a88f5175a89e5981369fc048e1738e0f1` |
 | `agent_onboarding/default/engineer/skills/cache/incidents/security_incident.md` | PACKAGE | `7d0f56732cb825afb8c8b2c36d65759032c89e3ec04a732476d9206fbf338632` |
@@ -1428,8 +1428,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/principles/information_hiding.md` | PACKAGE | `2a16c43aa9a655b09a874198867225a85fd4e14371dfc73641e699a783410833` |
 | `agent_onboarding/default/engineer/skills/cache/principles/refactoring.md` | PACKAGE | `5cff40eb5ed0b7607aaf6c62dc1b2839086502d28cc45b9d1249ae5e60c3d6fe` |
 | `agent_onboarding/default/engineer/skills/cache/principles/solid.md` | PACKAGE | `5f9556d2f0e456ba10b7dd28742dbc2172ec4be6db9e86e66a5eac460dc52b40` |
-| `agent_onboarding/default/engineer/skills/cache/processing/INDEX.md` | PACKAGE | `a5602785356565eb340773a3c1a3deecfdd2d953cdd6cc38d69ac6c7567f45ca` |
-| `agent_onboarding/default/engineer/skills/cache/processing/pipes_and_filters.md` | PACKAGE | `b98e0a91481127f507b8a41cf417b78a22dfa6d6f4320f44b915d2785288b9c1` |
+| `agent_onboarding/default/engineer/skills/cache/processing/INDEX.md` | PACKAGE | `f51016ea113bf8430f0ae6e643401e0c3194e3b0a5df5a09fed6b7085451e629` |
+| `agent_onboarding/default/engineer/skills/cache/processing/pipes_and_filters.md` | PACKAGE | `9e841df6a443466615e8861f95380a514eb73539d0213fd59ed497b4c1dae196` |
 | `agent_onboarding/default/engineer/skills/cache/promises/a_customers_security_questions.md` | PACKAGE | `633240503ae095a0b4ef6cba90da00ead9a6b2790b7fefeb7b4a297eadf693b9` |
 | `agent_onboarding/default/engineer/skills/cache/promises/INDEX.md` | PACKAGE | `0b2d5252e49fbaa5185cfa7dc842df6955544390a30e89b92cd3b85f8b205405` |
 | `agent_onboarding/default/engineer/skills/cache/risk/attribute_driven.md` | PACKAGE | `89f4b31416a056ed4153bd6fa346a64ccf9c9e4b4d8a994e31ba44b3bea9cad7` |
@@ -1719,9 +1719,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/access/INDEX.md` | PACKAGE | `013cd79758da726d484a2442eec8368e14f40db2fec398009ae48698eb45fc17` |
 | `agent_onboarding/default/project_manager/skills/cache/access/keys_and_secrets.md` | PACKAGE | `ad49640acaaf5cd87f065bfc2d7b084ce8d45c10ac633004ed5d10d078d782f4` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/agile.md` | PACKAGE | `ba43356acf7287d4e26188b807c9628cc2fd6ead297290fe19b8ed37cc49fdad` |
-| `agent_onboarding/default/project_manager/skills/cache/agile/INDEX.md` | PACKAGE | `80203cd0d59f66be0dac793edfd395668c5e6e4590fe7e118c9275fdad6790c3` |
+| `agent_onboarding/default/project_manager/skills/cache/agile/INDEX.md` | PACKAGE | `d42144ad2198395bda2a2e39097b67b9b074da9be9321aed7fd668f73c479e77` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/kanban.md` | PACKAGE | `57c29ab5c4f91f2c25d438553e8668daf4f7acc2bb90e53ca8ec6630455a7d83` |
-| `agent_onboarding/default/project_manager/skills/cache/agile/scrum.md` | PACKAGE | `384aa4aa173516614cd3a872d073f66881d88ea3f1bdf2bf27f3f2550025772d` |
+| `agent_onboarding/default/project_manager/skills/cache/agile/scrum.md` | PACKAGE | `566dc63e3fbb3d36b93608fdffb5751f16ced7aed91b553806b2a6fa70b5baae` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/shape_up.md` | PACKAGE | `80eb9bfe5f8bd9728f1d69b5ad78d00da9ea334e6ac0be6220c0cfb1a4377d93` |
 | `agent_onboarding/default/project_manager/skills/cache/agile/xp.md` | PACKAGE | `096387981a3eb411750cd91e5365ee8a963082e53294051a9f1910643fb74fe5` |
 | `agent_onboarding/default/project_manager/skills/cache/code/INDEX.md` | PACKAGE | `572c6e9cb09f0cde218b07e1bf08fefcb6095313dc68eb06154a9bf8e94d444a` |
@@ -1768,10 +1768,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/language_models/change_the_model.md` | PACKAGE | `9efcba984cc1dd4fffb8ce1abeb7c1dbfae9dda2f3b254549ee8bcbbb95bdc5a` |
 | `agent_onboarding/default/project_manager/skills/cache/language_models/INDEX.md` | PACKAGE | `cb91a239b0b37205279e4630e5e250f14b774217f6d62ebb3cc498388ab207ca` |
 | `agent_onboarding/default/project_manager/skills/cache/language_models/test_a_models_answers.md` | PACKAGE | `856dba45888d3f6d5824901c306b98e4531f109312d0448e6c5189ed9f428b5f` |
-| `agent_onboarding/default/project_manager/skills/cache/managing/INDEX.md` | PACKAGE | `e64a0ee495bb31667e74e64c3f1260959af8fd01a90aad9db0ba4b3a4188a80d` |
+| `agent_onboarding/default/project_manager/skills/cache/managing/INDEX.md` | PACKAGE | `e2f975c22b738295ad4dc680eff06836d841b4e3f2550ada23a1c543805808dd` |
 | `agent_onboarding/default/project_manager/skills/cache/managing/pm2.md` | PACKAGE | `b4fd56aff70e2594557fc792b49a1a65e31c057933d06565a7ab558a1784fd19` |
 | `agent_onboarding/default/project_manager/skills/cache/managing/prince2.md` | PACKAGE | `f20a6edf5280689a9cccc24f22e6f78b8155479168ef946a81986b141ecca1c3` |
-| `agent_onboarding/default/project_manager/skills/cache/managing/project_management.md` | PACKAGE | `fc692ebf96af82312e305a376ff437378a06eee88051db09593ea3fa04973022` |
+| `agent_onboarding/default/project_manager/skills/cache/managing/project_management.md` | PACKAGE | `3a9267e03a5c16f7396b30b32878852adac78e891260b68317464ac7e0d42e8f` |
 | `agent_onboarding/default/project_manager/skills/cache/people/behavior_driven.md` | PACKAGE | `ad9e0be4c73fb3b71f91256888500bb425a771c7e27488c096023a73c3473d9e` |
 | `agent_onboarding/default/project_manager/skills/cache/people/INDEX.md` | PACKAGE | `476c3c8493d037c0b467aabb3695e54cc0ac8257d2de6377d06f02c410ebdcc4` |
 | `agent_onboarding/default/project_manager/skills/cache/people/user_centered.md` | PACKAGE | `67e7166b808af9164c28025bcab5152dbf51dfa9b0323a539e29369a09325f4b` |
@@ -1802,8 +1802,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/risk/risk_driven.md` | PACKAGE | `bf18b6e5f452269572a8ab51018e4925bbf20e13e3a8aa18d3fe7ee25d7fd9cf` |
 | `agent_onboarding/default/project_manager/skills/cache/risk/threat_modelling.md` | PACKAGE | `d5263d9ec4bebea339dbaf6d6e45ef6ec20ba5283ece702afaa59559381bde63` |
 | `agent_onboarding/default/project_manager/skills/cache/risk_first/evolutionary.md` | PACKAGE | `209b7ada19ae2400f3b59006a09d4d2bb4328ea7e41faea117d3d125de15b889` |
-| `agent_onboarding/default/project_manager/skills/cache/risk_first/INDEX.md` | PACKAGE | `3e2ad0461e1bf91453d79bdfc09ddb92d9d48c6d6faaf6c1b2629e027f9d62d9` |
-| `agent_onboarding/default/project_manager/skills/cache/risk_first/iterative_incremental.md` | PACKAGE | `d3dc030f694b7ca13a2cd9716dd1aab3f75852ababf46115da4ec7f823a4faa1` |
+| `agent_onboarding/default/project_manager/skills/cache/risk_first/INDEX.md` | PACKAGE | `70fbe16532023bcc9f74ab1a1d81ea8e6bec59523af5c0d3d19effd53af75696` |
+| `agent_onboarding/default/project_manager/skills/cache/risk_first/iterative_incremental.md` | PACKAGE | `aff908e6cd61a197e324825cca1e99f6ec4063684b34240ee10cef55fe951b4d` |
 | `agent_onboarding/default/project_manager/skills/cache/risk_first/lean_discovery.md` | PACKAGE | `435af11bb86fd94421829298e60c5b4b295c94ce83ef508bc7d9ee15371d27b8` |
 | `agent_onboarding/default/project_manager/skills/cache/risk_first/spiral.md` | PACKAGE | `783097295d85c59ba90044c4a5254c4589cb47a4e625c12ca1a7dfe1752d222c` |
 | `agent_onboarding/default/project_manager/skills/cache/running/agents_outside_a_session.md` | PACKAGE | `20611c32c438d54e7520dd2cc8cecb05f09ac73fd14f80940a106f2beb74ce89` |
@@ -1811,8 +1811,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/cache/running/bring_people_along.md` | PACKAGE | `ceca465d8524c42611028653f620805de04398c7b71b6ea466afdad3fce46b56` |
 | `agent_onboarding/default/project_manager/skills/cache/running/did_it_help.md` | PACKAGE | `03719d6a7c8910eee546d7b35b10991c9acb3b2cf3db62e302d6a8fe66ad5107` |
 | `agent_onboarding/default/project_manager/skills/cache/running/hand_it_over.md` | PACKAGE | `0fef3bedea08d11508b3ce8b1d818bcde808fd4f11a9ea8bc4c73a00068d90b4` |
-| `agent_onboarding/default/project_manager/skills/cache/running/INDEX.md` | PACKAGE | `9afeaf2d982fb08474398f591068ab87bc283dd580c7c34c710101f2fa95b29c` |
-| `agent_onboarding/default/project_manager/skills/cache/running/itil.md` | PACKAGE | `e52db550c738d17e2852540ba6e67969390eedd9e1deb645ebd5c9f6de3f0736` |
+| `agent_onboarding/default/project_manager/skills/cache/running/INDEX.md` | PACKAGE | `76abc56e112b57a57494b48e833add419d56820296eb520c6cd27a80a8344f31` |
+| `agent_onboarding/default/project_manager/skills/cache/running/itil.md` | PACKAGE | `8973ce25b0b1d8bdd5ef361636d09f28f9510d558f14b359bb67cf00123d906b` |
 | `agent_onboarding/default/project_manager/skills/cache/running/open_for_the_first_time.md` | PACKAGE | `ed97e6fb5a2ebd938a5b3e2dd0996379ca9e05c1055f7670e44912880782a66e` |
 | `agent_onboarding/default/project_manager/skills/cache/running/requests.md` | PACKAGE | `687eea7dd2dd4fb8dc605694e8211c4729eb3909be6727ff04f03437059f5012` |
 | `agent_onboarding/default/project_manager/skills/cache/running/sre.md` | PACKAGE | `fd90906257167e11009c67b35d81b6ce0a42c5243fc60c1527dd68a07b26c45f` |
@@ -15457,7 +15457,7 @@ For the developer. Open one of these, not all of them.
 - `transformation.md` (4,780 tokens): Message transformation: coding version
   - Keep other systems' formats at the edge, and send each message with only the data that its receiver needs.
   - Open it when: Another system's field names, codes or formats are about to enter your code; or a message needs data that its sender doesn't have; or a message would carry protected data, or more than its receiver needs; or the same information arrives in several formats.
-- `watching_and_changing.md` (4,486 tokens): Watching and changing a messaging design: coding version
+- `watching_and_changing.md` (4,492 tokens): Watching and changing a messaging design: coding version
   - See what a running flow does, prove that it works from end to end, and change it without breaking the messages that are on their way.
   - Open it when: Work crosses several channels, and nobody can say where a message is; or you add or change a field in a message that is already in use; or you add a subscriber, an outside system or a flow with several steps, or you remove a channel; or you build the alert for a flow.
 
@@ -15803,7 +15803,7 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `pipes_and_filters.md` (11,694 tokens): Pipes and filters: coding version
+- `pipes_and_filters.md` (11,697 tokens): Pipes and filters: coding version
   - Build a job as filters that share nothing but the records they pass, so that no item vanishes, goes out twice or waits unseen.
   - Open it when: You add, move, merge or replace a step in an import, an export, a message flow or a send job; or you put a queue between two steps, run a step in copies, or change the format of a record; or an item vanished or went out twice, or one bad row stopped the whole job.
 
@@ -31282,7 +31282,7 @@ When something is open that the plain way doesn't settle.
 - `kanban.md` (11,760 tokens): Kanban: planning version
   - Helps you bring started work to a real finish, by starting only what the team can also check.
   - Open it when: Separate requests keep arriving, and finished drafts wait for someone to check them; or `dev_cycle` names Kanban, or the owner asks for it by name; or nobody can say what is open, how long it has been open, or why it stopped; or urgent work keeps pushing planned work aside; or another cycle leads, and you need a limit on open work inside it.
-- `scrum.md` (10,502 tokens): Scrum: planning version
+- `scrum.md` (10,517 tokens): Scrum: planning version
   - Run Scrum the way it is defined: one goal for each fixed period, and something usable to look at before the period ends.
   - Open it when: `dev_cycle` names Scrum, or the owner asks for Scrum by name; or several pieces have to add up to one result, and nobody can know in advance what users will do with it; or one person with real authority can order the work, and users will come to look at it.
 - `shape_up.md` (10,040 tokens): Shape Up: planning version
@@ -31572,7 +31572,7 @@ When something is open that the plain way doesn't settle.
 - `prince2.md` (12,160 tokens): PRINCE2: planning version
   - Run a project that is committed one stage at a time, delegate inside agreed limits, and bring a forecast outside a limit to the person who can still act on it.
   - Open it when: The project runs on PRINCE2: the owner, a contract or the organization's rules name it; or the owner wants to see evidence before committing the next portion of money; or several teams or suppliers need freedom to deliver, inside limits that somebody agreed; or a forecast is about to pass a limit, and you need to know who has to hear it.
-- `project_management.md` (13,422 tokens): Project management: planning version
+- `project_management.md` (13,425 tokens): Project management: planning version
   - Tie the owner's decisions, the promises to others and the work into one plan, while there is still time to change direction.
   - Open it when: One change crosses promises that no single ticket holds together, such as a supplier, a fixed date, training and new running costs; or the owner asks what it will cost, when it will be ready, and who decides what; or a promise is in danger, and the owner needs a choice while there still is one; or someone else has to take over the result and run it; or you take over a project midway, and its reports contradict each other.
 
@@ -31771,7 +31771,7 @@ When something is open that the plain way doesn't settle.
 - `evolutionary.md` (11,675 tokens): Evolutionary delivery (Evo): planning version
   - Deliver in small steps that each improve a measured result for real people, and let what each step achieved choose the next one.
   - Open it when: Nobody knows which features will move the results that people care about, and those results show in real use within weeks; or `dev_cycle` lists it, or the owner wants steps that are chosen and judged by measured value; or real people can take a small step into their real work every week or two; or someone who may decide has a few hours a week for it; or every task on the plan gets done, and nobody can say whether anything got better.
-- `iterative_incremental.md` (11,990 tokens): Iterative and incremental development: planning version
+- `iterative_incremental.md` (11,993 tokens): Iterative and incremental development: planning version
   - Run the work in short rounds that each end in one joined, tested system, and let what a round teaches change the next one.
   - Open it when: Nobody can know what people need, or whether the design holds, until something real exists; or needs, rules or outside systems will probably change while you build; or someone can try a release in every round and choose what comes next; or all the work can be joined and checked in every round, at a cost that the project can bear; or a project that runs as one long pass keeps finding that its early assumptions were wrong; or the owner asks for iterations or increments.
 - `lean_discovery.md` (9,221 tokens): Lean product discovery: planning version
@@ -31817,7 +31817,7 @@ When something is open that the plain way doesn't settle.
 - `hand_it_over.md` (3,378 tokens): Handing it over: planning version
   - Pass the running of the software to somebody else, duty by duty, until they can do it without the people who built it.
   - Open it when: "From the first of the month, another team runs it. What do they need?"; or a plan ends, its team leaves, and people go on using what it built; or they've had it for two weeks, and they still ask the builders every day.
-- `itil.md` (8,160 tokens): ITIL 4: planning version
+- `itil.md` (8,161 tokens): ITIL 4: planning version
   - Run a live service by ITIL 4 for an owner who wants it, with the tickets and documents that the team already has.
   - Open it when: The owner says "We work by ITIL here", or a contract or their IT department expects its names and records; or you take over a service with ITIL's boards and forms, and nobody can say what they are good for; or `cache/running/which_one_fits_how_much_process.md` has pointed to a few practices from ITIL 4.
 - `open_for_the_first_time.md` (4,543 tokens): Open it for the first time: planning version

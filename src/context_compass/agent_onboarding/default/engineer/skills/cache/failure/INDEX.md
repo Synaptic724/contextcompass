@@ -61,6 +61,6 @@ For the developer. Open one of these, not all of them.
 - `transformation.md` (4,780 tokens): Message transformation: coding version
   - Keep other systems' formats at the edge, and send each message with only the data that its receiver needs.
   - Open it when: Another system's field names, codes or formats are about to enter your code; or a message needs data that its sender doesn't have; or a message would carry protected data, or more than its receiver needs; or the same information arrives in several formats.
-- `watching_and_changing.md` (4,486 tokens): Watching and changing a messaging design: coding version
+- `watching_and_changing.md` (4,492 tokens): Watching and changing a messaging design: coding version
   - See what a running flow does, prove that it works from end to end, and change it without breaking the messages that are on their way.
   - Open it when: Work crosses several channels, and nobody can say where a message is; or you add or change a field in a message that is already in use; or you add a subscriber, an outside system or a flow with several steps, or you remove a channel; or you build the alert for a flow.

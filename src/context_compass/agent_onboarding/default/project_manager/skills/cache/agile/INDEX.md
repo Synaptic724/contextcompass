@@ -24,7 +24,7 @@ When something is open that the plain way doesn't settle.
 - `kanban.md` (11,760 tokens): Kanban: planning version
   - Helps you bring started work to a real finish, by starting only what the team can also check.
   - Open it when: Separate requests keep arriving, and finished drafts wait for someone to check them; or `dev_cycle` names Kanban, or the owner asks for it by name; or nobody can say what is open, how long it has been open, or why it stopped; or urgent work keeps pushing planned work aside; or another cycle leads, and you need a limit on open work inside it.
-- `scrum.md` (10,502 tokens): Scrum: planning version
+- `scrum.md` (10,517 tokens): Scrum: planning version
   - Run Scrum the way it is defined: one goal for each fixed period, and something usable to look at before the period ends.
   - Open it when: `dev_cycle` names Scrum, or the owner asks for Scrum by name; or several pieces have to add up to one result, and nobody can know in advance what users will do with it; or one person with real authority can order the work, and users will come to look at it.
 - `shape_up.md` (10,040 tokens): Shape Up: planning version

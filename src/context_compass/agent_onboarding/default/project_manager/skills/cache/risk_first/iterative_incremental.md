@@ -108,7 +108,7 @@ Do this shortly before it starts, from the newest control list.
 1. **Choose by risk and by value.** The architect and the developers say what is most dangerous. The owner says what is worth the most. You need both, because neither side sees the other half well. If value chooses alone, load and other hidden risks get put off. Risk isn't only technical. In a new product, the biggest one may be whether people can use the screen under pressure.
 2. **When the owner wants something that hangs on an open risk,** say what it waits for, and place it after that risk. The owner still decides when its turn comes.
 3. **Cut the work into slices.** The rules are below.
-4. **Fix the end, and keep time back.** A piece also needs its plan check, its patch, its context docs and someone who tries it. Otherwise building takes all the time.
+4. **Fix the end, and keep time back.** A piece also needs its plan check, its docs patch, its context docs and someone who tries it. Otherwise building takes all the time.
 5. **Write the plan down,** like the one below.
 
 How to cut:

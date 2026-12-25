@@ -12,6 +12,6 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `pipes_and_filters.md` (11,694 tokens): Pipes and filters: coding version
+- `pipes_and_filters.md` (11,697 tokens): Pipes and filters: coding version
   - Build a job as filters that share nothing but the records they pass, so that no item vanishes, goes out twice or waits unseen.
   - Open it when: You add, move, merge or replace a step in an import, an export, a message flow or a send job; or you put a queue between two steps, run a step in copies, or change the format of a record; or an item vanished or went out twice, or one bad row stopped the whole job.
