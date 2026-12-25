@@ -16,6 +16,7 @@ labels: ["cc-design-ticket"]
 <The result, and the lines of the design entries that it changes, or that a repair has to keep, with links>
 
 - **Plan:** <link>
+- **The design patch:** <its folder in `system_docs/patches/active/`, and which of its files and lines this piece builds. Or none: a repair, or no design is asked for>
 - **Needed by:** <the day and why, or nothing>
 - **Without a plan ticket:** <who puts it live, and when. When it's meant to make something better: the number today, and who looks on which day whether it changed>
 - **Cycle:** <its name, or the plain list>
@@ -43,9 +44,9 @@ labels: ["cc-design-ticket"]
 
 <For each part of the plan: it fits · it doesn't · the design doesn't say · there is no design, and none is needed. With the reason>
 
-## 4. The patch
+## 4. The docs patch
 
-<Its id, or "none needed": the context docs stay as they are>
+<Its folder, or "none needed": the context docs stay as they are>
 
 ## 5. Built
 
@@ -57,7 +58,7 @@ labels: ["cc-design-ticket"]
 
 - **What changed, and the commit:**
 - **What moved:**
-- **What came out differently from the plan or the patch:**
+- **What came out differently from the plan or the two patches:**
 - **Anything surprising:**
 - **Still open, or not shown by any test:**
 - **What the reader found:** <only when somebody was named>
@@ -68,8 +69,8 @@ labels: ["cc-design-ticket"]
 
 ## 8. Confirmed
 
-- **A loose word for the next patch:** <the section, the word and the better one. Or nothing>
+- **A loose word for the next docs patch:** <the section, the word and the better one. Or nothing>
 - **What it used:** <for the first three pieces of a plan: how full the window was after the start and after each step, and what was used in all. In the desktop app, an agent can look itself. In a terminal, the owner types `/context` and `/usage`. Otherwise nothing>
 
 - [ ] The developer has read the updated sections, and they are true
-- [ ] The architect has taken "not built yet", or the known difference, off the design entry, if it was there
+- [ ] The architect has worked the design patch in, as far as this piece has built it, or has taken a repaired difference off the entry: <which lines, and what still waits. Or nothing to do>

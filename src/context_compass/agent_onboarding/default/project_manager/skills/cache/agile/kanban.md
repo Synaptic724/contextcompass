@@ -47,7 +47,7 @@ Three practices work together: define and show the workflow, manage the items in
 | Part | What to decide | A starting point for this team |
 | --- | --- | --- |
 | Unit | What travels as one item | One result that can be checked on its own, on one design ticket, with an example of the behavior. Drafts, tests and second opinions about it belong to that ticket |
-| Start and finish | Which events count | Start: a developer takes the ticket to plan it. Finish: the checks pass on the joined version, meaning the change together with everyone's current work, the developer has confirmed the context docs, and the design entry no longer calls it "not built yet". The release is a later event with its own record |
+| Start and finish | Which events count | Start: a developer takes the ticket to plan it. Finish: the checks pass on the joined version, meaning the change together with everyone's current work, the developer has confirmed the context docs, and the architect has worked in what it built of its design patch. The release is a later event with its own record |
 | States | Where an item can be, waiting included | The stages below |
 | Limit | How work in progress (WIP) is kept down. WIP is everything that's started and not finished | One number for the whole workflow, and one for each scarce check |
 | Movement | What lets an item move, who takes it, and what frees its place | The rules below |
@@ -62,15 +62,15 @@ At the top of your comment on the Plan Board stand the cycle, the limit and how 
 | Ready, outside the limit | You | It's eligible, there's room, and a developer takes it |
 | Plan | Developer | The plan is complete enough to check |
 | Plan check: waiting, then checking | Architect | The architect says that the plan fits the design |
-| Patch: waiting, then writing | Design engineer | The patch says what the context docs will say, or none is needed |
+| Docs patch: waiting, then writing | Design engineer | The docs patch says what the context docs will say, or none is needed |
 | Build | Developer | The change is committed and handed over, and its checks pass on the joined version |
 | Docs: waiting, then writing | Design engineer | The context docs say what the code does now |
 | Confirm | Developer | The docs are right. The item is finished, unless the last stage applies |
-| Mark off, when the design entry says "not built yet" or names a known difference | Architect | The mark is off. The item is finished |
+| Work in, when it rests on a design patch or has repaired a known difference | Architect | The design docs say it. The item is finished |
 
 Returned work goes back to Plan, Build or Docs. Then it passes the check again, with fresh evidence.
 
-The limit on a check covers what is being checked right now. What waits in front of it counts in the total. Every item needs the design engineer twice, for the patch and for the docs, so those two share one limit. Nothing new starts when work already waits for the design engineer's place or the architect's. A full place alone doesn't stop a new start, as long as the total has room.
+The limit on a check covers what is being checked right now. What waits in front of it counts in the total. Every item needs the design engineer twice, for the docs patch and for the docs, so those two share one limit. Nothing new starts when work already waits for the design engineer's place or the architect's. A full place alone doesn't stop a new start, as long as the total has room.
 
 **Moving work:**
 

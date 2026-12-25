@@ -39,14 +39,14 @@ The project manager has the same seven in the same words.
 Steps
 1. Sort what is open. First comes what the first piece needs, and any of the six that it touches. For the rest, write down what you assume, who can settle it, and by which piece or day.
 2. For the sign-off, tell three cases out of the design: an ordinary one, one that gets refused, and one that goes wrong. Ask what's wrong with them. Then ask for each of the six that is in it, one by one.
-3. Then say what the yes covers: each document with its version, each entry by its name, and what you've settled yourself since the last one. "That's the HLD, version 2, and the parts Orders and Refunds. Do you sign them off?" When they don't want a line, change it with them, or move it to "Still open", and ask for that entry once more. Until then it stays a draft. The others count.
+3. Then say what the yes covers: the HLD with its version, each file of the patch by its part, and what you've settled yourself since the last one. "That's the HLD, version 2, and the parts Orders and Refunds. Do you sign them off?" When they don't want a line, change it with them, or move it to "Open questions", and ask for that file once more. Until then it stays a draft. The others count.
 4. End with two lines: what is agreed now, and which question comes next. The next day begins with those two lines, and not at the beginning.
 
 What to write in the design
-- At the top of each document and each entry: "signed off", with the day and the ticket that has the yes.
+- At the top of the HLD, and of each file in the patch folder: "signed off", with the day and the ticket that has the yes.
 - With the version: each of the six, in the sentence that they said yes to, with the day.
 - "Left to the architect": the question, what you took, and what it means for them.
-- "Still open" in the entry: what you assume until somebody settles it.
+- Under "Open questions", at the end of `src_architecture_design.md`: what you assume until somebody settles it.
 
 What to look for in a plan
 - It rests on something that is only assumed, and can't be undone once it's built.
@@ -65,7 +65,7 @@ Example
 Done when
 - Each of the six that is in the design has a sentence of its own, and the yes came after a case.
 - Everything else is agreed, left to the architect, or open with a day.
-- Each document and entry that the yes covers was named, and says so at its top.
+- Each file that the yes covers was named, and says so at its top.
 
 Then open
 - `working/hold_the_design_conversation.md` to go on.

@@ -15,7 +15,7 @@ Steps
 2. Ask one question at a time, in the order of the eight steps below. When it's about what they want, such as what comes first, hear them before you recommend. When facts decide, begin with a recommendation, and say why.
 3. Write the answer down straight away, in the owner's words. It goes under "Agreed" only if they said yes. Otherwise it's an idea.
 4. When a question needs a fact about the code, look there first. When it needs knowledge about a method or a style, open that skill.
-5. When the shape is clear, write it down (`working/write_the_hld_or_an_sdd.md`), and try it out on paper (`subjects/test_a_design.md`). Then show the owner what has changed since they last looked, and ask them to sign off that version. With gates, don't ask yet. The design docs come first.
+5. When the shape is clear, write it down (`working/write_the_hld_or_an_sdd.md`), and try it out on paper (`subjects/test_a_design.md`). Then show the owner what has changed since they last looked, and ask them to sign off that version. With gates, don't ask yet. The design patch comes first.
 
 How much it needs
 

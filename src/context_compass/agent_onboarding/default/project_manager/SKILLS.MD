@@ -85,7 +85,7 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/project_manager/skills/working/take_over_a_project.md`
   - Trigger: the team starts in a project that has code already, or tickets from before.
 - `agent_onboarding/default/project_manager/skills/working/turn_a_design_into_tickets.md`
-  - Trigger: the owner has signed off a design, and the entries for the first pieces.
+  - Trigger: the owner has signed off a design, and the design patch for the first pieces.
 - `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md`
   - Trigger: a piece is "nearly done" again, or takes much longer than you expected.
 - `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md`

@@ -39,7 +39,7 @@ How to compare it with the code
 5. **Pick a check that can see the rule,** from the table below. For one change, take the rows that it touches: a new relationship, writer, job, subscription, outside call, status, or read of private data. Ask a developer for the tests.
 6. **Test the check** with a break that you know, in every form, and with one allowed case. A loose search for `orders` also hits `orders_archive`, and comments.
 7. **Keep the line of code behind every result.** Five lines can stand behind one divergence, and fixing one of them leaves it there.
-8. **Read the results.** A convergence can still go through a part's private code. A divergence is a candidate, not a verdict. An absence can come from a gap in the map, or from work that isn't built yet. If the entry says so, or lists a known difference, the project manager plans it.
+8. **Read the results.** A convergence can still go through a part's private code. A divergence is a candidate, not a verdict. An absence can come from a gap in the map. If the entry lists it as a known difference, the project manager plans it. If it was never built, it has no place in the design docs: tell the architect, who moves it into a design patch.
 
 | The rule | Where to look | What that still misses |
 | --- | --- | --- |

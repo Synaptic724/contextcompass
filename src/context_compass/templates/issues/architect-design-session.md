@@ -15,7 +15,8 @@ labels: ["cc-design-session"]
 
 <Everything that they have said about it so far, in their own words, with the day: the wish, the reason, dates, money, who else it touches, and a link to any document. Then what it's for, who uses it, what goes wrong today, what must never happen, what is left out>
 
-**Looked for an earlier design in:** <closed tickets, finished patches, old documents, and what was there>
+**Looked for an earlier design in:** <the design docs, open and finished patches, closed tickets, old documents, and what was there>
+**The design patch:** <its folder in `system_docs/patches/active/`, once there is one>
 
 ## Agreed
 
@@ -57,7 +58,8 @@ Only what the owner has said yes to, in their own words. "You decide" stands her
 
 - [ ] The owner has signed off a named version of the HLD, and each SDD. With no HLD yet, they agree to the lines under "Agreed": <version, date>
 - [ ] The owner has decided which parts get an SDD
-- [ ] The design docs are written, and say what isn't built yet
-- [ ] The owner has signed off each entry, and the two docs about the whole system, and their tops say so: <names, date>
-- [ ] The design engineer has compared them with the code, or there is no code yet
-- [ ] The project manager has the list of what doesn't match: <link, or nothing>, and the ideas that weren't agreed
+- [ ] The design patch is written: the whole, and a file for each part that the first pieces touch
+- [ ] The owner has signed off each file in it, and their tops say so: <names, date>
+- [ ] The design engineer has said which lines the code keeps already, or there is no code yet
+- [ ] Those lines are worked into the design docs. The rest waits in the patch for its pieces
+- [ ] The project manager has the folder, and the ideas that weren't agreed

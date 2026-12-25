@@ -45,6 +45,7 @@ TEAM_PATHS = tuple(_ROLES + name for name in (
     "design_engineer/skills/subjects/", "design_engineer/skills/working/",
     "design_engineer/skills/team_design_engineer.md")) + (
     "templates/boards/", "templates/issues/", "templates/design_docs_template.md", "templates/design_entry_template.md",
+    "templates/architecture_design_patch_template.md", "templates/component_design_patch_template.md",
     "templates/hld_template.md", "templates/live_system_template.md", "templates/sdd_template.md")
 
 

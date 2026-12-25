@@ -243,7 +243,7 @@ They have no version of this skill. Copy their rows onto each design ticket. Cop
 | Owner | Decides about values, levels and the next step, a few hours a week. Listens to users without having to do what each one asks |
 | Architect | Writes goals as values with levels, and constraints as rules with a check. Offers several ideas for a value, not one design. Designs up front what shapes the architecture and what the next step needs. Checks the developer's plan for each step, and can reject it. Someone else checks the architect's own design. Improves the design as the steps go by, because many small changes can make it drift |
 | Developer | Builds small changes that can go out one by one, with a switch for each step. Records the events that the values are measured from. Reports the real cost and every assumption |
-| Design engineer | Writes the measured events and the switches into the patch and the context docs. Without those events, a value can't be read. In the code, looks for four traces: the events, the switches, tests from independent expected results, and changes that are tied to their step |
+| Design engineer | Writes the measured events and the switches into the docs patch and the context docs. Without those events, a value can't be read. In the code, looks for four traces: the events, the switches, tests from independent expected results, and changes that are tied to their step |
 
 ## Watch for
 

@@ -18,7 +18,7 @@ When something is open that the plain way doesn't settle.
 - `information_hiding.md` (11,046 tokens): Information hiding: design version
   - Divide a system so that each likely change stays inside one part, and write down what the other parts may rely on.
   - Open it when: You can name decisions that will change, and more than one part would have to know them; or the parts follow the steps of the work (read, check, save, notify), and every step knows the same data format; or an outside system can fail, change or be replaced; or people argue about a rule, so it will be revised; or several developers or agents will work at the same time; or a rule must hold everywhere, such as "every read of contact details is logged"; or small changes to existing code keep touching the same group of parts.
-- `take_structure_out.md` (4,160 tokens): Take structure out: design version
+- `take_structure_out.md` (4,162 tokens): Take structure out: design version
   - Make a design simpler by taking out a piece that no longer earns its place, without losing what it quietly does.
   - Open it when: Somebody says "there are six layers for one form, make it simpler", or a developer pushes back with "this layer only passes values along"; or an interface has one implementation and no stand-in in any test, or a plug-in point has one plug-in, years after it was built; or every change has to go through a piece, and none gets easier because of it. Or two parts change together every time; or the machinery around a few rules is larger than the rules, and changes more often; or the reason for a structure is gone: a provider was dropped, the heavy reads were solved another way, or nobody asks about the history.
 

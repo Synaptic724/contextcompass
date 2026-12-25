@@ -13,7 +13,7 @@ labels: ["cc-plan"]
 
 ## The design it comes from
 
-<Document and version, and when the owner signed it off>
+<The HLD and its version, the folder of the design patch, and when the owner signed them off>
 
 ## What was promised
 
@@ -39,7 +39,7 @@ labels: ["cc-plan"]
 
 ## The pieces
 
-| Order | Piece, and the result someone can check | Ticket | Needs first | Changes the same rule or files as |
+| Order | Piece, the result someone can check, and the lines of the design patch that it builds | Ticket | Needs first | Changes the same rule or files as |
 | --- | --- | --- | --- | --- |
 | 1 | | | | |
 

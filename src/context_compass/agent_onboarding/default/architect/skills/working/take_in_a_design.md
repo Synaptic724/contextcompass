@@ -24,13 +24,13 @@ Steps
 
 | What they bring | Where it goes |
 | --- | --- |
-| What people get, rules and cases: a PRD, `spec.md`, `requirements.md` | Sections 1 and 2 of the HLD. Then the promises go into the entries, and the cases beside the checks |
+| What people get, rules and cases: a PRD, `spec.md`, `requirements.md` | Sections 1 and 2 of the HLD. Then the promises go into a design patch, and the cases beside its checks |
 | How it's built: `plan.md`, `design.md`, `research.md` | Sections 3 to 6, each choice with its reason. Contracts and tables go into an SDD. Folders and class names stay out |
 | Steps with boxes: `tasks.md` | Nowhere. The project manager cuts the pieces from the entries |
-| Principles: `constitution.md`, steering files | What holds everywhere: `src_architecture_design.md`. A method is a setting, and only the owner changes it |
+| Principles: `constitution.md`, steering files | What holds everywhere: `architecture_design_patch.md`. A method is a setting, and only the owner changes it |
 | "Assumptions", `[ASSUMPTION]`, `NEEDS CLARIFICATION` | Your questions. The tool guessed, or left it open |
 
-9. What you've written from it is a draft, until the owner has signed it off by name. Show them only what they haven't read yet.
+9. What you've written from it is a draft, until the owner has signed it off by name. Show them only what they haven't read yet. After that, what the code does already goes straight into the design docs, and the rest stays a patch until it's built.
 10. Say on the old document, or beside it, when it was taken in, and where the design is now. When somebody goes on using that tool, the owner says which of the two counts.
 
 What the tools do (December 2026; check their documentation)

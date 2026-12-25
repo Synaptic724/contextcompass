@@ -14,7 +14,7 @@ Steps
 5. Write in the schedule when to look, and at what: the open tickets, a piece that starts at a set time, a date that matters, something that is due on a service ticket, the look back once a week while a plan runs (`working/look_back_at_the_week.md`), a docs health check before a release and before a large change, the day on which an agent's work ends, or the end of a long test run. Nothing about where the work stands. See at each look that the entry is still there. One that repeats ends by itself after 30 days.
 
 What goes in which comment
-- Plan Board: In what order are we doing things? What was promised for which day stands at the top, with the cycle and its limit if there is one. Then: Now, Next in line, Waiting for the owner. The last one is only for what stands on no agent's own line, such as your decision tickets.
+- Plan Board: In what order are we doing things? What was promised for which day stands at the top, with the cycle and its limit if there is one. Then: Now, Next in line, Waiting for the owner. The last one is only for what stands on no agent's own line, such as your decision tickets. One exception: every design that waits for its sign-off stands there, with its patch folder, also while the architect asks. So nobody needs a list of drafts.
 - Attention Board: What needs someone right now? Ready to start, Stuck or quiet, Records that disagree. Who is working on what, and which of those tickets wait for the owner, stands in the others' own comments.
 - Their layouts are `templates/boards/plan-board.md` and `templates/boards/attention-board.md`.
 

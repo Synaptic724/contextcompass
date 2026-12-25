@@ -18,8 +18,9 @@
 
 **Waiting for the owner**
 - #<ticket> since <day and time>: <the question, or what they have to do or get, in a few words, and until when it helps>
+- #<ticket> since <day and time>: sign off `<patch folder>`, <which files>. <what waits for it>
 ```
 
-- **Waiting for the owner:** only what stands on no agent's line on the Attention Board. Those are mostly decision tickets, and the tickets of an agent that has left.
+- **Waiting for the owner:** only what stands on no agent's line on the Attention Board. Those are mostly decision tickets, and the tickets of an agent that has left. A design that waits for its sign-off always stands here, with its folder, also while the architect asks.
 - **Leave out** what is closed, and what the owner has parked. Leave out the line on the cycle when there is none.
 - **The ticket is right** when it and this comment disagree.

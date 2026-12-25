@@ -203,7 +203,7 @@ A parcel service has one application and one team. Customers can cancel a pickup
 
 ## Done when
 - Every connection has a style and a reason, and the plain call was considered first.
-- Every promise that changed is in a design entry, and the owner has agreed to it.
+- Every promise that changed is in the design, and the owner has signed it off.
 - Every item for the HLD or the SDD has an answer, or says "none" on purpose.
 - Every fact about a provider is checked, or marked as open.
 

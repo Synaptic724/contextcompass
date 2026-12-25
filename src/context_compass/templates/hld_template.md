@@ -8,12 +8,12 @@
 
 ## For the owner
 
-{{One page, in the owner's words. What is it for, and who gets something out of it? What do they get first? What does it promise, and what will it never do? What does it run on, what does that cost each month, and who looks after it? Is there a day that somebody counts on, or a limit on money? Once there is a plan, its ticket has the days, and this page doesn't repeat them. What is still open? This page is what the owner signs off. The rest says how that is kept.}}
+{{One page, in the owner's words. What is it for, and who gets something out of it? What do they get first? What does it promise, and what will it never do? What does it run on, what does that cost each month, and who looks after it? Is there a day that somebody counts on, or a limit on money? Once there is a plan, its ticket has the days, and this page doesn't repeat them. What does the owner still have to answer? This page is what they sign off. The rest says how that is kept.}}
 
 | Document control | Value |
 | --- | --- |
 | Identity and scope | {{Stable identifier, revision, effective boundary, change or release}} |
-| Status | {{Draft, signed off or superseded. State what is still open.}} |
+| Status | {{Draft, signed off or superseded}} |
 | Prepared and maintained by | {{Authors and the person or role responsible for keeping it current}} |
 | Decision authority | {{Who decides each affected business promise, technical constraint and exception}} |
 | Decision record | {{Decision, date, exact revision, scope, conditions and link. Leave pending if unresolved.}} |
@@ -31,7 +31,7 @@
 
 | Source or requirement | Who relies on it | Observable outcome or constraint | What remains open and who decides |
 | --- | --- | --- | --- |
-| {{Reference at a revision}} | {{User, operator or dependent team}} | {{Success and a meaningful refusal or limit}} | {{Question, evidence needed and owner}} |
+| {{Reference at a revision}} | {{User, operator or dependent team}} | {{Success and a meaningful refusal or limit}} | {{Nothing, or its line under "Open questions" at the end of src_architecture_design.md}} |
 
 ## 2. Architecture drivers
 

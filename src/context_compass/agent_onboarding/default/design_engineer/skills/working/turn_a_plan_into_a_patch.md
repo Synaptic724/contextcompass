@@ -1,19 +1,19 @@
-# Turn a plan into a patch
+# Turn a plan into a docs patch
 
 Purpose
-- Show what the context docs will say after a change, before there is any code. A patch isn't only paperwork: writing it shows the holes in a plan.
+- Show what the context docs will say after a change, before there is any code. What the design will say stands in the architect's design patch. A docs patch isn't only paperwork: writing it shows the holes in a plan.
 
 Use it when
-- The architect has said that the plan fits, or that no design is needed. Also when a pushback, or an answer from the owner, changes an open patch.
+- The architect has said that the plan fits, or that no design is needed. Also when a pushback, or an answer from the owner, changes an open docs patch.
 
 Open first
-- The plan, and the sections of the context docs that it touches. When another open patch touches the same section, start from what that one says, and write down that yours builds on it. When the other one is dropped, lands later or comes out differently, yours has to be corrected.
+- The plan, the design patch that the ticket names, and the sections of the context docs that the plan touches. When another open patch touches the same section, start from what that one says, and write down that yours builds on it. When the other one is dropped, lands later or comes out differently, yours has to be corrected.
 
 Steps
 1. Read the sections as they are today. Part 8 of the part's last ticket can name a loose word that waits for you. The last patch in `completed/` has the ticket's number. When one isn't true now, or leaves out something that the change builds on, put it right first, in a commit of its own. Otherwise the patch mixes a correction with a change. When the part has no entry yet, first write down what the change touches, as the code does it today (`working/write_the_first_docs.md`).
 2. Ask of every statement in those sections: will it still be true afterward? And what is new, that none of them says yet? Search all four documents for the names of what changes, because other parts' entries often say the same thing. If they all stay true and nothing is new, write "none needed" and pass it on.
 3. Quote each one that won't, before and after. Add what is new, what must hold, and what stays the same where a reader would expect a change.
-4. When there is a design entry, quote the sentence in it that allows the change. Say what changes in the tests and checks.
+4. Quote the line of the design that this change builds or that allows it: from the design patch, or from the entry. Say what changes in the tests and checks.
 5. Add why, who decided, and what else was considered, in a line each.
 6. Look at the ticket again before you hand the patch on. An answer can come in while you write.
 
@@ -42,11 +42,11 @@ Same line elsewhere: Orders, Inputs. "Stock reads the count first" goes.
 - When only a part of the plan is held, write the patch for the rest.
 
 Write down
-- The patch in `system_docs/patches/active/<patch_id>/`, and its id on the ticket. The id is the ticket's number and a few words, such as `4_two_orders_at_the_same_moment`.
+- The docs patch in `system_docs/patches/active/<id>/`, and its folder on the ticket. The id is the ticket's number and a few words, such as `4_two_orders_at_the_same_moment`. When the design patch of this piece stands in another folder, name that one at the top. When it stands in this one, it's the architect's.
 - Its files: `component_patch_<part>.md` for each part. `architecture_patch.md` only when `src_architecture` will have to say something else, such as a boundary that moves, or a program, a job, an outside service or a way in that comes or goes, and `code_description_patch_<part>.md` only when the flow is hard to follow.
 
 Stop when
-- The plan is too vague to say what will be true. Or when the patch and the design don't fit together, which is a pushback.
+- The plan is too vague to say what will be true. Or when your patch and the design don't fit together, which is a pushback.
 
 Done when
 - The developer can build from it without asking what changes.

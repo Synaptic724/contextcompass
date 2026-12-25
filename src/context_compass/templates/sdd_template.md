@@ -6,6 +6,8 @@
 
 **Signed off:** {{Not yet: this is a draft. Or the version, the day, and the ticket with the owner's yes. Name each section that came later and is still a draft.}}
 
+**Built:** {{Nothing yet. Or which sections, with the day and the commit of the code. Until all of it is built, this file lies in the folder of its design patch, and what this line doesn't name is only planned. After that, it lies in system_docs/design/.}}
+
 | Document control | Value |
 | --- | --- |
 | Identity | {{Document identifier, revision, software item, applicable release or configuration}} |

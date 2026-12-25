@@ -101,7 +101,7 @@ Uses and entry points go into `src_architecture`, the map and the writers of dat
 
 One finding can be two of these: a shortcut, and the missing operation that led to it. Report both.
 
-What the code never reached is open work, and no finding, when the design entry marks it "not built yet". If the mark is missing, ask the architect for it.
+What was never built is open work, and no finding. It belongs in a design patch, and not in the design docs. When it stands there, tell the architect.
 
 7. **Read for drift.** No check does it for you. Read the code with the design beside it at each milestone, and look for the signs below.
 8. **Write down what you couldn't see.** An empty list of findings needs this most.

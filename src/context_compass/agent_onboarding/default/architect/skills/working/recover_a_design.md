@@ -21,8 +21,9 @@ Steps
 3. Mark every line "recovered". None of it is a design yet.
 4. Where something looks odd, find out what it really does. What reading doesn't show is a try-out. For each line with "never" or "always", have a developer count how many of today's records break it.
 5. Ask the owner about each line: was this meant, or is it an accident? What is it for? For an accident: fix it, or leave it? Start with the lines that the waiting work depends on.
-6. Write the entry (`working/write_a_design_entry.md`) from the lines that were meant. It names no files, classes or lines, because what you've read stays on the ticket. List the accidents as known differences. Add what the waiting ticket wants, marked "not built yet". With the first recovery, also begin `src_architecture_design.md`: every part by its name from the index of the context docs, which data this one owns, and "no entry yet" for the others.
-7. Read "Promises", "What people see" and "Always holds" to the owner, and ask for the sign-off. When you've begun `src_architecture_design.md`, name it in the same question. What they said and what you wrote can be two different rules, and a quick yes doesn't show that. Ask with a case (`subjects/a_yes_that_counts.md`). Until their yes the entry is a draft, and the waiting work can't rest on it.
+6. Write the entry as a design patch (`working/write_a_design_patch.md`), from the lines that were meant. It names no files, classes or lines, because what you've read stays on the ticket. List the accidents as known differences. What the waiting ticket wants beyond that goes into a patch of its own, in that ticket's folder. With the first recovery, also write `architecture_design_patch.md`: every part by its name from the index of the context docs, which data this one owns, and "no entry yet" for the others.
+7. Read "Promises", "What people see" and "Always holds" to the owner, and ask for the sign-off. Name `architecture_design_patch.md` in the same question, when there is one, and so the patch for the waiting ticket. What they said and what you wrote can be two different rules, and a quick yes doesn't show that. Ask with a case (`subjects/a_yes_that_counts.md`). Until their yes these are drafts, and the waiting work can't rest on them.
+8. After the yes, and once the design engineer has compared it, work the entry in (`working/work_in_a_design_patch.md`). Its code is there already, so nothing has to be built first.
 
 When the owner wants it for the whole system
 - What is it for: the next change, a handover or an audit? That says how much it takes.
@@ -32,11 +33,11 @@ When the owner wants it for the whole system
 - Put lines with the same effect together, and ask each group as a case: "Today, a guest who cancels at eleven pays nothing. Do you want that?" First what the waiting work rests on, then money and private data.
 
 Write down
-- The table on the ticket, with the answers in the owner's words, and then the entry. With no HLD yet, that ticket is the record, and the entry points to it.
+- The table on the ticket, with the answers in the owner's words, and then the patch. With no HLD yet, that ticket is the record, and the patch points to it.
 
 Stop when
-- The owner doesn't know either. That line goes under "Still open" in the entry, with what the code does today. A plan that touches it brings the question back. The rest goes on.
+- The owner doesn't know either. That goes under "Open questions" at the end of `src_architecture_design.md`, with what the code does today. A plan that touches it brings the question back. The rest goes on.
 
 Done when
 - Every line has the owner's answer or says "unknown". Nothing is in the design only because the code does it.
-- The owner has signed the entry off, and its top says so.
+- The owner has signed the entry off, and it stands in the design docs.

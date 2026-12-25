@@ -24,7 +24,7 @@ Required baseline skills
 - `agent_onboarding/default/general/skills/team/team_rules.md`
 - `agent_onboarding/default/general/skills/team/documents.md`
 - `agent_onboarding/default/architect/skills/working/hold_the_design_conversation.md`
-- `agent_onboarding/default/architect/skills/working/write_a_design_entry.md`
+- `agent_onboarding/default/architect/skills/working/write_a_design_patch.md`
 - `agent_onboarding/default/architect/skills/working/check_a_plan.md`
 - `agent_onboarding/default/architect/skills/working/answer_a_pushback.md`
 - `agent_onboarding/default/architect/skills/subjects/business_rules_and_words.md`
@@ -80,8 +80,14 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/architect/skills/working/recover_a_design.md`
   - Trigger: a part has no design, and one is asked for before anybody touches it. Or the owner wants one
     for the whole system.
+- `agent_onboarding/default/architect/skills/working/sort_the_design_docs.md`
+  - Trigger: the design docs still hold plans or drafts, as after an upgrade from Context Compass 3.1 or
+    before.
 - `agent_onboarding/default/architect/skills/working/take_in_a_design.md`
   - Trigger: somebody brings a design, a PRD, a specification, an old team's papers, or a `spec.md`.
+- `agent_onboarding/default/architect/skills/working/work_in_a_design_patch.md`
+  - Trigger: a piece that rests on a design patch is confirmed, a signed design has its code already, or the
+    owner has dropped a design.
 - `agent_onboarding/default/architect/skills/working/write_the_hld_or_an_sdd.md`
   - Trigger: the purpose, the goals and the main parts are clear enough to write down.
 - `agent_onboarding/default/architect/skills/subjects/a_yes_that_counts.md`

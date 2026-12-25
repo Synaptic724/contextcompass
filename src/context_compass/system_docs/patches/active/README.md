@@ -23,3 +23,11 @@ Usage
 Notes
 - Patch artifacts are temporary by default.
 - Ticket state remains the canonical execution tracker.
+
+With a team on
+- The design uses this folder too. The architect writes `architecture_design_patch.md`
+  and `component_design_patch_<part>.md`, which go into the design docs once the code is
+  in. The forms are in `templates/`.
+- The design files need the owner's sign-off, and their top says whether they have it.
+  The files for the docs about the code need none.
+- A finished folder moves to `system_docs/patches/completed/`, and isn't deleted.

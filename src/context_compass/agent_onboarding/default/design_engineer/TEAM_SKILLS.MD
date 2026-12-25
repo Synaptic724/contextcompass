@@ -111,14 +111,14 @@ On-demand team skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/working/check_the_docs.md`
   - Trigger: a health check is due.
 - `agent_onboarding/default/design_engineer/skills/working/compare_a_pair.md`
-  - Trigger: a context doc was updated, or the design changed what a part promises.
+  - Trigger: a context doc was updated, or there is a new or changed design patch.
 - `agent_onboarding/default/design_engineer/skills/working/rename_split_or_remove_a_part.md`
   - Trigger: a part gets a new name, is split or joined, or goes, or somebody searched for a word and found
     nothing.
 - `agent_onboarding/default/design_engineer/skills/working/revive_old_documents.md`
   - Trigger: the documents are far behind the code, contradict each other, or are full of old notes.
 - `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md`
-  - Trigger: the architect has said that a plan fits, or an open patch has to change.
+  - Trigger: the architect has said that a plan fits, or an open docs patch has to change.
 - `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md`
   - Trigger: somebody new starts, or can't find where to change something.
 - `agent_onboarding/default/design_engineer/skills/working/write_the_first_docs.md`

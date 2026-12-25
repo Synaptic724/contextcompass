@@ -27,7 +27,7 @@ Use it when
 | --- | --- | --- |
 | An answer that they gave | Whoever has the ticket | Mark the old line as replaced, with the day. Then go through what rested on it. In a design, that's `working/change_a_design.md` of the architect |
 | A piece that is under way | Project manager | Step 5 of `working/replan.md`: what is in the code already, and what has to go from the docs and the design |
-| A change that is built, and not live | Developer | A new commit that takes it back, and never a changed history. Look first at what was built on top of it. The design entry and the context docs go back too |
+| A change that is built, and not live | Developer | A new commit that takes it back, and never a changed history. Look first at what was built on top of it. The context docs and the design docs go back too. What they said before stands in the finished patches |
 | Something that is live | Developer, with the owner's yes to this step | When it has a switch, turn it off. Otherwise find out whether the old version can still read today's data (`cache/practices/release.md`) |
 | Stored data | Developer, with the owner's yes to this step | An old copy loses everything that came after it. Repair the records that are wrong (`cache/incidents/repair_wrong_data.md`) |
 | A mail, a payment, a message | Nobody can take it back | A correction or a refund puts it right. The owner agrees to it first |

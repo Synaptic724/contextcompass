@@ -118,10 +118,26 @@ def test_the_architect_may_read_code_unless_the_config_says_no():
         assert re.search(r"architect_reads_code`[^|]{0,400}missing|missing[^|]{0,200}`true`", said), page
 
 
-def test_every_design_document_has_a_place_for_the_owners_sign_off():
-    for form in ("hld_template.md", "sdd_template.md", "design_entry_template.md"):
+DESIGN_PATCHES = {"architecture_design_patch_template.md": {"src_architecture_design.md"},
+                  "component_design_patch_template.md": {"src_components_design.md", "tests_components_design.md"}}
+
+
+def test_every_design_that_needs_a_yes_has_a_place_for_it():
+    for form in ("hld_template.md", "sdd_template.md", *DESIGN_PATCHES):
         said = (PKG_ROOT / "templates" / form).read_text(encoding="utf-8").lower()
         assert "signed off" in said and "draft" in said, form
+
+
+def test_a_design_that_is_not_built_is_a_patch_and_no_mark_in_the_design_docs():
+    """The four design docs say what is signed off and built. Each patch says where it goes."""
+    for form, targets in DESIGN_PATCHES.items():
+        said = (PKG_ROOT / "templates" / form).read_text(encoding="utf-8")
+        assert not {t for t in targets if t not in said}, form
+    for form in ("design_docs_template.md", "design_entry_template.md"):
+        assert "not built yet" not in (PKG_ROOT / "templates" / form).read_text(encoding="utf-8"), form
+    rule = (PKG_ROOT / DEFAULT / "general/skills/team/documents.md").read_text(encoding="utf-8")
+    assert "`architecture_design_patch.md`" in rule and "`component_design_patch_<part>.md`" in rule
+    assert "patches/active/" in rule and "patches/completed/" in rule
 
 
 def test_a_role_built_on_engineer_follows_its_list_for_a_team():

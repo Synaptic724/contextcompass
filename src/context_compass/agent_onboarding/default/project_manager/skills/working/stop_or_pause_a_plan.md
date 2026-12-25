@@ -14,10 +14,10 @@ Steps
 4. List every contract, account, trial and booked person. What is still owed, what does it cost each month, and by when can it end? Only whoever signed may end it. Give the owner one list: what is still to pay, and what they keep.
 5. Ask each developer for a safe state: what people use works as before, the new way is off, and a change to stored data is finished or taken back. "Stop the plan" isn't a yes to change the live system. That takes its own.
 6. Tell everybody who waits for it or works on it what stops, and what goes on.
-7. Ask the architect to mark in the design what was never built, and what the owner no longer wants. Otherwise somebody builds on it later.
+7. What was never built stands in the design patches and in the HLD. Ask the architect to mark as "dropped" what the owner no longer wants, and to write at the top of the other patches that they're on hold, and until when. Otherwise somebody builds them later.
 8. Write a note that a stranger can start from: what works and in which commit, which questions have an answer now, what prevented the rest, what is off, and what to check again first, such as prices, suppliers and old code.
 9. Stopped: close the open tickets with the reason, and then the plan (`working/close_a_plan.md`). Say what wasn't reached. A tidy end doesn't make it a success.
-10. Paused: put the plan ticket on hold, with the day in its first line. Ask the owner to put the day in their own calendar too, because a schedule in a session ends after 30 days at the latest. On that day, ask again whether it's worth it from here on. The old yes doesn't carry over.
+10. Paused: put the plan ticket on hold, with the day in its first line. Ask the owner to put the day in their own calendar too, because a schedule in a session ends after 30 days at the latest. On that day, ask again whether it's worth it from here on. The old yes to the plan doesn't carry over. A signed design stays signed. When the plan goes on, the architect looks whether something has changed meanwhile, and takes "on hold" off the patches.
 
 Write down
 - On the plan ticket: the decision, each open case with whoever has it, what is still to pay, and the note. Private names stay off it.

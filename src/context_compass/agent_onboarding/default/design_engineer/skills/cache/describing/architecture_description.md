@@ -124,7 +124,7 @@ The deeper level fits the level above when all four of these hold. Check the sam
 | --- | --- | --- |
 | A call in the code that the view doesn't draw | A divergence: a shortcut in the code, or a view that is incomplete | When nobody can say which, the architect decides. Never add the arrow yourself |
 | A drawn call that the code never makes | An absence. Harmless if the view only permits the call. A defect if a promise needs it, such as the call to the access log | If a promise needs it, the code gets fixed, not the design |
-| A part or a service in a view that the code doesn't have | Work that isn't built yet, or a proposal described as if it were accepted | Look for the decision. Without one, the architect takes it out |
+| A part or a service in a view that the code doesn't have | Work that isn't built yet, or a proposal described as if it were accepted | Look for its design patch. When there is none, ask the architect |
 | Two views that can't both be true | An inconsistency. It can make a broken promise look kept | The architect decides which one is intended. Then the other view gets fixed, and the code too if it follows the wrong one |
 | A failure or a race that no view mentions, though a concern needs it | An omission | The architect extends the view, or writes down why the case doesn't matter |
 | Everything agrees, and no test shows it | An unverified claim | Ask for the test. The text stays as it is |

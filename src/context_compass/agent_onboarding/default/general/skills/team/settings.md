@@ -58,7 +58,7 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 
 `part` is the default. **When a part has no design and doesn't need one,** the architect's check is a single line that says so. The context docs and the tests say what has to stay true. With `none`, the design loop only runs when the owner asks for it, and the developer still writes a plan.
 
-**Only what the owner has signed off counts as a design here.** A draft doesn't (`documents.md`, next to this file, under "When a design counts").
+**Only what the owner has signed off counts as a design here.** It doesn't have to be built: until then it's a patch. A draft doesn't count (`documents.md`, next to this file, under "When a design counts").
 
 ## Whether the architect reads code
 

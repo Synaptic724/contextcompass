@@ -26,6 +26,6 @@
 - #<ticket> <what disagrees, and who puts it right>
 ```
 
-- **A ticket that waits for the owner** stands on the line of the agent who holds it, and nowhere else. When it stands on nobody's line, such as a decision ticket, it's in the project manager's comment on the Plan Board.
+- **A ticket that waits for the owner** stands on the line of the agent who holds it, and nowhere else, except a design that waits for its sign-off. When it stands on nobody's line, such as a decision ticket, it's in the project manager's comment on the Plan Board.
 - **Leave out** a heading with nothing under it.
 - **The ticket is right** when it and this comment disagree.

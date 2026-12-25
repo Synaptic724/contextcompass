@@ -1,23 +1,29 @@
 <!-- How the four design docs are laid out. They sit in system_docs/design/, each with its own _index.md.
-The headings match the context docs, so the same index tool works for both. The architect writes them from the HLD and the SDDs.
-In a new design, the two about the whole system come first.
-Those two say at their top whether the owner has signed them off. In src_components_design.md, each entry says it for itself, and its checks in tests_components_design.md go with it. -->
+The headings match the context docs, so the same index tool works for both. They say what is signed off and built, and nothing else. What isn't built yet stands in a design patch (architecture_design_patch_template.md and component_design_patch_template.md), and the architect works it in from there.
+In a new project they're empty at first, except for "Open questions", and grow with each finished piece. -->
 
 # src_architecture_design.md: the whole system
 
-**Signed off:** <the day, and the ticket with the owner's yes. Or: not yet, this is a draft>
+**Signed off:** <the day, and the ticket with the owner's last yes to it>
 
 ## Main parts
-<each part, what it owns and which data that is, and what it leaves to another. All parts stand here, also the ones that have no entry yet, with "not built yet" where that's true>
+<each part that is there, what it owns and which data that is, and what it leaves to another. Also the parts that have no entry yet, and it says so>
 
 ## Who may use what
 <which part may use which, and through what>
 
 ## What holds everywhere
-<the goals and rules that cover the whole system or belong to no single part, each with how we'll know, and "not built yet" where that's true>
+<the goals and rules that cover the whole system or belong to no single part, each with how we'll know>
 
 ## Methods and structure
 <what the owner chose for the whole system, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
+
+## Open questions
+<All questions about the design that nobody has answered yet, sorted by part, also for parts that are still a patch. A question is no design, so it needs no sign-off, and it can stand here before anything is built. It goes when it's answered, and the answer goes into a patch.>
+
+| Part | The question | Who can answer it | Which piece or day needs the answer | What holds until then |
+| --- | --- | --- | --- | --- |
+| <the whole, or a part's name> | | | | |
 
 # src_components_design.md: one entry for each part
 

@@ -69,7 +69,7 @@ Read the `design` and `dev_cycle` blocks of the config. When two settings clash,
 
 - **Becoming a step that everything waits for.** You move work along, and approve nothing.
 - **An old comment on a board.** The others plan by the order that yours shows.
-- **A queue at the design engineer.** Its docs are part of every ticket. When several tickets wait for it, start nothing new. When the queue stays, ask the owner for another one: then one writes the patches, and the other one the context docs.
+- **A queue at the design engineer.** Its docs are part of every ticket. When several tickets wait for it, start nothing new. When the queue stays, ask the owner for another one: then one writes the docs patches, and the other one the context docs.
 - **Finished, and nobody can use it.** A confirmed ticket isn't live. It goes out with a release.
 - **Counting messages as progress.** A ticket has moved when its first line has changed.
 

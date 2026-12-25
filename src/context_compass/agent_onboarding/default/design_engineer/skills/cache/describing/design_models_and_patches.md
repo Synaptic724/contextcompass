@@ -9,7 +9,7 @@ Use it when
 - A check reports a break, or has never reported one.
 - Code has no design, and someone has to write down what it does.
 
-The **design model** is what the system is meant to be: the HLD, the SDDs and the design entries. The **implementation model** is what the code does at one commit: the context docs. A **design change** is a proposed change to the design model, decided before the code changes. It has a ticket of its own. It is not your patch, which says what the context docs will say after a change.
+The **design model** is what the system is meant to be: the HLD, the SDDs and the design entries. The **implementation model** is what the code does at one commit: the context docs. A **design change** is a proposed change to the design model, decided before the code changes. It has a ticket of its own, and its text stands in the architect's **design patch** until it's built. Your **docs patch** is something else: it says what the context docs will say after a change.
 
 ## What to write down
 
@@ -31,13 +31,13 @@ The **design model** is what the system is meant to be: the HLD, the SDDs and th
 
 When nothing is written down yet, go through the table from top to bottom. For the last row, ask a developer for tests that record the key behavior.
 
-**In your patch, before a change**
+**In your docs patch, before a change**
 - The commit and the design version that it starts from.
 - Each statement in the context docs that will change: before and after, quoted.
 - What stays the same, where a reader would expect a change.
 - Why, who decided, and what else was considered, in a line each.
 - What changes with it in the checks, such as the list of allowed calls.
-- The sentence in the design that allows the change. If a sentence there would become false, stop. A design change has to be accepted first.
+- The sentence in the design that allows the change, or the line of the design patch that it builds. If a sentence in the design docs would become false, and no signed design patch says so, stop. A design change has to be signed off first.
 
 ```text
 Patch: Payments tells Orders that an order is paid

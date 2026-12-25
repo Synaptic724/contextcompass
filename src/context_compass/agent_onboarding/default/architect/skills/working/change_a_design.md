@@ -13,8 +13,8 @@ Open first
 - When the change reaches several parts, or can't be taken back: "What to write in the design" and "An open design change" in `cache/describing/design_models_and_patches.md`. When stored data changes, or something that others use: `subjects/changing_what_exists.md`.
 
 Steps
-1. Would a sentence in the design become false? If not, it's no design change. Something new that leaves every line true goes into its entry, marked "not built yet", once the owner has signed off the new lines. A value that is a setting just gets its new value. When that value was promised to somebody, the owner says yes, and it's written down.
-2. List every line that would become false. Search for the words first, and then for the rule in other words: the first page, the goals, the parts, the paths and the decisions in the HLD and the SDDs, "What holds everywhere", every entry, and the checks with their expected results. This list is the change. Message whoever is building on one of these lines right now: hold that part until it's settled, and go on with the rest.
+1. Would a sentence in the design become false? If not, it's no design change. Something new that leaves every line true goes straight into a design patch (`working/write_a_design_patch.md`). A value that is a setting just gets its new value. When that value was promised to somebody, the owner says yes, and it's written down.
+2. List every line that would become false. Search for the words first, and then for the rule in other words: the first page, the goals, the parts, the paths and the decisions in the HLD and the SDDs, "What holds everywhere", every entry, the checks with their expected results, and the open design patches. This list is the change. Message whoever is building on one of these lines right now: hold that part until it's settled, and go on with the rest.
 3. Find every way in the code that does the thing, such as every way to cancel an order. A way that nobody names keeps the old rule.
 4. Look for what gets missed most often:
    - a second rule about time that collides with the new one
@@ -23,18 +23,18 @@ Steps
    - something that arrives twice
    - private data that now goes out to somebody
 5. Say from which day it counts. What happens to the records that are there, and to work that is under way? An old booking doesn't get the new rule by accident.
-6. Get the sign-off for every new or changed promise, limit, or rule that always holds, and for what people see. Show the owner the old line, the new line, and a case that ends differently. Their yes to that line signs it off. When they've said the new sentence themselves, that's the yes, and nobody asks again. Until then the old line counts, and the new one waits on the ticket. How a promise is kept is yours, unless the owner has chosen it themselves, such as a method. It takes no yes, and they see it with the next sign-off.
-7. Then change all of it in one commit: the decision with its reason, the HLD or the SDD, the entries with "not built yet", the checks, the indexes, and the top, with the day and the ticket of the new sign-off. The version rises only when the owner has agreed to something new. What you settled yourself gets your name and the day. With no HLD yet, the ticket with the owner's answer is the record.
-8. Put the list of lines on the ticket. A message goes to whoever has the next turn, and to those who are working right now on something that rests on these lines. The others find it there. The project manager holds only the pieces that rest on them, and you say on each of those tickets: go on, change the plan, or stop. The design engineer compares, and corrects any open patch.
+6. Get the sign-off for every new or changed promise, limit, or rule that always holds, and for what people see. Show the owner the old line, the new line, and a case that ends differently. Their yes to that line signs it off. When they've said the new sentence themselves, that's the yes, and nobody asks again. Until then the old line counts, and the new one is a draft. How a promise is kept is yours, unless the owner has chosen it themselves, such as a method. It takes no yes, and they see it with the next sign-off.
+7. Then write all of it in one commit. The decision, with its reason, goes into the HLD, or into the patch when only one part has to know it. The HLD's version rises only when the owner has agreed to something new. Each line that changes goes into the design patch, as it is today and as it will be, with its checks. The top names the day and the ticket of the yes. What you settled yourself gets your name and the day. With no HLD yet, the ticket with the owner's answer is the record. The design docs stay as they are until it's built. When the code does it already, work it in right away (`working/work_in_a_design_patch.md`).
+8. Put the list of lines on the ticket. A message goes to whoever has the next turn, and to those who are working right now on something that rests on these lines. The others find it there. The project manager holds only the pieces that rest on them, and you say on each of those tickets: go on, change the plan, or stop. The design engineer compares, and corrects any open docs patch.
 
 When two lines contradict each other
 - The newer one doesn't win by itself. Who agreed to which, and for which case? Often each is right for another case, and the lines only have to name it. When both were promised, the owner decides.
 
 When the owner has answered a question
-- In your chat or on a decision ticket, that's their yes to the answer, and not to a wording that they haven't seen. So ask with the sentence that will stand in the design. When it came out differently, show them the new one. It's a draft until their yes, and nobody builds from it. Mark the decision as theirs, with the day, and what you settled around it as yours, with the reason.
+- When it stood under "Open questions", at the end of `src_architecture_design.md`, take it out there. In your chat or on a decision ticket, that's their yes to the answer, and not to a wording that they haven't seen. So ask with the sentence that will stand in the design. When it came out differently, show them the new one. It's a draft until their yes, and nobody builds from it. Mark the decision as theirs, with the day, and what you settled around it as yours, with the reason.
 
 When the owner has edited the text
-- Ask them whether it was theirs, because every agent commits under the same Git name. Until they answer, write "draft" beside these lines, and put the old words on the ticket, because those still count. Their yes signs off these lines, and nothing else. It stands on a design change ticket, and the top names that one. Start at step 2 with what they wrote, and tell them what it changes elsewhere.
+- Ask them whether it was theirs, because every agent commits under the same Git name. In the design docs, put the old words back, because those count until the new ones are built. The new ones go into a design patch: a draft until they answer, and signed off with their yes. In a patch or in the HLD, their words can stay, marked "draft" until they answer, with the old ones beside them. Their yes stands on a design change ticket, and covers these lines and nothing else. Start at step 2 with what they wrote, and tell them what it changes elsewhere.
 
 When a wish reaches several parts
 - It gets no document of its own. Its ticket holds the whole while it's open. Afterward, the path stands in section 5 of the HLD, the rule stands with the part that decides, and each entry has its own lines.
@@ -48,7 +48,7 @@ Stop when
 - The change is more than a few lines. Then hold the conversation for that part first (`working/hold_the_design_conversation.md`).
 
 Done when
-- No line in the design still says the old thing, except a decision that is marked as replaced.
-- Every new promise has the owner's sign-off, and the top of its document names the ticket.
+- The patch has every line that says the old thing, with its new words. A replaced decision is marked as replaced.
+- Every new promise has the owner's sign-off, and the top of its file names the ticket.
 - Every open ticket that rested on it says what happens to it.
 - The records from before and the work under way have an answer.

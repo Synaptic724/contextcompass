@@ -149,7 +149,7 @@ When a layer rule changes in a running system:
 - **Each shared rule:** what it means, where it is enforced, and which ways in must reach it
 - **How to see that it holds.** For example: two entry points ask for the same van at once. One wins, the other is refused, and one pickup with one notice is saved
 - **The choice:** why layers, for which parts, and what would reverse it, such as workflows that grow apart or business areas that need boundaries of their own
-- **Where it goes:** the choice goes into the HLD. Everything else goes into the design docs, or the design entry says where it is written out. The developer and the design engineer work from the design docs, and don't have to read the HLD or an SDD.
+- **Where it goes:** the choice goes into the HLD. Everything else goes into the design patch, or the patch says where it is written out. The developer and the design engineer work from there and from the design docs, and don't have to read the HLD.
 
 Which changes need the design changed first:
 

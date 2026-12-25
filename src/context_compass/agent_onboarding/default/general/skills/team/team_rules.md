@@ -10,13 +10,13 @@ Use it when
 
 | Who | Final say on | Keeps | Never |
 | --- | --- | --- | --- |
-| **`architect`** | What the design says | The HLD, the SDDs and the design docs | Writes code. Edits a context doc or a patch |
-| **`design_engineer`** | Whether the context docs are true | The context docs, their indexes, the source graph and the patches | Writes code, tests or docstrings. Designs, or edits a design doc |
+| **`architect`** | What the design says | The HLD, the SDDs, the design docs and the design patches | Writes code. Edits a context doc or a docs patch |
+| **`design_engineer`** | Whether the context docs are true | The context docs, their indexes, the source graph and the docs patches | Writes code, tests or docstrings. Designs, or edits a design |
 | **Developer:** `engineer`, or a role built on it | What the code can really do | Code, tests, docstrings and comments, and the texts that people read to use it | Edits a design doc, a context doc or a patch |
 | **`project_manager`** | Who works on what, and when | The plan, the schedule and the service tickets | Decides what the design says. Approves code or docs |
 | **The owner** | What the system is for, and anything they agreed to | The config | |
 
-**They are equals.** Each has the final say on one thing, and none on everything. Agents tend to go along with whoever sounds sure, so proof counts, and not the tone. Saying that something doesn't fit is part of the job.
+**They are equals.** Each has the final say on one thing, and none on everything. Agents tend to go along with whoever sounds sure, so proof counts, not the tone. Saying that something doesn't fit is part of the job.
 
 ## Before any code is written
 
@@ -34,12 +34,12 @@ Use it when
 - **The first line of a ticket says whose turn it is,** with the agent's name. The next agent starts from there, also after a compaction. When all of it waits for the owner, it says `Owner, in the chat with architect_1`, and that agent holds the ticket. When that line is out of date and nobody holds the ticket, the project manager puts it right. When the ticket closes, it says what came of it: `nobody. Closed on 2026-01-31: the answer is in the design`.
 - **Only the agent whose turn it is writes on the ticket.** Two who save it at the same moment overwrite each other, so everyone else leaves a comment, also the project manager. Before you hand it on, read what was added since you took it, because an answer can come in while you work. When a comment corrects a part, put the correction into that part, with the name and the link. Then fill in your part, change the lines at the top, give the turn to the next one, release the ticket, and send that agent a message. The next agent claims it, and reads what was added since its last turn.
 - **A message wakes an agent. The ticket keeps the answer.** What was decided in messages goes on the ticket before any work builds on it, and so does what the owner explains in your chat. When you've lost it, look there first. Only when it isn't there, say so, and ask them once more.
-- **A changed page only reaches whoever reads it afterward.** When you change a design entry, a command or a way of working that others rely on right now, message each of them: what it was, what it is now, and where it stands.
+- **A changed page only reaches whoever reads it afterward.** When you change a design, a command or a way of working that others rely on right now, message each of them: what it was, what it is now, and where it stands.
 - **One ticket carries a piece of work the whole way.** Split it only when the parts can really be done separately, or when one part has to wait. Then that one gets its own ticket, and the rest goes through to the end.
 
 ### The shared folder and the documents
 
-- **Everyone works in one shared folder.** Commit only your own files, by name: `git commit -m "..." -- <files>`, after `git add -N` for new ones, unless the project's own rules say it another way. Without names, it also takes what another agent has staged. The first line of the message ends with the ticket's number and your own name, because all of you commit under the same Git name. Never touch another agent's unfinished changes. One exception: when the project manager gives you a ticket whose agent is gone, the unfinished changes in its files are yours too. Pushing and merging follow the owner's own rules. What may go live, and who agrees to it, stands in `special_instructions/live_system.md`.
+- **Everyone works in one shared folder.** Commit only your own files, by name: `git commit -m "..." -- <files>`, after `git add -N` for new ones, unless the project's own rules say it another way. Without names, it also takes what another agent has staged. The first line of the message ends with the ticket's number and your own name, because all of you commit under the same Git name. Never touch another agent's unfinished changes. One exception: when the project manager gives you a ticket whose agent is gone, its unfinished changes are yours too. Pushing and merging follow the owner's own rules. What may go live, and who agrees to it, stands in `special_instructions/live_system.md`.
 - **Two pieces clash when they change the same rule or the same files, or when one changes what the other counts on.** The same part alone is no clash. Neither is a file that a tool makes from all the others, such as an index or a list of hashes.
 - **Documents, tickets and boards say structure.** Hostnames, secrets and the like never go in them. In a public repository, neither does a fault that somebody could use. See `documents.md`, next to this file.
 - **Open a section by its name, and never by line numbers that you remember.** Open only that section. The docs change several times a day. The index tool finds it: `context_compass/tools/system_documents/index_document.py --doc <document> --slice "<name>"`. When it refuses, the index is out of date. Tell whoever keeps that document: the design engineer, or the architect for a design doc. When it's yours, rebuild the index after every edit, because until then nobody can open a section of it.
