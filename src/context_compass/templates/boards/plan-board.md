@@ -1,4 +1,4 @@
-<!-- What the project manager writes in its comment on the Plan Board. With the team on, this comment holds the order for everybody, so nobody else needs one there. Nobody edits the text of the board. Times are UTC. Structure only: no hostnames, passwords or other private details. -->
+<!-- What the project manager writes in its comment on the Plan Board. With the team on, this comment holds the order for everybody. Nobody edits the text of the board. Times are UTC. Structure only: no hostnames, passwords or other private details. -->
 
 ```text
 <!-- cc-board: AGENT_NAME -->

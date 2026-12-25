@@ -242,6 +242,8 @@ After any context compaction or handoff, apply the bootstrap before these recove
   statements restate defaults and do not reinstate an overridden requirement.
   Use relative repo paths only.
 - Re-read `agent_onboarding/default/general/skills/compaction_requirements.md`.
+- With a team on (`team.enabled: true`), re-read the `TEAM_SKILLS.MD` files too, after
+  the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4).
 - Re-read the roster and relevant setup Notes in
   `context_compass/mailbox_board.md` through `agent_session_state.md`. In mailbox
   mode also recover addressed messages through `mailbox_protocol.md`; in

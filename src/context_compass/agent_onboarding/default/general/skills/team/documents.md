@@ -62,7 +62,7 @@ Use it when
 | `tests_architecture_design.md` | `tests_architecture.md` | Which kind of promise is proven how |
 | `tests_components_design.md` | `tests_components.md` | The check for each promise of a part, with its expected results |
 
-- **Each has an index.** Read the index, and open the section that you need. Nobody reads a whole one at the start. The HLD and an SDD have none, so go by their headings.
+- **Each has an index.** Read the index, and open the section that you need. The HLD and an SDD have none, so go by their headings.
 - **A part has the same name on both sides, and that name is the link.** Nobody keeps a list of links. A design patch uses it too, so a design can be written before there is any code.
 - **A design doc says what must stay true.** It leaves files, classes and lines to the context doc. Otherwise the two say the same thing twice, and drift.
 

@@ -310,6 +310,8 @@ After any context compaction or handoff, apply the bootstrap before these recove
   statements restate defaults and do not reinstate an overridden requirement.
   Use relative repo paths only.
 - Re-read `agent_onboarding/default/general/skills/compaction_requirements.md`.
+- With a team on (`team.enabled: true`), re-read the `TEAM_SKILLS.MD` files too, after
+  the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4).
 - Re-read the roster and relevant setup Notes in
   `context_compass/mailbox_board.md` through `agent_session_state.md`. In mailbox
   mode also recover addressed messages through `mailbox_protocol.md`; in
@@ -918,7 +920,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | path | class | sha256 |
 | --- | --- | --- |
 | `.gitattributes` | PACKAGE | `9ff348d31ff5f0941a76321a0ef45d47acb5bd218c3febffd3885f453ea325ef` |
-| `AGENTS.MD` | PACKAGE | `8827a515d4786891ac4af09dbc2cf541af521e23d3bc1c5af7d2e437c2310a56` |
+| `AGENTS.MD` | PACKAGE | `4dce67e5bf3ff244633c09e1e19eda686fb53280d345096d803ddf458f87478d` |
 | `agent_onboarding/default/architect/AGENTS.MD` | PACKAGE | `bee6d700a78c37fc55f96bed8d3225239d62c34a082c25aa694c51381ce2a1c7` |
 | `agent_onboarding/default/architect/README.md` | PACKAGE | `24457dd401160d98074242be5b698a8e23b4eafbf9c2f80f7644f7b165996107` |
 | `agent_onboarding/default/architect/SKILLS.MD` | PACKAGE | `8305f9f684071325d15392814e392eaef05eec23e938ff203f0b1a9c3b785654` |
@@ -1216,7 +1218,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md` | PACKAGE | `e1b401d41dfeb9a253137f1ade29017de40c02528a529232fa42369bbfca8c80` |
 | `agent_onboarding/default/design_engineer/skills/src_components_instructions.md` | PACKAGE | `ec3b72a523be424cdcc5b0072f2af071fdf40e0742012e01ee0dd451947f957d` |
 | `agent_onboarding/default/design_engineer/skills/subjects/compare_code_with_a_design.md` | PACKAGE | `356b3a6f608e7d272e7fc5be738a7bf524cd4aeb3e63487cf808eb395c3c9b41` |
-| `agent_onboarding/default/design_engineer/skills/subjects/describe_a_structure.md` | PACKAGE | `f279621315d51f573144b7e8b44dcf435710f66b95b29e3180393c2044f66f7c` |
+| `agent_onboarding/default/design_engineer/skills/subjects/describe_a_structure.md` | PACKAGE | `a5b2d0ef5031bbd79f3242e47a837b59f6e384b12c274eed646658405639dabd` |
 | `agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md` | PACKAGE | `e5245d641ef347d961c4cceff14cc2964f6c50ece23d6218692e4e868811a353` |
 | `agent_onboarding/default/design_engineer/skills/subjects/describe_the_tests.md` | PACKAGE | `08f76e28e16e0988fd999db8acec2169d3924003ca00f23879345c08712b2d3b` |
 | `agent_onboarding/default/design_engineer/skills/system_design_method.md` | PACKAGE | `f26ba249567eeeaf4bbd9791901fc6ca76c3755b7093cd8405b416f7cf5e61a1` |
@@ -1599,7 +1601,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/career_selection.md` | PACKAGE | `f6848776d7fdf1082f0b3da66cf781f0bede746b181c8006214106d718c153fe` |
 | `agent_onboarding/default/general/skills/claude_internal_communication.md` | PACKAGE | `b2abffa1514c3965a5edf1352311ab2abe6083558ce691a46b0c1ed00e3092c3` |
 | `agent_onboarding/default/general/skills/codex_mcp.md` | PACKAGE | `310707dafc126d4778ac0765e5789a29b249414eaff555ab7bc9bddb45208689` |
-| `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `ec65f1f98b0292b154e57ce1e379b950143320420701945631228853c2108506` |
+| `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `fa2395176ba6c69dcc7c7d2ba5182b65bfcd9a6946f7e5ee8423e57c9f845e5e` |
 | `agent_onboarding/default/general/skills/configuration_standards.md` | PACKAGE | `abf610ca6633c14d309fe088dd1e6da793d7a8c8c2afd72b5a66c26a826b1276` |
 | `agent_onboarding/default/general/skills/context_compaction.md` | PACKAGE | `2d1b72abad44a3cbae80a06e61932fdcf3b5d780660b0b943de27106ec683889` |
 | `agent_onboarding/default/general/skills/context_gold.md` | PACKAGE | `1203682dbe6ed0311811b5034e8589a4eb3cf8a71b129ea76984ab89b3f3d0cc` |
@@ -1611,7 +1613,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
 | `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `89081a08f250a10ae6dc489c5042f9a5e547e39e72e2cacea3c1a4f4704468f2` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `de4ca10092d2b25b9de5ce07d9c4c83461d3a948802280f8700dbb7d70362d05` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `2a59aef25afd8f4d3baa301ed1c0c802b7ea0095a1f9ec55a52c1cc0858ee344` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
@@ -1631,7 +1633,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/self_certification.md` | PACKAGE | `f52b2d367fdbca0f6eb687be935235ba2e7566b6ebfa9fb6bb1f54995ba31aab` |
 | `agent_onboarding/default/general/skills/team/build_loop.md` | PACKAGE | `a523c7b57bff333dd29263023054de22b03fd8836591ae574d06079be591fa51` |
 | `agent_onboarding/default/general/skills/team/design_loop.md` | PACKAGE | `f2d740d6ad50db02296d2cb3f8b26a24cf928dc03ceb4f692fd566043c8d8844` |
-| `agent_onboarding/default/general/skills/team/documents.md` | PACKAGE | `c828d160b49c7a2f5209b182ff6f98f5261d3e008cf2caf74e9bfcc49bd5ed4a` |
+| `agent_onboarding/default/general/skills/team/documents.md` | PACKAGE | `7c35a8720c342a3372bf8cb23824e289ace8b034ec007199e10a772e8f1f08fd` |
 | `agent_onboarding/default/general/skills/team/help_with_the_app.md` | PACKAGE | `c6963ea4654d6985afbbcf2a0c87507a44d2dfab4435618f5b237d245b7ab1cf` |
 | `agent_onboarding/default/general/skills/team/incident_loop.md` | PACKAGE | `c7ae206b160ead814421d54f710b6e98132d2beb7950ea67dd053665db6d577e` |
 | `agent_onboarding/default/general/skills/team/moving_loop.md` | PACKAGE | `e9e5bf4939193912ac89d461d956ba925b3dd5557c418ec61a1e1f739c837be4` |
@@ -1824,7 +1826,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/project_manager/skills/subjects/choose_how_to_run_the_work.md` | PACKAGE | `0f7269ae9140c43e3a2d98a880c39612a27207ccc18374aefa58a1ccb2c22297` |
 | `agent_onboarding/default/project_manager/skills/subjects/cut_and_order_the_work.md` | PACKAGE | `a989a779eaa102922873961a50ebd1e59cdae5512e01a51310f51ad677800250` |
 | `agent_onboarding/default/project_manager/skills/subjects/forecasts_and_promises.md` | PACKAGE | `dbc6231313a5357767c06901d6fe401fed05e70e527bd91c2ec007f3bb4db56e` |
-| `agent_onboarding/default/project_manager/skills/subjects/how_much_an_agent_can_carry.md` | PACKAGE | `4fd416732ba29736f4606850abc1150e72c47f7e14f5be5029aa1c19c3643152` |
+| `agent_onboarding/default/project_manager/skills/subjects/how_much_an_agent_can_carry.md` | PACKAGE | `ccc81ddde5406a71702675fbb2f647e3fa7312f148183652ac33aa2c7c857777` |
 | `agent_onboarding/default/project_manager/skills/subjects/keep_work_flowing.md` | PACKAGE | `874f319a105bfaa8158c2bfc28869deb9b962b8df3b47b858470a8e73e76a120` |
 | `agent_onboarding/default/project_manager/skills/subjects/learn_from_a_finished_plan.md` | PACKAGE | `5d282caa12f408af6c3cb94bea8f5782ebb10b86539f937485c6a7b80decf23d` |
 | `agent_onboarding/default/project_manager/skills/subjects/look_after_a_live_service.md` | PACKAGE | `83b9193fa56277907672d643548963466a590034a0c5ef6fc7dafccb59a9de3b` |
@@ -2087,7 +2089,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `system_docs/system_docs_read_first.md` | RESET | `792b745c1eb7947c135f188ee2a055408bff9e0a39f7ff4432f25468b32cc61b` |
 | `templates/architecture_design_patch_template.md` | PACKAGE | `12e66c925db1fc10a186aee20ffe7c6a0c284e885e4f78bd44fd946f535a660e` |
 | `templates/boards/attention-board.md` | PACKAGE | `11b350fc88a298cc46a8a23ac6693644b5ae6c40b6e7657c6917dfbe609bebd6` |
-| `templates/boards/plan-board.md` | PACKAGE | `18c06630da5c4fc373a17d7b289dd18d6156ad1673ceae9210122d794dd612c4` |
+| `templates/boards/plan-board.md` | PACKAGE | `af23ebb31b693c8e3b381de42f46703f997fd483caa736658f4b571c4200e475` |
 | `templates/component_design_patch_template.md` | PACKAGE | `f0894663315f952af0ebc10bc95508e4519c1b34496c4e98cc9b6f769420d258` |
 | `templates/design_docs_template.md` | PACKAGE | `6fdd2002ab1a7cdc193aac4ff2e527b9a4a02c3e2d6c14a89ee17864d5017f80` |
 | `templates/design_entry_template.md` | PACKAGE | `c6b955fe5f217ebf1db840fde83ba535349e8bcbc26f73d51f064d23e8f79a4d` |
@@ -11067,8 +11069,8 @@ What to write down
 - **Paths through data or events.** Two programs that share a database don't call each other, so the lists show both ends and not the way between them. When the order carries a promise, write the path in numbered steps, and say which writes are saved together.
 - **Copies.** Say how many copies of a program run in each environment, when that changes an answer. A lock in one program's memory protects nothing once a second copy runs.
 - **What it's based on.** The revision, what you left out and why, and what the lists can't show. Whatever you leave out can hide something, such as a business rule in a shared folder. Say whether each list is complete, or nobody knows what a missing line means.
-- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, and so does the list of who writes which data. A new or rebuilt doc has its guide's twelve fields. Otherwise the entries that stand there show the form, also when one grows.
-- **No more than that.** For a small system, all of this fits on one page. Draw a picture only when the relationships are hard to follow in a table.
+- **Where it goes.** What runs, the uses, the starts, the events and the channels go in `src_architecture`. What it takes to run it goes there too, in a section "Running It", right after the one on booting. That one says what the program does by itself, and this one what somebody does from outside. Each part's own entry goes in `src_components`, and so does the list of who writes which data. Each entry has its guide's twelve fields.
+- **No more than that.** For a small system, all of this fits on one page.
 
 In which words
 - **One name for each part,** the same in the design entry, in every context doc and in the code. A rename changes all of them.
@@ -22607,6 +22609,8 @@ Run this sequence exactly once per trigger event.
    message skill and preserve pauses and pending approvals.
    - If the active role cannot be determined: **STOP and ask the user**.
 5) Read the resolved role `SKILLS.MD` chain in parent-first order.
+   With a team on, then read `TEAM_SKILLS.MD` of `general`, and the one of your role
+   (`context_compass/SKILLS.MD`, step 4). Step 6 goes for them, too.
 6) Read every path in every section each resolved `SKILLS.MD` marks as
    **baseline**. Roles name these differently - **Active skills**, **Required
    baseline skills**, **Baseline system orientation** - and a role may add
@@ -24366,9 +24370,7 @@ transport. If GitHub refuses, raise it to your owner.
    boards. While it isn't awake, the first agent that sees the old version does, and
    claims the header issue before that. Nobody changes the text of a board at any
    other time.
-4. When a team is switched on in a project that is already running, each agent takes its
-   own comment off the Plan Board, as soon as the project manager's stands there.
-5. Look whether git leaves out a file in `special_instructions/`:
+4. Look whether git leaves out a file in `special_instructions/`:
    `git status --short --ignored -- context_compass/special_instructions`. An agent in
    the cloud, in another clone or in a worktree never sees such a rule. Tell the owner.
    They decide whether it goes in, above all when the repository is public.
@@ -26060,7 +26062,7 @@ Use it when
 | `tests_architecture_design.md` | `tests_architecture.md` | Which kind of promise is proven how |
 | `tests_components_design.md` | `tests_components.md` | The check for each promise of a part, with its expected results |
 
-- **Each has an index.** Read the index, and open the section that you need. Nobody reads a whole one at the start. The HLD and an SDD have none, so go by their headings.
+- **Each has an index.** Read the index, and open the section that you need. The HLD and an SDD have none, so go by their headings.
 - **A part has the same name on both sides, and that name is the link.** Nobody keeps a list of links. A design patch uses it too, so a design can be written before there is any code.
 - **A design doc says what must stay true.** It leaves files, classes and lines to the context doc. Otherwise the two say the same thing twice, and drift.
 
@@ -32131,7 +32133,7 @@ The rules that make it what it is
 4. **Cut where the result stands outside the window:** a part of the ticket is filled in, or a commit passes its tests by itself. Never cut inside a change. The next agent would find it half-built, and would have to guess.
 5. **End at a finished step, and not at a number.** Nobody tells an agent how full its window is. In the desktop app, it can look for itself, with one of its tools. When it's told a limit that is too small, it may stop early, and write a handover that nobody picks up. So plan smaller pieces, and don't tell an agent to save.
 6. **Nothing that counts stands only in the window.** A conversation can be summed up at any moment, also while its agent waits for somebody. The summary can drop details from the beginning, and it doesn't hold the files that were read. A limit that was only said in the chat, such as "don't push yet", can be gone too. It belongs on the ticket, and in the owner's settings when it must never break.
-7. **A summary belongs between two pieces, and not inside one.** Inside, the thread is lost, and everything has to be read again before the work goes on. Between two pieces, the owner can start one with `/compact`. The agent keeps its name, and needs no new yes.
+7. **A summary belongs between two pieces, and not inside one.** Inside, the thread is lost, and everything has to be read again before the work goes on. Between two pieces, the owner can start one with `/compact`.
 8. **Keep long output out of the window.** A test prints a few lines, and the rest goes into a file. For a wide search or a long log, the agent can send a helper with a window of its own (a subagent), and gets back only the answer. A fresh helper knows nothing of the conversation, so it needs the goal, the limits, and the form of the answer. The other kind, a fork, begins with the whole conversation, and so with a window that's just as full. What the agent changes or relies on, it still reads itself.
 
 After a summary, and for every fresh agent
@@ -44212,7 +44214,7 @@ Leave out files, classes and lines. Structure only: no hostnames, passwords or o
 
 --- START OF FILE: context_compass/templates/boards/plan-board.md ---
 
-<!-- What the project manager writes in its comment on the Plan Board. With the team on, this comment holds the order for everybody, so nobody else needs one there. Nobody edits the text of the board. Times are UTC. Structure only: no hostnames, passwords or other private details. -->
+<!-- What the project manager writes in its comment on the Plan Board. With the team on, this comment holds the order for everybody. Nobody edits the text of the board. Times are UTC. Structure only: no hostnames, passwords or other private details. -->
 
 ```text
 <!-- cc-board: AGENT_NAME -->

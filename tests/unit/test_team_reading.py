@@ -133,6 +133,16 @@ def test_a_design_that_is_not_built_is_a_patch_and_no_mark_in_the_design_docs():
     assert "patches/active/" in rule and "patches/completed/" in rule
 
 
+def test_every_way_back_in_names_the_teams_lists():
+    """After a compaction, an agent goes by the recovery steps alone. Without the team's lists there,
+    it comes back in the middle of a ticket and doesn't know how the team works."""
+    entry = (PKG_ROOT / "AGENTS.MD").read_text(encoding="utf-8")
+    recovery = entry.split("## Highest Priority Adherence", 1)[1].split("\n## ", 1)[0]
+    onboarding = entry.split("## Onboarding Gate", 1)[1].split("\n## ", 1)[0]
+    steps = (PKG_ROOT / DEFAULT / "general/skills/compaction_requirements.md").read_text(encoding="utf-8")
+    assert all("TEAM_SKILLS.MD" in text for text in (recovery, onboarding, steps))
+
+
 RANKS = re.compile(r"this page wins|(its|your role's) rules win|takes? (its|their|the) place|What this page replaces"
                    r"|(doesn't|don't) count (here|in a team)|replaces the rules", re.I)
 
