@@ -1,7 +1,7 @@
 # The developer in a team
 
 Purpose
-- Say what changes for a developer when the team is on. Everything else in `engineer`, and in a role that is built on it, stays as it is. When two rules don't fit together, ask the owner.
+- Say what changes for a developer when the team is on. Everything else in `engineer` stays as it is. When your role is from `user_defined/`, its rules win over this page. When something still isn't clear, ask the owner.
 
 Use it when
 - `team.enabled` is `true` in the config, and your role is `engineer` or one that is built on it

@@ -146,13 +146,12 @@ def test_a_role_built_on_engineer_follows_its_list_for_a_team():
     assert DEFAULT + "engineer/skills/team_developer.md" in eager and not NOT_IN_A_TEAM & eager
 
 
-def test_no_page_of_the_team_ranks_itself_above_a_role():
-    """The rules of a role that a project made are used as they are. A page of the team says what is
-    different with a team, and an agent that can't fit two rules together asks the owner."""
+def test_a_role_that_the_owner_made_wins_over_the_teams_pages():
+    """No page of the team may rank itself above the rules that an owner wrote into a role."""
     for page in ("engineer/skills/team_developer.md", "general/skills/team/team_rules.md"):
         said = " ".join((PKG_ROOT / DEFAULT / page).read_text(encoding="utf-8").split())
-        assert "this page wins" not in said and "rules win" not in said, page
-        assert "When two rules don't fit together, ask the owner." in said, page
+        assert "this page wins" not in said, page
+        assert "When your role is from `user_defined/`, its rules win over this page" in said, page
 
 
 def test_the_shared_list_for_a_team_names_every_file_that_it_leaves_out():
