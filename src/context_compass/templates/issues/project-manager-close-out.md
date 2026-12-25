@@ -44,8 +44,8 @@ labels: ["cc-close-out"]
 - [ ] Every piece was confirmed by its developer, or dropped by the owner
 - [ ] People can use what was promised
 - [ ] Every pushback and decision is settled, and written where it belongs
-- [ ] Every design patch of this plan is worked in or dropped, and its folder is in `completed/`. Or it waits for a piece that has a place: <which>
-- [ ] Finished docs patches are in `completed/`
+- [ ] Every design patch of this plan is worked in or dropped, and its folder is deleted. Or it waits for a piece that has a place: <which>
+- [ ] The folders of finished docs patches are deleted
 - [ ] The schedule has nothing left for this plan
 - [ ] Every agent that isn't needed any more has written down what only it knew, and is closed
 - [ ] The project manager's comments on both boards are right

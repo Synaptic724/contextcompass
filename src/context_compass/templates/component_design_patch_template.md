@@ -1,7 +1,7 @@
 <!-- What will be true about one part, before it's built. The architect writes it, one file for each part:
 system_docs/patches/active/<id>/component_design_patch_<part>.md
 The id is the number of the ticket that you write it on, and a few words, such as 200_refunds. The part has the name that it has in the context docs.
-Once it's signed off and built, the architect works it into src_components_design.md and tests_components_design.md, and the folder goes to completed/.
+Once it's signed off and built, the architect works it into src_components_design.md and tests_components_design.md. The folder is deleted once nothing in it waits.
 The design engineer's file about the same part has nearly the same name: component_patch_<part>.md. That one says what the context docs will say.
 Say what must stay true. Leave out files, classes and lines. Keep it to a page. Structure only: no hostnames, passwords or other private details. Delete what doesn't apply. -->
 

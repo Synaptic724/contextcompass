@@ -19,7 +19,7 @@ Steps
 4. A line that was meant before, and that the code breaks, isn't work for this patch. It goes in too, as a known difference. The project manager opens the ticket for the repair. When the owner is fine with what the code does, the line gets their yes to say that instead. Take a known difference off the entry when this piece has repaired it. When a part has a new name, was split, joined or removed, the design docs get the same names as the context docs now. So do the HLD, an SDD and its file, and the other open design patches and their files.
 5. Write at the top of the patch which lines are in, the day, and the commit of the code that you went by. An SDD in the folder gets the same on its line "Built".
 6. Look for other open design patches that quote a statement you've just replaced, and bring them up to date: what they say about "today", and what they will say when that rested on the old one.
-7. Is anything left in the folder? What isn't built yet stays in `active/`, and waits for its piece. When all of it is in or dropped, and the design engineer has merged the docs patch in the same folder, move an SDD to `system_docs/design/`, without what was dropped, and the folder to `system_docs/patches/completed/`.
+7. Is anything left in the folder? What isn't built yet stays in `active/`, and waits for its piece. When all of it is in or dropped, and the design engineer has merged the docs patch in the same folder, move an SDD to `system_docs/design/`, without what was dropped. Then delete the folder (`general/skills/team/documents.md`, "Patches").
 8. Rebuild the index of each design doc that you've changed, check it, and commit. The command is at the top of `templates/design_entry_template.md`.
 9. Close the ticket, and tell the project manager which lines still wait, or that the design is complete.
 
@@ -27,7 +27,7 @@ When the code was there already
 - Nothing has to be built first, so the lines that it keeps go in as soon as they're signed off. A promise that no test shows goes in as well. Beside its check stands "no test yet", with the ticket for it.
 
 When it was dropped
-- Write "dropped" at the top, with the day and the reason, and move the folder to `completed/`. When only some lines were dropped, mark those, and the folder stays until the others are in.
+- Write "dropped" at the top, with the day and the reason, and write the reason on the ticket, too. Then delete the folder (`general/skills/team/documents.md`, "Patches"). When only some lines were dropped, mark those, and the folder stays until the others are in.
 - The HLD gets a new version without it, with the owner's decision, the day and the reason. Otherwise the next architect designs it again.
 - Correct every open design patch that builds on it. The open questions about it go, too.
 - What is in the code already doesn't disappear with it. The developer says whether it stays. Then it gets the owner's yes and goes in, or a new piece takes it out.
@@ -40,4 +40,4 @@ Stop when
 
 Done when
 - The design docs hold nothing that is still a plan, and nothing that is built stands only in a patch.
-- The folder is in `completed/`, or its top says what still waits.
+- The folder is deleted, or its top says what still waits.

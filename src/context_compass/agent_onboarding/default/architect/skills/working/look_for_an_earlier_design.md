@@ -9,7 +9,7 @@ Use it when
 
 Steps
 1. Look for the part by name, in `system_docs/design/` for what is built, and in `system_docs/patches/active/` for what is only planned. Then look at the parts next to it, and at `system_docs/design/decisions/` if there is one. A project can also have its design somewhere else. So follow the links in the README, and look at the folders at the top of the repository for papers, drawings and specifications.
-2. Search closed tickets and finished patches for its name, its older names, and the words the owner uses for it.
+2. Search closed tickets and finished patches, which are only in git (`general/skills/team/documents.md`, "Patches"), for its name, its older names, and the words the owner uses for it.
 3. For each thing you find, note what was decided, by whom and when. A design without the owner's yes is only a draft. A later decision replaces an earlier one only if it says so, and only for the cases that it names.
 4. Find out whether it was ever built, or dropped on purpose. The ticket says so, or the code does. A whole design from before goes through `working/take_in_a_design.md`.
 

@@ -23,7 +23,7 @@ Use it when
 | SDD, and any other long page of a design | `sdd_<part>.md`. It lies in the folder of its design patch until all of it is built, and in `system_docs/design/` afterward. Name it by its file name only, so that nothing breaks when it moves |
 | Decisions | What only one part has to know stands in its design entry, with the reason. What several parts build on, or what the owner agreed to, stands in the HLD. When there are many, each gets a record of its own in `system_docs/design/decisions/`, with an `INDEX.md` |
 | Context docs | `system_docs/` |
-| Patches | `system_docs/patches/active/<id>/`, and `system_docs/patches/completed/` afterward. A ticket names a patch by its id, so nothing breaks when it moves |
+| Patches | `system_docs/patches/active/<id>/`. A finished one is deleted, and git keeps it. A ticket names it by its id, which finds it there |
 | What the project manager writes, such as promises, gates, limits and the rules of a cycle | The plan ticket, and the service ticket once people use the software. No document of its own |
 | What people read to use the software, such as the help text, the README, guides and examples | Next to the code that it explains. The developer keeps it, and changes it in the same commit |
 | The owner's own rules for every agent, and a few lines on who the owner is | The project's `special_instructions/`, which every agent reads at its start. The project manager writes the rules down once the owner has said them. In `the_owner.md`, whoever hears something new adds a line |
@@ -36,8 +36,8 @@ Use it when
 | --- | --- | --- |
 | **a draft** | The owner hasn't signed it off. For `design.required_before_code`, it isn't a design yet. Nobody checks a plan against it or builds from it | `patches/active/` |
 | **signed off** | The owner has said yes to it, by its name. Developers build from it | `patches/active/` |
-| **worked in** | It's built. The architect has put it into the design docs | The design docs. The patch is in `patches/completed/` |
-| **dropped** | The owner doesn't want it any more | `patches/completed/`, with the reason |
+| **worked in** | It's built. The architect has put it into the design docs | The design docs. The patch is deleted once nothing in its folder waits |
+| **dropped** | The owner doesn't want it any more | Nowhere. The reason is on the ticket and in the HLD |
 
 - **The top of each file says which it is.** "Signed off" comes with the day and the ticket that has the yes, and "worked in" with the day and the commit of the code.
 - **One yes can cover several files, when each one is named.** What wasn't named is still a draft. So a yes to the HLD signs off no patch.
@@ -93,7 +93,8 @@ A patch is a folder with two halves, and each has its own writer. Nobody else to
 - **The folder is called by its ticket:** the number, and a few words, such as `200_refunds`. The design patch gets the number of the design's ticket, and the docs patch that of the piece. Then the docs patch names the design's folder at its top. When both are written on the same ticket, they share one folder.
 - **Both are written before the code,** and hold only what applies. Each file follows its form, and a section without a change says that in a line. It says why, who decided, and what else was considered, in a line each when it's small.
 - **A docs patch is needed when the context docs will have to say something else, or something more.** Line numbers, indexes and the graph are brought up to date without one. So is a new test for a promise that is already there. **A design patch is needed when the design will have to.** So a repair of a defect needs none.
-- **When the code lands,** the design engineer merges the docs patch into the context docs, corrected to what was really built. Once the developer has confirmed them, the architect works the design patch in. When nothing in a folder waits any more, whoever was last moves it to `completed/`, as the record of what changed and why.
+- **When the code lands,** the design engineer merges the docs patch into the context docs, corrected to what was really built. Once the developer has confirmed them, the architect works the design patch in. When nothing in a folder waits any more, whoever was last deletes it.
+- **A finished folder is deleted, because git keeps it.** Commit its last state first, and then delete it in a commit of its own that names the ticket. When git doesn't have the folder, it stays. What changed and why is on the ticket. To find an old patch: `git log --oneline --diff-filter=D --name-only -- context_compass/system_docs/patches`, and then `git show <commit>^:<file>`.
 - **When several pieces build one design,** its folder stays in `active/` until the last one is built. After each piece, the architect works in what is there now, and the top of the file says which lines that is.
 - **Nobody keeps a list of drafts.** What waits for a sign-off stands under "Waiting for the owner" on the Plan Board, with its folder.
 

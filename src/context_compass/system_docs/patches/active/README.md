@@ -30,4 +30,4 @@ With a team on
   in. The forms are in `templates/`.
 - The design files need the owner's sign-off, and their top says whether they have it.
   The files for the docs about the code need none.
-- A finished folder moves to `system_docs/patches/completed/`, and isn't deleted.
+- A folder stays while something in it waits to be built or worked in. Then it is deleted.
