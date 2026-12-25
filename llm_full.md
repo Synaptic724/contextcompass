@@ -886,7 +886,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 3.2.1 |
+| package_version | 3.3.0 |
 | files | 1234 |
 
 ## Lane policy
@@ -1631,7 +1631,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/role_local_workflows.md` | PACKAGE | `16522921503b15518dbf98e4525b18f73bbaf01ed355aa3905a94287aa8dff8b` |
 | `agent_onboarding/default/general/skills/security_and_secrets.md` | PACKAGE | `bd58e29bce07c500a3678ba6571c7955d61309a9ea53f909e8ec9527a98c0cbd` |
 | `agent_onboarding/default/general/skills/self_certification.md` | PACKAGE | `f52b2d367fdbca0f6eb687be935235ba2e7566b6ebfa9fb6bb1f54995ba31aab` |
-| `agent_onboarding/default/general/skills/team/build_loop.md` | PACKAGE | `a523c7b57bff333dd29263023054de22b03fd8836591ae574d06079be591fa51` |
+| `agent_onboarding/default/general/skills/team/build_loop.md` | PACKAGE | `e12aa2a57f0ab0855e4df48ad635b27c5f4af76adbb4495564c54a9012a26ba8` |
 | `agent_onboarding/default/general/skills/team/design_loop.md` | PACKAGE | `f2d740d6ad50db02296d2cb3f8b26a24cf928dc03ceb4f692fd566043c8d8844` |
 | `agent_onboarding/default/general/skills/team/documents.md` | PACKAGE | `7c35a8720c342a3372bf8cb23824e289ace8b034ec007199e10a772e8f1f08fd` |
 | `agent_onboarding/default/general/skills/team/help_with_the_app.md` | PACKAGE | `c6963ea4654d6985afbbcf2a0c87507a44d2dfab4435618f5b237d245b7ab1cf` |
@@ -1641,19 +1641,19 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/team/recovery_loop.md` | PACKAGE | `0256b122a783726e777afdcf1145fd9e8effde273f850a27322447d22e85f02a` |
 | `agent_onboarding/default/general/skills/team/release_loop.md` | PACKAGE | `4f9ae9824e6796cf85b9595f575d68bad0e899cbf106730dbb8ecf43f457bf7e` |
 | `agent_onboarding/default/general/skills/team/running_loop.md` | PACKAGE | `eaa846c3eb729c4dec1bbb8dadbc38929563fa7761e933d3e2885c6ce86ea082` |
-| `agent_onboarding/default/general/skills/team/settings.md` | PACKAGE | `1b7d63a56e7c6d987657eb3ddf3664ae1cc71177ac58e33b7abc26cc33faf7ff` |
+| `agent_onboarding/default/general/skills/team/settings.md` | PACKAGE | `27704b2ba566a6d6d4005bbf546c8e62730d47cc89c99c9f1a51f4a8c0fd6066` |
 | `agent_onboarding/default/general/skills/team/several_methods.md` | PACKAGE | `eb521aeb09ffbac6770af73a05f89a5b2c445bbcfc7b50c6563914246254a259` |
 | `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md` | PACKAGE | `46da6c0c76293ebbbe7a79a3bf78471581ae9d83dfed7ab967bf8374bdd0f5b1` |
 | `agent_onboarding/default/general/skills/team/talk_with_the_owner.md` | PACKAGE | `6e9998665c48c7e2fac01f1ef3c8f2091d2846f7fba21e5acf63a5f453cf4ad0` |
 | `agent_onboarding/default/general/skills/team/team_rules.md` | PACKAGE | `f2e9c7337de347e6d5a43732cf254c6d7f42d8e64d2c0d7815b9b379b5040f47` |
-| `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `0c71c385160d4dfaea42f040d8489a5f206745647c7c1b5b24ebab0c4f3daef5` |
+| `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `34efd16833f2c53c0eb00dfd7baa09364fc1805281d70fe40b4ba94710113881` |
 | `agent_onboarding/default/general/skills/ticketing_skill_contract.md` | PACKAGE | `86154f6068b36af47999b50300a7760c628dfb1ea670a1bd8b78e774b20e309b` |
 | `agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | PACKAGE | `001ebf4aa2c927421c94beb93eb84d4d07878d3d1ab121c66b6a4671268d6937` |
 | `agent_onboarding/default/general/skills/ticket_design.md` | PACKAGE | `7a42efda34866fe68d604ef35b71e478b2153ea1e34013d9421b30ad8ac8e902` |
 | `agent_onboarding/default/general/skills/ticket_microcycle.md` | PACKAGE | `381c397d9dfebe0d1ba6682a17e3a9960e991ebfbe05d06188c4b31402b1a12a` |
 | `agent_onboarding/default/general/skills/unknowns_gate_reference.md` | PACKAGE | `d68cb2ded95de832d0ebb2f32fbcdae01168a783d5f9fe75047ef2ec84af8d12` |
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
-| `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `36aa3ae49151ce9163a3195d879dabcd3221b740ea718fe98fb347bca401a2a4` |
+| `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `a3bc7fc3dd8df6445cf75390dd30907182372943602db29e0093e58fdd8fed47` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
 | `agent_onboarding/default/general/TEAM_SKILLS.MD` | PACKAGE | `57132495255b9b5273bf82c952f709b5233406a4189e36393f166abf487d1bd8` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
@@ -2024,7 +2024,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `artifacts/README.md` | RESET | `196e2022e5d708af65d39b7e434c792f5c1374d5eb8b542f4d18ee534bbb4ad3` |
 | `artifact_board.md` | LIVE | `2bd952194e3f41b1faa59690b534e285094024a51de75f731ee17a0d9b54b78e` |
 | `attention_board.md` | LIVE | `12650716362bfa2ce96cf80ba8770d35a693c6972be7dafb088232ed68e058ab` |
-| `config/context_compass_config.yaml` | CONFIG | `da92ee13edd46ab78528d54aa5bf9bbf5e732d235c8bbca9eaae4aed20ce7203` |
+| `config/context_compass_config.yaml` | CONFIG | `56a3cdb1068d51c7c1183868eb15f5f0120262f7bca5d07c8829f85377c6eb0b` |
 | `CONTEXT_COMPACTION.md` | PACKAGE | `439b20cebd57305a0de0cad051364525ab0e6139ca11e815ddd04ea36fd2747a` |
 | `context_management/artifacts/.gitkeep` | RESET | `01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b` |
 | `context_management/context_artifact_template.md` | RESET | `9a57525f3160d21612da41c4f371d6ba4f50cf681b0e9009e266c67458187b9e` |
@@ -2078,7 +2078,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `mailbox_board.md` | LIVE | `e50d10da955ebd5840f5f4202815dcedd8f0f8bf1a3f881031bd5d6741ef0185` |
 | `NOTICE` | PACKAGE | `8f903e125dc5d0d04da8a086f3501255a4aa7c7430c7b826ba6a5f9a7e0c696a` |
 | `PROFILE_CLASS_CREATION_GUIDE.md` | PACKAGE | `457dfa94abdc1e5ce27fcbf2c2c5b1e3e1fd89cd0dde6963262578ce09f0e81a` |
-| `README.md` | PACKAGE | `12d299527db6bf1737dec41bae44142160e3b309cfed28e20099660d51180165` |
+| `README.md` | PACKAGE | `b9abfa9e17c7ecf4df5ec71f0eaa5c9e0cd0723b9a7e36743ea254fc6474a16d` |
 | `SKILLS.MD` | PACKAGE | `0c9345c58ccd08519a4c3944e0d56bdbff9bea85458c18b32d4ab649b2a73b3b` |
 | `special_instructions/README.md` | RESET | `b343bf29795d4dc9903fd92f7e9ce8821c9f270cb400b50394f29d534f091f50` |
 | `system_docs/.gitkeep` | RESET | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
@@ -2104,7 +2104,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `templates/issues/design-engineer-docs-request.md` | PACKAGE | `b1a3df85404c78c40a2dfc15cdfefdc9cadba7892e29d1e538ee1e9b460ef013` |
 | `templates/issues/design-engineer-health-check.md` | PACKAGE | `1d12042a2e0ef2fd2474f4accda77612996ff30486b4ada39316e17ff1a31f48` |
 | `templates/issues/design-engineer-map-system.md` | PACKAGE | `491a17cef62069e5e26380afd439f016ee6e8eafd91b619d27da3d22f3f70edc` |
-| `templates/issues/developer-design-ticket.md` | PACKAGE | `3a46eabe8d4de9301af4e6ab2268a3f4ba2b83b25eb7eeef1c34b663266cd0e2` |
+| `templates/issues/developer-design-ticket.md` | PACKAGE | `3edf5e4a8628091e57b6bf014f6c8dc07e2c223a285cfe4825265c24c5a14dbb` |
 | `templates/issues/developer-pushback.md` | PACKAGE | `4aa99de8bd066dacf19d1c54a21d5cb9f859fb749e2be1aa4355965683378ae3` |
 | `templates/issues/developer-try-out.md` | PACKAGE | `1006d8009b1f13a5f37b4a684e44bb3ef0b35b1db14935c039ae4d711d143755` |
 | `templates/issues/project-manager-close-out.md` | PACKAGE | `763b14f7dd32fbb1af324b38a6b94b96ba939206b2275eee382ab1ebcf6df613` |
@@ -2908,6 +2908,7 @@ It does not enumerate roles and is never consulted to resolve one.
 - `team`, `design` and `dev_cycle` for a team of four roles, which is off until the
   owner says yes,
 - `skills` for how much a team's role reads at the start,
+- `owner_sign_off` for a last read of the code by the owner before a ticket closes,
 - `private_details` for the folder outside every repository that holds what a
   team's documents must not name, such as hostnames.
 
@@ -25908,6 +25909,7 @@ It ends when the developer has confirmed the updated context docs, and the archi
 | 8. Confirm | Developer | Reads the updated sections. Are they true? | Confirmed. When the piece rests on a design patch, or changes something else in the design docs, the architect has the last turn. Otherwise the ticket closes |
 
 - **The last turn.** The architect works what is built now into the design docs (`working/work_in_a_design_patch.md` in its folder). Until then they describe the time before. Something else in the design docs changes when the piece has repaired a known difference, or gave a part a new name, or split, joined or removed one. Then the ticket closes.
+- **The owner's read comes last,** when the config has `owner_sign_off.code_changes: true` and the piece changes code that the project ships. After the other boxes, the ticket goes to the project manager. It gives the owner the link to the commit, one ticket at a time, and asks whether they have read it. Their yes stands on the ticket with its day, and then it closes. Nobody else can give that yes. When the owner wants something changed, it goes back to the developer. Meanwhile, other work goes on.
 - **A small fix takes the same steps, a line each.** When the plan says that the context docs stay as they are, step 4 is only the words "none needed". The architect writes them with its answer and gives the turn straight back to the developer. At step 7 the design engineer sees whether that was right.
 - **The tests at the hand-over, and the graph, use a clean copy of the last commit,** not the shared folder. That folder also holds other developers' half-written code. It can make a test pass or fail for the wrong reason, and it would end up in the docs.
 - **What was changed in a hurry comes here afterward,** and so does what the owner has changed alone in the code. Nobody hands them a form: a developer fills in the ticket from the commit, and asks only what it doesn't show. The code is there already. So the plan says what was done and why, the architect holds it against the design, and it goes on at step 6.
@@ -26616,6 +26618,17 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 | `false` | It puts the question on the ticket, and a developer looks. The context docs stay closed to it |
 
 **It only reads, whatever stands here, and none of this at its start.** Code, tests and docstrings stay with the developers, and the context docs with the design engineer. Trying something out, looking at the live system and counting records are for a developer, too. With a single developer in the team, the project manager may name the architect as the second reader of a change, also with `false`.
+
+## Whether the owner reads the code before a ticket closes
+
+`owner_sign_off.code_changes`. When the line is missing, it counts as `false`. It counts without a team, too.
+
+| Value | What it means |
+| --- | --- |
+| `true` | A ticket that changes code the project ships closes only after the owner has read that code. Tests or documents alone don't need it |
+| `false` | A ticket closes when its own steps are done |
+
+**Offer it only to an owner who reads code.** Each ticket then waits for them, so say that too: when they are away, finished pieces pile up.
 
 ## The four modes
 
@@ -27344,6 +27357,11 @@ Workflow rules
    - Authorized agents close routine completed work after criteria, required tests and required
      reviews are satisfied, without another owner ping. Reserved owner decisions still wait.
      Missing authority or a required gate is a specific blocker; do not infer acceptance.
+   - With `owner_sign_off.code_changes: true` in the config, the last read of the code is such a
+     reserved decision. A ticket that changes code the project ships closes only after the owner
+     has read that code. Give them the link to the commit, and ask for their yes in the chat. Then
+     write the commit and the day on the ticket. No agent can give that yes, or pass it on.
+     Tests or documents alone don't need it.
    - A qualified independent reviewer may accept and close directly when all ticket criteria
      and current-revision evidence are satisfied. No extra coordinator approval or author
      handback is needed solely for closure. A scoped PASS is not full-ticket acceptance.
@@ -27893,6 +27911,8 @@ Provide a consistent planning and tracking workflow that uses structured tickets
     - Authorized agents close routine completed work after criteria, required tests and required
       reviews are satisfied, without another owner ping. Reserved owner decisions still wait.
       Missing authority or a required gate is a specific blocker.
+    - With `owner_sign_off.code_changes: true` in the config, a ticket that changes code the
+      project ships waits for the owner's read of it (`ticketing.md`, step 9).
     - A qualified independent reviewer may accept and close under shared `ticketing.md`.
       Apply its full-current-evidence and reserved-decision boundaries, not an extra author
       handback solely for closure.
@@ -28076,6 +28096,8 @@ Before moving a ticket to a completed folder:
       management is active for the ticket.
 - [ ] Acceptance criteria are explicitly met (not "mostly done").
 - [ ] Required tests/reviews and delegated acceptance or reserved-owner disposition are recorded.
+- [ ] With `owner_sign_off.code_changes: true`: the owner has read the code that changed, and
+      the ticket names the commit and the day of their yes.
 - [ ] Any new/changed behavior has been documented in the relevant C4/C3 docs.
 - [ ] Unknowns introduced during work are either resolved (with evidence) or
       recorded as **UNKNOWN** with investigation pointers.
@@ -41273,6 +41295,13 @@ skills:
 private_details:
   folder: ~/.context_compass/private
 
+# A last read of the code by the owner, with a team and without one. Only the owner changes this.
+# true  - a ticket that changes code the project ships closes only after the owner has read that
+#         code and said yes in the chat. No other agent can give that yes, or pass it on.
+# false - tickets close as always. A missing line counts as false.
+owner_sign_off:
+  code_changes: false
+
 --- END OF FILE: context_compass/config/context_compass_config.yaml ---
 
 --- START OF FILE: context_compass/context_management/README.md ---
@@ -45111,6 +45140,7 @@ labels: ["cc-design-ticket"]
 
 - [ ] The developer has read the updated sections, and they are true
 - [ ] The architect has worked the design patch in, as far as this piece has built it, or has taken a repaired difference off the entry: <which lines, and what still waits. Or nothing to do>
+- [ ] The owner has read the code that changed: <the link to the commit, and the day of their yes. Only with `owner_sign_off.code_changes: true`, and when the piece changes code that the project ships. Otherwise take this line out>
 
 --- END OF FILE: context_compass/templates/issues/developer-design-ticket.md ---
 

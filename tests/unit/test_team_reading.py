@@ -111,6 +111,18 @@ def test_the_architect_may_read_code_unless_the_config_says_no():
         assert re.search(r"architect_reads_code`[^|]{0,400}missing|missing[^|]{0,200}`true`", said), page
 
 
+def test_the_owners_last_read_of_the_code_is_off_until_they_want_it():
+    """The setting only works through the pages that say how a ticket closes, with a team and without one."""
+    shipped = (PKG_ROOT / "config/context_compass_config.yaml").read_text(encoding="utf-8")
+    assert re.search(r"^owner_sign_off:\n  code_changes: false$", shipped, re.M)
+    for page in ("skills/ticketing.md", "skills/workflow.md", "skills/team/build_loop.md", "skills/team/settings.md"):
+        assert "`owner_sign_off.code_changes" in (PKG_ROOT / DEFAULT / "general" / page).read_text(encoding="utf-8"), page
+    form = (PKG_ROOT / "templates/issues/developer-design-ticket.md").read_text(encoding="utf-8")
+    assert "- [ ] The owner has read the code that changed" in form.split("## 8. Confirmed", 1)[1]
+    settings = " ".join((PKG_ROOT / DEFAULT / "general/skills/team/settings.md").read_text(encoding="utf-8").split())
+    assert "When the line is missing, it counts as `false`" in settings
+
+
 DESIGN_PATCHES = {"architecture_design_patch_template.md": {"src_architecture_design.md"},
                   "component_design_patch_template.md": {"src_components_design.md", "tests_components_design.md"}}
 

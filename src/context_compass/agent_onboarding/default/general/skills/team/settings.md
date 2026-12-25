@@ -71,6 +71,17 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 
 **It only reads, whatever stands here, and none of this at its start.** Code, tests and docstrings stay with the developers, and the context docs with the design engineer. Trying something out, looking at the live system and counting records are for a developer, too. With a single developer in the team, the project manager may name the architect as the second reader of a change, also with `false`.
 
+## Whether the owner reads the code before a ticket closes
+
+`owner_sign_off.code_changes`. When the line is missing, it counts as `false`. It counts without a team, too.
+
+| Value | What it means |
+| --- | --- |
+| `true` | A ticket that changes code the project ships closes only after the owner has read that code. Tests or documents alone don't need it |
+| `false` | A ticket closes when its own steps are done |
+
+**Offer it only to an owner who reads code.** Each ticket then waits for them, so say that too: when they are away, finished pieces pile up.
+
 ## The four modes
 
 Every category of methods and structures has its own mode, and so does the development cycle. A category that is left out counts as open.
