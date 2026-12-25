@@ -15,14 +15,6 @@ DEFAULT = "agent_onboarding/default/"
 NEW_ROLES = {"architect", "project_manager"}
 TEAM_LISTS = [DEFAULT + name for name in ("architect/SKILLS.MD", "project_manager/SKILLS.MD", "general/TEAM_SKILLS.MD",
                                           "engineer/TEAM_SKILLS.MD", "design_engineer/TEAM_SKILLS.MD")]
-# In a team the design engineer writes the documents, so a developer does not read how to. The last four
-# describe work without a team, and the team's own pages say something else.
-NOT_IN_A_TEAM = {"system_docs/src_architecture.md", "system_docs/system_docs_read_first.md"} | {
-    DEFAULT + "engineer/" + name for name in (
-        "skills/documentation_standards.md", "skills/staleness_protocol.md", "skills/system_document_build.md",
-        "skills/src_graph_generation.md", "policies/ctx_autonomy_rubric.md", "policies/ctx_autonomy_policy.md",
-        "skills/context_protocol.md", "skills/patch_framework_gating.md", "skills/patch_artifact_consumption.md",
-        "skills/testing_discipline.md")}
 
 
 def lists(role, team, reading_mode="lean"):
@@ -75,24 +67,25 @@ def test_without_a_team_no_role_is_sent_to_a_teams_files_or_pays_for_their_lists
         assert not re.search(r"skills/(team|cache|subjects|working)/", text), path
 
 
-def test_a_developers_list_for_a_team_lacks_only_what_a_team_replaces():
-    """The list is a second one, so a skill that is added to the first is easily forgotten here."""
-    assert entries(DEFAULT + "engineer/SKILLS.MD") - entries(DEFAULT + "engineer/TEAM_SKILLS.MD") == NOT_IN_A_TEAM
-    order, eager, _ = lists("engineer", "on")
-    assert order == ["general", "engineer"]
-    assert DEFAULT + "engineer/TEAM_SKILLS.MD" in eager and DEFAULT + "engineer/SKILLS.MD" not in eager
-    assert DEFAULT + "general/skills/team/team_rules.md" in eager
+@pytest.mark.parametrize("reading_mode", ["lean", "full"])
+@pytest.mark.parametrize("role", sorted(set(registry(PKG_ROOT)) - NEW_ROLES))
+def test_a_team_only_adds_to_what_a_role_reads(role, reading_mode):
+    """A role is what its owner chose for an agent, so a team takes nothing out of it."""
+    order, eager, lazy = lists(role, "off", reading_mode)
+    in_a_team, eager_too, lazy_too = lists(role, "on", reading_mode)
+    assert in_a_team == order
+    assert eager <= eager_too and lazy <= lazy_too
+    assert (DEFAULT + "general/skills/team/team_rules.md" in eager_too) == ("general" in order)
 
 
-def test_with_a_team_the_design_engineer_keeps_the_documents_and_does_not_design():
-    order, eager, lazy = lists("design_engineer", "on")
-    assert order == ["general", "design_engineer"], "built on `engineer`, it would read the developer's rules"
-    today = DEFAULT + "design_engineer/SKILLS.MD"
-    # The guides for the documents and the forms for patches count with a team too. Only the page that says
-    # how patches work without one is left out: turn_a_plan_into_a_patch.md takes its place.
-    assert entries(today, "on_demand") - lazy == {DEFAULT + "design_engineer/skills/patch_framework_design.md"}
-    assert not entries(today, "baseline") & (eager | lazy)
-    assert not {DEFAULT + "engineer/AGENTS.MD", DEFAULT + "engineer/skills/team_developer.md"} & (eager | lazy)
+@pytest.mark.parametrize("role, own", [("engineer", "engineer"), ("synaptic_python_developer", "engineer"),
+                                       ("design_engineer", "design_engineer")])
+def test_a_role_gets_the_teams_list_of_the_closest_role_it_is_built_on(role, own):
+    """A design engineer is built on `engineer`, and does not read what a developer needs for a team."""
+    added = lists(role, "on")[1] - lists(role, "off")[1]
+    assert {path for path in added if path.endswith("TEAM_SKILLS.MD")} == \
+        {DEFAULT + "general/TEAM_SKILLS.MD", DEFAULT + own + "/TEAM_SKILLS.MD"}
+    assert (DEFAULT + "engineer/skills/team_developer.md" in added) == (own == "engineer")
 
 
 def test_the_architect_keeps_to_the_design_docs_and_a_developer_reads_both():
@@ -118,26 +111,50 @@ def test_the_architect_may_read_code_unless_the_config_says_no():
         assert re.search(r"architect_reads_code`[^|]{0,400}missing|missing[^|]{0,200}`true`", said), page
 
 
-def test_every_design_document_has_a_place_for_the_owners_sign_off():
-    for form in ("hld_template.md", "sdd_template.md", "design_entry_template.md"):
+DESIGN_PATCHES = {"architecture_design_patch_template.md": {"src_architecture_design.md"},
+                  "component_design_patch_template.md": {"src_components_design.md", "tests_components_design.md"}}
+
+
+def test_every_design_that_needs_a_yes_has_a_place_for_it():
+    for form in ("hld_template.md", "sdd_template.md", *DESIGN_PATCHES):
         said = (PKG_ROOT / "templates" / form).read_text(encoding="utf-8").lower()
         assert "signed off" in said and "draft" in said, form
 
 
-def test_a_role_built_on_engineer_follows_its_list_for_a_team():
-    order, eager, _ = lists("synaptic_python_developer", "on")
-    assert order == ["general", "engineer", "synaptic_python_developer"]
-    assert DEFAULT + "engineer/skills/team_developer.md" in eager and not NOT_IN_A_TEAM & eager
+def test_a_design_that_is_not_built_is_a_patch_and_no_mark_in_the_design_docs():
+    """The four design docs say what is signed off and built. Each patch says where it goes."""
+    for form, targets in DESIGN_PATCHES.items():
+        said = (PKG_ROOT / "templates" / form).read_text(encoding="utf-8")
+        assert not {t for t in targets if t not in said}, form
+    for form in ("design_docs_template.md", "design_entry_template.md"):
+        assert "not built yet" not in (PKG_ROOT / "templates" / form).read_text(encoding="utf-8"), form
+    rule = (PKG_ROOT / DEFAULT / "general/skills/team/documents.md").read_text(encoding="utf-8")
+    assert "`architecture_design_patch.md`" in rule and "`component_design_patch_<part>.md`" in rule
+    assert "patches/active/" in rule and "patches/completed/" in rule
 
 
-def test_the_shared_list_for_a_team_names_every_file_that_it_leaves_out():
-    """`AGENTS.MD` still orders most of them. An agent has to find out here that the order doesn't
-    count, and a file that is added to the shared layer later has to be kept or named."""
-    text = (PKG_ROOT / DEFAULT / "general/TEAM_SKILLS.MD").read_text(encoding="utf-8")
-    alone, together = lists("general", "off")[1], lists("general", "on")[1]
-    left_out = {path for path in alone - together if path.startswith(DEFAULT)} - {DEFAULT + "general/SKILLS.MD"}
-    assert len(left_out) > 20 and DEFAULT + "general/skills/execution_contract.md" in left_out
-    assert not {path for path in left_out if path.rsplit("/", 1)[1] not in text}
+def test_every_way_back_in_names_the_teams_lists():
+    """After a compaction, an agent goes by the recovery steps alone. Without the team's lists there,
+    it comes back in the middle of a ticket and doesn't know how the team works."""
+    entry = (PKG_ROOT / "AGENTS.MD").read_text(encoding="utf-8")
+    recovery = entry.split("## Highest Priority Adherence", 1)[1].split("\n## ", 1)[0]
+    onboarding = entry.split("## Onboarding Gate", 1)[1].split("\n## ", 1)[0]
+    steps = (PKG_ROOT / DEFAULT / "general/skills/compaction_requirements.md").read_text(encoding="utf-8")
+    assert all("TEAM_SKILLS.MD" in text for text in (recovery, onboarding, steps))
+
+
+RANKS = re.compile(r"this page wins|(its|your role's) rules win|takes? (its|their|the) place|What this page replaces"
+                   r"|(doesn't|don't) count (here|in a team)|replaces the rules", re.I)
+
+
+@pytest.mark.parametrize("page", [
+    "general/TEAM_SKILLS.MD", "engineer/TEAM_SKILLS.MD", "design_engineer/TEAM_SKILLS.MD", "general/AGENTS.MD",
+    "general/skills/team/team_rules.md", "engineer/skills/team_developer.md",
+    "design_engineer/skills/team_design_engineer.md"])
+def test_the_teams_rules_and_a_role_stand_side_by_side(page):
+    """They say how the team works together. None of them says that it counts more than a role, or less."""
+    said = " ".join((PKG_ROOT / DEFAULT / page).read_text(encoding="utf-8").split())
+    assert not RANKS.search(said), RANKS.search(said)[0]
 
 
 @pytest.mark.parametrize("team", ["off", "on"])
@@ -161,15 +178,13 @@ def test_every_entry_of_a_teams_list_belongs_to_the_title_above_it(path):
         assert above == entry["section"], (entry["path"], above)
 
 
-def test_a_list_for_a_team_has_to_name_a_registered_parent(tmp_path):
-    row = "| `{0}` | `roles/{0}/SKILLS.MD` | {1} | no | yes | no |\n"
-    write(tmp_path / "SKILLS.MD", "## Role registry\n\n" + row.format("base", "-") + row.format("one", "`base`"))
-    write(tmp_path / "roles/base/SKILLS.MD", "- `INHERITS_SKILLS_FROM: none`\n")
-    write(tmp_path / "roles/one/SKILLS.MD", "- `INHERITS_SKILLS_FROM: roles/base/SKILLS.MD`\n")
-    write(tmp_path / "roles/one/TEAM_SKILLS.MD", "- `INHERITS_SKILLS_FROM: roles/gone/SKILLS.MD`\n")
-    assert chain(tmp_path, registry(tmp_path), "one")[0] == ["base", "one"]
-    with pytest.raises(RouteError, match="not registered"):
-        chain(tmp_path, registry(tmp_path), "one", "on")
+def test_a_list_for_a_team_has_no_parent_of_its_own(tmp_path):
+    """With one, it would look like a second role list, and the two could name different parents."""
+    write(tmp_path / "roles/one/TEAM_SKILLS.MD", "Team baseline\n- `policy.md`\n")
+    assert [e["path"] for e in manifest(tmp_path, "roles/one/TEAM_SKILLS.MD")["entries"]] == ["policy.md"]
+    write(tmp_path / "roles/one/TEAM_SKILLS.MD", "- `INHERITS_SKILLS_FROM: none`\n\nTeam baseline\n- `policy.md`\n")
+    with pytest.raises(RouteError, match="no inheritance header"):
+        manifest(tmp_path, "roles/one/TEAM_SKILLS.MD")
 
 
 def test_the_new_roles_are_built_on_general_and_name_nothing_private():

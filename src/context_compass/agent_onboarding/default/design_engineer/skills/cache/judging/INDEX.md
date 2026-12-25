@@ -12,6 +12,6 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `conformance.md` (5,863 tokens): Architecture conformance: docs version
+- `conformance.md` (5,860 tokens): Architecture conformance: docs version
   - Show where the code has left the design, with proof, and say what the check couldn't see.
   - Open it when: The structure changed, or a release is near, and the code has to be held against the whole design; or a rule of the design gets a check in the build, and you record what it sees and what it misses; or a check reports a difference, and somebody has to find out what it means; or you update the context docs, and the code doesn't do what the design says; or the results changed, and nobody knows whether the code did it or the check; or a milestone is reached, and nobody has read the code for blurred structure.

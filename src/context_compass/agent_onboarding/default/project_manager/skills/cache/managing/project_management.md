@@ -167,7 +167,7 @@ Reading the money:
    - Calculate again afterward. Another path may be the longest now.
 6. Let the work go on that isn't affected. Keep the doubtful part switched off.
 7. Get every yes before the extra work starts. The money, the contract and the design can need three different people.
-8. Update everything that follows from it: the plan, the checks, the reserved slots, the instructions, and the one who takes over. The architect changes the design entry, and the design engineer the patch.
+8. Update everything that follows from it: the plan, the checks, the reserved slots, the instructions, and the one who takes over. The architect writes the design patch, and the design engineer the docs patch.
 9. Check it. Repeat the failed case on the corrected version, then on the joined one. Close the request when the records are right. Close the defect only when the fix was shown to work.
 
 If the owner says no, keep the old limit and the open forecast side by side. Don't cut the test to make the number fit, because that can make the acceptance worthless. Compare waiting, other terms with the supplier, and stopping.

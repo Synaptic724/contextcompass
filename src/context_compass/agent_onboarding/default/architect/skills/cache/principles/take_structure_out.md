@@ -81,7 +81,7 @@ A piece that stays is one more stop in every change. Taking it out costs more, t
 2. Walk one that gets refused, and one that comes in twice. They show the checks and the keys that a normal case hides.
 3. Find every other way in: jobs, exports, scripts, caches, old versions of the app. Ask the developer too, because some of them don't stand in the code.
 4. Decide for each stop: it stays, one read gets a shortcut, or it goes.
-5. Give each duty its new home, get the yes that it takes, and change the design entry.
+5. Give each duty its new home, get the yes that it takes, and write it into a design patch.
 6. Set the order of the work. Inside one part, the same tests are enough. When data is stored or others depend on it, the new way stands beside the old one, and both get compared: also with empty results, refusals and a busy hour. Then the callers move in groups.
 
 ## What to write in the design

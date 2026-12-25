@@ -18,6 +18,6 @@ When something is open that the plain way doesn't settle.
 - `v_model.md` (10,675 tokens): V-model: planning version
   - Plan every check together with the work it proves, so that a broken join or a missed need shows up while it's cheap to fix.
   - Open it when: The owner asks for the V-model, or the config locks `dev_cycle` to it; or someone who doesn't watch the work has to rely on its evidence, such as a regulator, a sponsor, a customer or an auditor; or parts from different builders, or outside systems, have to fit together, and a broken join is costly and hard to see from either side; or a mistake at one level is expensive to find at another.
-- `waterfall.md` (11,655 tokens): Waterfall: planning version
+- `waterfall.md` (11,672 tokens): Waterfall: planning version
   - Run work in phases against agreed versions, so that others can rely on it before it is finished.
   - Open it when: Others act on the agreement before the work is done, so a late change costs them: a supplier, a contract, a second team; or the requirements can be written down now, and learning more won't change them; or someone outside has to see that each requirement was approved and checked; or the owner asks for waterfall, for sign-offs, or for a fixed scope at a fixed price; or the config locks `dev_cycle` to it.

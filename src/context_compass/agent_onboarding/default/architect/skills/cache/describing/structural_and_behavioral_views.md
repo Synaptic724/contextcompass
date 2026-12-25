@@ -118,7 +118,7 @@ The connectors carry most of the promises. Treat each one as an element of its o
 10. **A reply proves only what its sender promised.** When a promise needs more, add the message that proves it.
 11. **A rule across several entries stands in words beside the data model, with the module that enforces it.** The numbers at the ends of a line limit each link by itself. Two bookings that overlap can satisfy all of them.
 12. **The mappings between the views are written down: module to running part, running part to node, and protected data to the place that stores it.** Contradictions hide between views that are each right on their own. Add module to lead when more than one person or team leads modules.
-13. **A plan never stands in a current view. It is labeled as proposed, and kept apart.** This holds until the owner has agreed to it. After that, mark what isn't built yet.
+13. **A plan never stands in a current view. It is labeled as proposed, and kept apart.** This holds until the owner has agreed to it. After that, it stands in the HLD, which says where the whole is going. The design docs say what is built.
 14. **A view that was recovered from the code is evidence, never a new version of the design.** An intended view never changes only because the code did. Decide first what should be true.
 15. **Each view gives its reason, or names the decision behind it.** Without the reason, nobody can tell a decision from an accident.
 

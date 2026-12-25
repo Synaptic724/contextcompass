@@ -33,7 +33,7 @@ scope; later baseline MUST statements do not reinstate overridden requirements.
 They are not optional references or soft suggestions.
 
 With a team on, `agent_onboarding/default/general/skills/team/team_rules.md`
-replaces the rules that it names. Everything else in this layer holds.
+says how the roles work together.
 
 ## Non-Negotiables
 

@@ -15,10 +15,10 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `evolutionary.md` (11,672 tokens): Evolutionary delivery (Evo): planning version
+- `evolutionary.md` (11,675 tokens): Evolutionary delivery (Evo): planning version
   - Deliver in small steps that each improve a measured result for real people, and let what each step achieved choose the next one.
   - Open it when: Nobody knows which features will move the results that people care about, and those results show in real use within weeks; or `dev_cycle` lists it, or the owner wants steps that are chosen and judged by measured value; or real people can take a small step into their real work every week or two; or someone who may decide has a few hours a week for it; or every task on the plan gets done, and nobody can say whether anything got better.
-- `iterative_incremental.md` (11,990 tokens): Iterative and incremental development: planning version
+- `iterative_incremental.md` (11,993 tokens): Iterative and incremental development: planning version
   - Run the work in short rounds that each end in one joined, tested system, and let what a round teaches change the next one.
   - Open it when: Nobody can know what people need, or whether the design holds, until something real exists; or needs, rules or outside systems will probably change while you build; or someone can try a release in every round and choose what comes next; or all the work can be joined and checked in every round, at a cost that the project can bear; or a project that runs as one long pass keeps finding that its early assumptions were wrong; or the owner asks for iterations or increments.
 - `lean_discovery.md` (9,221 tokens): Lean product discovery: planning version

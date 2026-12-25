@@ -37,7 +37,7 @@ How to run it with this team
 What changes for the other roles
 - Architect: hears about the second plan before its first piece, because two plans can want the same line of the design to say two things.
 - Developer: has one piece at a time, as always. The ticket names the plan.
-- Design engineer: gets the patches of all plans, and sees first when two of them touch the same section.
+- Design engineer: writes the docs patches of all plans, and sees first when two of them touch the same section.
 
 Watch for
 - Each plan looks fine by itself, and all three count on the same Thursday.

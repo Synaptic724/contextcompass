@@ -53,9 +53,7 @@ transport. If GitHub refuses, raise it to your owner.
    boards. While it isn't awake, the first agent that sees the old version does, and
    claims the header issue before that. Nobody changes the text of a board at any
    other time.
-4. When a team is switched on in a project that is already running, each agent takes its
-   own comment off the Plan Board, as soon as the project manager's stands there.
-5. Look whether git leaves out a file in `special_instructions/`:
+4. Look whether git leaves out a file in `special_instructions/`:
    `git status --short --ignored -- context_compass/special_instructions`. An agent in
    the cloud, in another clone or in a worktree never sees such a rule. Tell the owner.
    They decide whether it goes in, above all when the repository is public.

@@ -77,7 +77,7 @@ How to run it with this team
 What changes for the other roles
 - Architect: says which rules have to hold from the first piece on. A piece may leave out cases. It may not leave out the protection for what it does offer.
 - Developer: gets one path through several parts, instead of one part.
-- Design engineer: writes one patch that covers every part on that path.
+- Design engineer: writes one docs patch that covers every part on that path.
 
 Watch for
 - "Ticket 1: the database."

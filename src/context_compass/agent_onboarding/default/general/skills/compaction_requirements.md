@@ -68,6 +68,8 @@ Run this sequence exactly once per trigger event.
    message skill and preserve pauses and pending approvals.
    - If the active role cannot be determined: **STOP and ask the user**.
 5) Read the resolved role `SKILLS.MD` chain in parent-first order.
+   With a team on, then read `TEAM_SKILLS.MD` of `general`, and the one of your role
+   (`context_compass/SKILLS.MD`, step 4). Step 6 goes for them, too.
 6) Read every path in every section each resolved `SKILLS.MD` marks as
    **baseline**. Roles name these differently - **Active skills**, **Required
    baseline skills**, **Baseline system orientation** - and a role may add
@@ -100,8 +102,6 @@ Run this sequence exactly once per trigger event.
    - the exact token: `CERTIFY: APPROVED`.
    If an explicit project override removes that requirement, complete the
    remaining requirements and any specified replacement without asking for a waived token.
-   With a team on, an agent that was certified before keeps its name, its role and its
-   certification. It does the reads, posts the attestation, and carries on.
 
 README policy
 - Role README reads are allowed only for `new` first-time onboarding.

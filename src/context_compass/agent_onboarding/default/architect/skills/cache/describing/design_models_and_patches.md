@@ -10,7 +10,7 @@ Use it when
 - You start a design, and have to decide how much of it to write down.
 - A promise was broken in use, and the quick fix is done or under way.
 
-The **design model** is what the system is meant to be: the HLD, the SDDs and the design entries. The **implementation model** is what the code does at one commit: the context docs. A **design change** is a proposed change to the design model, decided before the code changes. It has a ticket of its own. It is not the design engineer's patch, which says what the context docs will say after a change.
+The **design model** is what the system is meant to be: the HLD, the SDDs and the design entries. The **implementation model** is what the code does at one commit: the context docs. A **design change** is a proposed change to the design model, decided before the code changes. It has a ticket of its own, and its text stands in a **design patch** until it's built. The design engineer's **docs patch** is something else: it says what the context docs will say after a change.
 
 ## Don't use it when
 
@@ -153,8 +153,8 @@ Neither side wins by default. The code shows what the system does, not what it s
    - protected data inside something that goes to an outside system, such as a payment description
 8. Give every open question to someone who can answer it.
 9. The owner and you each decide your own part. What gets accepted is the revised text, not the first draft.
-10. Change the design and its records on acceptance, before the code or together with it. Give the design a new version number.
-11. After the build, check the evidence that the design change named. If it fails, the code gets fixed or the design change opens again. Close it when the evidence holds and the context docs are current.
+10. On acceptance, before the code, the patch says "signed off", and the HLD and its records get the change and a new version number. The design docs follow when it's built (`working/work_in_a_design_patch.md`).
+11. After the build, check the evidence that the design change named, before you work its patch in. If it fails, the code gets fixed, or the design changes again. The patch is finished when the evidence holds and the context docs are current. The ticket of the design change closed earlier, with the sign-off.
 
 If what the owner wants and what you can build collide, the design change stays in review, with both positions and their reasons in it. Look for an option that fits both, or leave the disputed part for a later one. If neither works, say so once, with the reason, and the owner decides.
 
@@ -163,7 +163,7 @@ If what the owner wants and what you can build collide, the design change stays 
 **When code has no design**
 1. Let the design engineer write down what the code does now.
 2. List the behaviors that look like promises. Ask the owner about each one: meant, or an accident?
-3. Put into the design only what the owner confirms. Keep the rest as open questions.
+3. Put into the design only what the owner confirms. Keep the rest as open questions. Its code is there already, so it goes into the design docs right after the yes.
 4. Don't adopt the recovered picture as the design. It would move with the code, and the two could never disagree.
 
 **Keep it alive**
@@ -222,7 +222,7 @@ You decide what the HLD says about how it's built. The owner agrees to each new 
 8. Updates: the sections, records and words that change, and the new version number
 9. Effective from: the day, and what happens to existing data and to work under way
 10. Open questions, each with a name, and what would reopen the decision
-11. History: the dated steps. Proposed, in review, accepted, design updated, built, verified, closed. Or rejected or withdrawn, and kept
+11. History: the dated steps. Proposed, in review, signed off, built, verified, worked in, closed. Or rejected or withdrawn, and kept
 
 **On the design ticket**, the developer needs from you:
 - the design version, with the entries and decisions to build on
@@ -257,13 +257,13 @@ Look for these as well:
 | --- | --- |
 | The design's history shows edits with no design change or record behind them | Someone made the design match the code |
 | The design lists classes and tables as they are, and has no non-goals | It describes the code, so the two can never disagree |
-| "We'll update the design later" | It won't happen. The edit belongs to the acceptance |
+| "We'll update the design later" | It won't happen. The patch is written before the acceptance, and worked in with the last turn of the piece |
 | More and more catch-up changes | Changes get approved without a look at the design |
 | Every decision says "accepted" and none was ever replaced, though the system has clearly changed | The design has gone stale |
 | A record names a check, and nobody can show it | The check was planned and never built |
 | A weak point was found in a review, and nothing followed | A finding protects nothing until there is a check |
 | A quality goal without a test or a measure | Customers will find the failure first |
-| An accepted design change without evidence | It was never closed. Half a feature may be waiting behind a switch |
+| A signed design patch that lies in `active/`, and no piece is planned for it | It was never built, or never worked in. Half a feature may be waiting behind a switch |
 | Nobody can say who decides about a part | Findings there can't be settled. Name someone now |
 | Agents read only half of the design | It is too long. Use short sections with clear names, and name the ones to read on the ticket |
 
@@ -330,7 +330,7 @@ History
 - Every invariant says where it is enforced, and every contract says what a failure and a repeat do.
 - Every finding is classified, and the classification is written down with the history behind it.
 - Every change of intent was accepted as a design change before the code, or has an emergency record with the real dates.
-- Every accepted design change has its evidence, and the evidence was checked before it was closed.
+- Every accepted design change has its evidence, and the evidence was checked before its patch was worked in.
 - No sentence in the design was changed only because the code says otherwise.
 
 ## Then open

@@ -95,12 +95,12 @@ The safe order for each kind of change:
 Plan
 1. Write down the symptom that users would notice first. Name the two points in the flow that show it.
 2. For a change, find its row in the table above, and plan the releases in that order.
-3. Give the design engineer what the patch needs, before you change any code:
+3. Give the design engineer what the docs patch needs, before you change any code:
    - what the message or the flow is today, and what it will be;
    - why, and which options you dropped;
    - who reads it, and what else is touched;
    - what happens to the messages that are on their way;
-   - the tests that will show that the code follows the patch.
+   - the tests that will show that the code follows the design patch.
 
 Build
 

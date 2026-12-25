@@ -1,11 +1,8 @@
 # TEAM_SKILLS.MD - engineer
 
 Purpose
-- Say what a developer reads at the start, and what it opens when it's needed, in a project with a team.
-- This list takes the place of `SKILLS.MD`, next to it, while `team.enabled` is `true`.
-
-Inheritance
-- `INHERITS_SKILLS_FROM: agent_onboarding/default/general/SKILLS.MD`
+- Say what a developer reads for working in a team, at the start and when it's needed, while `team.enabled` in the
+  config is `true`. Read it after `SKILLS.MD`, next to it.
 
 Skill classes (non-negotiable)
 - **Baseline** sections are read in full at onboarding and at recovery. Of the skills that a team
@@ -16,26 +13,8 @@ Skill classes (non-negotiable)
   more once a part promises something new, or others build on what you change.
 - **The cache** is on-demand too, with one entry for each category. Its section, at the end, says how
   to open it. `reading.mode: full` never loads it.
-- **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
-- The role also inherits every baseline section of `general`.
-- You MUST NOT claim that a file was read unless it was actually read. If you sliced a document, say
-  which sections.
 
-Rules
-- Documents grow with the project, so slice them through their indexes. Code is different: before
-  you change an implementation, read it in full.
-- A document tells you which code to read. Only the code tells you what it does. Where they
-  disagree, the code is right: tell the design engineer.
-
-Required baseline skills
-- `agent_onboarding/default/engineer/AGENTS.MD`
-- `agent_onboarding/default/engineer/WORKFLOWS.MD`
-- `agent_onboarding/default/engineer/skills/engineer_execution.md`
-- `agent_onboarding/default/engineer/skills/technical_expertise.md`
-- `agent_onboarding/default/engineer/policies/engineer_quality_policy.md`
-- `agent_onboarding/default/engineer/behavioral_guidelines/engineer_workflow.md`
-- `agent_onboarding/default/engineer/behavioral_guidelines/task_execution_and_validation.md`
-- `agent_onboarding/default/engineer/examples/eng_task_flow.md`
+Team baseline
 - `agent_onboarding/default/engineer/skills/team_developer.md`
 - `agent_onboarding/default/general/skills/team/team_rules.md`
 - `agent_onboarding/default/general/skills/team/documents.md`
@@ -47,39 +26,10 @@ Required baseline skills
 - `agent_onboarding/default/engineer/skills/subjects/parts_and_boundaries.md`
 - `agent_onboarding/default/engineer/skills/subjects/testing.md`
 
-Baseline project documents (read every one that exists)
-- `system_docs/src_architecture_index.md`
-- `system_docs/src_components_index.md`
+Team baseline project documents (read every one that exists)
 - `system_docs/design/src_architecture_design_index.md`
 - `system_docs/design/src_components_design_index.md`
 - `system_docs/design/tests_components_design_index.md`
-
-Self-directed system reading
-Every system document that you don't read at the start, such as:
-- `system_docs/src_architecture.md` - through its index, sliced
-- `system_docs/src_components.md` - through its index, sliced
-- `system_docs/src_graph.md` - through its index, sliced
-- `system_docs/tests_architecture.md`
-- `system_docs/tests_components.md`
-
-On-demand skills (lazy readset index)
-- `agent_onboarding/default/engineer/skills/src_graph_usage.md`
-  - Covers: reading the generated source graph through its index.
-  - Trigger: before you read `src_graph_index.md` or slice `src_graph.md`.
-- `agent_onboarding/default/engineer/skills/system_orientation.md`
-  - Covers: explaining this repository's workflow and documents to the user.
-  - Trigger: the user asks how the system works or how to interact with it, or
-    wants a walkthrough before work begins.
-- `agent_onboarding/default/engineer/examples/artifact_workflow.md`
-  - Covers: a worked example of scratch capture and an artifact moving through a
-    ticket.
-  - Trigger: before you create or link an artifact for the first time in a session.
-- `agent_onboarding/default/engineer/skills/package_maintenance.md`
-  - Covers: cleaning an install back to shipping state, upgrading one, and
-    preparing the package for distribution.
-  - Trigger: you are preparing the package for distribution, one project's content
-    has ended up inside another install, or a newer Context Compass version needs
-    rolling into a repository.
 
 On-demand team skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/talk_with_the_owner.md`
@@ -147,7 +97,7 @@ On-demand team skills (lazy readset index)
   - Trigger: a piece starts work that goes on by itself, a job has to survive a crash, or a job says "done"
     and items are missing.
 
-On-demand cache (lazy readset index)
+On-demand team cache (lazy readset index)
 When a ticket, a design entry, the config or the owner names a method, open its file in the cache, and not
 the index. An index is for a question, and one skill from it is enough. An entry without a trigger opens
 only by a name.

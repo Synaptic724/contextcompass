@@ -26,7 +26,7 @@ Steps
 7. Then describe the tests of the same parts (`subjects/describe_the_tests.md`). Build the graph only when somebody needs one.
 
 When a plan names a part without an entry
-- Write down only what the change touches, as the code does it today, and then the patch. The developer waits for that, and not for a whole entry.
+- Write down only what the change touches, as the code does it today, and then the docs patch. The developer waits for that, and not for a whole entry.
 
 In a new project
 - The docs begin with the first piece that lands. A page about parts that are only planned reads as if they were built.

@@ -191,7 +191,7 @@ Name `shape_up` on the ticket for the shaping and on the ticket for the bet. Tha
 | Owner | Sets the appetite, bets, answers short questions while the bet runs, and decides about any extra time |
 | Architect | Leads the shaping with the owner: problem, appetite, rough solution, rabbit holes, no-gos. Settles what is expensive to reverse, and leaves the rest to the developer. Once the owner bets, writes what the pitch promises into the design entry. Checks the plan for the hardest question and the first thin piece, not for a full task list. Answers questions while the bet runs |
 | Developer | Finds its own tasks. Gets one thin piece working end to end first. Says where each scope stands, with proof, and proposes cuts |
-| Design engineer | Writes the patch from what the bet promises, with the no-gos and the cuts. What was cut on purpose isn't a gap. A missing safeguard is |
+| Design engineer | Writes the docs patch from what the bet promises, with the no-gos and the cuts. What was cut on purpose isn't a gap. A missing safeguard is |
 
 ## Watch for
 

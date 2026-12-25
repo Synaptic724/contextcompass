@@ -233,7 +233,7 @@ Build:
 
 Hand over:
 1. Give the design engineer the filters in order, the record at each pipe, the outcomes with their totals, the limits and the keys.
-2. Say where the code differs from the patch, and why.
+2. Say where the code differs from the two patches, and why.
 
 ## Tests that prove it
 

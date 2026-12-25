@@ -37,7 +37,7 @@ Steps
 | A release | Decisions that took effect with it, exceptions that should have ended with it, and guesses that are measured now |
 | A supplier or another outside system changed | Every decision, goal and exception that names it |
 | Somebody new answers for it | Which goals count now, in which order, and which risks the one before had accepted |
-| A finished plan | Decisions still "proposed", checks "not built yet", and what was left for later |
+| A finished plan | Decisions still "proposed", checks that say "no test yet", patches still in `active/`, and what was left for later |
 | A law or a contract changed | `cache/risk/outside_rules.md` |
 | Nothing, for a long time | What grows slowly, such as load and data. Also parts that nobody answers for |
 
@@ -52,7 +52,7 @@ Steps
 | A goal was a guess, and the numbers say something else | Its owner decides on a new number |
 | The design promised nothing about it | A new goal, agreed with the owner |
 | An exception is past its day | Repair it, give it a new day, or change the design |
-| A check was promised and never built | It gets built, or it's marked "not built yet" with a name and a day |
+| A check was promised and never built | It gets built, or it says "no test yet", with the ticket for it |
 | Nobody answers for a part | The owner names somebody. Until then, nobody can agree to a change in it |
 | A goal or a section is about something that's gone | Retire it, with the reason |
 

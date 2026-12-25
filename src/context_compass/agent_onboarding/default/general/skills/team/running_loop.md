@@ -10,7 +10,7 @@ Use it when
 
 It ends when the software is switched off, and nobody is owed anything any more. **The team doesn't stop when a plan is finished.**
 
-A change to live software goes the same way as before: the design first, then the patch, the code, the docs and a release. This loop puts two things in front of that: a door that sorts what comes in, and a calendar for what nobody asks for.
+A change to live software goes the same way as before: the design patch first, then the docs patch, the code, the docs and a release. This loop puts two things in front of that: a door that sorts what comes in, and a calendar for what nobody asks for.
 
 ## The service ticket
 

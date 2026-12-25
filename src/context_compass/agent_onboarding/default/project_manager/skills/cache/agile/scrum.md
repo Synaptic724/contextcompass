@@ -126,7 +126,7 @@ This is Sprint Planning. The whole team settles three things, in this order:
    | "Parents can report a sick child before school, and the teacher sees it on the class list" | An outcome. It shows that the weekly summary can go |
 
 2. **What can be Done?** The Developers select, and talk it over with the owner. They forecast from what reached Done before, the time there is now, and the Definition of Done. Count the time that people need to describe, review, correct and join the agents' work. Expect review and the owner's time to be the limit, not the building. Count what the agents cost too. Say which items get dropped first if it gets tight.
-3. **How?** The Developers cut the items into pieces that can be reviewed the same day. Under an hour of review for each is a good start. The whole design ticket has to fit into the Sprint: the plan, the architect's check, the patch, the build, the docs and the confirmation. Plan the testing and the release too.
+3. **How?** The Developers cut the items into pieces that can be reviewed the same day. Under an hour of review for each is a good start. The whole design ticket has to fit into the Sprint: the plan, the architect's check, the docs patch, the build, the docs, the confirmation, and the architect's last turn. Plan the testing and the release too.
 
 Example of a Sprint Backlog, before the plan for each item:
 

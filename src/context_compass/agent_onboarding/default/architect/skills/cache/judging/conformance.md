@@ -111,7 +111,7 @@ The developer has these rules in the same words and under the same numbers. "Who
 | Evidence error | The check misread the code | The check is repaired and run again. The record says what went wrong |
 | Hold | The evidence or the authority is missing, and nothing is harmed meanwhile | Both sides stay as they are. Name the open question, who answers it, and the date to look again |
 
-- What the code never reached is open work, and no finding. If its design entry doesn't say "not built yet", add the mark, so that it goes into the plan.
+- What was never built is open work, and no finding. It has no place in the design docs. Move the line back into a design patch, so that it goes into the plan.
 - When nobody can find the history, the design counts as what was meant.
 - One finding can be two of these. A developer takes a shortcut because the interface lacks an operation. That is a defect with a design flaw behind it. Repair both, or the shortcut comes back.
 - Before you make a rule stricter, ask why it broke. If nobody knew it, write it where developers start. If no operation fits, widen the interface. If nobody owns the boundary, name somebody. If a release was due, an exception with a date was the honest way.

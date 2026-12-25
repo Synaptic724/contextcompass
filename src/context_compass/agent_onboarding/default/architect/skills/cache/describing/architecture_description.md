@@ -79,7 +79,7 @@ The two ways combine. C4 diagrams can be most of the views. What you add is the 
 9. **A diagram that answers nobody's question goes.** It costs upkeep and helps nobody to decide anything.
 10. **Borrow a viewpoint before you make one.** Make your own only when a concern matters and no borrowed one frames it. Each new one is something more for readers to learn.
 11. **One thing has one name: in every view, in the glossary and in the code.** No check between the views works without it. When many views name the same parts, define each part once and generate the views from that. A new name then changes everywhere.
-12. **Say which time the description covers, and keep proposals out of it until they are accepted.** After that, mark what isn't built yet. A reader who trusts a proposal looks for a part that doesn't exist, or builds it although nobody decided to.
+12. **Say which time the description covers, and keep proposals out of it until they are accepted.** After that, they stand in the HLD, which says where the whole is going, and the design docs say what is built. A reader who trusts a proposal looks for a part that doesn't exist, or builds it although nobody decided to.
 
 **The truth of it**
 

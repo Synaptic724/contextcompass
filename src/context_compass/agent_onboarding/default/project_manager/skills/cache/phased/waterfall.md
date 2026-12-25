@@ -104,7 +104,7 @@ Where things live:
 - An agent prepares a gate, and a person decides it. A text that sounds like an approval approves nothing.
 - Record each gate on its decision ticket: who decided, the evidence, each criterion, the open risks, what is allowed now and what isn't yet.
 - An approval covers one use. "Approved for design" doesn't allow going live.
-- The yes at the design gate signs off the design. So its ticket names the HLD with its version, each SDD and each entry. What it doesn't name is still a draft.
+- The yes at the design gate signs off the design. So its ticket names the HLD with its version, each SDD, and each file of the design patch with its folder. What it doesn't name is still a draft.
 - Show an owner without design training what the design means for users: what they see, and what happens when something fails.
 - The gates come on top of the steps that each ticket goes through. They don't replace the architect's check of a developer's plan.
 

@@ -21,13 +21,13 @@ When something is open that the plain way doesn't settle.
 - `agile.md` (9,712 tokens): Agile: planning version
   - Run the work so that what people do with a working piece can still change the plan, while the promises you made keep holding.
   - Open it when: `dev_cycle` names agile, or the owner asks for agile without naming a framework such as Scrum; or what people need will only show once they use something, and someone who can change the plan will look; or a small piece can already be useful, with all of its safeguards.
-- `kanban.md` (11,748 tokens): Kanban: planning version
+- `kanban.md` (11,760 tokens): Kanban: planning version
   - Helps you bring started work to a real finish, by starting only what the team can also check.
   - Open it when: Separate requests keep arriving, and finished drafts wait for someone to check them; or `dev_cycle` names Kanban, or the owner asks for it by name; or nobody can say what is open, how long it has been open, or why it stopped; or urgent work keeps pushing planned work aside; or another cycle leads, and you need a limit on open work inside it.
-- `scrum.md` (10,502 tokens): Scrum: planning version
+- `scrum.md` (10,517 tokens): Scrum: planning version
   - Run Scrum the way it is defined: one goal for each fixed period, and something usable to look at before the period ends.
   - Open it when: `dev_cycle` names Scrum, or the owner asks for Scrum by name; or several pieces have to add up to one result, and nobody can know in advance what users will do with it; or one person with real authority can order the work, and users will come to look at it.
-- `shape_up.md` (10,038 tokens): Shape Up: planning version
+- `shape_up.md` (10,040 tokens): Shape Up: planning version
   - Helps you run work as bets: a limit set by what the problem is worth, one shaped piece inside it, and a stop at the limit by default.
   - Open it when: A problem is worth solving up to a limit, and a smaller version would still do the job; or projects keep growing, because every decision uncovers another one; or small changes all get finished, and people still can't do the whole job; or the `dev_cycle` setting names Shape Up.
 - `xp.md` (8,778 tokens): Extreme Programming (XP): planning version

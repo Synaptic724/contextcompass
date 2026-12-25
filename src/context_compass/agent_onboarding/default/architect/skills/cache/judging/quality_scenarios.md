@@ -200,7 +200,7 @@ Keep a **check map** in the tests design docs, with one row for each scenario: t
 - It shows only in the live system over time: an alarm, or monitoring against a target.
 - It is a growth scenario: a review when the change happens. Effort, scope and "no code change" can be judged only then.
 - It is a "never": two checks. A test recreates the event, and a regular scan of the live data finds a break however it got in.
-- The row is empty: that is a risk, and somebody has to close it. Mark it "not built yet", because the project manager plans from that mark.
+- The row is empty: that is a risk, and somebody has to close it. So the scenario isn't built yet, and stays in the design patch, because the project manager plans from there.
 
 A check with a pass mark, which anybody can repeat with the same answer, is called a fitness function. Give each one the name of its scenario and of the owner of the measure. Without them, a failing test is a nuisance that somebody switches off. With them, it is a broken promise to a person.
 

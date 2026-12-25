@@ -15,6 +15,8 @@ labels: ["cc-design-change"]
 
 <Document and section>
 
+**The design patch:** <its folder in `system_docs/patches/active/`>
+
 ## The change
 
 - **It says now:**
@@ -35,7 +37,9 @@ labels: ["cc-design-change"]
 
 ## Done when
 
-- [ ] What the owner decided is in the HLD or the SDD. With no HLD yet, this ticket is the record
-- [ ] The design doc is changed, and marked "not built yet" where that's true. Its top names this ticket, when the owner had to sign off
-- [ ] The design engineer has listed what in the code no longer matches, and corrected any open patch: <link, or nothing>
+- [ ] What the owner decided is in the HLD. With no HLD yet, this ticket is the record
+- [ ] The design patch has every line that changes, as it is today and as it will be, with its checks
+- [ ] The owner has signed it off, or no promise changes. Its top says which
+- [ ] The design engineer has said whether the code does it already, and corrected any open docs patch: <link, or nothing>
+- [ ] What the code does already is worked into the design docs. The rest waits in the patch for its piece
 - [ ] The project manager knows, and the affected tickets say so

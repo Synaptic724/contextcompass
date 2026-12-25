@@ -260,7 +260,7 @@ def markdown(report):
            f"Reading mode: `{report['reading_mode']['selected']}` (configured: `{report['reading_mode']['configured']}`). "
            "`lean` reads lazy entries when their trigger fires; `full` reads them at onboarding and recovery.",
            f"Team: `{report['team']['selected']}` (configured: `{report['team']['configured']}`). "
-           "A team of roles reads its own sections in place of the ones for a project without a team.", "",
+           "With a team, a role reads its own lists, and then the ones for the team.", "",
            "This is a map of declared reading choices, not a change to agent instructions.", "",
            "## How To Read This Report", ""]
     out += ["- " + value for value in report["limits"]]

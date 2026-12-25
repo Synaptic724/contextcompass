@@ -27,6 +27,6 @@ When something is open that the plain way doesn't settle.
 - `prince2.md` (12,160 tokens): PRINCE2: planning version
   - Run a project that is committed one stage at a time, delegate inside agreed limits, and bring a forecast outside a limit to the person who can still act on it.
   - Open it when: The project runs on PRINCE2: the owner, a contract or the organization's rules name it; or the owner wants to see evidence before committing the next portion of money; or several teams or suppliers need freedom to deliver, inside limits that somebody agreed; or a forecast is about to pass a limit, and you need to know who has to hear it.
-- `project_management.md` (13,423 tokens): Project management: planning version
+- `project_management.md` (13,425 tokens): Project management: planning version
   - Tie the owner's decisions, the promises to others and the work into one plan, while there is still time to change direction.
   - Open it when: One change crosses promises that no single ticket holds together, such as a supplier, a fixed date, training and new running costs; or the owner asks what it will cost, when it will be ready, and who decides what; or a promise is in danger, and the owner needs a choice while there still is one; or someone else has to take over the result and run it; or you take over a project midway, and its reports contradict each other.

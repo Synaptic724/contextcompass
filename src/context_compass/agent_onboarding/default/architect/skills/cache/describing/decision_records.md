@@ -104,7 +104,7 @@ It pays when the next one who needs the reason is far away from the one who had 
 6. List every consequence: the good, the bad, and the rules that follow from it. Ask what it makes harder, slower or more expensive. End with "Revisit if ...".
 7. Check every fact. A draft from an agent reads well whether it's true or not.
 8. If the owner has to accept it, ask them: yes, no, or not yet. When the people who decide don't agree, keep both positions with their reasons and leave the record `proposed`. No code may depend on either answer until then.
-9. Once it's accepted, fill in the dates, update the index, and update the HLD, the SDD or the design entry in the same change. The code comes after that. If the code comes first, the record describes what was built, and the decision was never open.
+9. Once it's accepted, fill in the dates, update the index, and in the same change update the HLD, or write what changes into a design patch. The code comes after that. If the code comes first, the record describes what was built, and the decision was never open.
 10. See to it that the promised checks get built.
 
 A rejected record changes nothing in the design, so it goes straight into the log.

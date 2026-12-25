@@ -17,7 +17,7 @@ Ask first
 - What is started and not finished? Count the pieces that wait for a check, came back or are blocked.
 
 The rules that make it what it is
-1. **The checkers set the limit, not the builders.** The architect checks each plan. The design engineer writes each patch and updates the docs. The owner decides. Every new draft gives them more to read. A free developer tells you nothing about how much room the checkers have.
+1. **The checkers set the limit, not the builders.** The architect checks each plan. The design engineer writes each docs patch and updates the docs. The owner decides. Every new draft gives them more to read. A free developer tells you nothing about how much room the checkers have.
 2. **Start with one open piece when you don't know how long the checks take.** Add a second one when three things are true. The two can be checked separately. Both checks fit, with a round of rework. And the second start really shortens a wait.
 3. **Count everything that is started and not finished.** Blocked and returned pieces count too. When a piece goes back, its checker is free again, but the piece keeps its place in the total.
 4. **Finish before you start.** A free developer helps with an open piece first: reproduce the failure, collect real examples, or get the one missing answer. Help means facts and checks, not a second draft of the same code. Something new needs a place of its own.
@@ -39,7 +39,7 @@ The rules that make it what it is
 Example for rule 2: the owner has two hours this week and keeps 20 minutes back. The refund screen needs 60 minutes with rework, and the new label needs 30. Both fit, so two may be open. With 90 minutes, only the refund screen may.
 
 How to run it with this team
-- **Plan.** Write down when a piece counts as started and as finished, who checks each step, the limit and the order. Here a piece starts when a developer gets it. It's finished when its checks have passed, the developer has confirmed the context docs, and the design entry no longer calls it "not built yet".
+- **Plan.** Write down when a piece counts as started and as finished, who checks each step, the limit and the order. Here a piece starts when a developer gets it. It's finished when its checks have passed, the developer has confirmed the context docs, and the architect has worked in what it built of its design patch.
 - **Get ready.** Prepare the next piece before the checker is free. A piece without an agreed example isn't ready, even when it's first in line. Put it on hold with the reason, and take the next one that is ready. If none is, leave the place empty, and help elsewhere.
 - **Hand out.** A piece is taken when its ticket says so, and only one agent can take it. If too many pieces got started anyway, count them all. Start nothing new until you're back under the limit.
 - **Look.** Do it when your schedule or a message calls for it, and at the start of each conversation.

@@ -62,7 +62,7 @@ Rules
 
 Steps
 1. Take the exact commit, in a clean copy. The shared folder can hold changes that the commit doesn't.
-2. Read the design entry, the ticket and the plan. Write down what has to come out in the ordinary case, exactly at each limit, and for each refusal. Add a case that the ticket doesn't have. Where the design gives no answer, ask the architect. Don't take it from the code.
+2. Read the design patch, the design entry, the ticket and the plan. Write down what has to come out in the ordinary case, exactly at each limit, and for each refusal. Add a case that the ticket doesn't have. Where the design gives no answer, ask the architect. Don't take it from the code.
 3. List what the change touches: routes, saved data, messages, settings, libraries. What the plan doesn't mention is your first question.
 4. Read the tests. Then break the code on purpose in your copy, such as by taking the check out. A test has to turn red.
 5. Read the code, one commit at a time, with the table below.

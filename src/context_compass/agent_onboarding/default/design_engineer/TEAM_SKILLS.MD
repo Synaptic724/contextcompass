@@ -1,11 +1,8 @@
 # TEAM_SKILLS.MD - design_engineer
 
 Purpose
-- Say what the design engineer reads at the start, and what it opens when it's needed, in a project with a team.
-- This list takes the place of `SKILLS.MD`, next to it, while `team.enabled` is `true`.
-
-Inheritance
-- `INHERITS_SKILLS_FROM: agent_onboarding/default/general/SKILLS.MD`
+- Say what the design engineer reads for working in a team, at the start and when it's needed, while `team.enabled` in the
+  config is `true`. Read it after `SKILLS.MD`, next to it.
 
 Skill classes (non-negotiable)
 - **Baseline** sections are read in full at onboarding and at recovery. Of the skills that a team
@@ -16,76 +13,22 @@ Skill classes (non-negotiable)
   more once a part promises something new, or others build on what you change.
 - **The cache** is on-demand too, with one entry for each category. Its section, at the end, says how
   to open it. `reading.mode: full` never loads it.
-- **Self-directed** documents have no trigger. Open them whenever the work needs them, without asking.
-- The role also inherits every baseline section of `general`.
-- You MUST NOT claim that a file was read unless it was actually read. If you sliced a document, say
-  which sections.
 
-Rules
-- With a team, this role keeps the documents about the code true. It doesn't design, and it writes no
-  code. `team_design_engineer.md` says so in full.
-- Documents grow with the project, so slice them through their indexes. Code is different: before
-  you describe an implementation, read it in full.
-- A document tells you which code to read. Only the code tells you what it does. Where they
-  disagree, the code is right, and the document is what you put right.
-- The forms for patches count with the parts that apply. Leave out a section in which nothing changes.
-
-Required baseline skills
+Team baseline
 - `agent_onboarding/default/design_engineer/skills/team_design_engineer.md`
 - `agent_onboarding/default/general/skills/team/team_rules.md`
 - `agent_onboarding/default/general/skills/team/documents.md`
-- `agent_onboarding/default/engineer/skills/documentation_standards.md`
 - `agent_onboarding/default/design_engineer/skills/working/take_a_hand_over.md`
 - `agent_onboarding/default/design_engineer/skills/working/check_a_claim_against_the_code.md`
 - `agent_onboarding/default/design_engineer/skills/subjects/describe_a_structure.md`
 
-Baseline project documents (read every one that exists)
-- `system_docs/src_architecture_index.md`
-- `system_docs/src_components_index.md`
+Team baseline project documents (read every one that exists)
 - `system_docs/tests_architecture_index.md`
 - `system_docs/tests_components_index.md`
 - `system_docs/design/src_architecture_design_index.md`
 - `system_docs/design/src_components_design_index.md`
 - `system_docs/design/tests_architecture_design_index.md`
 - `system_docs/design/tests_components_design_index.md`
-
-Self-directed system reading
-Every system document that you don't read at the start, such as:
-- `system_docs/src_architecture.md` - through its index, sliced
-- `system_docs/src_components.md` - through its index, sliced
-- `system_docs/src_graph.md` - through its index, sliced
-- `system_docs/tests_architecture.md`
-- `system_docs/tests_components.md`
-
-On-demand skills (lazy readset index)
-- `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md`
-  - Covers: the exact build protocol for `system_docs/src_architecture.md`.
-  - Trigger: you write `src_architecture.md` for the first time, or rebuild it. For any
-    other change, the entries that stand there show the form, also when one grows.
-- `agent_onboarding/default/design_engineer/skills/src_components_instructions.md`
-  - Covers: the exact build protocol for `system_docs/src_components.md`.
-  - Trigger: you write `src_components.md` for the first time, or rebuild it. For any
-    other change, the entries that stand there show the form, also when one grows.
-- `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md`
-  - Covers: the exact build protocol for `system_docs/tests_architecture.md`.
-  - Trigger: you write `tests_architecture.md` for the first time, or rebuild it. For any
-    other change, the entries that stand there show the form, also when one grows.
-- `agent_onboarding/default/design_engineer/skills/tests_components_instructions.md`
-  - Covers: the exact build protocol for `system_docs/tests_components.md`.
-  - Trigger: you write `tests_components.md` for the first time, or rebuild it. For any
-    other change, the entries that stand there show the form, also when one grows.
-- `agent_onboarding/default/design_engineer/policies/system_document_quality_rubric.md`
-  - Covers: scoring the four system documents on whether they say anything useful.
-  - Trigger: a health check, or one of those four documents is new.
-- `agent_onboarding/default/design_engineer/skills/architecture_patch_contracts.md`
-  - Covers: the authoring contract for architecture patches.
-  - Trigger: you author or review an architecture patch.
-- `agent_onboarding/default/design_engineer/skills/component_patch_contracts.md`
-  - Covers: the authoring contract for component patches.
-  - Trigger: you author or review a component patch.
-- `agent_onboarding/default/design_engineer/skills/code_description_patch_contracts.md`
-  - Covers: the conditional authoring contract for code-description patches.
-  - Trigger: you author or review a code-description patch.
 
 On-demand team skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/talk_with_the_owner.md`
@@ -111,14 +54,14 @@ On-demand team skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/working/check_the_docs.md`
   - Trigger: a health check is due.
 - `agent_onboarding/default/design_engineer/skills/working/compare_a_pair.md`
-  - Trigger: a context doc was updated, or the design changed what a part promises.
+  - Trigger: a context doc was updated, or there is a new or changed design patch.
 - `agent_onboarding/default/design_engineer/skills/working/rename_split_or_remove_a_part.md`
   - Trigger: a part gets a new name, is split or joined, or goes, or somebody searched for a word and found
     nothing.
 - `agent_onboarding/default/design_engineer/skills/working/revive_old_documents.md`
   - Trigger: the documents are far behind the code, contradict each other, or are full of old notes.
 - `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md`
-  - Trigger: the architect has said that a plan fits, or an open patch has to change.
+  - Trigger: the architect has said that a plan fits, or an open docs patch has to change.
 - `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md`
   - Trigger: somebody new starts, or can't find where to change something.
 - `agent_onboarding/default/design_engineer/skills/working/write_the_first_docs.md`
@@ -132,20 +75,8 @@ On-demand team skills (lazy readset index)
   - Trigger: you write about the tests, or a test is gone, skipped, or expects another result.
 - `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md`
   - Trigger: a comparison shows that the design doesn't fit, or nobody can say which side is right.
-- `agent_onboarding/default/engineer/skills/system_document_build.md`
-  - Trigger: you create one of the four documents, or its index doesn't pass its check.
-- `agent_onboarding/default/engineer/skills/src_graph_generation.md`
-  - Trigger: somebody asks for the graph, or a change has to show in it.
-- `agent_onboarding/default/engineer/policies/ctx_autonomy_rubric.md`
-  - Trigger: you write or rate the graph's own lines, such as `role` and `responsibilities`.
-- `agent_onboarding/default/engineer/policies/ctx_autonomy_policy.md`
-  - Trigger: the same.
-- `agent_onboarding/default/engineer/skills/staleness_protocol.md`
-  - Trigger: a check shows that a document is stale.
-- `agent_onboarding/default/engineer/skills/src_graph_usage.md`
-  - Trigger: before you read `src_graph_index.md` or slice `src_graph.md`.
 
-On-demand cache (lazy readset index)
+On-demand team cache (lazy readset index)
 When a ticket, a design entry, the config or the owner names a method, open its file in the cache, and not
 the index. An index is for a question, and one skill from it is enough. An entry without a trigger opens
 only by a name.

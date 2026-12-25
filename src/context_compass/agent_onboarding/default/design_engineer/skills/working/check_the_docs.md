@@ -19,7 +19,7 @@ Steps
 4. Check each claim (`working/check_a_claim_against_the_code.md`). When it was true at its commit, is false today, and no ticket says why, something changed without a hand-over. Tell the project manager.
 5. Look from both sides: what runs and stands on no list, and what stands on a list and doesn't run.
 6. Open the longest sections. The index shows their lines. Ask who uses them. What nobody opens may go, once you know that it isn't the only record of something.
-7. Check that each index is current, and the graph, when there is one.
+7. Compare each part with its design entry (`working/compare_a_pair.md`), first those whose code has changed since the last check. Check that each index is current, and the graph, when there is one.
 8. Give each document one score, with one guide: `system_document_quality_rubric.md`.
 
 Write down

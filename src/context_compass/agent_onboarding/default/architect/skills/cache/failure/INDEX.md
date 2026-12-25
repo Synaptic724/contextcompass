@@ -4,7 +4,7 @@ For the architect. Open one of these, not all of them. While you work out a desi
 
 ## How it's done
 
-- `integration.md` (10,313 tokens): Integration patterns: design version
+- `integration.md` (10,312 tokens): Integration patterns: design version
   - Decide where messages earn their cost, and say honestly which promises change when two parts talk through them.
   - Open it when: Two parts or two systems have to exchange work or news, and one of them changes, fails or is released on its own; or a part has to keep working while the one that it sends to is down; or a call goes out, and the answer comes back later, as a callback, a text or a file. These patterns apply then, even if nobody installs a message broker; or an owner or a plan names a queue, an event, a webhook, a broker, an outbox or a service bus; or a plan that you check sends, receives, routes, translates or retries messages.
 - `resilience.md` (9,535 tokens): Resilience patterns: design version

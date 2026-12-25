@@ -15,13 +15,13 @@ When something is open that the plain way doesn't settle.
 
 ## Then: how it's done
 
-- `architecture_description.md` (5,668 tokens): Architecture description: docs version
+- `architecture_description.md` (5,669 tokens): Architecture description: docs version
   - Write down what the code does in the same terms as the design's views, so that the two can be laid side by side.
   - Open it when: The design is written as views that answer named concerns, and you update the context docs or compare them with it; or you write a patch for a change to a part, a call, a table, a way in or an outside system that a view names; or two documents disagree, or use two names for one thing; or someone asks whether the code still follows a view.
 - `c4.md` (6,189 tokens): C4: docs version
   - Helps you keep the C4 diagrams in the documents true, with one name for each thing, and with plans apart from what exists.
   - Open it when: The design is drawn in C4, and a change adds, moves or removes a running part, a data store, an outside system or a dependency; or a patch has to say what a diagram will show afterward; or you compare the code with a context, container, component or deployment diagram; or one thing has two names, or nobody can tell whether a diagram shows now or later.
-- `design_models_and_patches.md` (6,742 tokens): Design models and patches: docs version
+- `design_models_and_patches.md` (6,829 tokens): Design models and patches: docs version
   - Keep the context docs a true record of the code at one commit, and show where the code and the design have parted.
   - Open it when: You write a patch that touches several parts, or aren't sure what belongs in the design, what in the context docs and what in the patch. For a small patch, `working/turn_a_plan_into_a_patch.md` is enough. For one difference, `subjects/compare_code_with_a_design.md` is; or someone wants the design edited so that it matches the code; or a check reports a break, or has never reported one; or code has no design, and someone has to write down what it does.
 - `state_machines.md` (1,089 tokens): State machines: docs version
