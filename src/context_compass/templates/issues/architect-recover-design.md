@@ -46,6 +46,6 @@ labels: ["cc-recover-design"]
 - [ ] The entry is written as a design patch: the accidents as known differences. What nobody knows stands under "Open questions" in `src_architecture_design.md`. What the waiting ticket wants beyond that has a patch of its own: <the folders>
 - [ ] The owner has heard "Promises", "What people see" and "Always holds", and has signed the entry off, with `architecture_design_patch.md` when there is one. Their tops say so: <date>
 - [ ] The design engineer has compared it with the code
-- [ ] The entry is worked into the design docs, because its code is there already, and the folder is in `completed/`
+- [ ] The entry is worked into the design docs, because its code is there already, and the folder is deleted
 - [ ] The accidents to fix have tickets, and the entry names them
 - [ ] The waiting work can go on

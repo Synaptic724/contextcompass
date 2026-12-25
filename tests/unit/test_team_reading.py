@@ -142,7 +142,7 @@ def test_a_design_that_is_not_built_is_a_patch_and_no_mark_in_the_design_docs():
         assert "not built yet" not in (PKG_ROOT / "templates" / form).read_text(encoding="utf-8"), form
     rule = (PKG_ROOT / DEFAULT / "general/skills/team/documents.md").read_text(encoding="utf-8")
     assert "`architecture_design_patch.md`" in rule and "`component_design_patch_<part>.md`" in rule
-    assert "patches/active/" in rule and "patches/completed/" in rule
+    assert "patches/active/" in rule
 
 
 def test_every_way_back_in_names_the_teams_lists():
@@ -160,7 +160,18 @@ def test_a_developer_leaves_the_folder_of_a_patch_where_it_is():
     in the same folder may not be built yet, and deleting the folder would take that along."""
     said = (PKG_ROOT / DEFAULT / "engineer/skills/team_developer.md").read_text(encoding="utf-8")
     patches = next(line for line in said.splitlines() if line.startswith("- **Patches:**"))
-    assert "folder stays" in patches and "patches/completed/" in patches
+    assert "folder stays" in patches and "Whoever is last deletes it" in patches
+
+
+def test_a_finished_patch_is_deleted_once_git_has_it():
+    """`patch_framework_gating.md` deletes it, so no page may keep it in a second folder. And only git
+    has it afterward, so its last state has to be committed before."""
+    kept = re.compile(r"patches/completed|\b(in|to|into) `?completed/")
+    pages = [*(PKG_ROOT / "agent_onboarding/default").rglob("*.md"), *(PKG_ROOT / "templates").rglob("*.md"),
+             PKG_ROOT / "system_docs/patches/active/README.md"]
+    assert not [p.name for p in pages if kept.search(p.read_text(encoding="utf-8"))]
+    rule = (PKG_ROOT / DEFAULT / "general/skills/team/documents.md").read_text(encoding="utf-8")
+    assert "Commit its last state first" in rule and "When git doesn't have the folder, it stays" in rule
 
 
 @pytest.mark.parametrize("page", ["skills/context_gold.md", "skills/context_compaction.md",

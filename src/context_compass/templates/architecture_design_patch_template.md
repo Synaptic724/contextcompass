@@ -1,6 +1,6 @@
 <!-- What will be true about the whole system, before it's built. The architect writes it, once for each patch, and only when something about the whole is new or changes:
 system_docs/patches/active/<id>/architecture_design_patch.md
-Once it's signed off and built, the architect works it into src_architecture_design.md and tests_architecture_design.md, and the folder goes to completed/.
+Once it's signed off and built, the architect works it into src_architecture_design.md and tests_architecture_design.md. The folder is deleted once nothing in it waits.
 The design engineer's file has nearly the same name: architecture_patch.md. That one says what the context docs will say.
 For a new system, fill in every section. Later, only name what changes: what it says today, and what it will say, word for word.
 Leave out files, classes and lines. Structure only: no hostnames, passwords or other private details. Delete what doesn't apply. -->

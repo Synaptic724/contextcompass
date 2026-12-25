@@ -43,5 +43,5 @@ With `waterfall` or `v_model`, or when the owner wants to approve things in phas
 | A question needs a fact about the code | The architect looks it up, or asks a developer when `design.architect_reads_code` is `false`. The answer goes on the ticket, with the commit. What the code does isn't what was meant |
 | Something has to be tried out first | The architect names the question and what each answer would change. The project manager opens the ticket (`developer-try-out.md`), and a developer tries it. The architect doesn't write the code |
 | The owner signs off one part and not another | That part goes on. The rest stays a draft |
-| The owner drops a design, or a part of it | The architect marks it "dropped" in the patch, with the reason, and takes it out of the HLD. When nothing else in the folder waits, it goes to `completed/` |
+| The owner drops a design, or a part of it | The architect marks it "dropped" in the patch, with the reason, and takes it out of the HLD. When nothing else in the folder waits, it is deleted |
 | The conversation is interrupted | The architect reads what is written, and asks the next open question |
