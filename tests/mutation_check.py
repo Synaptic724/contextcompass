@@ -367,6 +367,30 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "                   and False})",
     ),
     (
+        "special instructions: a role reads the folder of another one",
+        "tools/reading_routes.py",
+        "    return [p for p in paths if folder(p) is None] + [p for p in paths if folder(p) == name.casefold()]",
+        "    return paths",
+    ),
+    (
+        "role files: a role goes on reading everything after the choice",
+        "tools/reading_routes.py",
+        "\"training\": \"chosen\" if chosen else \"general\"}",
+        "\"training\": \"general\"}",
+    ),
+    (
+        "role files: every chosen page is read at the start, however many there are",
+        "tools/reading_routes.py",
+        "[p for p in map(page, names) if p][:most]",
+        "[p for p in map(page, names) if p]",
+    ),
+    (
+        "role files: an upgrade replaces what a role has chosen",
+        "tools/package_manifest.py",
+        "    (\"config/roles/\", \"INSTANCE\"),",
+        "    (\"config/roles/\", \"PACKAGE\"),",
+    ),
+    (
         "team: every project reads a role's list for a team",
         "tools/reading_routes.py",
         "    if team == \"on\":\n        lists +=",

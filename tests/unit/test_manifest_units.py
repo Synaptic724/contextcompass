@@ -25,6 +25,7 @@ class TestClassify:
         ("artifact_board.md", "LIVE"),
         ("mailbox_board.md", "LIVE"),
         ("config/context_compass_config.yaml", "CONFIG"),
+        ("config/roles/architect.yaml", "INSTANCE"),
     ])
     def test_each_class(self, rel, expected):
         assert pm.classify(rel) == expected

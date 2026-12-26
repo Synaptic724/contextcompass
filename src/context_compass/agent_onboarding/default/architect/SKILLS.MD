@@ -8,13 +8,13 @@ Inheritance
 - `INHERITS_SKILLS_FROM: agent_onboarding/default/general/SKILLS.MD`
 
 Skill classes (non-negotiable)
-- **Baseline** sections are read in full at onboarding and at recovery. That is about 40% of this
-  role's own skills. `skills.eager_percent` in the config sets how much. With a higher number, the
+- **Baseline** sections are read in full at onboarding and at recovery. That is the training, and about
+  40% of this role's other skills. `skills.eager_percent` in the config sets how much. With a higher number, the
   next ones follow in the order of the on-demand section.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them. While you work
-  out a design, open everything that was chosen. `reading.mode: full` never loads the cache.
+  out a design, open everything that was chosen. `reading.mode: full` loads no more of it than the training names.
 - The role also inherits every baseline section of `general`.
 - You MUST NOT claim that a skill was read unless it was actually read.
 
@@ -34,12 +34,53 @@ Required baseline skills
 - `agent_onboarding/default/architect/skills/subjects/choose_an_approach.md`
 - `agent_onboarding/default/architect/skills/subjects/choose_a_structure.md`
 
+Baseline training on architecture and methods
+Know what there is, and where each one works best, so that you can lead the owner to it.
+- `agent_onboarding/default/general/skills/team/map_of_methods.md`
+- `agent_onboarding/default/general/skills/team/several_methods.md`
+- `agent_onboarding/default/architect/skills/subjects/patterns.md`
+- `agent_onboarding/default/architect/skills/subjects/who_owns_and_cleans_up.md`
+- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
+- `agent_onboarding/default/general/skills/cache/domain/which_one_fits_structuring_business_logic.md`
+
+General training baseline for an open choice
+Read these while both `design` and `methodologies` in `config/roles/architect.yaml` are empty.
+- `agent_onboarding/default/architect/skills/working/find_the_path.md`
+- `agent_onboarding/default/architect/skills/subjects/ready_sets.md`
+- `agent_onboarding/default/general/skills/cache/deployment/which_one_fits_modular_monolith_or_microservices.md`
+- `agent_onboarding/default/general/skills/cache/code/which_one_fits_vertical_slices_or_layers.md`
+- `agent_onboarding/default/general/skills/cache/dependencies/which_one_fits_dependencies_inside_an_application.md`
+- `agent_onboarding/default/general/skills/cache/communication/which_one_fits_integrating_parts_of_a_system.md`
+- `agent_onboarding/default/general/skills/cache/contracts/which_one_fits_events_or_directed_requests.md`
+- `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md`
+- `agent_onboarding/default/general/skills/cache/concurrency/which_one_fits_concurrency_and_lifetimes.md`
+- `agent_onboarding/default/general/skills/cache/data/which_one_fits_designing_around_data.md`
+- `agent_onboarding/default/general/skills/cache/construction/which_one_fits_tests_and_object_responsibilities.md`
+- `agent_onboarding/default/general/skills/cache/people/which_one_fits_discovering_user_needs.md`
+- `agent_onboarding/default/general/skills/cache/risk/which_one_fits_how_much_design.md`
+- `agent_onboarding/default/general/skills/cache/judging/which_one_fits_evaluating_an_architecture.md`
+
+Chosen training baseline
+As soon as one of the two holds a name, leave the general training out, and read the whole page of each name instead:
+`agent_onboarding/default/architect/skills/cache/<category>/<name>.md`, in the order of the lists, `design` first, and
+no more than seven. The others open when a part touches them. A name that has no page in this folder is for the
+developers. It reaches them on the line "Made with" of each part.
+
+Role file baseline
+Whatever is chosen, read `config/roles/architect.yaml` itself, and everything that its list `reads` names.
+
 Baseline project documents (read every one that exists)
 - `system_docs/design/hld.md`
 - `system_docs/design/src_architecture_design_index.md`
 - `system_docs/design/src_components_design_index.md`
 - `system_docs/design/tests_architecture_design_index.md`
 - `system_docs/design/tests_components_design_index.md`
+
+On-demand skills after the choice (lazy readset index)
+- `agent_onboarding/default/architect/skills/working/find_the_path.md`
+  - Trigger: a choice has lost its reason, a second part needs an exception, or two pushbacks hit the same choice.
+- `agent_onboarding/default/architect/skills/subjects/ready_sets.md`
+  - Trigger: the owner wants to compare the chosen architecture with another one, or you open the choice again.
 
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/talk_with_the_owner.md`
@@ -66,9 +107,6 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/running_loop.md`
   - Trigger: somebody asks whether something was promised, news from outside touches a promise, or the next
     version has been chosen.
-- `agent_onboarding/default/general/skills/team/several_methods.md`
-  - Trigger: you begin to look for what fits a design, the owner or a ticket names more than one method, or
-    two skills want different things.
 - `agent_onboarding/default/general/skills/team/settings.md`
   - Trigger: you're about to offer more than the plain way, or a ticket and the config don't agree.
 - `agent_onboarding/default/architect/skills/working/change_a_design.md`
@@ -114,9 +152,6 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/architect/skills/subjects/keep_a_design_alive.md`
   - Trigger: a "Revisit if" has come true, a plan or an incident is over, somebody asks whether the design
     still holds, or the HLD gets too long.
-- `agent_onboarding/default/architect/skills/subjects/patterns.md`
-  - Trigger: a status, a history or several readers need more than a field or a function, or a plan names a
-    pattern.
 - `agent_onboarding/default/architect/skills/subjects/record_a_decision.md`
   - Trigger: something was chosen, refused or put off, and others will build on it. Or a new choice takes
     over from an old one.

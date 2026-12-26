@@ -33,7 +33,7 @@ added, removed and changed paths without writing.
 | --- | --- | --- | --- |
 | `PACKAGE` | the library | restore | replace |
 | `RESET` | the project (tickets, artifacts, system docs, project instructions) | reset mode only | never touched |
-| `INSTANCE` | the project (`agent_onboarding/user_defined/`) | never touched | never touched |
+| `INSTANCE` | the project (`agent_onboarding/user_defined/`, `config/roles/`) | never touched | never touched |
 | `LIVE` | shared: package block + project rows | block reset | block swapped |
 | `CONFIG` | shared: package schema + project values | left alone | keys merged |
 

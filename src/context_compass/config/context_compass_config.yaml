@@ -191,7 +191,8 @@ design:
 dev_cycle: {mode: open, names: []}
 
 # How much of its own skills a role reads at the start, in percent. The rest opens
-# when it's needed. The cache is never read at the start, whatever this says.
+# when it's needed. Of the cache, a role only reads what its list,
+# or its file in config/roles/, names at the start.
 skills:
   eager_percent: 40
 

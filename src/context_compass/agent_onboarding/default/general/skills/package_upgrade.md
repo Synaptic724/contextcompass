@@ -57,6 +57,7 @@ is a guess, and a wrong guess destroys work silently.
 | `artifacts/` | your findings |
 | `context_management/` | your context board |
 | `special_instructions/` | your project rules |
+| `config/roles/` | what each role specializes in, chosen in your project |
 | `agent_onboarding/user_defined/` | your role overlays |
 
 An upgrade that rewrites someone's architecture map is not an upgrade.

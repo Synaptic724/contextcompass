@@ -59,6 +59,14 @@
 | --- | --- | --- | --- |
 | {{Consequential choice}} | {{Name what each gains and gives up}} | {{Proposed or accepted, by whom and within what scope}} | {{Observable change or missing fact}} |
 
+### Architecture and methods
+
+{{Name what the owner chose for the whole system, also when it is the plain way. The entry of each part repeats what holds for it, because developers only see the entry and the ticket. An exception stands there, too.}}
+
+| Question | Chosen, with its category | What it gives and costs here | Goes together with | What would change it |
+| --- | --- | --- | --- | --- |
+| {{What ships on its own? What may the rules depend on? Where does a rule live?}} | {{Such as `deployment/modular_monolith`}} | {{The reason in this system}} | {{Such as `code/vertical_slices`}} | {{Observable change or missing fact}} |
+
 ## 5. Runtime behavior and information
 
 {{Follow one user action across the parts. Name where the result becomes durable, what the user observes and how to recover if the answer is lost. Trace a refusal or failure through the same boundary. If timing matters, identify which clock and event determine the result.}}

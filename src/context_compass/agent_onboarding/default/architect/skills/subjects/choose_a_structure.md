@@ -72,7 +72,7 @@ Steps
 3. Take one step further, not all of them. Check whether that's enough.
 4. Put the answers together, and look for clashes: parts that share a transaction but ship apart, services that share a database, an extension that can write the core's data.
 5. Walk the bad days through it: two people take the last one at the same moment, an outside system is down, a job stops halfway, a release breaks one part.
-6. Show the owner the smallest shape and the next step up, with the costs, your recommendation, and what would change it.
+6. Show the owner the smallest shape and the next step up, with the trade-offs, your recommendation, and what would change it. Name each one, also the smallest, such as "a modular monolith with vertical slices", because the design has to say which architecture it has.
 
 What to write in the design
 - One line for each question: the answer, the need behind it, and what would change it. Write "nothing asks for more" where that's true.

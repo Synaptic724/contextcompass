@@ -17,7 +17,7 @@ python context_compass/tools/system_documents/index_document.py --doc context_co
 - **Used by, and uses:** <who may use it, what it may use, and what it must use, such as the access log. What isn't listed is forbidden>
 - **How we'll know:** <each promise by name. Its check and the expected results are in tests_components_design.md>
 - **Known differences:** <where the code breaks a line of this entry today, each with its ticket once there is one. Or none>
-- **Made with:** <each method and structure that this part uses, with its category, such as `dependencies/hexagonal`, and any fixed pattern with the promise it keeps>
+- **Made with:** <each method and structure that this part uses, also what holds for the whole system, with its category, such as `dependencies/hexagonal`, and any fixed pattern with the promise it keeps>
 - **Details:** <where the contracts, events, use cases, tables of states and the word list are, such as "sdd_billing.md, section 3", or none>
 - **Why:** <where the reason is written, such as "hld.md, section 4", or the ticket with the owner's answer. What the architect has settled alone has its name and the day>
 

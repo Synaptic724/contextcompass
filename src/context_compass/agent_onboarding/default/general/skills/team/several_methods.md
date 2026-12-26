@@ -13,8 +13,8 @@ Use it when
 
 While a design is worked out, it's the other way around. The architect needs to see everything before anybody can choose:
 
-1. **Look.** For every question that the config leaves open, and that this system really has, open the category's `INDEX.md`, and then its "Which one fits?". Now you know what there is, and where each one works best.
-2. **Choose.** Where the plain way settles a question, say so, and offer nothing more. For the others, show the owner two or three that fit, with the plain way beside them, what each one costs, and your recommendation. The owner picks. Everything else closes again.
+1. **Look.** For every question that the config leaves open, and that this system really has, open the category's `INDEX.md`, and then its "Which one fits?". The architect has the common ones from its start. Now you know what there is, and where each one works best.
+2. **Choose.** The architect leads. For each question, it shows the owner two or three that fit, by name, with the plain way beside them, what each one gives, costs and rules out, and its recommendation. It says which of them go well together (the table below), and the owner picks one or several. Everything else closes again.
 3. **Go deep.** Open the whole design version of everything that was chosen, also when that's more than three. From here on, you design by their rules. Each one names at its end what it works with, and that opens the next ones.
 4. **Hand it on.** What was chosen stands in the design entry, with its category, and the project manager copies it to the ticket. That opens the coding version for the developer, the docs version for the design engineer, and the planning version for the project manager.
 

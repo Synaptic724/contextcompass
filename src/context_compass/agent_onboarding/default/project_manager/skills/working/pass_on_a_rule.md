@@ -14,6 +14,7 @@ Steps
 | It's about | It goes in |
 | --- | --- |
 | What every agent does, always | A file in the project's `special_instructions/` |
+| What only one role does, always | A file in `special_instructions/<role>/`, such as `special_instructions/architect/`. The folder has the role's name from the table in `SKILLS.MD`, and only that role reads it |
 | What may go live, or be done on the live system | `special_instructions/live_system.md` |
 | Methods, the cycle, or how much design comes first | The config |
 | What the software has to do, or one part has to keep | The design. The architect writes it (`working/change_a_design.md` in its folder). When the owner said it in the architect's chat, that's under way already |

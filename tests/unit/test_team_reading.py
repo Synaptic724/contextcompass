@@ -123,6 +123,138 @@ def test_the_owners_last_read_of_the_code_is_off_until_they_want_it():
     assert "When the line is missing, it counts as `false`" in settings
 
 
+ROLE_FILE = "config/roles/{}.yaml"
+
+
+@pytest.fixture
+def role_files(monkeypatch):
+    """Give the shipped package other role files, without writing one."""
+    files, real = {}, reading_routes.read_text
+    monkeypatch.setattr(reading_routes, "read_text", lambda root, path: files.get(path) or real(root, path))
+    return lambda role, text: files.update({ROLE_FILE.format(role): text})
+
+
+def reads(role):
+    return lists(role, "on")[1]
+
+
+def section(role_list, title):
+    return {e["path"] for e in manifest(PKG_ROOT, DEFAULT + role_list)["entries"] if e["section"].startswith(title)}
+
+
+@pytest.mark.parametrize("role, listed, key, name", [
+    ("architect", "architect/SKILLS.MD", "design", "deployment/modular_monolith"),
+    ("project_manager", "project_manager/SKILLS.MD", "way_of_working", "agile/kanban")])
+def test_a_role_reads_broadly_until_something_is_chosen_and_then_goes_deep(role, listed, key, name, role_files):
+    """Somebody who only opens a method when it's named never brings one up. And once the project has
+    chosen, reading all the comparisons at every start costs a lot and settles nothing."""
+    core, broad = section(listed, "Baseline training"), section(listed, "General training")
+    page = f"{DEFAULT}{role}/skills/cache/{name}.md"
+    assert len(broad) >= 10 and core and broad | core <= reads(role) and page not in reads(role)
+    role_files(role, f"{key}: [{name}] # chosen\nreads: []\n")
+    assert core <= reads(role) and page in reads(role) and not broad & reads(role)
+    later = section(listed, "On-demand skills after the choice")
+    assert later and later <= broad & lists(role, "on")[2], "the interview opens again when a choice stops fitting"
+    role_files(role, f"{key}: [plain]\n")
+    assert core <= reads(role) and not broad & reads(role), "the plain way is a choice, too"
+
+
+def test_an_architect_reads_what_has_a_page_for_it_and_no_more_than_seven(role_files):
+    names = ["deployment/modular_monolith", "principles/grasp", "concurrency/task_scopes", "code/layered", "extension/microkernel",
+             "dependencies/hexagonal", "storage/cqrs"]
+    role_files("architect", f"design: [{', '.join(names)}]\nmethodologies:\n  - domain/domain_driven\n  - people/behavior_driven\n")
+    pages = {p.split("/cache/", 1)[1][:-3] for p in reads("architect") if "architect/skills/cache/" in p and not p.endswith("INDEX.md")}
+    assert pages == set(names) - {"concurrency/task_scopes"} | {"domain/domain_driven"}, "the eighth opens when a part touches it"
+    assert not {p for p in reads("synaptic_python_developer") if p.startswith("config/roles/") or "architect/skills" in p}
+    assert ROLE_FILE.format("architect") not in reads("project_manager"), "each role reads only its own file"
+
+
+def test_a_project_can_give_a_role_of_its_own_a_file(tmp_path):
+    """The names in it mean the pages of the closest role that has them."""
+    for rel, text in {"config/roles/our_architect.yaml": "design: [code/layered]\nreads: [code/new, notes.md, code/gone]\n",
+                      "config/roles/architect.yaml": "design: [code/layered]\n"}.items():
+        write(tmp_path / rel, text)
+    for page in ("architect/skills/cache/code/layered", "architect/skills/cache/code/new", "engineer/skills/cache/code/new"):
+        write(tmp_path / DEFAULT / f"{page}.md", "x" * 40_000)
+    write(tmp_path / "notes.md", "x" * 30_000)
+    order = ["general", "architect", "our_architect"]
+    file = reading_routes.role_file(tmp_path, order)
+    pages, unknown = reading_routes.chosen_pages(tmp_path, file)
+    assert file["role"] == "our_architect" and unknown == ["code/gone"]
+    assert pages == [DEFAULT + "architect/skills/cache/code/layered.md", DEFAULT + "architect/skills/cache/code/new.md", "notes.md"]
+    roles = {name: {"name": name, "parent": parent} for name, parent in zip(order, [None, *order])}
+    warnings = reading_routes.role_file_warnings(tmp_path, roles)
+    assert len(warnings) == 2 and "no page for code/gone" in warnings[0] and "70,000 characters" in warnings[1]
+
+
+@pytest.mark.parametrize("role", ["architect", "project_manager", "design_engineer"])
+def test_a_role_adds_what_it_wants_at_every_start(role, role_files):
+    assert ROLE_FILE.format(role) in reads(role) and ROLE_FILE.format(role) not in (lists("design_engineer", "off")[1])
+    before = reads(role)
+    role_files(role, "reads: [describing/state_machines, system_docs/README.md]\n" if role == "design_engineer" else "reads: [system_docs/README.md]\n")
+    assert "system_docs/README.md" in reads(role) and before <= reads(role), "its own list is no choice about the system"
+
+
+@pytest.mark.parametrize("text, lists_in_it", [
+    ("design: []\nreads: []\n", {"design": [], "reads": []}),
+    ("# words\ndesign: [a/b, 'c/d'] # more\n", {"design": ["a/b", "c/d"]}),
+    ("design:\n  - a/b # why\n- c/d\n", {"design": ["a/b", "c/d"]}), ("", {})])
+def test_a_role_file_can_be_written_in_both_ways(text, lists_in_it):
+    assert reading_routes.role_lists(text, "x.yaml") == lists_in_it
+
+
+@pytest.mark.parametrize("text", ["design: code/layered\n", "desing: []\n", "design: [a\n", "- a/b\n", "design: []\ndesign: []\n"])
+def test_a_role_file_that_needs_guessing_is_refused(text):
+    with pytest.raises(RouteError, match="x.yaml:"):
+        reading_routes.role_lists(text, "x.yaml")
+
+
+def test_developers_know_the_patterns_and_the_design_engineer_reads_as_before():
+    training = section("engineer/TEAM_SKILLS.MD", "Baseline training")
+    assert len(training) == 10 and training <= reads("synaptic_python_developer")
+    about = " ".join(training)
+    assert all(word in about for word in ("map_of_methods", "patterns.md", "/objects/", "vertical_slices", "who_owns"))
+    assert not {p for p in reads("design_engineer") if "/cache/" in p}
+
+
+def test_the_map_and_the_ready_sets_only_name_pages_that_exist_and_leave_out_no_method():
+    """An architect can't lead anybody to a method that it never sees, and a wrong name leads nowhere."""
+    folder = {role: PKG_ROOT / DEFAULT / role / "skills/cache" for role in ("architect", "engineer")}
+    said = (PKG_ROOT / DEFAULT / "general/skills/team/map_of_methods.md").read_text(encoding="utf-8")
+    category, named = None, set()
+    for line in said.splitlines():
+        cells = line.split("|")
+        if len(cells) != 5 or "---" in line or "Question" in line:
+            continue
+        category = (re.findall(r"^ `(\w+)`:", cells[1]) or [category])[0]
+        for names, only in re.findall(r"((?:`\w+`(?:, )?)+)(?: \(([AD])\))?", cells[2]):
+            for name in re.findall(r"\w+", names):
+                there = {role for role, path in folder.items() if (path / category / f"{name}.md").is_file()}
+                assert there == {"A": {"architect"}, "D": {"engineer"}}.get(only, set(folder)), (category, name, there)
+                named.add(f"{category}/{name}")
+    settings = (PKG_ROOT / DEFAULT / "general/skills/team/settings.md").read_text(encoding="utf-8").split("## The names", 1)[1].split("| `dev_cycle`")[0]
+    allowed = {f"{c}/{n}" for c, names in re.findall(r"(?m)^\| `(\w+)` \| (`.*`) \|$", settings) for n in re.findall(r"\w+", names)}
+    assert len(allowed) > 30 and allowed <= named, sorted(allowed - named)
+    sets = (PKG_ROOT / DEFAULT / "architect/skills/subjects/ready_sets.md").read_text(encoding="utf-8")
+    for name in re.findall(r"`([a-z_]+/[a-z_]+)`", sets):
+        assert any((path / f"{name}.md").is_file() for path in folder.values()), name
+
+
+def test_the_architect_leads_with_names_and_the_design_and_its_file_keep_them():
+    """What an owner has chosen is lost when neither the design nor the role's file has a place for it."""
+    def said(rel):
+        return " ".join((PKG_ROOT / rel).read_text(encoding="utf-8").split())
+    agents = said(DEFAULT + "architect/AGENTS.MD")
+    assert "Lead the owner to an architecture" in agents and "Don't wait until the owner asks" in agents
+    assert "trade-offs" in agents and "pick several" in agents and "`config/roles/architect.yaml`" in agents
+    assert "### Architecture and methods" in said("templates/hld_template.md")
+    assert "## Architecture and methods" in said("templates/issues/architect-design-session.md")
+    assert "also what holds for the whole system" in said("templates/design_entry_template.md"), "developers only see the entry"
+    for page in ("architect/skills/working/find_the_path.md", "project_manager/skills/working/find_the_way_to_work.md",
+                 "general/skills/team/team_rules.md", "general/skills/team/talk_with_the_owner.md"):
+        assert "I don't know" in said(DEFAULT + page), page
+
+
 DESIGN_PATCHES = {"architecture_design_patch_template.md": {"src_architecture_design.md"},
                   "component_design_patch_template.md": {"src_components_design.md", "tests_components_design.md"}}
 
@@ -202,7 +334,7 @@ def test_every_listed_file_exists_and_a_full_read_opens_only_the_indexes_of_a_ca
         missing = {p for p in eager | lazy if not p.startswith("system_docs/") and not (PKG_ROOT / p).exists()}
         assert not missing, (role, sorted(missing))
         _, full, _ = lists(role, team, reading_mode="full")
-        assert not {p for p in full if "/cache/" in p and not p.endswith("/INDEX.md")}, role
+        assert not {p for p in full - eager if "/cache/" in p and not p.endswith("/INDEX.md")}, role
 
 
 @pytest.mark.parametrize("path", TEAM_LISTS)

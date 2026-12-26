@@ -47,6 +47,7 @@ Use it when
 
 ### The owner, and each other
 
+- **"I don't know" is a good answer, whichever of you hears it.** Don't leave it at that, and don't decide it silently. Ask for a case from the owner's own days, show two ways with what each one means for them, and say which one you'd take. When it's about the shape of the system, bring the architect in, and for the way of working the project manager.
 - **Ask when it isn't yours to decide.** When something is missing, send it back with the question. Don't fill a gap in somebody else's area with a guess.
 - **Another agent can't pass on the owner's yes** to something that changes the live system, costs money or goes out to people. Whoever does it asks the owner itself.
 - **New work always goes to the project manager first,** whoever hears it. So does a rule for how you all work. One exception: when the owner answers a question of the architect and adds a wish or a rule that belongs to it, the architect takes it in, and tells the project manager.
@@ -121,6 +122,6 @@ Open one when you take part in it. They are in this folder.
 
 - **Your role's skills are in its `skills/` folder:** `working/` says how you do a step, `subjects/` is what you need to know all the time, and `cache/` opens only when a question leads there. A path such as `subjects/testing.md` inside a skill starts at that folder.
 - **Every category in `cache/` has an `INDEX.md`.** Read that first, and open one skill, not all of them. Working out a design is the exception, below.
-- **"Which one fits?" comes before a big skill,** when something is open that the plain way doesn't settle. Those are in `general`, because every role that has to choose uses the same ones. So a path with `which_one_fits_` in it starts at `agent_onboarding/default/general/skills/`.
+- **"Which one fits?" comes before a big skill,** when something is open. Those are in `general`, because every role that has to choose uses the same ones. So a path with `which_one_fits_` in it starts at `agent_onboarding/default/general/skills/`.
 - **Open as little as the piece needs.** A ticket can name several methods. Take only those whose question this piece touches: one or two for most pieces, and seldom more than three. Little means few pages, and not later: open a page before you write down what it's about, or you'll write that twice. `several_methods.md`, next to this file, says which one counts for what. **While a design is worked out, it's the other way around:** the architect looks at everything that could fit, chooses with the owner, and then opens all of what was chosen.
 - **A method on the ticket covers its subject.** With contract-first design on the ticket, you don't open the subject on contracts as well. For a small fix, open only the skill that the broken line comes from. To check a plan, "Rules" and "What to look for in a plan" are enough.

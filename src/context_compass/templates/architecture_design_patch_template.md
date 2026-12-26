@@ -26,7 +26,7 @@ Leave out files, classes and lines. Structure only: no hostnames, passwords or o
 
 ## Methods and structure
 
-<what the owner chose for the whole system, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
+<the architecture and the methods that the owner chose for the whole system, each by its name and category, and the exceptions, with where the reason is written. Also what it's built with and where it runs, or the section of the HLD that says so>
 
 ## Kinds of checks
 

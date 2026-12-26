@@ -1,7 +1,7 @@
 # Choose an approach: design version
 
 Purpose
-- Pick the method that settles what this project doesn't know yet, and say so when it needs none.
+- Lead the owner to the methods that fit this kind of work, and say what each one would settle.
 
 Use it when
 - A category of methods is `open` or `choose` in the settings.
@@ -53,7 +53,7 @@ How it shapes the parts
 - No method guards a write by itself. Settle that separately, whichever one you choose.
 
 Rules
-- Name what's unknown before you name a method. If no decision would change, use none.
+- Name what's unknown before you name a method, so that the owner hears what it would settle.
 - Offer the plain way every time, in its best form: the same rules, permissions, guarded write and failure checks as its rival. Otherwise the method gets credit for protection that the plain way should have had too.
 - Two methods are rivals only when they'd settle the same question. Otherwise one can follow the other: watching people finds the need, a use case sets out the path, examples settle the rule. When the first has already given the answer, skip the second.
 - An important rule needs a strong check, not a big method. If the database can enforce it for every writer, one guarded operation is enough.
@@ -65,11 +65,11 @@ Rules
 
 Steps
 1. List the parts or the changes. Write next to each what nobody knows yet, or what keeps going wrong.
-2. Where nothing is open, write "plain".
+2. Where nothing is open, the part follows the methods of the whole. When there are none, write "plain".
 3. For the others, write down two options: the method from the table, and the plain way in its best form.
 4. Walk both through two real cases, the last ordinary one and the last exception. Give both the same facts and the same failures.
 5. Take the smaller one that gets both cases right. If they tie, ask where the next expected change would land.
-6. Show the owner both, with the costs, your recommendation, and what would change it.
+6. Show the owner both by name, with the trade-offs, your recommendation, and what would change it. When several methods go well together, offer them together, and let the owner pick.
 7. When a locked method fits badly, write less first, but keep what its skill says has to stay. If it still costs more than it settles, say so once: show the owner the case and the smaller way. The owner decides, and until then the lock holds.
 
 What to write in the design

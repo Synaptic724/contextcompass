@@ -30,7 +30,8 @@ and the new version - the question does not arise.
   a row in the `SKILLS.MD` registry to be selectable. This directory is not on
   any role's readset, so a role placed here is invisible to routing.
 - **project instructions agents must follow.** Those go in
-  `special_instructions/`, which every role reads during onboarding. Files here
+  `special_instructions/`, which every role reads during onboarding. What only one
+  role must follow goes in `special_instructions/<role>/`. Files here
   are not read automatically - an agent finds them only if something points at
   them.
 

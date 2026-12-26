@@ -8,12 +8,12 @@ Inheritance
 - `INHERITS_SKILLS_FROM: agent_onboarding/default/general/SKILLS.MD`
 
 Skill classes (non-negotiable)
-- **Baseline** sections are read in full at onboarding and at recovery. That is about 40% of this
-  role's own skills. `skills.eager_percent` in the config sets how much. With a higher number, the
+- **Baseline** sections are read in full at onboarding and at recovery. That is the training, and about
+  40% of this role's other skills. `skills.eager_percent` in the config sets how much. With a higher number, the
   next ones follow in the order of the on-demand section.
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
-  skill, not all of them. `reading.mode: full` never loads the cache.
+  skill, not all of them. `reading.mode: full` loads no more of it than the training names.
 - The role also inherits every baseline section of `general`.
 - You MUST NOT claim that a skill was read unless it was actually read.
 
@@ -29,6 +29,35 @@ Required baseline skills
 - `agent_onboarding/default/project_manager/skills/working/keep_the_boards_and_the_schedule.md`
 - `agent_onboarding/default/project_manager/skills/working/put_a_decision_to_the_owner.md`
 - `agent_onboarding/default/project_manager/skills/subjects/keep_work_flowing.md`
+
+Baseline training on running the work
+Know the ways there are, so that you can lead the owner to one.
+- `agent_onboarding/default/project_manager/skills/subjects/choose_how_to_run_the_work.md`
+
+General training baseline for an open choice
+Read these while `way_of_working` in `config/roles/project_manager.yaml` is empty.
+- `agent_onboarding/default/project_manager/skills/working/find_the_way_to_work.md`
+- `agent_onboarding/default/general/skills/cache/agile/which_one_fits_one_person_and_several_agents.md`
+- `agent_onboarding/default/general/skills/cache/agile/which_one_fits_small_team_delivery.md`
+- `agent_onboarding/default/general/skills/cache/agile/which_one_fits_choosing_xp_practices.md`
+- `agent_onboarding/default/general/skills/cache/phased/which_one_fits_regulated_or_fixed_scope_delivery.md`
+- `agent_onboarding/default/general/skills/cache/risk_first/which_one_fits_deciding_what_to_build.md`
+- `agent_onboarding/default/general/skills/cache/risk_first/which_one_fits_large_uncertain_efforts.md`
+- `agent_onboarding/default/general/skills/cache/practices/which_one_fits_release_frequency_and_control.md`
+- `agent_onboarding/default/general/skills/cache/practices/which_one_fits_approving_changes.md`
+- `agent_onboarding/default/general/skills/cache/managing/which_one_fits_project_forecast.md`
+
+Chosen training baseline
+Once it is filled, leave the general training out, and read the whole page of each name instead:
+`agent_onboarding/default/project_manager/skills/cache/<category>/<name>.md`, in the order of the list, and no more than
+three.
+
+Role file baseline
+Whatever is chosen, read `config/roles/project_manager.yaml` itself, and everything that its list `reads` names.
+
+On-demand skills after the choice (lazy readset index)
+- `agent_onboarding/default/project_manager/skills/working/find_the_way_to_work.md`
+  - Trigger: the way that was chosen has stopped fitting.
 
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md`
@@ -98,9 +127,6 @@ On-demand skills (lazy readset index)
     questions, or the owner wants fewer of them.
 - `agent_onboarding/default/project_manager/skills/subjects/choose_among_wishes.md`
   - Trigger: there are more wishes than the team can build, or everything is urgent.
-- `agent_onboarding/default/project_manager/skills/subjects/choose_how_to_run_the_work.md`
-  - Trigger: you write the first plan, the owner names a cycle, or the present way keeps failing in the same
-    place.
 - `agent_onboarding/default/project_manager/skills/subjects/cut_and_order_the_work.md`
   - Trigger: you turn a design into pieces, or tickets get closed and nobody can do anything new.
 - `agent_onboarding/default/project_manager/skills/subjects/forecasts_and_promises.md`

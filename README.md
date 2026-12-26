@@ -182,6 +182,10 @@ package's `AGENTS.MD` to change a particular requirement.
 State which requirement changes, where the override applies, and what should
 happen instead. Everything you do not override remains in force. Later role or
 skill documents do not undo the override, and agents reload it after compaction.
+
+What only one role has to follow goes into a folder with the role's name, such as
+`context_compass/special_instructions/architect/`. Agents with that role must read it, and the
+others leave it out. Everything else in `special_instructions/` is for all of them.
 Conflicting project instructions need clarification rather than a filename-based
 winner. The shipped folder contains no active override; normal onboarding is
 unchanged until you add one.
@@ -364,7 +368,7 @@ once, and tells you what a team gives you and what it costs.
 
 | role | extends | what it does in a team |
 | --- | --- | --- |
-| `architect` | `general` | works the design out with you, has you sign it off, and checks each plan against it |
+| `architect` | `general` | works the design out with you, recommends an architecture and methods with their trade-offs, has you sign it off, and checks each plan against it |
 | `design_engineer` | `engineer` | keeps the documents about the code true; the architect designs |
 | `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
 | `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
@@ -372,6 +376,13 @@ once, and tells you what a team gives you and what it costs.
 A team needs `github_issues` and `claude_internal_communication`, at least four agents
 that run at the same time, and more tokens. Its roles, skills and ticket forms are part
 of every install, and nobody reads them while the team is off.
+
+**Generalize, probe, then specialize.** At first, the architect reads broadly about architecture
+and methods, and leads you in a short interview to the ones that fit: two or three by name,
+with their trade-offs, and you can pick several. What you choose goes into the design and into
+`config/roles/architect.yaml`, and from then on the architect goes deep on it. The project
+manager does the same for the way of working. Each role reads only its own file. In `reads`,
+it keeps a list of what it wants at every start.
 
 ### Fiction and editorial roles
 
@@ -477,13 +488,14 @@ context_compass/
   context_management/           optional reusable reread packs
   system_docs/                  SHIPS EMPTY - your architecture maps
   special_instructions/         project-specific rules
+  config/roles/                 what each role of a team specializes in
   user_defined/                 free space, never written to
   examples/                     the quality bar - read these, don't edit them
   tools/                        stdlib-only Python
 ```
 
-Five directories are yours outright and an upgrade never touches them:
-`system_docs/`, `tickets/`, `artifacts/`, `special_instructions/`, and both
+Six directories are yours outright and an upgrade never touches them:
+`system_docs/`, `tickets/`, `artifacts/`, `special_instructions/`, `config/roles/`, and both
 `user_defined/` trees.
 
 `system_docs/` ships empty on purpose. A seeded placeholder in a live lane gets
@@ -509,7 +521,7 @@ alone. Notable keys:
 | `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
 | `design.architect_reads_code` | with a team: `true` lets the architect read code to write a design; with `false`, it asks a developer |
 | `owner_sign_off.code_changes` | `true` lets a ticket that changes code close only after you have read that code; `false` by default |
-| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods and cycles agents may offer |
+| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods, architectures and cycles agents may offer |
 | `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 
 Config is merged key by key on upgrade. New keys arrive with their comments; a

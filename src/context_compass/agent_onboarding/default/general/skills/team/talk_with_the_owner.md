@@ -37,6 +37,7 @@ The first agent asks once, and writes the answers down in `special_instructions/
 | "Don't explain that to me" | Go on with the case. Write it into `the_owner.md`, so that the next agent knows |
 | "What do I click?" "Where is the architect?" "How do I allow that?" | `help_with_the_app.md`, next to this file |
 | "Are you still there?" | What you're doing, and whether something waits for them |
+| "I don't know" | A case from their own days, two ways through it with what each one means for them, and the one that you'd take. Then ask again. When it stays open, write down what holds until then |
 | "Just do whatever you think" | What you'd take, and what that means for them, in one sentence. Money, the law, private data, what people were promised, going live, and what can't be undone still take their own yes. The architect and the project manager have `subjects/a_yes_that_counts.md` for that |
 | "Stop!" "Undo that" | `stop_or_take_it_back.md`, next to this file |
 | "My limit is nearly used up" | Start nothing new. Bring what you hold to a point from which it can go on, with "Next" on its ticket. The project manager says what gets finished and what waits (`subjects/when_the_limit_is_reached.md` in its folder) |

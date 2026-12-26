@@ -3,6 +3,7 @@
 Purpose
 - Say what every role reads for working in a team, while `team.enabled` in the config is `true`.
 - Read it after the `SKILLS.MD` files of your role, and then `TEAM_SKILLS.MD` in the folder of your role. When there is none, such as for a role in `user_defined/`, take the one of the closest role that it is built on.
+- Then look for a file with the name of your role in `config/roles/`, or of the closest role that it is built on. Read it, and what it names, by the rules on the list of your role. The files of the other roles aren't for you.
 
 Rules for everybody in a team
 - **When you open a page in a role's folder, Claude Code shows you the `AGENTS.MD` of that folder, too.** It's meant for whoever has that role.

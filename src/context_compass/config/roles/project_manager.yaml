@@ -1,0 +1,17 @@
+# What the project manager of this project specializes in. Only agents with this role read the file, at every start.
+# It's yours: an upgrade never changes it.
+#
+# While way_of_working is empty, the project manager reads broadly, and helps the owner find what fits.
+# Once it's filled, it keeps a small general part, and goes deep on what stands here.
+# How that goes: agent_onboarding/default/project_manager/skills/working/find_the_way_to_work.md
+
+# Write a list on one line, or with one `- name` on each line below its key.
+
+# How the work is run, and how changes get released. The most important first.
+# The project manager fills it in once the owner has said yes.
+# Such as: [agile/kanban, practices/trunk_based]. Or [plain], for one ordered list.
+way_of_working: []
+
+# Files that the project manager itself wants at every start, up to about 60,000 characters together. It needs no yes.
+# A name such as managing/project_management, or a path below context_compass/
+reads: []

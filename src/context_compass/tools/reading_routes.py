@@ -44,8 +44,16 @@ CONDITIONS = {
     "mailbox communication": (("communication", "mailbox"), ("boards", "local")),
     "codex mcp communication": (("communication", "codex_mcp"),),
     "claude internal communication": (("communication", "claude_internal_communication"),),
+    "general training": (("training", "general"),),
+    "on-demand skills after the choice": (("training", "chosen"),),
 }
 TEAM_LIST = "TEAM_SKILLS.MD"
+# One file for each role that specializes. The first three keys are chosen with the owner, and
+# `reads` is the role's own list. A role reads no more whole pages at its start than this.
+ROLE_FILES = "config/roles/"
+CHOSEN = ("design", "methodologies", "way_of_working")
+MOST_PAGES = {"project_manager": 3}
+OWN_READS_LIMIT = 60_000        # characters, because an agent can count those itself
 
 
 def boards_for(ticket: str) -> str:
@@ -230,6 +238,88 @@ def team_lists(root: pathlib.Path, roles: dict, order: list[str]) -> list[tuple[
     return [each for each in found if each[0] == order[0]] + [each for each in found[-1:] if each[0] != order[0]]
 
 
+def special_instructions_for(paths: list[str], roles: dict, name: str) -> list[str]:
+    """The project's own rules that this role reads: the ones for everybody, and then its own.
+
+    A folder with the name of another role is left out. `general` is for everybody, because every
+    role is built on it, and so is a folder that no role is named after.
+    """
+    names = {role.casefold() for role in roles} - {"general"}
+
+    def folder(path):
+        parts = path.split("/")
+        return parts[1].casefold() if len(parts) > 2 and parts[1].casefold() in names else None
+
+    return [p for p in paths if folder(p) is None] + [p for p in paths if folder(p) == name.casefold()]
+
+
+def role_file(root: pathlib.Path, order: list[str]) -> dict | None:
+    """What the closest role in the chain has chosen: its file in `config/roles/`, with the lists in it."""
+    for role in reversed(order):
+        path = f"{ROLE_FILES}{role}.yaml"
+        if (root / path).is_file():
+            return {"role": role, "path": path, "lists": role_lists(read_text(root, path), path), "chain": order}
+    return None
+
+
+def role_lists(text: str, path: str) -> dict[str, list[str]]:
+    """The lists in a role file, written as `key: [a, b]` or with one `- a` for each line."""
+    lists, key = {}, None
+    for number, line in enumerate(text.lstrip("\ufeff").splitlines(), 1):
+        line = re.sub(r"(^|\s)#.*$", "", line).rstrip()
+        item = re.fullmatch(r"\s*- (\S+)", line)
+        start = re.fullmatch(r"([a-z_]+):\s*(\[[^\[\]]*\])?", line)
+        if item and key:
+            lists[key].append(item[1].strip("'\""))
+        elif start and start[1] in (*CHOSEN, "reads") and start[1] not in lists:
+            key = None if start[2] else start[1]
+            lists[start[1]] = [x.strip().strip("'\"") for x in (start[2] or "[]")[1:-1].split(",") if x.strip()]
+        elif line:
+            raise RouteError(f"{path}:{number}: expected a list on one line, such as `design: [code/layered]`, or one `- name` on each line")
+    return lists
+
+
+def chosen_pages(root: pathlib.Path, file: dict) -> tuple[list[str], list[str]]:
+    """The pages that a role file asks for, and the names in it that no role has a page for.
+
+    A name that only another role has a page for is left out: the architect writes down names for the developers, too.
+    """
+    roles = root / "agent_onboarding/default"
+
+    def page(name):
+        """The page in the folder of the closest role that has one."""
+        paths = [f"agent_onboarding/default/{role}/skills/cache/{name}.md" for role in reversed(file["chain"])]
+        return next((p for p in paths if (root / p).is_file()), None)
+
+    names = [n for key in CHOSEN for n in file["lists"].get(key, []) if n != "plain"]
+    wanted = file["lists"].get("reads", [])
+    reads = [relative_path(root, n) if "." in n.rsplit("/", 1)[-1] else page(n) for n in wanted]
+    unknown = [n for n in names if not any((r / f"skills/cache/{n}.md").is_file() for r in roles.iterdir())]
+    unknown += [n for n, path in zip(wanted, reads) if path is None]
+    most = next((MOST_PAGES[role] for role in file["chain"] if role in MOST_PAGES), 7)
+    return [p for p in map(page, names) if p][:most] + [p for p in reads if p], unknown
+
+
+def role_file_warnings(root: pathlib.Path, roles: dict) -> list[str]:
+    """What a role file asks for that nobody can read, or that is more than its own list may hold."""
+    found = []
+    for role in roles:
+        order, parent = [], role
+        while parent in roles and parent not in order:
+            order.insert(0, parent)
+            parent = roles[parent]["parent"]
+        file = role_file(root, order)
+        if not file or file["role"] != role:
+            continue
+        found += [f"{file['path']}: no page for {name}" for name in chosen_pages(root, file)[1]]
+        own = [root / p for p in chosen_pages(root, dict(file, lists={"reads": file["lists"].get("reads", [])}))[0]]
+        found += [f"{file['path']}: reads names a file that isn't there: {p.relative_to(root).as_posix()}" for p in own if not p.is_file()]
+        size = sum(len(p.read_text(encoding="utf-8", errors="replace")) for p in own if p.is_file())
+        if size > OWN_READS_LIMIT:
+            found.append(f"{file['path']}: reads holds {size:,} characters, and {OWN_READS_LIMIT:,} are meant")
+    return found
+
+
 def configured_backends(root: pathlib.Path) -> tuple[str, str]:
     text = read_text(root, "config/context_compass_config.yaml")
     try:
@@ -322,13 +412,17 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
                          "reason": "Recovery entrypoint", "source": "AGENTS.MD", "line": locate("## Compaction Directive"),
                          "state": "baseline", "if_exists": False})
     required += [{"path": path, "reason": "Project special instructions", "source": "AGENTS.MD",
-                  "line": locate("## Project Instructions Bootstrap"), "state": "baseline", "if_exists": False} for path in special_paths]
+                  "line": locate("## Project Instructions Bootstrap"), "state": "baseline", "if_exists": False}
+                 for path in special_instructions_for(special_paths, roles, name)]
     boards = boards_for(ticket)
     if boards == "local":
         required.append({"path": "mailbox_board.md", "reason": "Shared session state; relevant Notes/messages remain session-specific",
                          "source": GENERAL + "skills/agent_session_state.md", "line": 9,
                          "state": "baseline", "if_exists": False})
-    selected = {"ticket": ticket, "communication": communication, "boards": boards}
+    file = role_file(root, order) if team == "on" else None
+    chosen = file and any(file["lists"].get(key) for key in CHOSEN)
+    selected = {"ticket": ticket, "communication": communication, "boards": boards,
+                "training": "chosen" if chosen else "general"}
     optional, sections = [], []
     lists = [(role, manifests[role], "Role manifest") for role in order]
     if team == "on":
@@ -352,5 +446,9 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
             if eager and entry["state"] == "on_demand":
                 entry["reason"] += " (reading.mode full)"
             (required if eager else optional).append(entry)
+    if file:
+        required += [{"path": path, "reason": reason, "source": file["path"], "line": 1, "state": "baseline", "if_exists": False}
+                     for path, reason in [(file["path"], f"Role file: {file['role']}"),
+                                          *((p, f"Chosen for {file['role']}") for p in chosen_pages(root, file)[0])]]
     return {"role_chain": order, "required": required, "optional": optional,
             "optional_sections": sections}
