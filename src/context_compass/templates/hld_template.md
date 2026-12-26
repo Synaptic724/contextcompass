@@ -61,7 +61,7 @@
 
 ### Architecture and methods
 
-{{Name what the owner chose for the whole system, also when it is the plain way. Parts that use something else say so in their entry.}}
+{{Name what the owner chose for the whole system, also when it is the plain way. The entry of each part repeats what holds for it, because developers only see the entry and the ticket. An exception stands there, too.}}
 
 | Question | Chosen, with its category | What it gives and costs here | Goes together with | What would change it |
 | --- | --- | --- | --- | --- |

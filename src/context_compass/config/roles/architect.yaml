@@ -1,0 +1,22 @@
+# What the architect of this project specializes in. Only agents with this role read the file, at every start.
+# It's yours: an upgrade never changes it.
+#
+# While design and methodologies are empty, the architect reads broadly, and helps the owner find what fits.
+# Once they're filled, it keeps a small general part, and goes deep on what stands here.
+# How that goes: agent_onboarding/default/architect/skills/working/find_the_path.md
+# All names: agent_onboarding/default/general/skills/team/map_of_methods.md
+
+# Write a list on one line, or with one `- name` on each line below its key.
+
+# The architecture, the structures and the principles of the whole system. The most important first.
+# The architect fills it in once the owner has said yes.
+# Such as: [deployment/modular_monolith, code/vertical_slices]. Or [plain].
+design: []
+
+# How the system gets designed and built. The same way.
+# Such as: [domain/domain_driven]
+methodologies: []
+
+# Files that the architect itself wants at every start, up to about 60,000 characters together. It needs no yes.
+# A name from the map, or a path below context_compass/, such as system_docs/design/sdd_billing.md
+reads: []

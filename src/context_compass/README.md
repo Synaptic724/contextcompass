@@ -96,6 +96,7 @@ context_compass/
   artifacts/                    yours
   context_management/           yours - context board and artifacts
   special_instructions/         yours - project-specific rules
+  config/roles/                 yours - what each role specializes in
 
   attention_board.md            live routing; package owns only the MANAGED block
   issue_board.md                local agent claims for github_codex_plugin
@@ -103,8 +104,8 @@ context_compass/
   mailbox_board.md
 ```
 
-Five directories are yours and are never written to by an upgrade: `system_docs/`,
-`tickets/`, `artifacts/`, `context_management/`, `special_instructions/`, plus
+Six directories are yours and are never written to by an upgrade: `system_docs/`,
+`tickets/`, `artifacts/`, `context_management/`, `special_instructions/`, `config/roles/`, plus
 `agent_onboarding/user_defined/`. Everything else belongs to the package and is
 replaced when you upgrade. `MANIFEST.md` records which is which, per file.
 

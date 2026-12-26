@@ -167,10 +167,8 @@ team:
 
 # How much has to be designed before there is code, and what the architect may offer.
 # Each category answers a different question and has a mode of its own:
-# open - offer whatever fits; prefer - lead with what is listed; choose - only what is listed;
-# locked - what is listed, everywhere; none - the plain way. `names` stays empty for open and
-# none. The architect recommends by name, with the trade-offs. What the owner chooses again
-# and again goes on the list under prefer, once they have said yes to that.
+# open - offer whatever fits; choose - only what is listed; locked - what is listed,
+# everywhere; none - the plain way. `names` stays empty for open and none.
 design:
   required_before_code: part # part, whole, new_only or none
   architect_reads_code: true # true, or false: then a developer looks, and answers on the ticket
@@ -189,12 +187,12 @@ design:
     processing: {mode: open, names: []} # how is work in steps divided?
     extension: {mode: open, names: []} # who supplies the extras?
 
-# How the work is run: agile, waterfall and so on. The same five modes.
+# How the work is run: agile, waterfall and so on. The same four modes.
 dev_cycle: {mode: open, names: []}
 
 # How much of its own skills a role reads at the start, in percent. The rest opens
-# when it's needed. Of the cache, only
-# what a role's list names as its training is read at the start, whatever this says.
+# when it's needed. Of the cache, a role only reads what its list,
+# or its file in config/roles/, names at the start.
 skills:
   eager_percent: 40
 

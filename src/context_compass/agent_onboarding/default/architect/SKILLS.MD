@@ -36,29 +36,38 @@ Required baseline skills
 
 Baseline training on architecture and methods
 Know what there is, and where each one works best, so that you can lead the owner to it.
+- `agent_onboarding/default/general/skills/team/map_of_methods.md`
 - `agent_onboarding/default/general/skills/team/several_methods.md`
-- `agent_onboarding/default/general/skills/cache/people/which_one_fits_discovering_user_needs.md`
+- `agent_onboarding/default/architect/skills/subjects/patterns.md`
+- `agent_onboarding/default/architect/skills/subjects/who_owns_and_cleans_up.md`
+- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
 - `agent_onboarding/default/general/skills/cache/domain/which_one_fits_structuring_business_logic.md`
-- `agent_onboarding/default/general/skills/cache/construction/which_one_fits_tests_and_object_responsibilities.md`
-- `agent_onboarding/default/general/skills/cache/data/which_one_fits_designing_around_data.md`
-- `agent_onboarding/default/general/skills/cache/risk/which_one_fits_how_much_design.md`
-- `agent_onboarding/default/architect/skills/cache/domain/domain_driven.md`
+
+General training baseline for an open choice
+Read these while both `design` and `methodologies` in `config/roles/architect.yaml` are empty.
+- `agent_onboarding/default/architect/skills/working/find_the_path.md`
+- `agent_onboarding/default/architect/skills/subjects/ready_sets.md`
 - `agent_onboarding/default/general/skills/cache/deployment/which_one_fits_modular_monolith_or_microservices.md`
 - `agent_onboarding/default/general/skills/cache/code/which_one_fits_vertical_slices_or_layers.md`
 - `agent_onboarding/default/general/skills/cache/dependencies/which_one_fits_dependencies_inside_an_application.md`
-- `agent_onboarding/default/architect/skills/cache/dependencies/hexagonal.md`
 - `agent_onboarding/default/general/skills/cache/communication/which_one_fits_integrating_parts_of_a_system.md`
 - `agent_onboarding/default/general/skills/cache/contracts/which_one_fits_events_or_directed_requests.md`
-- `agent_onboarding/default/general/skills/cache/processing/which_one_fits_processing_and_coordination.md`
 - `agent_onboarding/default/general/skills/cache/extension/which_one_fits_plugins_or_configuration.md`
-- `agent_onboarding/default/general/skills/cache/storage/which_one_fits_history_or_current_state.md`
-- `agent_onboarding/default/general/skills/cache/storage/which_one_fits_separate_reads_and_writes.md`
+- `agent_onboarding/default/general/skills/cache/concurrency/which_one_fits_concurrency_and_lifetimes.md`
+- `agent_onboarding/default/general/skills/cache/data/which_one_fits_designing_around_data.md`
+- `agent_onboarding/default/general/skills/cache/construction/which_one_fits_tests_and_object_responsibilities.md`
+- `agent_onboarding/default/general/skills/cache/people/which_one_fits_discovering_user_needs.md`
+- `agent_onboarding/default/general/skills/cache/risk/which_one_fits_how_much_design.md`
 - `agent_onboarding/default/general/skills/cache/judging/which_one_fits_evaluating_an_architecture.md`
-- `agent_onboarding/default/architect/skills/subjects/patterns.md`
-- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
-- `agent_onboarding/default/architect/skills/cache/objects/creational.md`
-- `agent_onboarding/default/architect/skills/cache/objects/structural.md`
-- `agent_onboarding/default/architect/skills/cache/objects/behavioral.md`
+
+Chosen training baseline
+As soon as one of the two holds a name, leave the general training out, and read the whole page of each name instead:
+`agent_onboarding/default/architect/skills/cache/<category>/<name>.md`, in the order of the lists, `design` first, and
+no more than seven. The others open when a part touches them. A name that has no page in this folder is for the
+developers. It reaches them on the line "Made with" of each part.
+
+Role file baseline
+Whatever is chosen, read `config/roles/architect.yaml` itself, and everything that its list `reads` names.
 
 Baseline project documents (read every one that exists)
 - `system_docs/design/hld.md`
@@ -66,6 +75,12 @@ Baseline project documents (read every one that exists)
 - `system_docs/design/src_components_design_index.md`
 - `system_docs/design/tests_architecture_design_index.md`
 - `system_docs/design/tests_components_design_index.md`
+
+On-demand skills after the choice (lazy readset index)
+- `agent_onboarding/default/architect/skills/working/find_the_path.md`
+  - Trigger: a choice has lost its reason, a second part needs an exception, or two pushbacks hit the same choice.
+- `agent_onboarding/default/architect/skills/subjects/ready_sets.md`
+  - Trigger: the owner wants to compare the chosen architecture with another one, or you open the choice again.
 
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/general/skills/team/talk_with_the_owner.md`

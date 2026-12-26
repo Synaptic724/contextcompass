@@ -21,7 +21,7 @@ sys.dont_write_bytecode = True
 try:
     from reading_routes import (  # noqa: E402
         RoleNeedsATeam, RouteError, TICKETS, COMMUNICATIONS, CHAT_TRANSPORTS, EVENTS, READING_MODES,
-        TEAM_STATES, registry, chain, configured_backends, configured_reading_mode, configured_team,
+        TEAM_STATES, registry, chain, configured_backends, configured_reading_mode, configured_team, role_file_warnings,
         relative_path, requirements,
     )
 finally:
@@ -242,7 +242,7 @@ def build_report(root, counter, encoding="o200k_base", version="injected", role=
             "reading_mode": {"selected": mode, "configured": configured_mode},
             "team": {"selected": team, "configured": team_setting},
             "roles": roles, "routes": routes, "files": sorted(inventory.files.values(), key=lambda r: r["path"]),
-            "warnings": inventory.warnings + about_the_team,
+            "warnings": inventory.warnings + about_the_team + (role_file_warnings(root, roles) if team == "on" else []),
             "limits": ["Source text for the explicit encoding, not model-specific request, billing or cumulative usage.",
                        "Declared routes only: prose project overrides and additional runtime/task reads require human interpretation.",
                        "Mailbox relevant Notes/messages are session-specific; known totals are lower bounds, not full mailbox charges.",

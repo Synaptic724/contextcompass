@@ -526,7 +526,7 @@ def main() -> int:
             print("            these belong to whoever wrote them. Cutting a release?"
                   " Pass --purge-user-defined.")
     if foreign_free:
-        print(f"  free    {len(foreign_free):>5}  files under {FREE_SPACE_ROOT} - kept in "
+        print(f"  free    {len(foreign_free):>5}  files of your own under {FREE_SPACE_ROOT} or config/roles/ - kept in "
               f"every mode, including --purge-user-defined")
 
     if reset_mode:

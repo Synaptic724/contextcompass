@@ -250,7 +250,8 @@ After any context compaction or handoff, apply the bootstrap before these recove
 - Re-read `agent_onboarding/default/general/skills/compaction_requirements.md`.
 - Re-read `special_instructions/<your role>/` too, when there is such a folder.
 - With a team on (`team.enabled: true`), re-read the `TEAM_SKILLS.MD` files too, after
-  the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4).
+  the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4), and then
+  `config/roles/<your role>.yaml`, when there is one, with what it names.
 - Re-read the roster and relevant setup Notes in
   `context_compass/mailbox_board.md` through `agent_session_state.md`. In mailbox
   mode also recover addressed messages through `mailbox_protocol.md`; in
@@ -339,7 +340,8 @@ Before any tooling, edits, or execution:
   header.
   With a team on (`team.enabled: true`), read
   `agent_onboarding/default/general/TEAM_SKILLS.MD` after them. It names what your role
-  reads for working in a team.
+  reads for working in a team. Read `config/roles/<your role>.yaml` too, when there is one,
+  and what it names. It holds what your role specializes in.
 - Treat every path in every section a resolved `SKILLS.MD` marks as **baseline**
   as required unless an applicable project override changes that requirement.
   Sections marked `Local backend baseline` or `GitHub Codex plugin baseline`

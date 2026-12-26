@@ -11,6 +11,8 @@ Skill classes (non-negotiable)
 - **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
   For a small fix, that is only the skill that the broken line comes from. A fix isn't small any
   more once a part promises something new, or others build on what you change.
+- **Your own list:** `reads` in `config/roles/design_engineer.yaml` holds what you want at every start. You fill it
+  yourself, up to about 60,000 characters together, and read what stands there.
 - **The cache** is on-demand too, with one entry for each category. Its section, at the end, says how
   to open it. `reading.mode: full` never loads it.
 

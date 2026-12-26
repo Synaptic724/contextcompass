@@ -377,6 +377,13 @@ A team needs `github_issues` and `claude_internal_communication`, at least four 
 that run at the same time, and more tokens. Its roles, skills and ticket forms are part
 of every install, and nobody reads them while the team is off.
 
+**Generalize, probe, then specialize.** At first, the architect reads broadly about architecture
+and methods, and leads you in a short interview to the ones that fit: two or three by name,
+with their trade-offs, and you can pick several. What you choose goes into the design and into
+`config/roles/architect.yaml`, and from then on the architect goes deep on it. The project
+manager does the same for the way of working. Each role reads only its own file. In `reads`,
+it keeps a list of what it wants at every start.
+
 ### Fiction and editorial roles
 
 | role | extends | choose it for |
@@ -481,13 +488,14 @@ context_compass/
   context_management/           optional reusable reread packs
   system_docs/                  SHIPS EMPTY - your architecture maps
   special_instructions/         project-specific rules
+  config/roles/                 what each role of a team specializes in
   user_defined/                 free space, never written to
   examples/                     the quality bar - read these, don't edit them
   tools/                        stdlib-only Python
 ```
 
-Five directories are yours outright and an upgrade never touches them:
-`system_docs/`, `tickets/`, `artifacts/`, `special_instructions/`, and both
+Six directories are yours outright and an upgrade never touches them:
+`system_docs/`, `tickets/`, `artifacts/`, `special_instructions/`, `config/roles/`, and both
 `user_defined/` trees.
 
 `system_docs/` ships empty on purpose. A seeded placeholder in a live lane gets
@@ -513,7 +521,7 @@ alone. Notable keys:
 | `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
 | `design.architect_reads_code` | with a team: `true` lets the architect read code to write a design; with `false`, it asks a developer |
 | `owner_sign_off.code_changes` | `true` lets a ticket that changes code close only after you have read that code; `false` by default |
-| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods, architectures and cycles agents lead with (`prefer`) or may offer at all |
+| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods, architectures and cycles agents may offer |
 | `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 
 Config is merged key by key on upgrade. New keys arrive with their comments; a

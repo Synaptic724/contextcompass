@@ -28,22 +28,16 @@ Team baseline
 
 Baseline training on patterns and architecture
 Know what there is, so that your plan can name what the code follows, or say why a function is enough.
+- `agent_onboarding/default/general/skills/team/map_of_methods.md`
 - `agent_onboarding/default/engineer/skills/subjects/patterns.md`
+- `agent_onboarding/default/engineer/skills/subjects/who_owns_and_cleans_up.md`
 - `agent_onboarding/default/engineer/skills/cache/objects/INDEX.md`
 - `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
 - `agent_onboarding/default/general/skills/cache/objects/which_one_fits_creating_objects.md`
-- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_adding_behavior_around_an_object.md`
-- `agent_onboarding/default/engineer/skills/cache/objects/strategy.md`
-- `agent_onboarding/default/engineer/skills/cache/objects/observer.md`
-- `agent_onboarding/default/engineer/skills/cache/objects/factory_method.md`
-- `agent_onboarding/default/engineer/skills/cache/objects/adapter.md`
-- `agent_onboarding/default/engineer/skills/cache/objects/decorator.md`
-- `agent_onboarding/default/engineer/skills/cache/objects/state.md`
 - `agent_onboarding/default/general/skills/cache/code/which_one_fits_vertical_slices_or_layers.md`
 - `agent_onboarding/default/general/skills/cache/dependencies/which_one_fits_dependencies_inside_an_application.md`
 - `agent_onboarding/default/general/skills/cache/domain/which_one_fits_structuring_business_logic.md`
 - `agent_onboarding/default/general/skills/cache/principles/which_one_fits_duplication_and_coupling.md`
-- `agent_onboarding/default/general/skills/cache/contracts/which_one_fits_events_or_directed_requests.md`
 
 Team baseline project documents (read every one that exists)
 - `system_docs/design/src_architecture_design_index.md`

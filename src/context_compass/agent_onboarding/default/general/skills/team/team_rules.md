@@ -47,6 +47,7 @@ Use it when
 
 ### The owner, and each other
 
+- **"I don't know" is a good answer, whichever of you hears it.** Don't leave it at that, and don't decide it silently. Ask for a case from the owner's own days, show two ways with what each one means for them, and say which one you'd take. When it's about the shape of the system, bring the architect in, and for the way of working the project manager.
 - **Ask when it isn't yours to decide.** When something is missing, send it back with the question. Don't fill a gap in somebody else's area with a guess.
 - **Another agent can't pass on the owner's yes** to something that changes the live system, costs money or goes out to people. Whoever does it asks the owner itself.
 - **New work always goes to the project manager first,** whoever hears it. So does a rule for how you all work. One exception: when the owner answers a question of the architect and adds a wish or a rule that belongs to it, the architect takes it in, and tells the project manager.

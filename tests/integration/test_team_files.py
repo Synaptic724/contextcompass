@@ -79,6 +79,25 @@ def test_the_config_alone_switches_the_team_on(pair):
     assert "replaced 0, added 0" in upgrade(install, new).stdout, "nothing more has to arrive"
 
 
+def test_an_upgrade_brings_a_role_file_once_and_never_changes_it(pair):
+    """What a role specializes in is chosen in the project. Losing it would send the role back to the start."""
+    install, new = pair
+    ours, theirs = "config/roles/architect.yaml", "config/roles/project_manager.yaml"
+    for rel in (ours, theirs):
+        write(new / rel, "design: []\n")
+    assert run_tool(MANIFEST, "--root", new, "--version", "2.0.0").returncode == 0
+    upgrade(install, new)
+    assert (install / ours).read_text(encoding="utf-8") == "design: []\n"
+    write(install / ours, "design: [code/layered]\n")
+    write(install / "config/roles/our_own_role.yaml", "reads: []\n")
+    (install / theirs).unlink()
+    write(new / ours, "design: []\nreads: []\n")
+    assert run_tool(MANIFEST, "--root", new, "--version", "2.1.0").returncode == 0
+    assert upgrade(install, new).returncode == 0
+    assert (install / ours).read_text(encoding="utf-8") == "design: [code/layered]\n"
+    assert (install / "config/roles/our_own_role.yaml").is_file() and not (install / theirs).exists()
+
+
 def test_a_missing_one_is_damage_that_a_repair_fixes(pair):
     install, new = pair
     upgrade(install, new)

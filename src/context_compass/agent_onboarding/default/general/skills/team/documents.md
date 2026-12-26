@@ -23,6 +23,7 @@ Use it when
 | SDD, and any other long page of a design | `sdd_<part>.md`. It lies in the folder of its design patch until all of it is built, and in `system_docs/design/` afterward. Name it by its file name only, so that nothing breaks when it moves |
 | Decisions | What only one part has to know stands in its design entry, with the reason. What several parts build on, or what the owner agreed to, stands in the HLD. When there are many, each gets a record of its own in `system_docs/design/decisions/`, with an `INDEX.md` |
 | Context docs | `system_docs/` |
+| What a role specializes in, once the owner has chosen it, and what it wants to read at every start | `config/roles/<role>.yaml`. Only that role reads its file, and only that role writes in it. The reasons stand in the HLD, or on the plan ticket |
 | Patches | `system_docs/patches/active/<id>/`. A finished one is deleted, and git keeps it. A ticket names it by its id, which finds it there |
 | What the project manager writes, such as promises, gates, limits and the rules of a cycle | The plan ticket, and the service ticket once people use the software. No document of its own |
 | What people read to use the software, such as the help text, the README, guides and examples | Next to the code that it explains. The developer keeps it, and changes it in the same commit |

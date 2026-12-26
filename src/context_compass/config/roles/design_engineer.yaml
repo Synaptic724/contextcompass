@@ -1,0 +1,8 @@
+# What the design engineer of this project wants at every start. Only agents with this role read the file.
+# It's yours: an upgrade never changes it.
+
+# Write a list on one line, or with one `- name` on each line below its key.
+
+# Files that the design engineer itself wants, up to about 60,000 characters together. It needs no yes.
+# A name such as describing/state_machines, or a path below context_compass/, such as system_docs/src_graph_index.md
+reads: []
