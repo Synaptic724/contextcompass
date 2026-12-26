@@ -12,7 +12,7 @@ When to use
 - Before any code edits, investigations, or architectural changes.
 
 The order, in one line
-`src_architecture.md` → the relevant parts of `src_components.md` → the wiring in
+the relevant parts of `src_architecture.md` → the relevant parts of `src_components.md` → the wiring in
 `src_graph.md` if you are going to code → **then the code itself, always, before you
 change anything.** The documents narrow the search. Only the code settles what is
 true, because only the code cannot be out of date.
@@ -21,8 +21,8 @@ true, because only the code cannot be out of date.
 them to pick where to start reading, then read and trace the call path.
 
 Required flow - descend the hierarchy, do not enter in the middle
-1. `system_docs/src_architecture.md` - which part of the system. Baseline read;
-   you already hold it.
+1. `system_docs/src_architecture.md` - which part of the system. **Slice** it through
+   its index, which you hold from your start.
 2. `system_docs/src_components_index.md` - look up the subsystem name the
    architecture gave you. Take the section name and range.
 3. `system_docs/src_components.md` - **slice** that section. It gives you the
@@ -82,7 +82,7 @@ order matters: enter at the graph with no name in hand and you are searching ten
 thousands of lines for something you cannot yet describe.
 
 The index is the ENTRY POINT to a large document, not a fallback for when something
-goes wrong. `src_components.md` and `src_graph.md` are never read whole - they are
+goes wrong. The three of them are never read whole - they are
 sliced through their indexes, every time. See
 `agent_onboarding/default/engineer/skills/src_graph_usage.md`.
 - For system-impacting changes, apply the mandatory gate in
@@ -107,7 +107,7 @@ Rules
 - Treat UNKNOWN as default until evidence is attached. A document is evidence of
   intent; only the source is evidence of behaviour.
 - Keep architecture/components docs in sync with actual boundaries.
-- Read `src_components.md` and `src_graph.md` by slice through their indexes. Never
+- Read `src_architecture.md`, `src_components.md` and `src_graph.md` by slice through their indexes. Never
   whole. That is a rule about HOW, not WHETHER - slice them freely and often.
 - Read what the task needs and no more. These documents scale with the repository;
   loading all of them is not thoroughness, it is a spent context budget. See

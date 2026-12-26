@@ -31,8 +31,8 @@ Engineer inventory
 Architecture docs ownership
 - Architecture/components instruction mechanics are owned by:
   `agent_onboarding/default/design_engineer/skills/`.
-- Engineer reads `system_docs/src_architecture.md` and the architecture and component
-  indexes at onboarding (baseline). The rest of `system_docs/*` is Self-directed:
+- Engineer reads the architecture index and the component index at onboarding
+  (baseline). The rest of `system_docs/*` is Self-directed:
   sliced on the engineer's own initiative whenever the work needs it, with no trigger
   to wait for and no permission to request.
 

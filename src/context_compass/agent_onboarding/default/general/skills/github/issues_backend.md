@@ -225,7 +225,10 @@ say the plugin, and claim events where they say `issue_board.md`.
 ## Recovery
 
 After compaction or handoff, re-read the header issue, both boards and their
-comments, and every ticket you hold (its body plus the comments after its stamp).
+comments, and the ticket that you go on with (its body plus the comments after its
+stamp). Of the other tickets that you hold, the boards are enough. Read one in full
+when its work starts or goes on, or when somebody asks about it. With no work under
+way, or while it is paused, read none.
 Under the `mailbox` transport, also read your agent issue and its unacknowledged
 messages. Your own board comments show the ticket you were on and what comes
 next. Resume from that ticket's `## Route`.

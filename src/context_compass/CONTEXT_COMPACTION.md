@@ -66,8 +66,8 @@ Read discipline (non-negotiable)
   loops, xargs-style runners, or piped file-list iterators).
 - For files over 500 LOC, read in explicit 500-line chunks in sequential order.
 - **That chunking rule governs documents you have decided to read whole. It is
-  NOT an instruction to read an indexed document whole.** `src_components.md`,
-  `src_graph.md` and `llm_full.md` are entered through their indexes and sliced.
+  NOT an instruction to read an indexed document whole.** `src_architecture.md`,
+  `src_components.md`, `src_graph.md` and `llm_full.md` are entered through their indexes and sliced.
 
 ## Required Updates
 - Update `attention_board.md` during work so active items, status, blockers, and

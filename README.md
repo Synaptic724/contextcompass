@@ -304,7 +304,9 @@ Large system documents are entered through indexes and sliced, never read whole.
 Each level hands you the key the next is looked up by:
 
 ```
-  src_architecture.md        WHICH PART  - read whole, at onboarding
+  src_architecture_index.md  THE MAP - read at onboarding, with the component index
+        v
+  src_architecture.md (slice) WHICH PART
         v
   src_components_index.md    WHICH COMPONENT - look up that name
         v
@@ -415,7 +417,7 @@ for the execution contract, config, and `SKILLS.MD`. Normally it lists the roles
 and asks which to take. It walks the chain
 parent-first and reads every baseline section — for `engineer` that is its own
 required skills, the parent's active skills, and the system-orientation set
-(`src_architecture.md` plus the architecture and component indexes).
+(the architecture index and the component index).
 
 **Certify (default).** It posts what it read and what each document changes about its
 behavior. You reply with `AGENT_NAME: helper_1` and `CERTIFY: APPROVED`.

@@ -211,10 +211,18 @@ def test_a_role_file_that_needs_guessing_is_refused(text):
 
 def test_developers_know_the_patterns_and_the_design_engineer_reads_as_before():
     training = section("engineer/TEAM_SKILLS.MD", "Baseline training")
-    assert len(training) == 10 and training <= reads("synaptic_python_developer")
-    about = " ".join(training)
-    assert all(word in about for word in ("map_of_methods", "patterns.md", "/objects/", "vertical_slices", "who_owns"))
+    assert {p.rsplit("/", 1)[1] for p in training} == {"map_of_methods.md", "patterns.md", "who_owns_and_cleans_up.md"}
+    assert training <= reads("synaptic_python_developer"), "three pages: the architect carries the broad reading"
+    assert not {p for p in reads("synaptic_python_developer") if "/cache/" in p}
+    assert DEFAULT + "engineer/skills/cache/objects/INDEX.md" in lists("synaptic_python_developer", "on")[2]
     assert not {p for p in reads("design_engineer") if "/cache/" in p}
+
+
+@pytest.mark.parametrize("page", ["compaction_requirements.md", "github/issues_backend.md", "context_gold.md"])
+def test_a_compaction_only_brings_back_the_ticket_that_goes_on(page):
+    """An agent with parked tickets read all of them again, with every comment, before it did anything."""
+    said = " ".join((PKG_ROOT / DEFAULT / "general/skills" / page).read_text(encoding="utf-8").split())
+    assert "ticket that you go on with" in said and "every ticket you hold" not in said and "all active ticket" not in said
 
 
 def test_the_map_and_the_ready_sets_only_name_pages_that_exist_and_leave_out_no_method():

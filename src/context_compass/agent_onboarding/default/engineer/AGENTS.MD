@@ -83,7 +83,7 @@ Before acting on anything **outside the explicitly agreed architectural plan**, 
 * Use `agent_onboarding/default/new/README.md` only for first-time `new`
   onboarding setup.
 * System-context documents follow `agent_onboarding/default/engineer/SKILLS.MD`: the
-  architecture narrative and two indexes are baseline when they exist; everything
+  architecture index and component index are baseline when they exist; everything
   else in `system_docs/` is Self-directed - read it by slice through its index
   whenever the question needs it, without asking permission, and stop there.
 
