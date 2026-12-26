@@ -29,8 +29,8 @@ hides the thing that makes them useful.
 **These are the EXAMPLE documents, and reading them whole is correct.** They are
 small and you are reading them to learn a shape. Do not carry that habit across to
 the live documents in this directory: once your repository has real maps, only
-`src_architecture.md` and the two indexes are read whole, and `src_components.md`
-and `src_graph.md` are entered through their indexes and sliced. That split is
+the two indexes are read whole, and `src_architecture.md`, `src_components.md` and
+`src_graph.md` are entered through them and sliced. That split is
 defined in `agent_onboarding/default/engineer/SKILLS.MD`, and it is the difference
 between a 200-line orientation and a 33,000-line one.
 
@@ -86,8 +86,8 @@ When the repository is ready, build these in order:
 optional extra you add later when the document gets big - it is how the document
 is meant to be entered, and roles read it as baseline orientation.
 `src_architecture_index.md` and `src_components_index.md` in particular are what
-let an agent onboard holding the maps without loading the territory: an
-architecture narrative plus two indexes is a few thousand lines, while the
+let an agent onboard holding the maps without loading the territory: the two
+indexes are a few hundred lines, while the
 documents they point into run to tens of thousands.
 
 An authored document shipped without its index is half-built. Regenerate the

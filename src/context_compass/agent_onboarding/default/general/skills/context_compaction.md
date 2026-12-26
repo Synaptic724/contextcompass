@@ -28,15 +28,15 @@ Core review set (ALWAYS required) - review these files in order:
 - `agent_onboarding/default/general/skills/compaction_requirements.md`
 - the workflow skill for the selected work backend
 - `attention_board.md`
-- Active Epic/Story/Task tickets in the selected backend; in plugin mode also
+- The ticket that you go on with, in the selected backend. Parked ones open when
+  their work starts. In plugin mode also
   read `issue_board.md`, fetch Issue-body Status/Notes, and read relevant comments.
 - **The role's baseline system-orientation set, when the role declares one and the
   files exist.** For `engineer` and everything inheriting it that is:
-  - `system_docs/src_architecture.md`
   - `system_docs/src_architecture_index.md`
   - `system_docs/src_components_index.md`
 
-  The narrative plus two maps - cheap, and compaction is exactly when you lose the
+  Two maps - cheap, and compaction is exactly when you lose the
   shape of the system, so this is the wrong place to be frugal. This sits in the
   ALWAYS set deliberately: it is baseline in `engineer/SKILLS.MD` and named as
   baseline in `compaction_requirements.md`, and filing it under a conditional
@@ -47,7 +47,7 @@ Conditional review set (ONLY when triggered):
 - `artifact_board.md` (when active tickets include artifacts or artifact disposition changes)
 - `artifacts/README.md` (when artifact lifecycle protocol is active)
 
-- **Do NOT bulk re-read `src_components.md` or `src_graph.md` here.** They are
+- **Do NOT bulk re-read `src_architecture.md`, `src_components.md` or `src_graph.md` here.** They are
   sliced through the indexes above, during the work, whenever a question needs
   them - which needs no trigger and no permission. Bulk-reading them at
   re-entry costs ~33,000 lines to reload context you will immediately compact
@@ -70,8 +70,8 @@ Read discipline (non-negotiable)
   loops, xargs-style runners, or piped file-list iterators).
 - For files over 500 LOC, read in explicit 500-line chunks in sequential order.
 - **This chunking rule is for documents you have decided to read whole. It is not
-  a licence to read an indexed document whole.** `src_components.md` and
-  `src_graph.md` are entered through their indexes and sliced to the section you
+  a licence to read an indexed document whole.** `src_architecture.md`,
+  `src_components.md` and `src_graph.md` are entered through their indexes and sliced to the section you
   need. Chunking a 25,000-line graph into fifty sequential reads is not
   discipline - it is the failure the index was built to prevent.
 
@@ -106,7 +106,7 @@ After compaction, re-open the core review set and confirm:
 - A `REONBOARD: COMPLETE` attestation (with read-integrity proof) was posted before any action.
 - `attention_board.md` was re-opened and still matches active ticket state.
 - If artifacts are active: `artifact_board.md` was re-opened and is consistent with tickets.
-- The active tickets still represent the correct plan.
+- The ticket that you go on with still represents the correct plan.
 - The next steps are unambiguous.
 - Re-onboarding document reads were performed manually per file path (no loop-based/batch reads).
 

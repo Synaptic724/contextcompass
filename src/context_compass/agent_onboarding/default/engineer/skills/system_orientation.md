@@ -28,16 +28,16 @@ Core references
 - Ticketing: the selected backend's general workflow skill and `templates/`
 - System context, in the order it is meant to be used - each step names the key the
   next one is looked up by. Do not treat these as a flat menu:
-  1. `system_docs/src_architecture.md` - which part of the system (read whole)
-     plus `system_docs/src_architecture_index.md` to slice back into it later
+  1. `system_docs/src_architecture_index.md`, and through it `src_architecture.md` -
+     **slice**: which part of the system
   2. `system_docs/src_components_index.md` - look up that part
   3. `system_docs/src_components.md` - **slice**: what it owns, its Key Files
   4. `system_docs/src_graph_index.md` - look up those nodes
   5. `system_docs/src_graph.md` - **slice**: wiring, ownership, callers
   6. the code itself - the only authoritative account of current behaviour
 
-  Steps 1 and 2 are **baseline** - the narrative and the two indexes, read at
-  onboarding when they exist. Everything below them is **Self-directed**: you slice
+  The two indexes in steps 1 and 2 are **baseline**, read at onboarding when they
+  exist. Everything else is **Self-directed**: you slice
   it yourself, unprompted, whenever the work needs it. No trigger list, no
   permission step - which is why it is not called On-demand, a state that does have
   a trigger and does mean wait. Authority for both halves is

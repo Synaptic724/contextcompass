@@ -25,8 +25,8 @@ Provide one explicit synaptic-role onboarding macro that:
 - uses `Get-Content` for document reads
 - avoids agents
 - allows up to 30 parallel read threads/tool reads when safe
-- reads `src_architecture.md` whole, then descends the hierarchy: the component
-  index, sliced components, the graph index, sliced graph
+- reads the architecture index and the component index, then descends the hierarchy
+  when the work needs it: sliced architecture, sliced components, sliced graph
 
 ## Use When
 - The user explicitly names `synaptic_python_developer_onboarding`.
@@ -65,7 +65,6 @@ Provide one explicit synaptic-role onboarding macro that:
 - `agent_onboarding/default/general/SKILLS.MD`
 - `agent_onboarding/default/engineer/SKILLS.MD`
 - `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD`
-- `context_compass/system_docs/src_architecture.md` (whole)
 - `context_compass/system_docs/src_architecture_index.md`
 - `context_compass/system_docs/src_components_index.md`
 
@@ -73,9 +72,9 @@ Project replacements/waivers resolved in the Project Instructions Bootstrap
 (`context_compass/AGENTS.MD`) prevail within their stated scope; later role
 reads in this workflow do not reinstate them.
 
-`src_components.md` and `src_graph.md` are NOT onboarding reads. They are sliced
+`src_architecture.md`, `src_components.md` and `src_graph.md` are NOT onboarding reads. They are sliced
 through their indexes during the work, whenever the work needs them - which is
-often, and needs no permission. Onboarding gives you the narrative and the maps;
+often, and needs no permission. Onboarding gives you the maps;
 it does not preload the territory. On a real repository the three documents
 together run past 36,000 lines, and an agent that reads them all has spent its
 context before the first ticket.
@@ -145,13 +144,12 @@ context before the first ticket.
 
 4. Implementation
 - objective:
-  - complete the orientation bundle: the narrative plus the two maps
+  - complete the orientation bundle: the two maps
 - scope controls:
   - the bundle is implicit in this workflow and does not require the user to
     restate it
-  - read `src_architecture.md` whole, plus `src_architecture_index.md` and
-    `src_components_index.md`
-  - do NOT bulk-read `src_components.md` or `src_graph.md` here. They are sliced
+  - read `src_architecture_index.md` and `src_components_index.md`
+  - do NOT bulk-read `src_architecture.md`, `src_components.md` or `src_graph.md` here. They are sliced
     during the work, keyed on names the architecture and the indexes give you
   - use `Get-Content`
   - chunk large files sequentially
@@ -163,8 +161,8 @@ context before the first ticket.
 - required checks:
   - `AGENTS.MD` was read first
   - the resolved role chain was read
-  - `src_architecture.md` was read whole, and both indexes were read
-  - `src_components.md` and `src_graph.md` were NOT bulk-read. Having read them
+  - both indexes were read
+  - `src_architecture.md`, `src_components.md` and `src_graph.md` were NOT bulk-read. Having read them
     end to end is a failed check, not a thorough one
   - no agent workflow was used
 
@@ -209,7 +207,7 @@ context before the first ticket.
 - The workflow starts with `context_compass/AGENTS.MD`.
 - The workflow uses `Get-Content` and no agents.
 - The synaptic role chain is onboarded.
-- `src_architecture.md` is read whole; both indexes are read.
+- Both indexes are read, and none of the documents behind them whole.
 - The agent finishes onboarding able to LOOK UP any component or node on demand,
   rather than having memorised the documents that contain them.
 
@@ -230,7 +228,7 @@ context before the first ticket.
 
 ## Context / Handoff Summary
 Start at `AGENTS.MD`, onboard as `synaptic_python_developer`, use `Get-Content`,
-do not use agents, and finish with the architecture narrative plus both indexes.
+do not use agents, and finish with both indexes.
 The large documents are not preloaded: they are sliced during the work, on the
 agent's own initiative, keyed on names the narrative and indexes supply.
 

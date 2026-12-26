@@ -29,8 +29,8 @@ Checklist (short form)
      board when it is `github_issues`.
    - Route from `attention_board.md` and resume from linked ticket notes.
    - Orient from your role's orientation set, when the role declares one. For
-     `engineer` that is `system_docs/src_architecture.md` plus the architecture and
-     component indexes. Then descend: index -> slice -> the code. Slice
+     `engineer` that is the architecture index and the component index. Then
+     descend: index -> slice -> the code. Slice `src_architecture.md`,
      `src_components.md` and `src_graph.md` through their indexes whenever the
      work needs them - your call, no permission required, and never whole.
    - Keep `attention_board.md` current for routing and ticket notes current for

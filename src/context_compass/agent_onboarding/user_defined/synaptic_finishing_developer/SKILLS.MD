@@ -17,8 +17,7 @@ Skill classes (non-negotiable)
   all paths listed there are mandatory for onboarding and certification.
 - It also INHERITS the parent chain's sections, and those are baseline for this
   role too - `engineer`'s **Required baseline skills** and **Baseline system
-  orientation** (`system_docs/src_architecture.md` plus the architecture and
-  component indexes), and `general`'s **Shared baseline skills** plus the
+  orientation** (the architecture index and the component index), and `general`'s **Shared baseline skills** plus the
   backend baseline selected by YAML.
 - **This file lists what the role adds, not the whole readset.** Read every section
   any file in the resolved chain marks as baseline.

@@ -12,7 +12,7 @@ Skill classes (non-negotiable)
   For a small fix, that is only the skill that the broken line comes from. A fix isn't small any
   more once a part promises something new, or others build on what you change.
 - **The cache** is on-demand too, with one entry for each category. Its section, at the end, says how
-  to open it. `reading.mode: full` loads no more of it than the training names.
+  to open it. `reading.mode: full` never loads it.
 
 Team baseline
 - `agent_onboarding/default/engineer/skills/team_developer.md`
@@ -27,17 +27,11 @@ Team baseline
 - `agent_onboarding/default/engineer/skills/subjects/testing.md`
 
 Baseline training on patterns and architecture
-Know what there is, so that your plan can name what the code follows, or say why a function is enough.
+Know what there is, so that your plan can name what the code follows, or say why a function is enough. The
+pages that compare the choices are in the cache, and open when a plan has to choose.
 - `agent_onboarding/default/general/skills/team/map_of_methods.md`
 - `agent_onboarding/default/engineer/skills/subjects/patterns.md`
 - `agent_onboarding/default/engineer/skills/subjects/who_owns_and_cleans_up.md`
-- `agent_onboarding/default/engineer/skills/cache/objects/INDEX.md`
-- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
-- `agent_onboarding/default/general/skills/cache/objects/which_one_fits_creating_objects.md`
-- `agent_onboarding/default/general/skills/cache/code/which_one_fits_vertical_slices_or_layers.md`
-- `agent_onboarding/default/general/skills/cache/dependencies/which_one_fits_dependencies_inside_an_application.md`
-- `agent_onboarding/default/general/skills/cache/domain/which_one_fits_structuring_business_logic.md`
-- `agent_onboarding/default/general/skills/cache/principles/which_one_fits_duplication_and_coupling.md`
 
 Team baseline project documents (read every one that exists)
 - `system_docs/design/src_architecture_design_index.md`
@@ -167,6 +161,11 @@ only by a name.
 - `agent_onboarding/default/engineer/skills/cache/describing/INDEX.md`
   - Trigger: C4, UML, an ADR, a table of states, or code whose structure nobody has named.
   - Covers: 3 "Which one fits?", state_machines.
+- `agent_onboarding/default/engineer/skills/cache/objects/INDEX.md`
+  - Trigger: several ways of doing or creating one thing, or something added around an object.
+  - Covers: 3 "Which one fits?", abstract_factory, adapter, bridge, builder, chain_of_responsibility,
+    command, composite, decorator, facade, factory_method, flyweight, interpreter, iterator, mediator,
+    memento, observer, prototype, proxy, singleton, state, strategy, template_method, visitor.
 - `agent_onboarding/default/engineer/skills/cache/storage/INDEX.md`
   - Trigger: who changed what and when, which database, a cache, an old price that still shows, a deadlock,
     "database is locked", a box to search in, or a report that needs data in another form.

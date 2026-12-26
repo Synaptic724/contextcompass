@@ -74,17 +74,16 @@ Required baseline skills
 
 Baseline system orientation (read every one that exists)
 - `system_docs/system_docs_read_first.md`
-- `system_docs/src_architecture.md`
 - `system_docs/src_architecture_index.md`
 - `system_docs/src_components_index.md`
 
-Why these four: `src_architecture.md` is the one document that explains what this
-system IS, and the two indexes are the maps that take you straight to a component's
-section and its nodes. Everything else under `system_docs/` is Self-directed (below).
+Why these three: the two indexes are the maps that take you straight to the section
+that explains a part, or to a component and its nodes. The documents behind them are
+large, so no start and no compaction asks for one of them whole. Everything else under `system_docs/` is Self-directed (below).
 
 The reading order
-Read `src_architecture.md` at onboarding. Before work on a topic, slice the relevant
-`src_components.md` sections through its index; before writing code, slice the
+Read the two indexes at onboarding. Before work on a topic, slice the sections of
+`src_architecture.md` and `src_components.md` that it touches through their indexes; before writing code, slice the
 `src_graph.md` wiring for what you touch; then read that code in full. Each level
 hands you the name the next is looked up by - descend it, do not enter in the middle.
 The documents tell you WHICH code; only the code tells you what it does. Where they
@@ -93,8 +92,9 @@ disagree, the code is right and the document is stale - record that as a finding
 in the lazy index below.
 
 Self-directed system reading - agent-driven or user-driven
-Every system document that is not one of the four above, including any this role
+Every system document that is not one of the three above, including any this role
 does not name:
+- `system_docs/src_architecture.md` - via `src_architecture_index.md`, sliced
 - `system_docs/src_components.md` - via `src_components_index.md`, sliced
 - `system_docs/src_graph.md` - via `src_graph_index.md`, sliced
 - `system_docs/tests_architecture.md`
@@ -160,8 +160,8 @@ request for a deep dive, a ticket that needs architecture work, a task touching
 examples of demand, not a gate on it. A condition list that fails to fire is not
 permission to work uninformed.
 
-**Slice these two through their indexes**, always - `src_components.md` and
-`src_graph.md` are the large ones. The tests pair is small enough to read directly.
+**Slice these three through their indexes**, always - `src_architecture.md`,
+`src_components.md` and `src_graph.md` are the large ones. The tests pair is small enough to read directly.
 None of this applies to source: read the code you are changing, in full. Verify an index before trusting a range - an
 index that lags its document still returns line numbers, they are simply the wrong
 ones. See `agent_onboarding/default/engineer/skills/src_graph_usage.md`.

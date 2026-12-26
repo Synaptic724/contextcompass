@@ -5,7 +5,7 @@ Purpose
   methods and classes as isolated islands.
 
 Required read surfaces
-- `system_docs/src_architecture.md` - read whole
+- `system_docs/src_architecture_index.md` - then slice `src_architecture.md`
 - `system_docs/src_components_index.md` - then slice `src_components.md`
 - `agent_onboarding/default/engineer/skills/src_graph_usage.md`
 - `system_docs/src_graph_index.md` - then slice `src_graph.md`

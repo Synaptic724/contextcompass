@@ -15,7 +15,7 @@ Skill classes (non-negotiable)
      material, each read in full when its trigger fires.
 - It also INHERITS the parent chain's classes, which include `engineer`'s
   **Baseline system orientation** - `system_docs/system_docs_read_first.md`,
-  `src_architecture.md`, `src_architecture_index.md`, `src_components_index.md`.
+  `src_architecture_index.md`, `src_components_index.md`.
   Those are baseline for this role too. This section describes what this file adds;
   it is not the complete list of what you must read.
 

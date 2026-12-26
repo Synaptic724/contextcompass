@@ -6,7 +6,7 @@ from the files themselves, which is the only reason it can be trusted.
 | field | value |
 | --- | --- |
 | manifest_version | 1.0.0 |
-| package_version | 3.4.0 |
+| package_version | 3.4.1 |
 | files | 1243 |
 
 ## Lane policy
@@ -235,7 +235,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/design_engineer/policies/design_review_policy.md` | PACKAGE | `5f2909838104b47a4296dd611077cac7a2224c3eeb8f45dea865b676c2dd575a` |
 | `agent_onboarding/default/design_engineer/policies/system_document_quality_rubric.md` | PACKAGE | `5ff496833cae8ce5b7a8273535ae855a8a24ff5fb313a96931dcc643962f0f4c` |
 | `agent_onboarding/default/design_engineer/README.md` | PACKAGE | `d4a2fc9540810084b70808d8a0175243596cf1d449f9367d0ca065cf5f3c331d` |
-| `agent_onboarding/default/design_engineer/SKILLS.MD` | PACKAGE | `534118a447ed5b48ccf49b03f2149f8e9e37c6049c6b031ebf1544454786be43` |
+| `agent_onboarding/default/design_engineer/SKILLS.MD` | PACKAGE | `54e8a55283d710575909ee579f6410bb1640bac85573393921e6995167244acc` |
 | `agent_onboarding/default/design_engineer/skills/adr_and_decision_hygiene.md` | PACKAGE | `2ae7193b75fcc0f784324c9a4a8870bc7c5636dc561f36436c40813d9cb38fad` |
 | `agent_onboarding/default/design_engineer/skills/api_and_interface_design.md` | PACKAGE | `8ba14c3a10040852b87f9a1023b400ee19275e8c616b2fbf9b667111d54fbf0e` |
 | `agent_onboarding/default/design_engineer/skills/architecture_contexts.md` | PACKAGE | `a2efbe330609582c3fb81303e46ff706b563907919a158800dbd55ec325d3d23` |
@@ -387,7 +387,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/draft_writer/skills/draft_writer_execution.md` | PACKAGE | `c2c32f82b91b0fb793b29421990bc6d0a4452f444531cd9741c931001e40e0e7` |
 | `agent_onboarding/default/draft_writer/WORKFLOWS.MD` | PACKAGE | `eb488174d9c52d130fac93715da91e8850d29aac9bbd84b1be3ff16a89df6621` |
 | `agent_onboarding/default/draft_writer/workflows/README.md` | PACKAGE | `c26b46d75cafb3bf5ae9d6e71d09490e6f18d58c0313bbf39fc0df85b8fe5801` |
-| `agent_onboarding/default/engineer/AGENTS.MD` | PACKAGE | `bdf2743ac29ea81e445ac7a3bbfcd46e15facc64139e6b27ed4dc92df3285372` |
+| `agent_onboarding/default/engineer/AGENTS.MD` | PACKAGE | `f6776ff9f81d0881941f69462762252867a6ff20201b2c850f7ff649a8e498f2` |
 | `agent_onboarding/default/engineer/behavioral_guidelines/engineer_workflow.md` | PACKAGE | `591262fe58d4d832c678a466dd2692aa905df7711b451be57320a7b10baa9661` |
 | `agent_onboarding/default/engineer/behavioral_guidelines/task_execution_and_validation.md` | PACKAGE | `fa50dfc2d126f742ac0d99717314df1cd496f38c597ddca055296017cc1f7648` |
 | `agent_onboarding/default/engineer/examples/artifact_workflow.md` | PACKAGE | `c879058f7f61aa1d33f16f2276ccf792a6d835b2e5017098e776f2d9f0edf85b` |
@@ -395,8 +395,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/policies/ctx_autonomy_policy.md` | PACKAGE | `af66fa71612ae763b2b54d4f0e574956c3e151dcd38526000f53bf83a2e4df19` |
 | `agent_onboarding/default/engineer/policies/ctx_autonomy_rubric.md` | PACKAGE | `71b306ab176626ff499afa56b06c8d689adc44ae100f095558b090bd4a07ae76` |
 | `agent_onboarding/default/engineer/policies/engineer_quality_policy.md` | PACKAGE | `fb747be91e0d8eb000791d54b9e4305cc3f08393ee75949a3a329f74fd89588c` |
-| `agent_onboarding/default/engineer/README.md` | PACKAGE | `733cd38fa33408b14f6da0fa78fce0bef964d128f28147080cae9eb192cb51c1` |
-| `agent_onboarding/default/engineer/SKILLS.MD` | PACKAGE | `acfb65bf846bf9df52245738bd73a6d699bf75f0712201847ca179ad418d5800` |
+| `agent_onboarding/default/engineer/README.md` | PACKAGE | `f18083b858c576b4efaa61ec0177df6dce8f3ce3d67c636ff9239454ee402005` |
+| `agent_onboarding/default/engineer/SKILLS.MD` | PACKAGE | `b00b0db1657dfcfeb28e8c90ff667dc027dae1745af0213b0cffdde5a70c8e5c` |
 | `agent_onboarding/default/engineer/skills/cache/access/INDEX.md` | PACKAGE | `3eeef8c930201abefff57197a025b0d26ee02371b24f2faa82267419c04e86ed` |
 | `agent_onboarding/default/engineer/skills/cache/access/keys_and_secrets.md` | PACKAGE | `590c29ab45e80c35dd75ac2e1bba95b046f102f1c810b063e2a1f9aa4ce6a532` |
 | `agent_onboarding/default/engineer/skills/cache/access/logins_and_sessions.md` | PACKAGE | `e4d12f9310721b076897340bfd0a64f088bfcd5c7fcb9fd61b171ba3078b02bb` |
@@ -605,7 +605,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/cache/storage/transaction_script.md` | PACKAGE | `d0b8b54e0f5b46737df0d6cad5de90dbc251c016548026ff5bd265fa66ae10f7` |
 | `agent_onboarding/default/engineer/skills/cache/storage/two_changes_at_once.md` | PACKAGE | `d474fd994751c765eb93f38633117de25f5919ec5c4771862cda107883a95f1b` |
 | `agent_onboarding/default/engineer/skills/cache/storage/unit_of_work.md` | PACKAGE | `9bcb8a62ec6c2332596575243dd87ba704f7b6b741a3b98bf007c1bfa7fe9269` |
-| `agent_onboarding/default/engineer/skills/context_protocol.md` | PACKAGE | `bdb8bc75935e9d48c429cb0082436a418bef8ab32526fd3ba796a912cd87423f` |
+| `agent_onboarding/default/engineer/skills/context_protocol.md` | PACKAGE | `6096e47bba7d1974ec149eb5d4f1d16bb9532c4774e4eb2ec1943e826477163c` |
 | `agent_onboarding/default/engineer/skills/documentation_standards.md` | PACKAGE | `bdc4e7076c69789fcb3e701742e1bd4d82128cd1792697df38aa0fd3c3f1b711` |
 | `agent_onboarding/default/engineer/skills/engineer_execution.md` | PACKAGE | `37e08eb3e5067e2a548b71fbb626278bdceed2bf64f1894d9456044599a798c1` |
 | `agent_onboarding/default/engineer/skills/package_maintenance.md` | PACKAGE | `2cfb1411d9812eb04ca093b483eb4882b26102185dfc5440f3775019fe4f397d` |
@@ -634,7 +634,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/subjects/who_owns_and_cleans_up.md` | PACKAGE | `44e0a642e7f237a3efe36b2fab374661989030e0ad4da3d58df51209949031df` |
 | `agent_onboarding/default/engineer/skills/subjects/work_in_the_background.md` | PACKAGE | `1637d8badca7768ec5dc8ca273534fa5a8b0b1d1350634c70a119c1307c61c92` |
 | `agent_onboarding/default/engineer/skills/system_document_build.md` | PACKAGE | `b53ca5318f8d695929014ce745e7ff3ffd343a0fda2c23a7354fa87a14220c1e` |
-| `agent_onboarding/default/engineer/skills/system_orientation.md` | PACKAGE | `6791c2395ed9764a735bb51b403d2f0d15d13bfd195fa4f5c648d56b3c3c935a` |
+| `agent_onboarding/default/engineer/skills/system_orientation.md` | PACKAGE | `2935ca62d2f0436a582851aaff81e5cee60d561f2b89c29ca1589bf185a678b4` |
 | `agent_onboarding/default/engineer/skills/team_developer.md` | PACKAGE | `668dd90faa080c5dff871e442ab2969e8ee8459aac37f57ca6201c7712c30700` |
 | `agent_onboarding/default/engineer/skills/technical_expertise.md` | PACKAGE | `07f2979c10673b405581017aab541790153b66424a3e75ea0a841a5f832b9adf` |
 | `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `492040a29ef1eb41c3e86a95e304d22d95390de88dcd219d7c00a4480bc7f1bf` |
@@ -644,12 +644,12 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/working/push_back_on_a_design.md` | PACKAGE | `f700445b4c8d759c18a1bb901b44706fee16003bbcf2a5919b5723eb1ff4be3d` |
 | `agent_onboarding/default/engineer/skills/working/stop_or_pause_a_plan.md` | PACKAGE | `ea8b569ac943aa52be77f658c6b5fc40a59542b03cb976f09655953b81f4d5cf` |
 | `agent_onboarding/default/engineer/skills/working/work_in_the_shared_folder.md` | PACKAGE | `2ac2a31fc4c5fc7de09eadf4a2f5404965df3bc45b19faec8a10fe5d6bf77258` |
-| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | PACKAGE | `7777bd5a3889d6d0c08a4c36eac129c4126683a3ec66c813dda087532d5edebc` |
+| `agent_onboarding/default/engineer/TEAM_SKILLS.MD` | PACKAGE | `bcf873d911206ccbf72aa41e00de1d77ddf9436ae03301707fb0d2d840fd0700` |
 | `agent_onboarding/default/engineer/WORKFLOWS.MD` | PACKAGE | `2804d7032d8a718304193ad9fc237e75537e3f778360703b34a3f0383d5c2599` |
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
 | `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `652de2def7745b18876eacd50c6694d49165812dc94e4983a476ecb61d8e4fa2` |
 | `agent_onboarding/default/general/behavioral_guidelines/agent_lifecycle_and_heartbeat.md` | PACKAGE | `f0f2bfa601181aae1d28faa082a35881703b8f383a1455c93853932dda7e78fd` |
-| `agent_onboarding/default/general/behavioral_guidelines/onboarding_summary.md` | PACKAGE | `431fd5bf2d700f122e08ce11bdc75f9f34d3acbfa9ad8062b781ecac3ed4735c` |
+| `agent_onboarding/default/general/behavioral_guidelines/onboarding_summary.md` | PACKAGE | `2790cd76958837a87d71ad14791ed3d5059b1729e28a35e717d1552422cefc6d` |
 | `agent_onboarding/default/general/behavioral_guidelines/README.md` | PACKAGE | `4fc03023bb404a1cc141e818855797aece8c67ddd07ea3324fd042cf0ec71629` |
 | `agent_onboarding/default/general/behavioral_guidelines/work_intake_and_execution.md` | PACKAGE | `84b91a3e414e2c1d528be970604b8a950e16943e4ade7896efac7bca7ff3572b` |
 | `agent_onboarding/default/general/policies/policy_skills.md` | PACKAGE | `8bb02cbf1157ae9ad578fb4f000daf5a24d7276a05d3a945259d838b2e00f4d0` |
@@ -726,10 +726,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/career_selection.md` | PACKAGE | `f6848776d7fdf1082f0b3da66cf781f0bede746b181c8006214106d718c153fe` |
 | `agent_onboarding/default/general/skills/claude_internal_communication.md` | PACKAGE | `b2abffa1514c3965a5edf1352311ab2abe6083558ce691a46b0c1ed00e3092c3` |
 | `agent_onboarding/default/general/skills/codex_mcp.md` | PACKAGE | `310707dafc126d4778ac0765e5789a29b249414eaff555ab7bc9bddb45208689` |
-| `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `1fbd97786be3380bc12f9aeef510a2f46eb470760bbb0ec87f3b3412a45efa63` |
+| `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `fefd1d2d62f0cb45c95656e505fafc7bd2ebbd50c1e91a3358030dfed800dc92` |
 | `agent_onboarding/default/general/skills/configuration_standards.md` | PACKAGE | `abf610ca6633c14d309fe088dd1e6da793d7a8c8c2afd72b5a66c26a826b1276` |
-| `agent_onboarding/default/general/skills/context_compaction.md` | PACKAGE | `2d1b72abad44a3cbae80a06e61932fdcf3b5d780660b0b943de27106ec683889` |
-| `agent_onboarding/default/general/skills/context_gold.md` | PACKAGE | `704c7f93e56763bd7a6a76c95a6612a7726f1f28800317806f466a6db1d2699e` |
+| `agent_onboarding/default/general/skills/context_compaction.md` | PACKAGE | `8d33f93eaf576818a8a0a092b788b50f35a98ba7a348410d0cd1181de13447d2` |
+| `agent_onboarding/default/general/skills/context_gold.md` | PACKAGE | `a051b05b813f429fe917b719e9170b04de2f94464cf812c8c3714327e32b3f6b` |
 | `agent_onboarding/default/general/skills/context_management.md` | PACKAGE | `31358d2607e52b19892970afa7b08cd3835416aa26decc5a377555a2a0f9d0cc` |
 | `agent_onboarding/default/general/skills/context_window_budget.md` | PACKAGE | `d3188124914b8ea1f5d2fb488207ca0720a02e5e61f6f54355a4db4693bf2346` |
 | `agent_onboarding/default/general/skills/execution_contract.md` | PACKAGE | `92b61c0d6c39e3eb49fa89fe972c1774b1f7dbc3ad0e3c6d50ed6a7742e6219a` |
@@ -737,7 +737,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `89081a08f250a10ae6dc489c5042f9a5e547e39e72e2cacea3c1a4f4704468f2` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `37c52a47dd1bb4b8ca03c6917c97be43efa343b7e3588088acc76f2c365f5685` |
 | `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `2a59aef25afd8f4d3baa301ed1c0c802b7ea0095a1f9ec55a52c1cc0858ee344` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
@@ -824,7 +824,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/platform_engineer/policies/platform_quality_policy.md` | PACKAGE | `5687479ce0fe2f1ffa8376f812886c402e9588320c16dcabc57ab3d67fcc2749` |
 | `agent_onboarding/default/platform_engineer/policies/production_change_management_policy.md` | PACKAGE | `645b61e2cf4c0141141dfc9961ca870eda5f2516ae653f2e7db499e0af04e20e` |
 | `agent_onboarding/default/platform_engineer/README.md` | PACKAGE | `3c9084faa021c3023302ddfb249230e328922f3017b338be0c1d2929ce44ecef` |
-| `agent_onboarding/default/platform_engineer/SKILLS.MD` | PACKAGE | `3ee3074feefcf552a17849ba2f2584a111f9d95aa676775b3e57810a980a4f4b` |
+| `agent_onboarding/default/platform_engineer/SKILLS.MD` | PACKAGE | `e633ebb5bd0fd27c28b3d87397359627ce58e8c1488baf29b4c7f4907b342060` |
 | `agent_onboarding/default/platform_engineer/skills/ci_cd_and_release.md` | PACKAGE | `97fad4c772721c3204c89839850021407952dcef7a95e05ce5c62e30ca0c110c` |
 | `agent_onboarding/default/platform_engineer/skills/deployment_and_environments.md` | PACKAGE | `6ae3876602995e416907a53eae11ee588795e40d26b823be8ddf7e06aee86c11` |
 | `agent_onboarding/default/platform_engineer/skills/incident_response_and_runbooks.md` | PACKAGE | `a32181314923af470ec5fec2fcf772e969c85130e09f9350c277d7d45528d24f` |
@@ -1006,7 +1006,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/qa_engineer/policies/quality_gate_policy.md` | PACKAGE | `876bae02c9dfacb87aae4e6f51ee5aa193c4a104c4ea8e69a3b007c0ffe7f1a2` |
 | `agent_onboarding/default/qa_engineer/policies/test_evidence_policy.md` | PACKAGE | `c7e904dcfef7131fca5103774ff6fb997d9ef1eab9148fb3c4a120a967250eb7` |
 | `agent_onboarding/default/qa_engineer/README.md` | PACKAGE | `98b054b915b1aabc2b9428a8b9125cde73d54ae445d250c59fc7086e60845a58` |
-| `agent_onboarding/default/qa_engineer/SKILLS.MD` | PACKAGE | `2486f7d2a61a9b22e00e6ece35654d321a81bd56957629e25f293719cceed516` |
+| `agent_onboarding/default/qa_engineer/SKILLS.MD` | PACKAGE | `aa76c39175a61d22495bafa45397033ecdb1c2a61f71a87d9815bbef838a524a` |
 | `agent_onboarding/default/qa_engineer/skills/bug_triage_and_repro.md` | PACKAGE | `2c51287facdffa2eec1edae21d8cd2366e4b47acc480a6ee7c9fd9a26b1f3f32` |
 | `agent_onboarding/default/qa_engineer/skills/qa_engineer_execution.md` | PACKAGE | `35bdc32930ba0e65b301f75959f336296b16baf72a85dcff9ea2596b2807928c` |
 | `agent_onboarding/default/qa_engineer/skills/quality_metrics.md` | PACKAGE | `14f90677519c6c89542cda53c87ab6d9f576bfc80d21d9e77ae7b937a6d1ff46` |
@@ -1038,7 +1038,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/security_engineer/policies/secrets_and_keys_policy.md` | PACKAGE | `c9d832b715f6d08ab5157c823f5027bcfaf18cadf9c4b193863fa20ba213e526` |
 | `agent_onboarding/default/security_engineer/policies/security_review_policy.md` | PACKAGE | `7a28c0cbab7d228194de3989b46b8dbe8c16fd2834394f7d792f6886dda76be2` |
 | `agent_onboarding/default/security_engineer/README.md` | PACKAGE | `9ae9f4044fe82d789b9425d9810a94f0f03c3caffd8fdd0d5d93d996a5c5f98c` |
-| `agent_onboarding/default/security_engineer/SKILLS.MD` | PACKAGE | `60a185f17794d5d1ac59d3999cb61a5611d10e9b307b9fa1be9ebbb29b5f242d` |
+| `agent_onboarding/default/security_engineer/SKILLS.MD` | PACKAGE | `6c7836836fcc3f7ac5855b02671aa77a91d7dd453ad1eddff91dcb5461de5970` |
 | `agent_onboarding/default/security_engineer/skills/authn_authz_basics.md` | PACKAGE | `5cd7e587d28dc682ca432a1846e7b03149c133882ab2eb5f9595cf782e80b575` |
 | `agent_onboarding/default/security_engineer/skills/dependency_and_supply_chain.md` | PACKAGE | `25527c8ca442774ee4388d131e4125802f8b1d9d0ef7789ea62aa5ac19a9b310` |
 | `agent_onboarding/default/security_engineer/skills/incident_response_security.md` | PACKAGE | `780667c3974b4b0e313b3ed12fa76d69865669918178f080e52cd254ddf10f49` |
@@ -1080,7 +1080,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/user_defined/data_engineer/behavioral_guidelines/data_engineer_behavior_overrides.md` | INSTANCE | `524c2ec3c704055fd0e0cfcfa98ec95181757527a0722bf0ddd24446ec968e8b` |
 | `agent_onboarding/user_defined/data_engineer/policies/data_engineer_policy_overrides.md` | INSTANCE | `fe346b6370551ed5e32f0a2520389c8ab2dbc61d38661cd9170c7b5c6074be2c` |
 | `agent_onboarding/user_defined/data_engineer/profile_overrides.md` | INSTANCE | `018813ebe40bb314127bec705eec75fb90aeab5bad2042af8d0396ea9e968a52` |
-| `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | INSTANCE | `65c4ff04e362b1d4a9abf379e6c8db6e1511e947aa24b38d1c1c5dce8a1467e9` |
+| `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | INSTANCE | `6a32761f0880f46e4e5ee7fffac35b5bc2a8e6a95468498d4e78a70c3a778cca` |
 | `agent_onboarding/user_defined/data_engineer/skills/data_engineer_skill_overrides.md` | INSTANCE | `1b458126851997a49f2f4bc62cd813f624c1911104c2650f3841a6b2da1fc602` |
 | `agent_onboarding/user_defined/data_engineer/WORKFLOWS.MD` | INSTANCE | `0fd481184dec1d736ce619b5c6f2acc624ae893adfb9d076b59d2a67df64f942` |
 | `agent_onboarding/user_defined/data_engineer/workflows/README.md` | INSTANCE | `86484f277779c30f535a20447fa0c9d9a8b6d05d19a2e7116c56787b6c6339a4` |
@@ -1093,11 +1093,11 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/user_defined/synaptic_finishing_developer/examples/python/pytest_unit_finishing_examples.py` | INSTANCE | `01d4e6c7f384cfe77cb2b9a5aa91935cbd1545abea4ab74547c2fa480dc03a15` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/policies/synaptic_finishing_developer_policy_overrides.md` | INSTANCE | `0cc76f35aa1b14baf5bdd095e71a9a40a470317a2807e52fa9482891dafbc202` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/profile_overrides.md` | INSTANCE | `a60a7f92681c14d0b7f6effd5e79b3fed43bd939ad22a8c464c3e97125851859` |
-| `agent_onboarding/user_defined/synaptic_finishing_developer/SKILLS.MD` | INSTANCE | `b8e781dfc12a8404a6d1ff343f89cf0914bcdbb1807f0f7f4bb9dc9c61a27107` |
+| `agent_onboarding/user_defined/synaptic_finishing_developer/SKILLS.MD` | INSTANCE | `86e3486c2e1b8afb9643f46c11e941d64c3257c6e6d8fa93ebdbeaca64c4fa4c` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/skills/documentation/comment_craft.md` | INSTANCE | `854789db17b20c6e43d2020ce9378439e6c70cecf5fada72f3cf4178c1b027ae` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/skills/documentation/docstring_craft.md` | INSTANCE | `8927e4eb603e40a1fab06fe534f17b3fc0e382164b3756af470b73ae0d26ddb0` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/skills/documentation/docstring_test_alignment.md` | INSTANCE | `908215ca5be1c11d47b4cb3da64de6a8ac1b0125b9f1e45859f05030b714c9ae` |
-| `agent_onboarding/user_defined/synaptic_finishing_developer/skills/documentation/system_aware_docstrings.md` | INSTANCE | `748ce5d3cca8d26f7721265c3350f3dccd2443b44fe7ef0e3d85ca6f4ffab308` |
+| `agent_onboarding/user_defined/synaptic_finishing_developer/skills/documentation/system_aware_docstrings.md` | INSTANCE | `e9d951a12b3229bbb5228f932bd347265cd024f3dd8c9e352359224f60d20176` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/skills/synaptic_finishing_developer_skill_overrides.md` | INSTANCE | `273d4b9de12f832b213317755f759cd083453a113fd8f549dd5d879bf2889bdf` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/skills/testing/component_tests.md` | INSTANCE | `adb8b8bb2e8c9788829b379c93f1bf6cf72ae3a1e35edfa3919064d20b0e5732` |
 | `agent_onboarding/user_defined/synaptic_finishing_developer/skills/testing/evidence_reporting.md` | INSTANCE | `9ed4e987feca0b2a6114695f481aa1f1a180fbf8db5645006e42e7d8386fc891` |
@@ -1123,7 +1123,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/user_defined/synaptic_python_developer/policies/synaptic_policy_overrides.md` | INSTANCE | `3bbe4757097d6ea33635f0e7fa79b9eeeb4d297f33a219f15b60b0409ea75001` |
 | `agent_onboarding/user_defined/synaptic_python_developer/profile_overrides.md` | INSTANCE | `d44ff6b228afdb3415787629b4933495c45ec4f8f181a8ad2534efd56d6dd9cf` |
 | `agent_onboarding/user_defined/synaptic_python_developer/README.md` | INSTANCE | `406458063eeb04a28520bcc3da9597090c6f990ddb01a1b868dfc4e59c07be3f` |
-| `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | INSTANCE | `65a5e0762d1144049841a3f584cb189d8d3bdc36406054c549a7984d9bbc6dc9` |
+| `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | INSTANCE | `c9bdbb9c61ce2ee21fafa9121458aa857c236406c5b279ccd59f40606de4fde7` |
 | `agent_onboarding/user_defined/synaptic_python_developer/skills/python/attribute_aliasing_skill_benchmark.py` | INSTANCE | `b2a6bbaabedd58919ab1c25beca31b09d2c6f76b92bebb51223b5235dbe13b27` |
 | `agent_onboarding/user_defined/synaptic_python_developer/skills/python/banned_patterns.md` | INSTANCE | `22373e3bdcadfa6a4a276db26700cad0d349b401431f05db5cc338c337573bab` |
 | `agent_onboarding/user_defined/synaptic_python_developer/skills/python/cleanup_and_disposal.md` | INSTANCE | `b6356e385f446a8c9ac80af752cfc81987df65805ad70e260fee1a5063309362` |
@@ -1146,7 +1146,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/user_defined/synaptic_python_developer/skills/testing/testing_overview.md` | INSTANCE | `1d911fec7a32e40347b4a1cd49e13db1fd29033fb51cfde0e03a018c14bc089b` |
 | `agent_onboarding/user_defined/synaptic_python_developer/WORKFLOWS.MD` | INSTANCE | `b1375ff028768adfc4076b63f17b8dd908b5d4a5cbe80539f16ce1c5319320d3` |
 | `agent_onboarding/user_defined/synaptic_python_developer/workflows/README.md` | INSTANCE | `2d938e6fa1d0d57b5d6331d257593625e2e04a4609b90e9b0cb4e90fc3a1ff7d` |
-| `agent_onboarding/user_defined/synaptic_python_developer/workflows/synaptic_python_developer_onboarding.md` | INSTANCE | `2a51e65f76b9215740d4f44a0fd882b9d69f74e9ea3ce0df59269fc67cb2a027` |
+| `agent_onboarding/user_defined/synaptic_python_developer/workflows/synaptic_python_developer_onboarding.md` | INSTANCE | `bf89a167627e9636691cb3d362353e53910400cd545f8be5212b4d7708da76ac` |
 | `artifacts/IMPORTANT_CONSIDERATION.md` | RESET | `593c5f85859354065042e4e09368459f869eecc49dd94b651ed82c0ca761ac2d` |
 | `artifacts/README.md` | RESET | `196e2022e5d708af65d39b7e434c792f5c1374d5eb8b542f4d18ee534bbb4ad3` |
 | `artifact_board.md` | LIVE | `2bd952194e3f41b1faa59690b534e285094024a51de75f731ee17a0d9b54b78e` |
@@ -1155,7 +1155,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `config/roles/architect.yaml` | INSTANCE | `3d2be61818570cc2d7b8700ad392c5e3b6ecc08fe8dc483a5cc4b86d2c0f9c58` |
 | `config/roles/design_engineer.yaml` | INSTANCE | `745edfc1d45d8fb8b95e4c18ab66cda8dbaa044399571b428f4c9f7845983bed` |
 | `config/roles/project_manager.yaml` | INSTANCE | `e3d093908b1681fe2099da8c517d44024251db5e23bd0af090624131cd968a00` |
-| `CONTEXT_COMPACTION.md` | PACKAGE | `439b20cebd57305a0de0cad051364525ab0e6139ca11e815ddd04ea36fd2747a` |
+| `CONTEXT_COMPACTION.md` | PACKAGE | `5a416af417e63db396bf8ae9fd14bb1b6563847f70601276008a391ab365aaca` |
 | `context_management/artifacts/.gitkeep` | RESET | `01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b` |
 | `context_management/context_artifact_template.md` | RESET | `9a57525f3160d21612da41c4f371d6ba4f50cf681b0e9009e266c67458187b9e` |
 | `context_management/context_board.md` | RESET | `78cd678528cbbdc4c11327e9d2583a0ec8fa76bf95c395cb483bc4b0573670ce` |
@@ -1216,7 +1216,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `system_docs/patches/active/_template_patch_id/architecture_patch.md` | RESET | `3a9faaf4466586f0122cff1d8f3de572ba1ddc601ae7bf4f45b8186fd34ce2b7` |
 | `system_docs/patches/active/_template_patch_id/code_description_patch_TEMPLATE_COMPONENT.md` | RESET | `262130e44568da2ce6720095b9ab9956ab9787d81a5e2daa73ba3300e3c04d13` |
 | `system_docs/patches/active/_template_patch_id/component_patch_TEMPLATE_COMPONENT.md` | RESET | `fedc2095f94e5be8f11bed1fae34faee05730d78c435819e907970356ecebd1c` |
-| `system_docs/system_docs_read_first.md` | RESET | `792b745c1eb7947c135f188ee2a055408bff9e0a39f7ff4432f25468b32cc61b` |
+| `system_docs/system_docs_read_first.md` | RESET | `c41ae56a2f0fe286ce7adf6b1ff8fc754d8ed75caeff77a1bc0011c686d7bd5e` |
 | `templates/architecture_design_patch_template.md` | PACKAGE | `19a3dcadaa6673d16fd26a26db37ac351bc91e1f75429ea835cab9203c565989` |
 | `templates/boards/attention-board.md` | PACKAGE | `11b350fc88a298cc46a8a23ac6693644b5ae6c40b6e7657c6917dfbe609bebd6` |
 | `templates/boards/plan-board.md` | PACKAGE | `af23ebb31b693c8e3b381de42f46703f997fd483caa736658f4b571c4200e475` |
