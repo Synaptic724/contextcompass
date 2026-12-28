@@ -14,3 +14,9 @@ Rules for everybody in a team
 
 Team baseline
 - `team_onboarding/default/software_development/general/team/team_rules.md`
+- `team_onboarding/default/software_development/general/team/tickets_and_boards.md`
+
+On-demand team skills (lazy readset index)
+- `team_onboarding/default/software_development/general/team/set_up_github.md`
+  - Covers: the labels and forms of a team's tickets, and who refreshes the boards.
+  - Trigger: the team is switched on, a new version of Context Compass is in, or a label of a team's ticket is missing.

@@ -423,6 +423,6 @@ def test_the_setup_guide_names_the_label_of_every_ticket_form():
     forms = list((PKG_ROOT / "templates/issues").glob("*.md"))
     texts = [p.read_text(encoding="utf-8") for p in forms]
     used = {label for text in texts for label in re.findall(r"(?m)^labels: .*?(cc-[a-z-]+)", text)}
-    guide = (PKG_ROOT / DEFAULT / "general/skills/github/issues_setup.md").read_text(encoding="utf-8")
-    named = set(re.findall(r"`(cc-[a-z-]+)`", guide.split("## With a team", 1)[1].split("\n## ", 1)[0]))
+    guide = (PKG_ROOT / TEAM_HOME / "general/team/set_up_github.md").read_text(encoding="utf-8")
+    named = set(re.findall(r"`(cc-[a-z-]+)`", guide))
     assert len(used) == len(forms) and used == named

@@ -32,9 +32,6 @@ Project replacements/waivers resolved in the Project Instructions Bootstrap
 scope; later baseline MUST statements do not reinstate overridden requirements.
 They are not optional references or soft suggestions.
 
-With a team on, `team_onboarding/default/software_development/general/team/team_rules.md`
-says how the roles work together.
-
 ## Non-Negotiables
 
 ### 1) Unknowns Gate (No Unverified Claims)
@@ -103,6 +100,8 @@ action permission. Planning and ticket creation do not grant authority for new c
 ### 3) Scope Control
 
 * Stay within the declared files/symbols.
+* When several agents work in one folder, commit only your own files, by name. Leave the unfinished
+  changes of others alone: don't edit, stage, commit or undo them.
 * Select and record related files needed for the complete authorized outcome; ordinary in-scope
   file selection and focused repair need no new coordinator admission. Escalate material expansion.
 

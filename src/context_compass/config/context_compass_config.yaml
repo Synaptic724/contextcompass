@@ -196,9 +196,9 @@ dev_cycle: {mode: open, names: []}
 skills:
   eager_percent: 40
 
-# With a team on, hostnames, addresses, account names and the like stay out of every
-# document, ticket, board and template, in a private repository too. This names the one
-# folder outside every repository that holds them, with a subfolder for each project.
+# Hostnames, addresses, account names and the like stay out of every document, ticket,
+# board and template, in a private repository too. This names the one folder outside
+# every repository that holds them, with a subfolder for each project.
 # Never write a value here.
 private_details:
   folder: ~/.context_compass/private

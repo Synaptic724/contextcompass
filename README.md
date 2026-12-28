@@ -526,7 +526,7 @@ alone. Notable keys:
 | `design.architect_reads_code` | `true` lets the architect read code to write a design; with `false`, it asks whoever builds |
 | `owner_sign_off.code_changes` | `true` lets a ticket that changes code close only after you have read that code; `false` by default |
 | `design.*`, `dev_cycle` | for an architect and a project manager: how much design comes before code, and which methods, architectures and cycles agents may offer |
-| `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
+| `private_details.folder` | the folder outside every repository for what documents must not name, such as hostnames |
 
 Config is merged key by key on upgrade. New keys arrive with their comments; a
 value you set is never reset.

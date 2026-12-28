@@ -899,7 +899,7 @@ from the files themselves, which is the only reason it can be trusted.
 | --- | --- |
 | manifest_version | 1.0.0 |
 | package_version | 3.4.2 |
-| files | 1292 |
+| files | 1295 |
 
 ## Lane policy
 
@@ -923,7 +923,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 
 | class | files | cleanup | update |
 | --- | --- | --- | --- |
-| PACKAGE | 1184 | restore | replace |
+| PACKAGE | 1187 | restore | replace |
 | RESET | 26 | keep listed, remove unlisted | leave alone |
 | INSTANCE | 77 | never touched | never touched |
 | LIVE | 4 | reset managed block | swap managed block |
@@ -1316,14 +1316,14 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/engineer/skills/testing_discipline.md` | PACKAGE | `9d0c2fce16d7a2b9678216a15276433617235a3ab2cd6ee19f391fc5eb149552` |
 | `agent_onboarding/default/engineer/WORKFLOWS.MD` | PACKAGE | `2804d7032d8a718304193ad9fc237e75537e3f778360703b34a3f0383d5c2599` |
 | `agent_onboarding/default/engineer/workflows/README.md` | PACKAGE | `b242a08fc1ff33ca4c63e300bfd89ebf72088169aa9b9afaed731bc5d14ec1b5` |
-| `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `68379cc6a8d3355e7e07a7263763e868a8e5e4e27099425f99cb646fa7397f86` |
+| `agent_onboarding/default/general/AGENTS.MD` | PACKAGE | `888a1d356aba51410a3568dbce5ce6b9975f0150712fc6a90e5d7a43e03fcee1` |
 | `agent_onboarding/default/general/behavioral_guidelines/agent_lifecycle_and_heartbeat.md` | PACKAGE | `f0f2bfa601181aae1d28faa082a35881703b8f383a1455c93853932dda7e78fd` |
 | `agent_onboarding/default/general/behavioral_guidelines/onboarding_summary.md` | PACKAGE | `2790cd76958837a87d71ad14791ed3d5059b1729e28a35e717d1552422cefc6d` |
 | `agent_onboarding/default/general/behavioral_guidelines/README.md` | PACKAGE | `4fc03023bb404a1cc141e818855797aece8c67ddd07ea3324fd042cf0ec71629` |
 | `agent_onboarding/default/general/behavioral_guidelines/work_intake_and_execution.md` | PACKAGE | `84b91a3e414e2c1d528be970604b8a950e16943e4ade7896efac7bca7ff3572b` |
 | `agent_onboarding/default/general/policies/policy_skills.md` | PACKAGE | `8bb02cbf1157ae9ad578fb4f000daf5a24d7276a05d3a945259d838b2e00f4d0` |
 | `agent_onboarding/default/general/README.md` | PACKAGE | `405ecd65632a0b05cf4d251f76c8ff135fdfb12fe6d460d6ea4d5082efda1cdc` |
-| `agent_onboarding/default/general/SKILLS.MD` | PACKAGE | `d4f99eef2ba4beab55a65306cffc29085ac1721dd0f72bab5b6222420cfbbf72` |
+| `agent_onboarding/default/general/SKILLS.MD` | PACKAGE | `d80a6fd5031a3e95e0022899547ebc391f3491db180e88d5ac036eb7a8cfa41b` |
 | `agent_onboarding/default/general/skills/active_documentation.md` | PACKAGE | `e982fe2bacd1d4c403e423435bba7ef93afd91f3db3b01f19a1e5fab9edef060` |
 | `agent_onboarding/default/general/skills/active_pointerboard.md` | PACKAGE | `aa5b990c90569a99bfe266f3925ea827418141db2b7e78e3fc67eceacfec6d69` |
 | `agent_onboarding/default/general/skills/agent_communication_backend.md` | PACKAGE | `8047dc4c5b53c36e5cb9302b4fa106d18ce9c9109dd2be032ad4b838bed20568` |
@@ -1393,7 +1393,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/cache/storage/which_one_fits_separate_reads_and_writes.md` | PACKAGE | `dfc71e740d32f5cee81a0bf0719d1d832cd8609ca4cc62c21574c95ad023b034` |
 | `agent_onboarding/default/general/skills/cache/teams/which_one_fits_coordinating_teams.md` | PACKAGE | `1bb37c23aa441e9e2fa073990282e613efaeebac3229075d71435e09e5b35fe7` |
 | `agent_onboarding/default/general/skills/career_selection.md` | PACKAGE | `cb25b3b86a15f66655c3785ddd9298310e82427db47ee3a23a51a6e5cb35d3f2` |
-| `agent_onboarding/default/general/skills/claude_internal_communication.md` | PACKAGE | `b2abffa1514c3965a5edf1352311ab2abe6083558ce691a46b0c1ed00e3092c3` |
+| `agent_onboarding/default/general/skills/claude_internal_communication.md` | PACKAGE | `c59e7eaa0edb92989c3ae5ccddbdadfbd5307aef7ba851ef65fda4185dcaecce` |
 | `agent_onboarding/default/general/skills/codex_mcp.md` | PACKAGE | `310707dafc126d4778ac0765e5789a29b249414eaff555ab7bc9bddb45208689` |
 | `agent_onboarding/default/general/skills/compaction_requirements.md` | PACKAGE | `ba32768aad3760db432c9a36cf9c34c57898ef54810d82fa966a722cf3204d3e` |
 | `agent_onboarding/default/general/skills/configuration_standards.md` | PACKAGE | `abf610ca6633c14d309fe088dd1e6da793d7a8c8c2afd72b5a66c26a826b1276` |
@@ -1406,8 +1406,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/github/check_setup.py` | PACKAGE | `5180b19d6ff25dfb23a5d8361a916fc361f95d68b28e7acc2031b280fe67a1b3` |
 | `agent_onboarding/default/general/skills/github/codex_plugin.md` | PACKAGE | `ce35d7a89d5b57eb02ac5b9328d2f727d654a93e42e7df63756c6c51091bee84` |
 | `agent_onboarding/default/general/skills/github/commands.md` | PACKAGE | `f966014768ffe94334ed009013463cf986cf1180b8c859671040e55cb60417fd` |
-| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `37c52a47dd1bb4b8ca03c6917c97be43efa343b7e3588088acc76f2c365f5685` |
-| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `2a59aef25afd8f4d3baa301ed1c0c802b7ea0095a1f9ec55a52c1cc0858ee344` |
+| `agent_onboarding/default/general/skills/github/issues_backend.md` | PACKAGE | `a49d7b785d020a7a0e9fe87dbef8c9e033d2721b9a797e2cfde821265578f169` |
+| `agent_onboarding/default/general/skills/github/issues_setup.md` | PACKAGE | `017380b0f6959a937b2997d69b61910891e79d4c97a24b31ca9663f25c669c45` |
 | `agent_onboarding/default/general/skills/github/migration.md` | PACKAGE | `c17c0e5fd15c2d80f3e4674214a7162d8c642082ea7f61c1e235e857eac6683b` |
 | `agent_onboarding/default/general/skills/github/README.md` | PACKAGE | `364b8cac57e68f565fe505b6ffb5e02f5a72d17591cd5df75e9f65dbac875af3` |
 | `agent_onboarding/default/general/skills/github/setup.ps1` | PACKAGE | `7c19a462c053ecc8c0ac8a1d7dc7da860e7537d124847210ec200ceaa50f9c06` |
@@ -1423,9 +1423,10 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/reactive_documentation.md` | PACKAGE | `f0a7eb63ffe980fcc535284950f8962e170a443ca868492ac9b5ddd217fadb14` |
 | `agent_onboarding/default/general/skills/repo_topology.md` | PACKAGE | `72921b765339dfd1a2fb570e5c72679330414a59562061cdc5ec098ad4962f21` |
 | `agent_onboarding/default/general/skills/role_local_workflows.md` | PACKAGE | `16522921503b15518dbf98e4525b18f73bbaf01ed355aa3905a94287aa8dff8b` |
-| `agent_onboarding/default/general/skills/security_and_secrets.md` | PACKAGE | `bd58e29bce07c500a3678ba6571c7955d61309a9ea53f909e8ec9527a98c0cbd` |
+| `agent_onboarding/default/general/skills/security_and_secrets.md` | PACKAGE | `b1f8580bd5e647c5814586861efc9796c3a42ac93e402fc8b9f62c849629ee2d` |
 | `agent_onboarding/default/general/skills/self_certification.md` | PACKAGE | `f52b2d367fdbca0f6eb687be935235ba2e7566b6ebfa9fb6bb1f54995ba31aab` |
 | `agent_onboarding/default/general/skills/settings.md` | PACKAGE | `517c93f5eea3455621040338e4e974fcfb916f0cf2293bbb34bfcba6660c227a` |
+| `agent_onboarding/default/general/skills/stop_or_take_it_back.md` | PACKAGE | `a160831011bea5a80d6ae8f65d4383638ca222b3f365c1377a56f5cded867782` |
 | `agent_onboarding/default/general/skills/ticketing.md` | PACKAGE | `34efd16833f2c53c0eb00dfd7baa09364fc1805281d70fe40b4ba94710113881` |
 | `agent_onboarding/default/general/skills/ticketing_skill_contract.md` | PACKAGE | `86154f6068b36af47999b50300a7760c628dfb1ea670a1bd8b78e774b20e309b` |
 | `agent_onboarding/default/general/skills/ticket_closure_attention_sync.md` | PACKAGE | `001ebf4aa2c927421c94beb93eb84d4d07878d3d1ab121c66b6a4671268d6937` |
@@ -1433,7 +1434,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `agent_onboarding/default/general/skills/ticket_microcycle.md` | PACKAGE | `381c397d9dfebe0d1ba6682a17e3a9960e991ebfbe05d06188c4b31402b1a12a` |
 | `agent_onboarding/default/general/skills/unknowns_gate_reference.md` | PACKAGE | `d68cb2ded95de832d0ebb2f32fbcdae01168a783d5f9fe75047ef2ec84af8d12` |
 | `agent_onboarding/default/general/skills/user_approved_certification.md` | PACKAGE | `6aeac190ac39f22120937b1e4d0cb6384a02a2f800cea3eaf4224ea056bba37c` |
-| `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `a3bc7fc3dd8df6445cf75390dd30907182372943602db29e0093e58fdd8fed47` |
+| `agent_onboarding/default/general/skills/workflow.md` | PACKAGE | `16308a9a19139d698dfcadbbded0ccc35bb5df0427e8e5773569c701c069eaec` |
 | `agent_onboarding/default/general/skills/work_tracking_backend.md` | PACKAGE | `0802d834c5887bf86f2ce3903f2b01681b511fee2a25dfb9017b83e67ff22067` |
 | `agent_onboarding/default/general/WORKFLOWS.MD` | PACKAGE | `1cce68ea14af07258e75114472df88dd2929147d0dcf4eadf730f359e5e845d8` |
 | `agent_onboarding/default/general/workflows/cleanup_context_compass.md` | PACKAGE | `ad5efafde66581acf7c9f6c00af075f5e11d49456854d88b7b769d2472370f7f` |
@@ -1804,7 +1805,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `artifacts/README.md` | RESET | `196e2022e5d708af65d39b7e434c792f5c1374d5eb8b542f4d18ee534bbb4ad3` |
 | `artifact_board.md` | LIVE | `2bd952194e3f41b1faa59690b534e285094024a51de75f731ee17a0d9b54b78e` |
 | `attention_board.md` | LIVE | `12650716362bfa2ce96cf80ba8770d35a693c6972be7dafb088232ed68e058ab` |
-| `config/context_compass_config.yaml` | CONFIG | `335e30a4ff582832c49b6bebd0fc79c9cccb8a27b1aff589328bd5b77fa7d802` |
+| `config/context_compass_config.yaml` | CONFIG | `e873e647cdaf1a6dded5a2a13cb1eb829f46561dea1cc6a613e6930dcd26db28` |
 | `config/roles/architect.yaml` | INSTANCE | `72d5948f7db3bb7ab76ca814e54de683b89c883f1d295299cfcb1e0532f856e3` |
 | `config/roles/design_engineer.yaml` | INSTANCE | `745edfc1d45d8fb8b95e4c18ab66cda8dbaa044399571b428f4c9f7845983bed` |
 | `config/roles/project_manager.yaml` | INSTANCE | `e3d093908b1681fe2099da8c517d44024251db5e23bd0af090624131cd968a00` |
@@ -2123,10 +2124,12 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `team_onboarding/default/software_development/general/team/recovery_loop.md` | PACKAGE | `8ecc3edbe0f20f355a0622bf20dcf9761d313fdd6396fc16e7420dee1bdfd3e3` |
 | `team_onboarding/default/software_development/general/team/release_loop.md` | PACKAGE | `4f9ae9824e6796cf85b9595f575d68bad0e899cbf106730dbb8ecf43f457bf7e` |
 | `team_onboarding/default/software_development/general/team/running_loop.md` | PACKAGE | `eaa846c3eb729c4dec1bbb8dadbc38929563fa7761e933d3e2885c6ce86ea082` |
-| `team_onboarding/default/software_development/general/team/stop_or_take_it_back.md` | PACKAGE | `685dc7fa57d6499c10ff3b25336de7dadf5246b1712fa9d983d6d6bb4341db23` |
+| `team_onboarding/default/software_development/general/team/set_up_github.md` | PACKAGE | `1ce7e71509adcfcef2c197af901c126302d37231d16bbfb9cede5a4a0189b5ed` |
+| `team_onboarding/default/software_development/general/team/stop_or_take_it_back.md` | PACKAGE | `ef5a0ebeabe79a704e058b69d3d5a7b9e55c94881542589016ed383ee39a12bb` |
 | `team_onboarding/default/software_development/general/team/talk_with_the_owner.md` | PACKAGE | `8f63804cbbb427704101ac313ef90c45ed2413b9b84959ac167ff6ca22b606b2` |
 | `team_onboarding/default/software_development/general/team/team_rules.md` | PACKAGE | `8b8eff2b01c312653a8e67361dc0ab10ea7afaa28bbeb63da00c7b9398bd5b08` |
-| `team_onboarding/default/software_development/general/TEAM_SKILLS.MD` | PACKAGE | `f36e288b90781a56a4b31722d40dfd36f58a6a4012556475987b07974d99f91d` |
+| `team_onboarding/default/software_development/general/team/tickets_and_boards.md` | PACKAGE | `d612a6bbb2eb371162c03a1298a0f770a888a0b9ed6a9ebd5046565315b8696d` |
+| `team_onboarding/default/software_development/general/TEAM_SKILLS.MD` | PACKAGE | `55aeccb77d178aedfada07fd9076d2751eb30997e02a2a3e120e476d9eee4e5c` |
 | `team_onboarding/default/software_development/project_manager/IN_THE_TEAM.MD` | PACKAGE | `04afa07bc3a55c78bf5600b73438404e7f14f16aac26a7eada8d7c0fc406c47f` |
 | `team_onboarding/default/software_development/project_manager/subjects/choose_among_wishes.md` | PACKAGE | `d428102c8bd1db2494296d48ea69e50bc355006d92f00a240e1d6c55f17a31eb` |
 | `team_onboarding/default/software_development/project_manager/subjects/choose_how_to_run_the_work.md` | PACKAGE | `ae80fcedc69d5631bda31a57769a8be6d5da04185752de0a23000f6fc75c7dae` |
@@ -2155,7 +2158,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `team_onboarding/default/software_development/project_manager/working/take_in_what_comes.md` | PACKAGE | `c6fca51b8739f2412682eea31a964af8ae80550d0a9fe4b5b2385ef404c2dc09` |
 | `team_onboarding/default/software_development/project_manager/working/take_over_a_project.md` | PACKAGE | `6e56556ccdc4326a84efa5fe39c5e9f0eb0cd238ebf5184657fc185009896443` |
 | `team_onboarding/default/software_development/project_manager/working/turn_a_design_into_tickets.md` | PACKAGE | `3be4fb7ee14a8cde7e3a840761fd02a40dc600874c6ae0cb78be5d0764cccd01` |
-| `team_onboarding/default/software_development/project_manager/working/update_context_compass.md` | PACKAGE | `b9226b224a3c84692f78b31daa11575ad4e9ed03708f186de937a7d97a4b7f9e` |
+| `team_onboarding/default/software_development/project_manager/working/update_context_compass.md` | PACKAGE | `42a7aea8906ee2ad9239e08142ffbd8ef292d60f1906b205dfc154041c139119` |
 | `team_onboarding/default/software_development/TEAM.MD` | PACKAGE | `d7bcf41ee13faad687b273d15445ffe071b3f2019446aa842288ac6d43ceb088` |
 | `team_onboarding/user_defined/README.md` | INSTANCE | `214b4f5bc0ef7ef9c38e40814eb5f0853f212821470c894ca3fbbba90aaa9250` |
 | `team_onboarding/user_defined/synaptic_software_development/TEAM.MD` | INSTANCE | `49e4c2653126809a00146c7e3adf92b36973f29c7198b5cbbda551774b8b8b36` |
@@ -18900,9 +18903,6 @@ Project replacements/waivers resolved in the Project Instructions Bootstrap
 scope; later baseline MUST statements do not reinstate overridden requirements.
 They are not optional references or soft suggestions.
 
-With a team on, `team_onboarding/default/software_development/general/team/team_rules.md`
-says how the roles work together.
-
 ## Non-Negotiables
 
 ### 1) Unknowns Gate (No Unverified Claims)
@@ -18971,6 +18971,8 @@ action permission. Planning and ticket creation do not grant authority for new c
 ### 3) Scope Control
 
 * Stay within the declared files/symbols.
+* When several agents work in one folder, commit only your own files, by name. Leave the unfinished
+  changes of others alone: don't edit, stage, commit or undo them.
 * Select and record related files needed for the complete authorized outcome; ordinary in-scope
   file selection and focused repair need no new coordinator admission. Escalate material expansion.
 
@@ -19356,6 +19358,10 @@ system documents, which has no trigger; the states are defined in
   - Covers: the registry of artifacts linked to tickets and their dispositions.
   - Trigger: with local boards, the active ticket lists artifacts, or you create,
     link, retain or clean up an artifact.
+- `agent_onboarding/default/general/skills/stop_or_take_it_back.md`
+  - Covers: stopping safely, and undoing only what the user means.
+  - Trigger: the user says "stop", "wait", "undo that", "revert it" or "put it back
+    how it was". Read it before you do anything else.
 - `agent_onboarding/default/general/skills/context_management.md`
   - Covers: reusable context packs and how tickets reference them.
   - Trigger: a ticket sets `CONTEXT_MANAGEMENT_REQUIRED: true`, or the user asks
@@ -20429,8 +20435,6 @@ recipient answers with `SendMessage`.
 
 - Send only to recipients your owner has authorized. A remembered name, a
   display label, or a board mention alone does not authorize contact.
-  With a team on, the owner has authorized every agent of the team to write to every
-  other one.
 - Resolve the recipient's exact session through `ListAgents` before sending.
   Agents are easiest to find when each session's name includes its agent name.
   If the listing does not make clear which session is the named agent, ask the
@@ -22211,15 +22215,11 @@ A claim is the write lock for a ticket.
 3. `review` and `support` claims say what you are doing. Any number may be open,
    and none grants the body.
 4. Release before a handoff. Closing the issue releases every claim on it.
-   With a team on, whoever opens a ticket for somebody else needs no claim: the first
-   line names that agent from the start. What the next agent needs stands in the
-   parts of the ticket.
    When a closed ticket turns out to say something wrong, claim it, correct that
    sentence with your name and the day, and release it.
 5. Post `break` against a claim, with the reason, only when its holder is
    `departed` or stale (see Presence), or the owner tells you to. Then claim
-   normally. With a team on, the project manager may do this too, once it has asked
-   the holder and had no answer by its next look.
+   normally.
 
 The holder is the ticket's only body writer. An assignee or label showing the
 holder is a display hint, never the source of truth.
@@ -22259,12 +22259,6 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - Otherwise write only ticket numbers and times (UTC); GitHub adds the titles.
   Findings, decisions and blockers belong on the ticket.
 - When an agent has left for good, delete its comments on the owner's word.
-- With a team on, your role stands after your name, as in
-  `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. On the Plan Board,
-  the project manager's comment holds the order for everybody. The forms are in
-  `templates/boards/`.
-  When you hand a ticket on, take it off your line. It comes back with your next turn,
-  and with the time at which that one started.
 
 Wherever Context Compass names a local board, use its GitHub form:
 
@@ -22294,9 +22288,6 @@ Wherever Context Compass names a local board, use its GitHub form:
 - resume_hierarchy: <parent-first Issue URLs ending at this ticket>
 - updated_at: <ISO-8601 UTC>
 ```
-
-With a team on, the three lines at the top of a ticket are its Route: whose turn it
-is, the next action, and what is on hold.
 
 Artifact files, context packs, system documents and special instructions stay in
 the repository, and tickets link them. Gates keep their meaning: "an active
@@ -22404,25 +22395,6 @@ transport. If GitHub refuses, raise it to your owner.
    Close the other after posting `duplicate` with a link to it.
 4. After an upgrade, replace each board's text with the new template. Leave the
    comments alone.
-
-## With a team
-
-1. Create the labels of the team's ticket forms: `cc-design-change`,
-   `cc-design-session`, `cc-recover-design`, `cc-docs-request`,
-   `cc-health-check`, `cc-map-system`, `cc-design-ticket`, `cc-pushback`,
-   `cc-try-out`, `cc-close-out`, `cc-incident`, `cc-owner-decision`, `cc-plan`,
-   `cc-problem`, `cc-release`, `cc-replan` and `cc-service`. GitHub leaves out a
-   label that doesn't exist.
-2. When the owner wants to open such tickets on GitHub themselves, copy the forms
-   from `templates/issues/` into `.github/ISSUE_TEMPLATE/`.
-3. After an upgrade, the project manager refreshes the header and the text of both
-   boards. While it isn't awake, the first agent that sees the old version does, and
-   claims the header issue before that. Nobody changes the text of a board at any
-   other time.
-4. Look whether git leaves out a file in `special_instructions/`:
-   `git status --short --ignored -- context_compass/special_instructions`. An agent in
-   the cloud, in another clone or in a worktree never sees such a rule. Tell the owner.
-   They decide whether it goes in, above all when the repository is public.
 
 ## Agent issue
 
@@ -23839,6 +23811,21 @@ What counts as a secret
 - Internal endpoints that include authentication material.
 - Any value the user labels as secret/confidential.
 
+Private details (not secrets, and still not for the repository)
+- Documents, tickets, boards, templates and commit messages say structure: "the billing database", and
+  never its address. That goes for private repositories too, because any of them can be copied or shared.
+- Leave out hostnames, IP addresses, internal URLs, real account names and paths on one machine. Give each
+  one a name, and keep what it stands for in the folder that `private_details.folder` in the config names,
+  outside every repository.
+- People's data stays where it is: names, addresses, orders and messages, also in an example, a log line or
+  a screenshot. Make the example up.
+- In a public repository, write no quotes from the user's chats, and no fault that somebody could use before
+  it's repaired.
+
+When a secret got out
+- Tell the user at once: which one, and where it stands. Only they can replace it.
+- Deleting it isn't enough, because git keeps it in the history and in every clone.
+
 Approved alternatives
 - Environment variables injected at runtime.
 - OS keychain or secret manager (1Password, Keychain, Vault, etc.).
@@ -24085,6 +24072,48 @@ Each setting is a layer. The outer ones decide when, the inner ones decide how: 
 **Two locked names can also pull against each other,** such as services that each release alone and a cycle with one go-live for everything. The architect and the project manager hold the locked names against each other before the first plan, and say once what one takes from the other.
 
 --- END OF FILE: context_compass/agent_onboarding/default/general/skills/settings.md ---
+
+--- START OF FILE: context_compass/agent_onboarding/default/general/skills/stop_or_take_it_back.md ---
+
+# stop_or_take_it_back
+
+Purpose
+- Stop everything that runs when the user says so, and undo only what they mean.
+
+Use it when
+- The user says "stop", "wait", "undo that", "revert it" or "put it back how it was".
+
+Stop
+1. Stop now, at the next point where nothing is half done. Finish one save, and not one task. On a live
+   system, say which way is the safe one, forward or back, and ask for that yes.
+2. Until you know better, it means everything. When other agents work on the same thing, pass it on. A stop
+   counts at once, also when another agent passes it on to you.
+3. Look at what goes on by itself: commands in the background, jobs, schedules, other agents you started.
+4. Then say three things: what is done, what is half done, and what has gone out already, such as a mail or
+   a payment.
+5. Ask what they mean: this step, this piece of work, or the whole plan?
+6. Only the user's own yes starts it again. Another agent's word isn't enough.
+
+Write on the ticket what is done, what is left and where it lies, so that somebody else could go on.
+
+Take it back
+1. First say what they could mean: the changes since then, by day and in their words. "Yesterday" can be
+   three of them. Then ask one question.
+2. Say what goes away with it, before the yes: "Going back to yesterday also loses today's nine orders."
+3. How it's done depends on where it stands:
+
+| What it is | How |
+| --- | --- |
+| An answer or a decision that they gave | Mark the old line as replaced, with the day. Then go through what rested on it |
+| Work that isn't committed | Show what would be lost first. Never undo what isn't yours |
+| Work that is committed | A new commit that takes it back, and never a changed history. Look first at what was built on top of it |
+| Something that is live | It takes their yes to this step. When it has a switch, turn it off. Otherwise find out first whether the old version can still read today's data |
+| Stored data | It takes their yes to this step. An old copy loses everything that came after it, so repair the records that are wrong |
+| A mail, a payment, a message | Nobody can take it back. A correction or a refund puts it right, once they agree to it |
+
+4. Look whether it's now the way they wanted, and tell them.
+
+--- END OF FILE: context_compass/agent_onboarding/default/general/skills/stop_or_take_it_back.md ---
 
 --- START OF FILE: context_compass/agent_onboarding/default/general/skills/ticket_closure_attention_sync.md ---
 
@@ -25187,8 +25216,6 @@ Before moving a ticket to a completed folder:
       artifacts were produced.
 
 ### When a task changes architecture or components
-With a team on, this is the design engineer's work: hand it over on the ticket.
-
 If a ticket modifies system behavior, make a small doc update as part of the same change:
 - Update `system_docs/src_architecture.md` when system boundaries/boot/ownership/invariants change.
 - Update `system_docs/src_components.md` when ownership, wiring, registries, or call flows change.
@@ -38428,9 +38455,9 @@ dev_cycle: {mode: open, names: []}
 skills:
   eager_percent: 40
 
-# With a team on, hostnames, addresses, account names and the like stay out of every
-# document, ticket, board and template, in a private repository too. This names the one
-# folder outside every repository that holds them, with a subfolder for each project.
+# Hostnames, addresses, account names and the like stay out of every document, ticket,
+# board and template, in a private repository too. This names the one folder outside
+# every repository that holds them, with a subfolder for each project.
 # Never write a value here.
 private_details:
   folder: ~/.context_compass/private
@@ -46132,6 +46159,12 @@ Rules for everybody in a team
 
 Team baseline
 - `team_onboarding/default/software_development/general/team/team_rules.md`
+- `team_onboarding/default/software_development/general/team/tickets_and_boards.md`
+
+On-demand team skills (lazy readset index)
+- `team_onboarding/default/software_development/general/team/set_up_github.md`
+  - Covers: the labels and forms of a team's tickets, and who refreshes the boards.
+  - Trigger: the team is switched on, a new version of Context Compass is in, or a label of a team's ticket is missing.
 
 --- END OF FILE: context_compass/team_onboarding/default/software_development/general/TEAM_SKILLS.MD ---
 
@@ -46796,43 +46829,58 @@ It's a change like any other, with a design change and a release. Who still uses
 
 --- END OF FILE: context_compass/team_onboarding/default/software_development/general/team/running_loop.md ---
 
---- START OF FILE: context_compass/team_onboarding/default/software_development/general/team/stop_or_take_it_back.md ---
+--- START OF FILE: context_compass/team_onboarding/default/software_development/general/team/set_up_github.md ---
 
-# Stop, or take it back
+# Set up GitHub for a team
 
 Purpose
-- Stop everything that runs when the owner says so, and undo only what they mean.
+- Say what a team needs in GitHub, beyond the labels, the header issue and the two boards that `agent_onboarding/default/general/skills/github/issues_setup.md` sets up.
 
 Use it when
-- The owner says "stop", "wait", "undo that", "revert it" or "put it back how it was".
+- A team is switched on in a project, or a new version of Context Compass is in
+- A ticket form of the team is opened, and its label is missing
+
+Steps
+1. Create the labels of the team's ticket forms: `cc-design-change`,
+   `cc-design-session`, `cc-recover-design`, `cc-docs-request`,
+   `cc-health-check`, `cc-map-system`, `cc-design-ticket`, `cc-pushback`,
+   `cc-try-out`, `cc-close-out`, `cc-incident`, `cc-owner-decision`, `cc-plan`,
+   `cc-problem`, `cc-release`, `cc-replan` and `cc-service`. GitHub leaves out a
+   label that doesn't exist.
+2. When the owner wants to open such tickets on GitHub themselves, copy the forms
+   from `templates/issues/` into `.github/ISSUE_TEMPLATE/`.
+3. After an upgrade, the project manager refreshes the header and the text of both
+   boards. While it isn't awake, the first agent that sees the old version does, and
+   claims the header issue before that. Nobody changes the text of a board at any
+   other time.
+4. Look whether git leaves out a file in `special_instructions/`:
+   `git status --short --ignored -- context_compass/special_instructions`. An agent in
+   the cloud, in another clone or in a worktree never sees such a rule. Tell the owner.
+   They decide whether it goes in, above all when the repository is public.
+
+--- END OF FILE: context_compass/team_onboarding/default/software_development/general/team/set_up_github.md ---
+
+--- START OF FILE: context_compass/team_onboarding/default/software_development/general/team/stop_or_take_it_back.md ---
+
+# Stop, or take it back: in a team
+
+Purpose
+- Say who does what when the owner stops something, or wants it undone. How to stop and undo safely is in `agent_onboarding/default/general/skills/stop_or_take_it_back.md`. Read that first.
 
 ## Stop
 
-1. **Stop now, at the next point where nothing is half done.** Finish one save, and not one task. On the live system, say which way is the safe one, forward or back, and ask for that yes.
-2. **Until you know better, it means everything.** Tell the project manager, who tells all the others. Anybody may pass on a stop, and it counts at once. When the owner has told everybody themselves, send nothing: a message only wakes them again.
-3. **Look at what goes on by itself:** commands in the background, jobs, the schedule, other agents, and a release that is half open.
-4. **Then say three things:** what is done, what is half done, and what has left the house already, such as a mail or a payment.
-5. **Ask what they mean:** this step, this piece or the whole plan? For the whole plan, the project manager has `working/stop_or_pause_a_plan.md`.
-6. **Only the owner's own yes starts it again.** Another agent's word isn't enough for that.
-
-**For a short pause, such as a restart of the computer,** keep your claim, and stay `active` on the board. Save what lies in a folder for temporary files, and write on the ticket what is done, what is left and where it lies. What ran in the background doesn't start again by itself. After a day without you, others may take you for gone. So release the ticket before a longer pause.
+- **Tell the project manager, who tells all the others.** Anybody may pass on a stop. When the owner has told everybody themselves, send nothing: a message only wakes them again.
+- **When they mean the whole plan,** the project manager has `working/stop_or_pause_a_plan.md`.
+- **For a short pause, such as a restart of the computer,** keep your claim, and stay `active` on the board. Save what lies in a folder for temporary files, and write on the ticket where it lies. After a day without you, others may take you for gone. So release the ticket before a longer pause.
 
 ## Take it back
 
-1. **First say what they could mean:** the changes since then, by day and in their words. "Yesterday" can be three of them. Then ask one question.
-2. **Say what goes away with it, before the yes.** "Going back to yesterday also loses today's nine orders."
-3. How it's done depends on where it stands:
-
-| What it is | Who does it | How |
-| --- | --- | --- |
-| An answer that they gave | Whoever has the ticket | Mark the old line as replaced, with the day. Then go through what rested on it. In a design, that's `working/change_a_design.md` of the architect |
-| A piece that is under way | Project manager | Step 5 of `working/replan.md`: what is in the code already, and what has to go from the docs and the design |
-| A change that is built, and not live | Developer | A new commit that takes it back, and never a changed history. Look first at what was built on top of it. The context docs and the design docs go back too. What they said before is in git |
-| Something that is live | Developer, with the owner's yes to this step | When it has a switch, turn it off. Otherwise find out whether the old version can still read today's data (`cache/practices/release.md`) |
-| Stored data | Developer, with the owner's yes to this step | An old copy loses everything that came after it. Repair the records that are wrong (`cache/incidents/repair_wrong_data.md`) |
-| A mail, a payment, a message | Nobody can take it back | A correction or a refund puts it right. The owner agrees to it first |
-
-4. **Look in the running system whether it's now the way they wanted,** and tell them.
+| What it is | Who does it |
+| --- | --- |
+| An answer that the owner gave | Whoever has the ticket. In a design, the architect, by `working/change_a_design.md` |
+| A piece that is under way | The project manager, by step 5 of `working/replan.md`: what is in the code already, and what has to go from the docs and the design |
+| A change that is built, and not live | A developer. The context docs and the design docs go back too. What they said before is in git |
+| Something that is live, or stored data | A developer, with the owner's yes to this step. `cache/practices/release.md` and `cache/incidents/repair_wrong_data.md` have more |
 
 --- END OF FILE: context_compass/team_onboarding/default/software_development/general/team/stop_or_take_it_back.md ---
 
@@ -47024,6 +47072,32 @@ Open one when you take part in it. They are in this folder.
 - **A method on the ticket covers its subject.** With contract-first design on the ticket, you don't open the subject on contracts as well. For a small fix, open only the skill that the broken line comes from.
 
 --- END OF FILE: context_compass/team_onboarding/default/software_development/general/team/team_rules.md ---
+
+--- START OF FILE: context_compass/team_onboarding/default/software_development/general/team/tickets_and_boards.md ---
+
+# Tickets, boards and messages in a team
+
+Purpose
+- Say what a team does with tickets, boards and messages, beyond what the tickets backend says for everybody (`agent_onboarding/default/general/skills/github/issues_backend.md`).
+
+## Tickets
+
+- **The three lines at the top of a ticket are its Route:** whose turn it is, the next action, and what is on hold.
+- **Whoever opens a ticket for somebody else needs no claim.** The first line names that agent from the start. What the next agent needs stands in the parts of the ticket.
+- **The project manager may post `break` too,** once it has asked the holder and had no answer by its next look.
+- **The docs about the code are the design engineer's work.** When a change touches architecture or components, hand them over on the ticket.
+
+## Boards
+
+- **Your role stands after your name,** as in `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. The forms are in `templates/boards/`.
+- **On the Plan Board, the project manager's comment holds the order for everybody.**
+- **When you hand a ticket on, take it off your line.** It comes back with your next turn, and with the time at which that one started.
+
+## Messages
+
+- **The owner has authorized every agent of the team to write to every other one.** That is the only thing that they've authorized in advance.
+
+--- END OF FILE: context_compass/team_onboarding/default/software_development/general/team/tickets_and_boards.md ---
 
 --- START OF FILE: context_compass/team_onboarding/default/software_development/project_manager/IN_THE_TEAM.MD ---
 
@@ -47849,7 +47923,7 @@ Steps
 1. Apply it when no ticket is in the middle of a turn, and commit it by itself, because that commit shows which files are new or different.
 2. Message each agent which of them it reads at its start. It reads those again before it goes on, together with every changed page that it has opened for its ticket. Until then, it works by the old rules. Nobody has to read the rest again.
 3. When the new version wants something done once, open a ticket for it. From before 3.2, that's a design change for the architect, to sort the design docs.
-4. Refresh the text of both boards, as `agent_onboarding/default/general/skills/github/issues_setup.md` says.
+4. Refresh the text of both boards, as `team_onboarding/default/software_development/general/team/set_up_github.md` says.
 5. Hold the project's own copies of the ticket forms against the new ones. Open tickets keep their form, and get a new part when somebody needs it.
 
 Done when

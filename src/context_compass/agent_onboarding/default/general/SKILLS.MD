@@ -145,6 +145,10 @@ system documents, which has no trigger; the states are defined in
   - Covers: the registry of artifacts linked to tickets and their dispositions.
   - Trigger: with local boards, the active ticket lists artifacts, or you create,
     link, retain or clean up an artifact.
+- `agent_onboarding/default/general/skills/stop_or_take_it_back.md`
+  - Covers: stopping safely, and undoing only what the user means.
+  - Trigger: the user says "stop", "wait", "undo that", "revert it" or "put it back
+    how it was". Read it before you do anything else.
 - `agent_onboarding/default/general/skills/context_management.md`
   - Covers: reusable context packs and how tickets reference them.
   - Trigger: a ticket sets `CONTEXT_MANAGEMENT_REQUIRED: true`, or the user asks
