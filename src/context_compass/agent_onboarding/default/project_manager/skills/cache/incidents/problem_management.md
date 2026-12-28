@@ -69,7 +69,7 @@ Open one for each cause that you suspect, and not one for each report. The form 
 **Get it ready**
 
 1. Have everything saved today that will soon be gone.
-2. Hand it to one developer, who opens `team_onboarding/default/software_development/engineer/subjects/find_the_cause.md`. The first result is the cause and what shows it, and not a repair.
+2. Hand it to one developer, who opens `agent_onboarding/default/engineer/skills/subjects/find_the_cause.md`. The first result is the cause and what shows it, and not a repair.
 3. Say which decision waits for the answer. They stop when knowing more wouldn't change it.
 4. Then the architect says whether the code is wrong, the design, or neither.
 

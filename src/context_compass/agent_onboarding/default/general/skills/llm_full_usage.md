@@ -107,5 +107,5 @@ document is a snapshot, and a snapshot is stale the moment the package changes.
 ## References
 - `agent_onboarding/default/engineer/skills/src_graph_usage.md` - the same
   index-then-slice discipline, applied to the source graph
-- `agent_onboarding/default/engineer/skills/system_document_build.md` - the
+- `agent_onboarding/default/design_engineer/skills/system_document_build.md` - the
   index format specification

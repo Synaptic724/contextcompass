@@ -47,8 +47,8 @@ skills, role skills, templates, and examples before deciding the change is done.
   different from a contributor's concrete home directory or private repository.
 
 For system-document work, use the existing
-[system-document authoring guide](../src/context_compass/agent_onboarding/default/engineer/skills/system_document_build.md)
-and [graph generation guide](../src/context_compass/agent_onboarding/default/engineer/skills/src_graph_generation.md).
+[system-document authoring guide](../src/context_compass/agent_onboarding/default/design_engineer/skills/system_document_build.md)
+and [graph generation guide](../src/context_compass/agent_onboarding/default/design_engineer/skills/src_graph_generation.md).
 Architecture/component prose is authored; its indexes are generated. Graph
 extraction refreshes mechanical facts but must preserve authored content and
 review stamps, including when a retired node returns.

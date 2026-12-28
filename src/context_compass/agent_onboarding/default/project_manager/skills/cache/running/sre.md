@@ -38,7 +38,7 @@ Most of SRE is here already, under other names. Show the owner this table, and d
 | 2. **Few targets, each below 100%, and taken from what people need** (objective, SLO) | The same | What must never happen stays outside. Each case of it is an incident |
 | 3. **The error budget is what the target allows to fail, in whole cases** | New | With 8,000 orders in 28 days and a target of 99.5%, 40 may fail. With fewer orders, it's fewer |
 | 4. **Agree beforehand what happens when it's used up, and then do it** (error budget policy) | Rule 9 in `subjects/keep_work_flowing.md` | The lines under "Plan" |
-| 5. **Ring only when a person can do something, it has to be now, and no script could do it** (page) | The developer's `team_onboarding/default/software_development/engineer/cache/running/monitoring.md` | Nothing |
+| 5. **Ring only when a person can do something, it has to be now, and no script could do it** (page) | The developer's `agent_onboarding/default/engineer/skills/cache/running/monitoring.md` | Nothing |
 | 6. **Every alarm has one person, and a second one after them** (on call) | The same, and the service ticket | A handover whenever the person changes |
 | 7. **Stop the harm before you look for the cause** (incident command) | `team_onboarding/default/software_development/general/team/incident_loop.md`. You are the incident commander. The one developer who may touch the live system is the operations lead. You write to people (communications lead), and the owner sends it | Nothing |
 | 8. **Ask what made it possible, and not who did it** (blameless postmortem) | `cache/incidents/problem_management.md` | A number of failed cases from which on it has to happen |

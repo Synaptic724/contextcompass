@@ -38,7 +38,7 @@ Format rules the index depends on, demonstrated throughout this example:
 - container headings organise, but are never the read target: a heading wrapping
   only other headings indexes as a range covering all of them
 
-Spec: `agent_onboarding/default/engineer/skills/system_document_build.md`
+Spec: `agent_onboarding/default/design_engineer/skills/system_document_build.md`
 
 ## DO NOT ASSUME / Unknowns Gate
 - Keep unresolved test claims marked UNKNOWN.
@@ -139,7 +139,7 @@ flowchart LR
 - `agent_onboarding/default/qa_engineer/skills/test_case_design.md`
 - `agent_onboarding/default/qa_engineer/skills/test_strategy_and_planning.md`
 - `tickets/tasks/README.md`
-- `agent_onboarding/default/engineer/skills/system_document_build.md`
+- `agent_onboarding/default/design_engineer/skills/system_document_build.md`
 
 ## Context / Handoff Summary
 This example shows the expected depth standard for the test-side map: concrete

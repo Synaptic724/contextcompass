@@ -45,5 +45,5 @@ On-demand team skills (lazy readset index)
     code keeps a line already.
 - `team_onboarding/default/software_development/architect/subjects/several_methods.md`
   - Trigger: a ticket names more than one method, or you hand the chosen methods on to the other roles.
-- `team_onboarding/default/software_development/engineer/subjects/read_a_change.md`
+- `agent_onboarding/default/engineer/skills/subjects/read_a_change.md`
   - Trigger: the project manager names you as the reader of a change.

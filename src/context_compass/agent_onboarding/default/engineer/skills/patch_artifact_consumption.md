@@ -49,13 +49,13 @@ Mandatory stop conditions
 
 During implementation
 - Keep edits within patch-defined boundaries.
-- If scope expands, update patch docs and ticket links first.
+- If scope expands, stop that part, and ask whoever writes the patch to change it first.
 - Do not silently "fix forward" patch-contract conflicts in code.
 
 Before closure
 - Verify implemented behavior matches patch contracts.
 - Record validation evidence against patch expectations.
-- Complete merge-and-cleanup gates from `patch_framework_gating.md`.
+- Hand over by the closure checklist in `patch_framework_gating.md`.
 
 Manual validation expectation
 - Confirm required artifacts exist for the patch id.

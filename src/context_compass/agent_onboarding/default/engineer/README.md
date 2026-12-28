@@ -17,20 +17,19 @@ Engineer inventory
 - `skills/engineer_execution.md`: execution discipline for engineering work.
 - `skills/technical_expertise.md`: root-cause-first debugging discipline.
 - `skills/system_orientation.md`: system explanation flow for engineers.
-- `skills/documentation_standards.md`: deep architecture/components documentation quality contract.
 - `skills/context_protocol.md`: code-work discovery order and docs-first boundary rules.
-- `skills/staleness_protocol.md`: stale-doc handling for engineering context maintenance.
+- `skills/staleness_protocol.md`: how to report a document that is wrong, old or missing.
+- `skills/subjects/`: one page for each kind of work, such as finding a cause or changing code in use.
+- `skills/cache/`: a library with a page for each method, pattern and awkward job. `INDEX.md` leads there.
 - `policies/engineer_quality_policy.md`: quality and evidence bar.
-- `policies/ctx_autonomy_policy.md`: engineer context-quality constraints.
-- `policies/ctx_autonomy_rubric.md`: full CTX Autonomy scoring rubric for file/dir/component/architecture layers.
 - `behavioral_guidelines/engineer_workflow.md`: engineer execution flow.
 - `behavioral_guidelines/task_execution_and_validation.md`: implementation and validation flow for engineering tasks.
 - `examples/eng_task_flow.md`: concise engineer task flow.
 - `examples/artifact_workflow.md`: scratch-to-ticket artifact promotion pattern.
 
 Architecture docs ownership
-- Architecture/components instruction mechanics are owned by:
-  `agent_onboarding/default/design_engineer/skills/`.
+- The `design_engineer` role keeps the architecture, component and test documents, the source graph
+  and the patches. The engineer reads them, and reports what is wrong (`skills/staleness_protocol.md`).
 - Engineer reads the architecture index and the component index at onboarding
   (baseline). The rest of `system_docs/*` is Self-directed:
   sliced on the engineer's own initiative whenever the work needs it, with no trigger

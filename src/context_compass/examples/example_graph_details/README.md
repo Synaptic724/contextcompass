@@ -125,7 +125,7 @@ whether to read it.
 
 ## References
 
-- `agent_onboarding/default/engineer/skills/src_graph_generation.md` - building
+- `agent_onboarding/default/design_engineer/skills/src_graph_generation.md` - building
 - `agent_onboarding/default/engineer/skills/src_graph_usage.md` - reading
-- `agent_onboarding/default/engineer/skills/system_document_build.md` -
+- `agent_onboarding/default/design_engineer/skills/system_document_build.md` -
   the authored documents and their indexes

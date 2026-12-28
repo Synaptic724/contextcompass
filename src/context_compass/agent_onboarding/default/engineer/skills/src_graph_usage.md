@@ -14,7 +14,7 @@ Two files under `system_docs/`:
   staleness proof.
 
 Both are generated. Never hand-edit either one; see
-`agent_onboarding/default/engineer/skills/src_graph_generation.md`.
+`agent_onboarding/default/design_engineer/skills/src_graph_generation.md`, which is the design engineer's.
 
 ## The read order (non-negotiable)
 
@@ -153,7 +153,7 @@ python context_compass/tools/system_documents/python/graph_walker.py \
 | `RETIRED` | the node is gone from source; its prose is kept for adjudication |
 
 If a claim matters and the node is stale, **read the code**. Full loop:
-`agent_onboarding/default/engineer/skills/src_graph_generation.md`.
+`agent_onboarding/default/design_engineer/skills/src_graph_generation.md`, which is the design engineer's.
 
 Cite what you read with `path:start_line-end_line` against `src_graph.md`, the
 same evidence convention used everywhere else in this repository.
@@ -173,6 +173,6 @@ same evidence convention used everywhere else in this repository.
   you to. `UNSEMANTIC` is honest; invented semantics read as verified.
 
 References
-- `agent_onboarding/default/engineer/skills/src_graph_generation.md`
+- `agent_onboarding/default/design_engineer/skills/src_graph_generation.md` (the design engineer's)
 - `agent_onboarding/default/engineer/skills/context_protocol.md`
 - `agent_onboarding/default/general/skills/configuration_standards.md`

@@ -139,10 +139,9 @@ def test_engineer_loads_system_doc_guides_and_procedures_lazily():
     moved = {
         engineer + "skills/context_protocol.md",
         engineer + "skills/src_graph_usage.md",
-        engineer + "skills/system_document_build.md",
-        engineer + "skills/src_graph_generation.md",
-        engineer + "policies/ctx_autonomy_rubric.md",
-        engineer + "policies/ctx_autonomy_policy.md",
+        engineer + "skills/subjects/find_the_cause.md",
+        engineer + "skills/subjects/changing_what_exists.md",
+        engineer + "skills/cache/INDEX.md",
         engineer + "skills/patch_framework_gating.md",
         engineer + "skills/patch_artifact_consumption.md",
         engineer + "skills/system_orientation.md",
@@ -155,7 +154,8 @@ def test_engineer_loads_system_doc_guides_and_procedures_lazily():
         engineer + "AGENTS.MD",
         engineer + "skills/engineer_execution.md",
         engineer + "skills/technical_expertise.md",
-        engineer + "skills/documentation_standards.md",
+        engineer + "skills/subjects/patterns.md",
+        engineer + "skills/subjects/who_owns_and_cleans_up.md",
         engineer + "skills/staleness_protocol.md",
         engineer + "behavioral_guidelines/task_execution_and_validation.md",
         "system_docs/system_docs_read_first.md",
@@ -163,6 +163,18 @@ def test_engineer_loads_system_doc_guides_and_procedures_lazily():
     for path in core:
         assert path in eager, path
     assert GENERAL + "skills/ticketing.md" in eager
+
+
+def test_an_engineer_reads_the_documents_and_the_design_engineer_keeps_them():
+    """Two roles that both edit them overwrite each other, and an engineer pays for guides that it doesn't need."""
+    engineer, design = (PKG_ROOT / "agent_onboarding/default" / role for role in ("engineer", "design_engineer"))
+    for name in ("system_document_build.md", "src_graph_generation.md", "documentation_standards.md"):
+        assert (design / "skills" / name).is_file() and not (engineer / "skills" / name).exists(), name
+    assert (engineer / "skills/context_protocol.md").is_file() and (engineer / "skills/src_graph_usage.md").is_file()
+    report = (engineer / "skills/staleness_protocol.md").read_text(encoding="utf-8")
+    assert "Don't edit the document" in report and "`Docs to update`" in report
+    assert "tell the\n   user" in report, "without a design engineer, the user has to hear it"
+    assert "`Docs to update`" in (PKG_ROOT / GENERAL / "skills/workflow.md").read_text(encoding="utf-8")
 
 
 def test_a_python_developer_reads_its_whole_role_at_the_start_and_testing_above_all():
@@ -197,3 +209,5 @@ def test_an_engineer_reads_its_testing_discipline_at_the_start():
     assert "Rank S" not in agents
     skill = (PKG_ROOT / (engineer + "skills/testing_discipline.md")).read_text(encoding="utf-8")
     assert "Rank S" in skill and "95%" in skill.replace("95 percent", "95%")
+    assert ">= 10 tests per 100 LOC" in skill and ">= 20 tests per 100 LOC" in skill
+    assert "See each new test fail first" in skill and "never from the code" in skill

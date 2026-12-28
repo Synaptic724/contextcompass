@@ -181,13 +181,13 @@ def test_init_brings_all_of_them_and_says_that_the_team_is_off(tmp_path):
     assert made.returncode == 0, made.stderr
     install = tmp_path / "context_compass"
     there = {rel for rel in snapshot(install) if is_a_teams(rel)}
-    assert len(there) > 300 and there == {rel for rel in snapshot(PKG_ROOT) if is_a_teams(rel)}
+    assert len(there) > 60 and there == {rel for rel in snapshot(PKG_ROOT) if is_a_teams(rel)}
     assert "`team.enabled`" in made.stdout and configured_team(install) == "off"
     assert run_tool(install / "tools/package_manifest.py", "--root", install, "--check").returncode == 0
 
 
 def test_the_review_copy_holds_the_index_of_a_cache_and_not_its_skills(manifested, tmp_path):
-    cache = manifested / "team_onboarding/default/software_development/engineer/cache/data"
+    cache = manifested / "agent_onboarding/default/engineer/skills/cache/data"
     write(cache / "INDEX.md", "# which skill\n")
     write(cache / "big.md", "# a big skill\n")
     out = tmp_path / "llm_full.md"

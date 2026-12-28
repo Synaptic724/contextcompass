@@ -24,11 +24,11 @@ What you hear, and what you do with it
 | --- | --- |
 | "It doesn't work", and nobody is harmed | A design ticket for a developer, who first finds out what really happens. That needs no design, because nothing changes yet |
 | "How does the discount work when somebody cancels?" | No ticket. What the software does today stands in the context docs. Look it up there through the index, and not in the code. When it isn't there, ask the design engineer. What it should do, the architect says. When the two differ, the owner hears both, and that's a finding |
-| "The people in the shop need a manual" | A design ticket for a developer, who writes it (`team_onboarding/default/software_development/engineer/cache/screens/a_manual_that_gets_used.md`) |
+| "The people in the shop need a manual" | A design ticket for a developer, who writes it (`agent_onboarding/default/engineer/skills/cache/screens/a_manual_that_gets_used.md`) |
 | A finished document, somebody else's design, or files such as `spec.md` and `tasks.md` | It goes on a design session as it is. The architect takes it in |
 | "The design doesn't say that", from another role, and it isn't about its own ticket | A design change for the architect. It says what has to be settled, with the case in which it came up, and leaves the answer open |
 | The answer to another role's question | It goes on that ticket, in their words, with a message to that agent |
-| "The push is refused. Shall I force it?", or another question about its own work, from another role | The place, and not an answer of your own. Its own list has it. For Git, that's the developer's `team_onboarding/default/software_development/engineer/cache/practices/git_in_one_folder.md`. Nobody forces the shared branch |
+| "The push is refused. Shall I force it?", or another question about its own work, from another role | The place, and not an answer of your own. Its own list has it. For Git, that's the developer's `agent_onboarding/default/engineer/skills/cache/practices/git_in_one_folder.md`. Nobody forces the shared branch |
 
 Find something out
 - When the architect names a question that only trying can answer, or the owner wants to know something before they decide, open a try-out (`developer-try-out.md`) with the question, what each answer would change, and what the search may cost. Whether it can be built, a developer finds out. Whether a product fits, the architect does.

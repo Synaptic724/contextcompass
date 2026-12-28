@@ -95,8 +95,7 @@ sliced through their indexes, every time. See
 - **Read the code you are about to change.** Always. The documents told you which
   file; they did not tell you what that file does today.
 - If a document and the source disagree, the source wins and the document is stale.
-  Record the contradiction - it is a finding, not a detail to smooth over - and fix
-  or file it.
+  Report the contradiction (`staleness_protocol.md`) - it is a finding, not a detail to smooth over.
 
 Rules
 - Always prefer documented context over assumptions. Prefer the source over both.
@@ -106,7 +105,7 @@ Rules
   one-line search hit for anything, you have not finished.
 - Treat UNKNOWN as default until evidence is attached. A document is evidence of
   intent; only the source is evidence of behaviour.
-- Keep architecture/components docs in sync with actual boundaries.
+- When your change moves a boundary, report which lines in the documents that makes untrue.
 - Read `src_architecture.md`, `src_components.md` and `src_graph.md` by slice through their indexes. Never
   whole. That is a rule about HOW, not WHETHER - slice them freely and often.
 - Read what the task needs and no more. These documents scale with the repository;
@@ -114,7 +113,7 @@ Rules
   `agent_onboarding/default/general/skills/context_window_budget.md`.
 - Block implementation when patch-framework entry-gate artifacts are missing for
   system-impacting work.
-- If a doc is missing, create it before implementing related changes.
+- If a doc is missing, say so on the ticket, and go by the code.
 
 Precedence
 - This protocol and `agent_onboarding/default/engineer/SKILLS.MD` define how system

@@ -33,7 +33,7 @@ Format rules the index depends on, demonstrated throughout this example:
 - container headings organise, but are never the read target: a heading wrapping
   only other headings indexes as a range covering all of them
 
-Spec: `agent_onboarding/default/engineer/skills/system_document_build.md`
+Spec: `agent_onboarding/default/design_engineer/skills/system_document_build.md`
 
 ## DO NOT ASSUME / Unknowns Gate
 - Keep unresolved claims marked UNKNOWN.

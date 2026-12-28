@@ -135,6 +135,18 @@ When writing a unit test, you should be able to answer "yes" to most of these:
 
 If not, the test is probably Rank E/F.
 
+#### Habits that keep a test honest
+
+* **See each new test fail first, for the right reason.** It reached the code, and its assertion shows the wrong result. A test that never failed may not be able to. When one passes the first time, make sure that a wrong version would fail it.
+* **Take the expected result from the contract, never from the code.** A result that the code worked out repeats the code's mistake, and the test passes. One exception: a test that records what old code does now. That stays an observation until the user says that it was meant.
+* **Only a decision changes an expected result.** When an old test fails, find out first: did the code break the contract, did the contract change, or is the setup wrong? Fitting the test to the code hides the break.
+* **Show a rule with examples that differ in one fact.** The ordinary example also passes with a wrong rule. Beside it stands one that catches a wrong version that somebody could really build: just before the limit, on it, and just after it.
+* **A fake refuses what the real one refuses.** Otherwise your tests pass on behavior that the real one doesn't have. Run the same tests against both, and let the fake return copies.
+* **Read a stored result through a fresh connection.** Code that answers "done" without saving passes a test of the reply alone.
+* **Force a race, and don't hope for one.** Stop the code between its check and its write, and let a second writer try.
+* **Run the tests on your commit.** When others work in the same folder, their unfinished changes are in your run, too.
+* **A pass proves only what ran.** Say what was skipped, and what stays open.
+
 ### 3) Integration Tests Second Only When Needed
 
 Integration tests are required when behavior cannot be proven safely via mocks/unit tests.

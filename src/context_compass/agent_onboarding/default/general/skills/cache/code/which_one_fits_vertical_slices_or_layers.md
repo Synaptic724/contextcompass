@@ -62,7 +62,7 @@ What each one costs
 | --- | --- | --- | --- |
 | Changing one feature | Few places to look. With many functions, it gets hard to see what is shared | One place. Copied rules, calls to other slices and a growing common folder undo that | Often every layer, and shared types that other requests use too |
 | Changing a common rule or a storage format | Every function that has it | Every slice, unless a shared guard or mapper holds it | One place |
-| Testing | One real route test, and a few tests of the rule | Every request through its real route, and every writer of each shared rule | Rules with plain values, and mapping on its own. Also the real wiring: each layer can pass alone while the route is put together wrong |
+| Testing | One real route test, and the tests of the rule | Every request through its real route, and every writer of each shared rule | Rules with plain values, and mapping on its own. Also the real wiring: each layer can pass alone while the route is put together wrong |
 | Speed | One direct query | One query for each screen. All slices still share the database | The same query is possible. A general repository or forced forwarding can add calls |
 | Release, restart and scaling | Together | Together | Together. A layer on its own host puts a network in between |
 | Protected data | An explicit check and log. Every extra direct path needs the same | Each slice can ask for fewer fields. The reads are spread out, so somebody has to search for bypasses | One place can limit and log. A path around it, or a result that is too wide, still leaks |

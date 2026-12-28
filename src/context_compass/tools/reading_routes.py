@@ -46,8 +46,8 @@ CONDITIONS = {
 # What the team adds has a folder for each role in here, with its list, its skills and its cache.
 TEAM_HOME = "team_onboarding/default/software_development/"
 TEAM_LIST = "TEAM_SKILLS.MD"
-# Where the big pages about one method each are, for a role by itself and for what the team adds to it.
-CACHES = ("agent_onboarding/default/{role}/skills/cache/", TEAM_HOME + "{role}/cache/")
+# Where a role has its big pages about one method each.
+CACHE = "agent_onboarding/default/{role}/skills/cache/"
 # One file for each role that specializes. The first three keys are chosen with the owner, and
 # `reads` is the role's own list. A role reads no more whole pages at its start than this.
 ROLE_FILES = "config/roles/"
@@ -282,11 +282,11 @@ def chosen_pages(root: pathlib.Path, file: dict) -> tuple[list[str], list[str]]:
 
     A name that only another role has a page for is left out: the architect writes down names for the developers, too.
     """
-    homes = [p for cache in CACHES for p in root.glob(cache.format(role="*"))]
+    homes = list(root.glob(CACHE.format(role="*")))
 
     def page(name):
         """The page in the folder of the closest role that has one."""
-        paths = [f"{cache.format(role=role)}{name}.md" for role in reversed(file["chain"]) for cache in CACHES]
+        paths = [f"{CACHE.format(role=role)}{name}.md" for role in reversed(file["chain"])]
         return next((p for p in paths if (root / p).is_file()), None)
 
     names = [n for key in CHOSEN for n in file["lists"].get(key, []) if n != "plain"]
