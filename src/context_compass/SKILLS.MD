@@ -27,7 +27,7 @@ Purpose
 | `new` | `agent_onboarding/default/new/SKILLS.MD` | - | no | no | yes |
 | `general` | `agent_onboarding/default/general/SKILLS.MD` | - | no | yes | no |
 | `engineer` | `agent_onboarding/default/engineer/SKILLS.MD` | `general` | no | yes | no |
-| `design_engineer` | `agent_onboarding/default/design_engineer/SKILLS.MD` | `engineer` | no | yes | no |
+| `design_engineer` | `agent_onboarding/default/design_engineer/SKILLS.MD` | `general` | no | yes | no |
 | `architect` | `agent_onboarding/default/architect/SKILLS.MD` | `general` | no | yes | no |
 | `project_manager` | `agent_onboarding/default/project_manager/SKILLS.MD` | `general` | no | yes | no |
 | `platform_engineer` | `agent_onboarding/default/platform_engineer/SKILLS.MD` | `engineer` | no | yes | no |
@@ -45,9 +45,9 @@ Purpose
 | `synaptic_python_developer` | `agent_onboarding/user_defined/synaptic_python_developer/SKILLS.MD` | `engineer` | yes | yes | no |
 | `data_engineer` | `agent_onboarding/user_defined/data_engineer/SKILLS.MD` | `engineer` | yes | yes | no |
 
-`architect` and `project_manager` work in a team of four roles. While `team.enabled` in the
-config isn't `true`, don't offer them. If your project has a role of its own under one
-of these names, that one counts. Rename it before you switch a team on.
+If your project has a role of its own with the name `architect` or `project_manager`, that
+one counts while `team.enabled` in the config isn't `true`. Rename it before you switch a
+team on.
 
 ### Your project's roles
 
@@ -89,8 +89,9 @@ not only the question to the user; they do not create unregistered roles.
 3. Resolve the selected role to its `SKILLS.MD` path from the table.
 4. Read that `SKILLS.MD`, then walk `INHERITS_SKILLS_FROM` upward and read the
    whole chain **parent-first**.
-   With a team on (`team.enabled: true`), read `TEAM_SKILLS.MD` of `general` after it, and
-   then the one in your role's folder, or in that of the closest role it is built on.
+   With a team on (`team.enabled: true`), read
+   `team_onboarding/default/software_development/general/TEAM_SKILLS.MD` after it, and
+   then the one in the folder of your role beside it, or of the closest role it is built on.
 5. Treat the resolved chain as the routing manifest:
    - You MUST read every path in every section a `SKILLS.MD` in the chain marks
      as **baseline**. Roles name those sections differently - **Active skills**,
@@ -191,7 +192,9 @@ package. If it cannot, the role file is wrong, not the parser.
 - The roles are delta layers, not separate systems:
   - `general` is the shared baseline for all work.
   - `engineer` extends `general` for implementation-focused engineering.
-  - `design_engineer`, `platform_engineer`, `qa_engineer`, and
-    `security_engineer` extend `engineer` for specialized software workflows.
+  - `platform_engineer`, `qa_engineer`, and `security_engineer` extend `engineer`
+    for specialized software workflows.
+  - `design_engineer`, `architect` and `project_manager` extend `general`: they
+    document, design and plan software, and don't write the product's code.
   - The fiction-authoring roles extend `general`.
   - The `user_defined` roles extend `engineer`.

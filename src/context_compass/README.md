@@ -79,7 +79,7 @@ context_compass/
   agent_onboarding/
     default/                    ships with the package, replaced on upgrade
       new/  general/  engineer/  design_engineer/  platform_engineer/
-      architect/  project_manager/        for a team of four roles
+      architect/  project_manager/
       qa_engineer/  security_engineer/  story_designer/  story_novel_artist/
       researcher/  draft_writer/  developmental_editor/  line_copy_editor/
       continuity_fact_checker/  proofreader/
@@ -235,8 +235,8 @@ wins.
 - `general`
 - `engineer`
 - `design_engineer`
-- `architect` (only in a team)
-- `project_manager` (only in a team)
+- `architect`
+- `project_manager`
 - `platform_engineer`
 - `qa_engineer`
 - `security_engineer`
@@ -276,8 +276,9 @@ It does not enumerate roles and is never consulted to resolve one.
 - `artifacts` for artifact retention rules,
 - `documentation_format` for line length and evidence formatting,
 - `reading` for read-window and chunking limits,
-- `team`, `design` and `dev_cycle` for a team of four roles, which is off until the
-  owner says yes,
+- `team` for a team of four roles, which is off until the owner says yes,
+- `design` and `dev_cycle` for what an architect and a project manager may offer, alone
+  or in a team,
 - `skills` for how much a team's role reads at the start,
 - `owner_sign_off` for a last read of the code by the owner before a ticket closes,
 - `private_details` for the folder outside every repository that holds what a

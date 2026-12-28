@@ -12,8 +12,8 @@ Use it when
 
 Don't use it when
 - It's easy to undo. Then any yes will do, and "you decide" is a full answer. Testing it only uses up their patience.
-- It's about a release, a bill or a new date. The project manager has its own version for those.
-- They speak first, such as "I don't understand this". That's `team/talk_with_the_owner.md`.
+- It's about a release, a bill or a new date. A project manager, when there is one, has its own version for those.
+- They speak first, such as "I don't understand this". Answer that first.
 
 What you hear, and what helps
 
@@ -27,7 +27,6 @@ What you hear, and what helps
 | Half a line from a professional | They know the subject. It still proves no more than anybody else's quick yes | A case at the edge in place of an explanation. Numbered questions that take one word |
 
 Rules
-The project manager has the same seven in the same words.
 1. **The harm decides how sure you have to be.** What's easy to undo takes any yes. Six things never rest on a quick yes, on "you decide" or on silence: money, the law, who sees private data, what people were promised, what goes live, and whatever can't be undone.
 2. **Each of the six gets a question of its own,** in one sentence, in their words, that names the thing, the amount or the place. A yes to a page isn't a yes to the hardest line on it. For the law, ask who qualified has looked at it, because no agent can settle that.
 3. **Before the yes comes a case.** "Is that all right?" and "Do you understand?" get a yes either way. Ask what happens in a case, or what they'll tell their staff. Then put the one sentence to them.

@@ -49,7 +49,7 @@ Use it when
 4. **Give today's way its best fair form.** Anything wins against a clumsy version of today. Both sides get the same information, the same tasks and the same help.
 5. **Write the rule for acting before you see a result.** Keep it apart from the hypothesis. The hypothesis says what will happen. The rule says how large and how sure the result has to be before the owner spends more. A result can point the right way and still miss the rule.
 6. **One kind of evidence answers one kind of question.** The table below shows which.
-7. **A minimum viable product (MVP) is the least that can answer the question.** It has to be complete enough for that question. It isn't a name for a first release with half of the features.
+7. **Use the smallest test that can answer the question.** It has to be complete enough for that question. It is a test, and not a first release with half of the features.
 8. **Help isn't success.** Count what people finish alone apart from what they finish after a hint.
 9. **Everybody who started stays in the count.** A missing result stays visible as missing. Dropping it can turn the answer around.
 10. **The more is at stake, the stronger the evidence.** A rehearsal can be enough to say no to a screen. Real staff time, many people, or a step that is hard to undo needs proof from real use.

@@ -33,8 +33,15 @@ Role guidance (default roles)
   - General-purpose implementation role.
   - Choose this for most coding tasks, debugging, refactors, and repo changes.
 - `design_engineer`
-  - System/software design role.
-  - Choose this for architecture plans, component boundaries, ADRs, and handoff specs.
+  - Keeps the documents about the code true: architecture, components, tests, source graph and patches.
+  - Choose this when a repository has no documents, when they're out of date, or before a change to several parts.
+  - Doesn't write the product's code, and doesn't design new things.
+- `architect`
+  - Works out with the user what a system should be: architectures and methods with their trade-offs, and a design.
+  - Choose this for something new, or when a system should become something else. Writes no code.
+- `project_manager`
+  - Cuts work into pieces, orders it, keeps it moving, and brings the user the decisions.
+  - Choose this when there is more to do than fits into one ticket, or when work keeps getting stuck.
 - `platform_engineer`
   - CI/CD, deployment, observability, runtime operations.
   - Choose this for pipeline, deployment, monitoring, and production safety work.

@@ -146,15 +146,15 @@ reading:
   read_loc_max: 500 # Maximum LOC per manual chunked read operation
 
 # Only the owner changes this block and the four below it.
-# What the values mean: agent_onboarding/default/general/skills/team/settings.md
+# What the values mean: agent_onboarding/default/general/skills/settings.md
 #
 # A team of four roles: architect, design engineer, developers and a project manager.
 # true  - all required roles must be running before any agent writes code. Needs
 #         work_tracking.backend: github_issues and
 #         agent_communication.backend: claude_internal_communication.
 #         An agent that finds another value there stops and says so.
-# false - one agent or several work as they do without a team. The design and
-#         dev_cycle blocks below aren't read.
+# false - one agent or several work as they do without a team. An architect still goes
+#         by the design block below, and a project manager by dev_cycle.
 # ask   - the first agent asks the owner once, and writes true or false here.
 #         Until then the team is off. What to tell the owner is in the file above.
 team:

@@ -28,7 +28,7 @@ What it costs
 | --- | --- | --- |
 | **One job** that reads saved work, often on a schedule | The input has an end, the steps change together, and a rerun fits the deadline | A slow step holds up the rest. A failed run starts over |
 | **Pipes and filters:** a chain of steps | Rules have different owners or change at different times, or another job needs the same step | Each step needs a contract, and an outcome for each item that it can't use |
-| **Process manager:** a coordinator of your own with a state table | A short flow crosses parts, and something is still owed after the request ends | Your team builds the timers, the retries and the repair of stuck items |
+| **Process manager:** a coordinator of your own with a state table | A short flow crosses parts, and something is still owed after the request ends | The timers, the retries and the repair of stuck items have to be built |
 | **Workflow engine:** a platform that saves progress and wakes up after long waits | Many items wait for days on timers, people or replies, and your own timers and repairs would cost more | A platform to run and learn. New code has to serve items that started under the old version |
 
 - Start with the first row. Take another one only when you can name the promise that one job breaks.
@@ -40,7 +40,7 @@ How it shapes the parts
 - **One part answers for the whole flow, from start to end.** It keeps the state of each item and asks the other parts. They decide. "Release this seat if it is still held" is one step inside the part that sells seats.
 - **Cut steps where a rule has another owner or another reason to change.** Steps that always change together stay one step.
 - **Keep the steps in one process.** Move one out only for its own scaling, hardware, owner, release or permissions. Each move adds a stored queue, its recovery and its monitoring.
-- **Run it on what the team already operates.** With no host for a worker, use a function that a platform starts on a schedule, if a run fits its time limit. Add a queue with several workers only when a measured burst misses the deadline and the systems behind them can take the load.
+- **Run it on what already runs and is looked after.** With no host for a worker, use a function that a platform starts on a schedule, if a run fits its time limit. Add a queue with several workers only when a measured burst misses the deadline and the systems behind them can take the load.
 - **Give background work its own budget** of connections and calls. A catch-up run must not slow down the people who are waiting.
 
 Rules

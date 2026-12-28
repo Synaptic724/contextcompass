@@ -63,12 +63,12 @@ These are the principles by their official names, and how each one gets misused:
 | ITIL 4 calls it | The team has it in | Careful |
 | --- | --- | --- |
 | Service Desk | The one place where people turn to, and whoever reads it every day | It's only as good as the answer behind it |
-| Service Request Management | "A request" at the door (`team/running_loop.md`), with its steps in "Running It" | An account with the usual rights is a request. A new kind of rights is a change |
+| Service Request Management | "A request" at the door (`team_onboarding/default/software_development/general/team/running_loop.md`), with its steps in "Running It" | An account with the usual rights is a request. A new kind of rights is a change |
 | Monitoring and Event Management | The check from outside, and the alarms | It has to see what people receive, and not only what was sent |
-| Incident Management | `team/incident_loop.md`, and its ticket | ITIL's incident is any unplanned interruption or loss of quality. Ours is harm now. When the owner counts incidents, count the defects that people met as well. Their work stays in the build loop |
+| Incident Management | `team_onboarding/default/software_development/general/team/incident_loop.md`, and its ticket | ITIL's incident is any unplanned interruption or loss of quality. Ours is harm now. When the owner counts incidents, count the defects that people met as well. Their work stays in the build loop |
 | Problem Management | The ticket that asks why | It stays open when the incident closes. ITIL's known error is analyzed and not solved yet. It's our known fault once the owner agrees to live with it |
 | Change Enablement | The yes: a line in `live_system.md`, or the owner's own | Its schedule is the days on the open release tickets. You can't approve a supplier's change, so ask for notice of it |
-| Deployment Management, Release Management | "Install" and "Open" in `team/release_loop.md` | With the yes, that's three questions: may it happen, is it installed, and who has it? |
+| Deployment Management, Release Management | "Install" and "Open" in `team_onboarding/default/software_development/general/team/release_loop.md` | With the yes, that's three questions: may it happen, is it installed, and who has it? |
 | Service Validation and Testing | The tests of the build loop, and "Get ready", "Try it" and "Look" in the release loop | A change can be checked and rehearsed, and still fail in the one case that no stage had |
 | Service Level Management | The promise on the service ticket (its SLA), and the monthly page | ITIL wants goals for utility (does it do the job?), warranty (can people rely on it?) and experience (what is it like to use?) |
 | Supplier Management | The suppliers on the service ticket | Put what they promise next to what you need. The gap is yours |
@@ -76,7 +76,7 @@ These are the principles by their official names, and how each one gets misused:
 | Service Continuity Management | Section 6 of the HLD, and putting a backup back | A plan counts once somebody has tried it |
 | Service Configuration Management, Knowledge Management | What is live, on the service ticket. "Running It", and the other context docs | The running system counts, and not the list |
 | Continual Improvement | The list for the next version | Each entry says beforehand what will show that it worked |
-| Business Analysis, Architecture Management, Software Development and Management | `team/design_loop.md` and `team/build_loop.md` | The development cycle in the settings stays as it is |
+| Business Analysis, Architecture Management, Software Development and Management | `team_onboarding/default/software_development/general/team/design_loop.md` and `team_onboarding/default/software_development/general/team/build_loop.md` | The development cycle in the settings stays as it is |
 
 There are 34 practices, and nobody needs all of them at full strength. The others get a name here when a case needs one.
 

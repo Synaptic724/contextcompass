@@ -15,7 +15,7 @@ Scope
   anchors change per document. Two rubric idioms in one repository drift apart,
   and then neither is trusted.
 - Vocabulary is deliberately the same as
-  `agent_onboarding/default/engineer/policies/ctx_autonomy_rubric.md`: weighted
+  `agent_onboarding/default/design_engineer/policies/ctx_autonomy_rubric.md`: weighted
   criteria, 0/3/5 anchors, 0-100 bands, a refusal threshold. Learn it once.
 
 ## The hole this fills
@@ -228,8 +228,8 @@ read as a baseline, not an indictment - what matters is the second run.
   worthless test half.
 
 ## References
-- `agent_onboarding/default/engineer/policies/ctx_autonomy_rubric.md`
-- `agent_onboarding/default/engineer/skills/system_document_build.md`
+- `agent_onboarding/default/design_engineer/policies/ctx_autonomy_rubric.md`
+- `agent_onboarding/default/design_engineer/skills/system_document_build.md`
 - `agent_onboarding/default/design_engineer/skills/src_architecture_instructions.md`
 - `agent_onboarding/default/design_engineer/skills/src_components_instructions.md`
 - `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md`

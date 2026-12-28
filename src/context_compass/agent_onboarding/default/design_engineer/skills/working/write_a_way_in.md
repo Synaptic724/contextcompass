@@ -21,11 +21,11 @@ Steps
 | Find out why no mail goes out | "Running It" in `src_architecture` | The log of the part that sends it |
 
 Write down
-- The page, next to the code, where a newcomer looks first, such as in the README. Names, phone numbers and accounts stay in the private folder.
+- The page, next to the code, where a newcomer looks first, such as in the README. Names, phone numbers and accounts stay out of it.
 
 Stop when
-- Somebody asks why something is so, and no document says it. That's a question for the architect.
-- It's for people who use the software, and don't build it. The developer writes that page (`cache/screens/a_manual_that_gets_used.md`).
+- Somebody asks why something is so, and no document says it. That's a question for whoever decided it.
+- It's for people who use the software, and don't build it. That's a manual, and a job of its own.
 
 Done when
 - Somebody new has found the right place with nothing but this page.

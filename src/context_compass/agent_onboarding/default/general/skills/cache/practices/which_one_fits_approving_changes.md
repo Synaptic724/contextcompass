@@ -117,7 +117,7 @@ The lines for `special_instructions/live_system.md`
 **Sessions that an alarm or a clock has started** get a line too, even if it only says that there are none.
 
 Then open
-- `team/release_loop.md`: for the yes to one release.
+- `team_onboarding/default/software_development/general/team/release_loop.md`: for the yes to one release.
 - `cache/practices/release.md` (project manager, developer): for conditions, stops and the way back of one release.
 - `cache/practices/which_one_fits_release_frequency_and_control.md`: when changes should go live by themselves.
 - `subjects/read_a_change.md` (developer): when you are the reviewer.
@@ -125,4 +125,4 @@ Then open
 - `cache/promises/service_levels.md` (project manager, architect): when you want a limit on failures.
 - `working/put_a_decision_to_the_owner.md` (project manager): when you bring the owner the draft.
 - `working/when_the_owner_is_away.md` (project manager): before they leave.
-- `team/incident_loop.md`: when it does harm now.
+- `team_onboarding/default/software_development/general/team/incident_loop.md`: when it does harm now.

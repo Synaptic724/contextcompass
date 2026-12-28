@@ -10,7 +10,7 @@ Artifacts
 - `system_docs/tests_architecture.md`
 - `system_docs/src_components.md`
 - `system_docs/tests_components.md`
-- `agent_onboarding/default/engineer/skills/src_graph_usage.md`
+- `agent_onboarding/default/design_engineer/skills/src_graph_usage.md`
 - `system_docs/src_graph.md`
 - `system_docs/src_graph_index.md`
 - `system_docs/patches/active/<patch_id>/architecture_patch.md` (when patch lane is active)

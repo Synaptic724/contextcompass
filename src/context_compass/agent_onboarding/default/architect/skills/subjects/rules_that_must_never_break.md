@@ -48,7 +48,6 @@ How it shapes the parts
 - A place without a connection can't reach the guard either. Ask the owner who may really decide there, and on which facts. Everybody else only proposes, and people see "pending", unless the right to decide was handed out before, such as two slots for each driver. Show how old the facts are. Say how the place catches up (`cache/data/copies_that_meet_again.md`), and try that on the real connection.
 
 Rules
-- The developer has these rules in the same words.
 - **Check and save in one step, where the data is saved.** Between a check and a later save, someone else can change the facts.
 - **The guard covers every fact that the rule reads and that can still change.** It only notices changes to what it covers.
 - **Every writer of those facts goes through the guard.** One that skips it is enough to break the rule. Count imports, jobs, scripts and admin screens. Count what changes the facts behind the rule too, such as a shift planner.

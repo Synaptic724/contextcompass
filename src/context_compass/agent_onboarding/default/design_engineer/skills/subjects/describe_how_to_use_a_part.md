@@ -1,7 +1,7 @@
 # Describe how to use a part: docs version
 
 Purpose
-- Let a developer use a part from its entry alone, without opening its code.
+- Let anybody use a part from its entry alone, without opening its code.
 
 Use it when
 - Somebody asks how to use a part, or wants to do one thing with it.
@@ -17,10 +17,10 @@ What to write down
   - How long may a returned value be used?
   - Does a second call do it twice?
 - **A line for each outcome, with the caller's next step.** A failure must not look like a "no": a database that is down isn't "sold out". "Saved" and "only accepted" are two outcomes. Over a network, no answer is one too. Say how the caller finds out what happened, and whether it may send again.
-- **A line "Not promised".** It tells callers what not to build on, and developers what they may change without asking. What a caller relies on today, although nobody promised it, goes here, and to the architect.
+- **A line "Not promised".** It tells callers what not to build on, and developers what they may change without asking. What a caller relies on today, although nobody promised it, goes here, and to whoever decides the design.
 - **"None" where there is nothing to say.** Otherwise nobody can tell empty from forgotten.
 - **One real call,** copied from a caller or a test at that commit, with its place. An example that somebody only typed has never run. Beside it, the mistake that people make most, or "none known yet".
-- **Each answer has its field** in the guide for `src_components`. The other four fields are for whoever changes the part. When the entries there have an older, shorter form, keep it, and put each answer where it fits.
+- **Each answer has its field** in the guide for `src_components`. The other four fields are for whoever changes the part. When an entry has an older, shorter form, give it all twelve fields when you touch it. What you can't find out now says "not checked".
 
 | What a caller asks | Field |
 | --- | --- |
@@ -70,7 +70,7 @@ In which words
 - **What the part does, and not how it decides.** Callers build on whatever they know. But never hide what they need to act: one "failed" for both "sold out" and "try later" leaves them stuck.
 - **A status says what the part knows.** "Accepted" isn't "sent", and "sent" isn't "delivered".
 - **The promise itself stands in the design entry.** Don't copy it. Say how the code keeps it, and which test shows that.
-- **Signatures stay in the docstring.** When it's wrong or missing, tell the project manager.
+- **Signatures stay in the docstring.** When it's wrong or missing, open a ticket with the place and what the code does, and tell the owner.
 
 How to compare it with the code
 1. Begin at the public way in: what others import or call. Write the commit on the entry.

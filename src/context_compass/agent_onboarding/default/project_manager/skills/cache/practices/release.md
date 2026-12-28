@@ -11,7 +11,7 @@ Use it when
 
 ## Don't use it when
 
-- **Something live does harm right now.** Open `team/incident_loop.md`. Everything here can wait.
+- **Something live does harm right now.** Open `team_onboarding/default/software_development/general/team/incident_loop.md`. Everything here can wait.
 - **Nobody depends on the software yet.** But a test place that can write to real people, or move real money, counts as live.
 - **The pieces fail when they come together, or wait to land.** That is `cache/practices/ci_cd.md`.
 - **Only for the long form: the release is small, and easy to take back.** Then one line for each point is enough.
@@ -40,7 +40,7 @@ The developer works by these same rules. This is what each one means for your pl
 
 ## How to run it with this team
 
-`team/release_loop.md` has the steps, and whose turn each one is. This is how to do yours well.
+`team_onboarding/default/software_development/general/team/release_loop.md` has the steps, and whose turn each one is. This is how to do yours well.
 
 Where people work, someone on duty watches a release. An agent whose conversation has ended watches nothing. Write on the ticket who or what looks, at what, and until when.
 
@@ -96,7 +96,7 @@ A quiet first day belongs on the second list. It means "not known yet".
 
 - **The owner wants a standing rule.** Write these on the plan ticket: which changes are in the class, which checks must have passed on this package, the hours, what blocks it, what stops it, who can respond, and who gets the exceptions. When one of these is unknown, the change waits. The rule counts once the owner has agreed to its line in `special_instructions/live_system.md`.
 - **Something new arrives: an outside approval, a payment change, a move of stored data.** Take that kind of change off the automatic path. The rest goes on as before.
-- **A release failed, and people were hit.** It's an incident, and `team/incident_loop.md` says whose turn it is. When it was taken back before that, this ticket is enough. Stopping the harm waits for no plan. See that each of these has somebody:
+- **A release failed, and people were hit.** It's an incident, and `team_onboarding/default/software_development/general/team/incident_loop.md` says whose turn it is. When it was taken back before that, this ticket is enough. Stopping the harm waits for no plan. See that each of these has somebody:
   1. Stop the harm, and confirm in the running system that it stopped.
   2. Go back to a version that can read what is there now. If there is none, repair forward.
   3. Confirm the recovery with new real use.
@@ -113,7 +113,7 @@ Four things close by themselves, and none of them closes another:
 | --- | --- |
 | Installing | The running versions match the release ticket, and the spare copy is off or has a task |
 | Opening | Everybody it's meant for can use it, or the owner has ended it and they know |
-| An incident that came from it | By its own rule, in `team/incident_loop.md` |
+| An incident that came from it | By its own rule, in `team_onboarding/default/software_development/general/team/incident_loop.md` |
 | What is left over | Each switch, old version and spare copy goes when nothing needs it any more. The day on the ticket is for looking whether that's so |
 
 - A ticket that promised something to users closes on their use, not on the installation.

@@ -10,7 +10,7 @@ Use it when
 - The first real customers are coming, and a part of it still runs on a free plan.
 
 Don't use it when
-- It has run out, and people are hit: `team/incident_loop.md`.
+- It has run out, and people are hit: `team_onboarding/default/software_development/general/team/incident_loop.md`.
 - It's a contract with a company: `cache/promises/suppliers.md`.
 - It's meant to end: `cache/running/switch_off.md`.
 

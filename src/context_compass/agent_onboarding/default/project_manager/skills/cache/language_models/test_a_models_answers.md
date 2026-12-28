@@ -9,7 +9,7 @@ Use it when
 - A customer has sent in a bad answer of the model, and asks whether that's fixed.
 
 Don't use it when
-- The model is telling people something wrong right now, and they act on it, such as a price or a rule. `team/incident_loop.md` comes first. What becomes of everybody who relied on it is in `cache/incidents/repair_wrong_data.md`.
+- The model is telling people something wrong right now, and they act on it, such as a price or a rule. `team_onboarding/default/software_development/general/team/incident_loop.md` comes first. What becomes of everybody who relied on it is in `cache/incidents/repair_wrong_data.md`.
 - Somebody only tries out an idea, and nobody decides anything by it yet. Trying it by hand is enough for now.
 - The plan for the whole thing is still missing: the bar, the rounds, the end. Open `cache/language_models/a_language_model_inside.md` first.
 

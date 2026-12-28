@@ -30,7 +30,7 @@ The owner can answer 1, 6 and 7. A developer finds out 3, 4 and 5. Question 2 ta
 | | The next change has to go through it | Repair that part, right before the change |
 | | Releases take too long, or one heavy job slows down the rest | Try the smaller fix first: automate the checks, or give the job a process of its own. Then ask again |
 | 2. What does it do today, and is that still wanted? | Somebody can say, or you can record what comes out for real input | Repair it, or replace it part by part. The records are the test |
-| | Nobody can say, and people rely on it | Find that out first (`team/recovery_loop.md`). Until then, every option can lose a promise that nobody knew of |
+| | Nobody can say, and people rely on it | Find that out first (`team_onboarding/default/software_development/general/team/recovery_loop.md`). Until then, every option can lose a promise that nobody knew of |
 | | It isn't wanted any more, or nobody can define it even then | Write it new, from what the owner wants now |
 | 3. Is the fault in how others talk to it, or in what it decides? | In its words, its format or its interface | Wrap it |
 | | In what it decides, such as two people who get the same seat | Wrapping keeps that fault. Repair or replace the part that decides |
@@ -101,7 +101,7 @@ Write the choice down with its reason, and with the fact that would reopen it.
 An example: a school signs pupils up for classes with an old program. The rules change every term, and sometimes two pupils get the last place. Everybody knows what it should do. So the developer writes tests for signing up, moves the check for the last place to one spot, and then corrects it there. The reports are just as ugly. They stay, because nobody has to change them. **Now one fact is different:** the platform goes away next summer, and no repair helps. Signing up, changing and canceling move first and together, because the office can't switch with less. The reports follow.
 
 Then open
-- `subjects/changing_what_exists.md` for the way across: the steps, who writes when, and how to go back. The switch itself is a release (`team/release_loop.md`)
+- `subjects/changing_what_exists.md` for the way across: the steps, who writes when, and how to go back. The switch itself is a release (`team_onboarding/default/software_development/general/team/release_loop.md`)
 - `cache/principles/refactoring.md` for repairing in small steps (developer)
 - `cache/objects/adapter.md` and `cache/objects/facade.md` for wrapping (developer)
 - `cache/existing/which_one_fits_make_buy_or_reuse.md` before you buy something, or write what everybody needs

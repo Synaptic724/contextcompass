@@ -262,8 +262,8 @@ Ask for a missing decision/permission when these actions are outside current aut
   **"Not run."** (section 7.9).
 * The full discipline - test-value ranking, unit-first rules, when integration tests
   are required, the coverage policy and fixing base code found while testing - is
-  `agent_onboarding/default/engineer/skills/testing_discipline.md`, in the engineer
-  lazy index.
+  `agent_onboarding/default/engineer/skills/testing_discipline.md`. You read it at your
+  start.
 
 ---
 

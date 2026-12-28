@@ -2,7 +2,7 @@
 
 Purpose
 - Say what the `project_manager` role reads at the start, and what it opens when it's needed.
-- This role is for planning the work, lining up the agents and keeping it moving.
+- This role is for planning the work with the owner, cutting it into pieces and keeping it moving.
 
 Inheritance
 - `INHERITS_SKILLS_FROM: agent_onboarding/default/general/SKILLS.MD`
@@ -11,18 +11,18 @@ Skill classes (non-negotiable)
 - **Baseline** sections are read in full at onboarding and at recovery. That is the training, and about
   40% of this role's other skills. `skills.eager_percent` in the config sets how much. With a higher number, the
   next ones follow in the order of the on-demand section.
-- **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+- **On-demand** entries are read in full when their trigger fires. **A trigger is an order, and not an offer.** Stop, read the
+  whole page, and only then go on. Then write `Read for this: <the pages>` on the ticket, or in your answer.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them. `reading.mode: full` loads no more of it than the training names.
+  Many pages there say how a team runs a method. Without one, each step that they give to a role is
+  still a job: the owner, whoever does the piece or you do it.
 - The role also inherits every baseline section of `general`.
 - You MUST NOT claim that a skill was read unless it was actually read.
 
 Required baseline skills
 - `agent_onboarding/default/project_manager/AGENTS.MD`
 - `agent_onboarding/default/project_manager/WORKFLOWS.MD`
-- `agent_onboarding/default/general/skills/team/team_rules.md`
-- `agent_onboarding/default/general/skills/team/documents.md`
-- `agent_onboarding/default/general/skills/team/talk_with_the_owner.md`
 - `agent_onboarding/default/project_manager/skills/working/take_in_what_comes.md`
 - `agent_onboarding/default/project_manager/skills/working/get_a_piece_ready.md`
 - `agent_onboarding/default/project_manager/skills/working/find_what_is_stuck.md`
@@ -60,37 +60,11 @@ On-demand skills after the choice (lazy readset index)
   - Trigger: the way that was chosen has stopped fitting.
 
 On-demand skills (lazy readset index)
-- `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md`
-  - Trigger: somebody says "stop", "wait", "undo that" or "put it back how it was".
-- `agent_onboarding/default/general/skills/team/help_with_the_app.md`
-  - Trigger: a question with buttons is about to come up, or the owner asks what to click, where an agent's
-    window is, or how to allow something for the night.
-- `agent_onboarding/default/general/skills/team/design_loop.md`
-  - Trigger: the owner wants something new or another direction, and you have a turn in it.
-- `agent_onboarding/default/general/skills/team/build_loop.md`
-  - Trigger: nobody knows whose turn comes next on a design ticket, a piece turns out too big, or the owner
-    wants to read every change before it goes in.
-- `agent_onboarding/default/general/skills/team/pushback_loop.md`
-  - Trigger: the design doesn't fit, nobody can say whether the design or the code is right, or a pushback
-    ticket gives you the turn.
-- `agent_onboarding/default/general/skills/team/recovery_loop.md`
-  - Trigger: work is about to touch a part without a design, or a recovery ticket gives you the turn.
-- `agent_onboarding/default/general/skills/team/release_loop.md`
-  - Trigger: confirmed pieces are ready for people, the first go-live is two weeks away, or a release ticket
-    gives you the turn.
-- `agent_onboarding/default/general/skills/team/incident_loop.md`
-  - Trigger: something that people use is broken or does harm now, an alarm goes off, or an incident ticket
-    gives you the turn.
-- `agent_onboarding/default/general/skills/team/running_loop.md`
-  - Trigger: people use the software, and something comes in from outside or is due.
-- `agent_onboarding/default/general/skills/team/moving_loop.md`
-  - Trigger: your look finds something that `find_what_is_stuck.md` doesn't settle: two pieces that clash,
-    tests that are red for everybody, or an agent that did harm.
-- `agent_onboarding/default/general/skills/team/settings.md`
+- `agent_onboarding/default/general/skills/settings.md`
   - Trigger: you're about to offer more than the plain way, a ticket and the config don't agree, or the
     owner asks what so many agents and steps are for.
 - `agent_onboarding/default/project_manager/skills/working/close_a_plan.md`
-  - Trigger: the last piece of a plan is confirmed or dropped.
+  - Trigger: the last piece of a plan is done or dropped.
 - `agent_onboarding/default/project_manager/skills/working/guide_an_agent.md`
   - Trigger: an agent does more than its ticket says, keeps asking, or never asks.
 - `agent_onboarding/default/project_manager/skills/working/let_somebody_try_it.md`
@@ -100,21 +74,22 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/project_manager/skills/working/pass_on_a_rule.md`
   - Trigger: the owner says "from now on", "always", "never" or "nobody does this without asking me".
 - `agent_onboarding/default/project_manager/skills/working/read_a_report.md`
-  - Trigger: an agent says "done", "fixed" or "tested", or a report sounds good and shows little.
+  - Trigger: somebody says "done", "fixed" or "tested", or a report sounds good and shows little.
 - `agent_onboarding/default/project_manager/skills/working/replan.md`
-  - Trigger: a design change moves the order or a promised day, something slipped, or the owner wants
-    something else first.
+  - Trigger: a change in what was agreed moves the order or a promised day, something slipped, or the
+    owner wants something else first.
 - `agent_onboarding/default/project_manager/skills/working/say_where_it_stands.md`
   - Trigger: somebody asks "Where are we?" or "Why does it take so long?", a promise is in danger, or
     somebody needs something to send to an investor or a customer.
 - `agent_onboarding/default/project_manager/skills/working/start_an_agent.md`
-  - Trigger: a role is missing, or has more work than it can carry.
+  - Trigger: another agent should do pieces, or one has more than it can carry.
 - `agent_onboarding/default/project_manager/skills/working/stop_or_pause_a_plan.md`
   - Trigger: the owner has decided to stop or pause a plan.
 - `agent_onboarding/default/project_manager/skills/working/take_over_a_project.md`
-  - Trigger: the team starts in a project that has code already, or tickets from before.
+  - Trigger: you start in a project that has code already, or tickets from before.
 - `agent_onboarding/default/project_manager/skills/working/turn_a_design_into_tickets.md`
-  - Trigger: the owner has signed off a design, and the design patch for the first pieces.
+  - Trigger: the owner has agreed to what it should be, such as a signed-off design, and it's more than
+    one piece.
 - `agent_onboarding/default/project_manager/skills/working/when_a_piece_takes_too_long.md`
   - Trigger: a piece is "nearly done" again, or takes much longer than you expected.
 - `agent_onboarding/default/project_manager/skills/working/when_an_agent_has_stopped.md`
@@ -126,9 +101,9 @@ On-demand skills (lazy readset index)
   - Trigger: you need a yes to a release, a cost, a rule or a new date, get a short "ok" to several
     questions, or the owner wants fewer of them.
 - `agent_onboarding/default/project_manager/skills/subjects/choose_among_wishes.md`
-  - Trigger: there are more wishes than the team can build, or everything is urgent.
+  - Trigger: there are more wishes than there is time for, or everything is urgent.
 - `agent_onboarding/default/project_manager/skills/subjects/cut_and_order_the_work.md`
-  - Trigger: you turn a design into pieces, or tickets get closed and nobody can do anything new.
+  - Trigger: you cut what's agreed into pieces, or tickets get closed and nobody can do anything new.
 - `agent_onboarding/default/project_manager/skills/subjects/forecasts_and_promises.md`
   - Trigger: somebody asks when it will be finished or what could go wrong, or a promise is in danger.
 - `agent_onboarding/default/project_manager/skills/subjects/how_much_an_agent_can_carry.md`
@@ -140,20 +115,20 @@ On-demand skills (lazy readset index)
   - Trigger: people use the software, and the service ticket has to be set up or looked at, or the monthly
     page is due.
 - `agent_onboarding/default/project_manager/skills/subjects/several_plans_at_once.md`
-  - Trigger: a second plan starts while one is running, or two plans need the same agent.
+  - Trigger: a second plan starts while one is running, or two plans need the same person or agent.
 - `agent_onboarding/default/project_manager/skills/subjects/tell_people.md`
   - Trigger: customers have to hear something: a fault, a wrong price, a stop or a change.
 - `agent_onboarding/default/project_manager/skills/subjects/what_it_costs.md`
-  - Trigger: the owner or the architect asks what something costs, somebody has a fixed amount, or asks
-    whether you're halfway.
+  - Trigger: somebody asks what something costs, somebody has a fixed amount, or asks whether you're
+    halfway.
 - `agent_onboarding/default/project_manager/skills/subjects/when_it_breaks.md`
   - Trigger: something that people use is broken now, the owner says only "it doesn't work", or somebody
     asks whether the incident can close.
 - `agent_onboarding/default/project_manager/skills/subjects/when_the_limit_is_reached.md`
   - Trigger: the AI budget is used up or nearly gone, a week with a go-live is coming, or the owner wants a
-    cheaper model for a role.
+    cheaper model for some of the work.
 - `agent_onboarding/default/project_manager/skills/subjects/when_two_people_decide.md`
-  - Trigger: two people have a say and tell the team different things, or somebody new decides from now on.
+  - Trigger: two people have a say and tell you different things, or somebody new decides from now on.
 
 On-demand cache (lazy readset index)
 When a ticket, a design entry, the config or the owner names a method, open its file in the cache, and not

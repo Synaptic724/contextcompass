@@ -49,17 +49,13 @@ Look at `dev_cycle` first. With `choose` or `locked`, skip this table, and go to
 | A wrong supplier, data model or switchover could sink everything, and proof could still change the choice | Spiral: each round pays for the risk that threatens the next commitment | Skilled judgment of risks, and somebody who can say stop | The big risks are settled, or the decision is already made |
 | You know who should benefit, but not which change helps | Evolutionary delivery: a small step, measured in real use | A fair measurement in every round | You can't see the effect before the next decision |
 
-How to run it with this team
-- **Plan.** Take what the design already lists as fixed. Beside each, write why, who can change it and how. If you can't name who, find out before you treat it as fixed. If nobody knows, write "owner unknown", and don't invent one. Then list what is open, and who decides it. Example: a school has told parents when online sign-up opens, so the date is fixed. How a parent picks a class is open.
+How to run it
+- **Plan.** Take what is listed as fixed already, such as in a design. Beside each, write why, who can change it and how. If you can't name who, find out before you treat it as fixed. If nobody knows, write "owner unknown", and don't invent one. Then list what is open, and who decides it. Example: a school has told parents when online sign-up opens, so the date is fixed. How a parent picks a class is open.
 - **Write down the choice.** Name the way of working, the finding that chose it and the fact that would change it. An agent that takes over has only the plan to go on.
 - **Get ready.** An open question that could break something fixed goes first.
 - **Look.** Agents need no meeting for each decision, but the decisions stay. A Sprint still ends with one result that the owner tries. A bet still asks what this is worth, and where to stop.
 - **Replan.** A change to something open goes to whoever orders the work. A change to something fixed goes to the name beside it.
 - **Close.** Hold the last few pieces against the last column of the table.
-
-What changes for the other roles
-- Architect: keeps the list of what is fixed, together with the owner. You plan from it.
-- Developer: decides how a piece gets built, in every cycle.
 
 Watch for
 - You proposed Scrum, and nobody asked what was promised.

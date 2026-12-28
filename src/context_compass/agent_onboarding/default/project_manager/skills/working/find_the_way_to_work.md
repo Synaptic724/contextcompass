@@ -13,7 +13,7 @@ Steps
 3. **Match what you heard** with the table "What you found" in `subjects/choose_how_to_run_the_work.md`, and take the two ways that come closest. The plain list always stands beside them.
 4. **Show both,** with what each one asks of the owner in a normal week, what it gives, and when it stops fitting. Recommend one. They can pick several that go together, such as a cycle and a way to release.
 5. **Write it down with their yes.** The reason, and what would change it, go on the plan ticket. The names go into `way_of_working`, such as `[agile/kanban, practices/trunk_based]`. "The plain list" is `[plain]`.
-6. **Read the whole page of each name,** and tell the other roles what changes for them.
+6. **Read the whole page of each name,** and tell whoever does the work what changes for them.
 
 The questions
 
@@ -25,7 +25,7 @@ The questions
 | "When may something finished go to people?" | How changes get released | Ask what the worst release so far looked like |
 | "What would you rather have: this one thing for sure, or a bit of everything?" | What a limit is worth | Put two real wishes side by side |
 
-**When the owner says "I don't know":** ask for a case from their own days, show two ways and what each one means for them, and say which one you'd take. When it touches the design, the architect helps.
+**When the owner says "I don't know":** ask for a case from their own days, show two ways and what each one means for them, and say which one you'd take.
 
 After it's settled
 - When the column "It stops fitting when" of that table comes true, bring it up. Don't wait until somebody complains.

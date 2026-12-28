@@ -12,7 +12,7 @@ Use it when
 Don't use it when
 - One decides, and the other one has wishes. Hear them, and go on with `working/hold_the_design_conversation.md`.
 - It's a fact, such as what something costs. Then somebody finds out.
-- A developer thinks that the design is wrong. That's `team/pushback_loop.md`.
+- Somebody who builds from the design thinks that it's wrong. That's `working/answer_a_pushback.md`.
 - They see it the same way. Then the list below is all you need.
 
 Ask first
@@ -52,14 +52,14 @@ Rules
 6. **No compromise on something that has to be protected:** a rule that must never break, somebody's safety or private data, a promise that people rely on. Only the one who answers for it changes it, openly and with the reason. A check that has failed stays failed, also when both want to go on. About time, order or taste, meeting in the middle is fine.
 7. **What is disputed stays out, and the rest goes on,** as long as it can stand alone. Nobody builds what rests on the answer. A try-out that gets thrown away may go ahead, because it changes nothing that was agreed.
 8. **Both positions stand in one place, with their reasons,** in words that each of them accepts, and without guesses about motives. A second summary soon says something else.
-9. **Stopping harm doesn't wait until they agree.** `team/incident_loop.md` and the project's `special_instructions/live_system.md` say what the team may do.
+9. **Stopping harm doesn't wait until they agree.** The project's `special_instructions/live_system.md` says what may be done.
 
 Steps
 1. Get the list from both. Ask everybody who is named: is that yours to decide, and what do you want to see before you say yes? Some have only offered to help.
 2. Hear each one alone, and ask what is behind the wish. What one says about the other one's reasons is a guess.
 3. Take the dispute apart. It's often more than one decision, and each has its own name on the list. "The app first" holds what people can do on the way, what it costs, and what comes first.
 4. Add a solution that neither of them has brought.
-5. Try the same cases on each solution. Take real ones, from both of them. Write down who gets what they need, who has more work, what it costs, and how easily it can be undone. When a fact is missing, ask a developer for a try-out, with a day.
+5. Try the same cases on each solution. Take real ones, from both of them. Write down who gets what they need, who has more work, what it costs, and how easily it can be undone. When a fact is missing, ask for a try-out by whoever builds, with a day.
 6. Show both the same page: what each one needs, what the cases showed, and whose decision it is. Keep your recommendation apart from that.
 7. The one whose decision it is decides, with the objection in front of them. Only then does it go under "Agreed". Until then it's an idea, however sure the other one is.
 8. When it takes both, and they still don't agree, ask for whom it's small. That one may give way, and the design says so. Otherwise it goes to the third person, if they named one. If not, leave that part out, and ask both for a yes to the rest.

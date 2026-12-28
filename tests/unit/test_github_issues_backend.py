@@ -9,7 +9,7 @@ import re
 
 import pytest
 
-from conftest import PKG_ROOT, TEAM_ONLY_ROLES, is_a_teams
+from conftest import PKG_ROOT, is_a_teams
 from reading_routes import RouteError, boards_for, configured_backends, registry, requirements
 from ticket_backend import BACKENDS, ISSUE_BACKENDS, BackendConfigError, backend_from_yaml
 from ticket_design import bundle
@@ -65,7 +65,7 @@ def test_selector_accepts_github_issues_and_still_refuses_legacy_github():
     assert boards_for("local") == boards_for("github_codex_plugin") == "local"
 
 
-@pytest.mark.parametrize("role", sorted(set(registry(PKG_ROOT)) - TEAM_ONLY_ROLES))
+@pytest.mark.parametrize("role", sorted(registry(PKG_ROOT)))
 @pytest.mark.parametrize("event", ["onboard", "reonboard"])
 def test_github_issues_reads_no_local_board_and_loads_its_baseline(role, event):
     chain, eager, _ = route(role, "github_issues", "mailbox", event)
@@ -244,7 +244,7 @@ def test_the_comment_boards_exist_only_in_github_issues_mode():
                 assert "github_issues" in passage, (rel, passage)
                 named.append(rel)
     assert named, "no shared document points at the boards, so this checked nothing"
-    for role in sorted(set(registry(PKG_ROOT)) - TEAM_ONLY_ROLES):     # a team always uses github_issues
+    for role in sorted(registry(PKG_ROOT)):
         for ticket in ("local", "github_codex_plugin"):
             _, eager, _ = route(role, ticket, "claude_internal_communication")
             assert not eager & own, (role, ticket)

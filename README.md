@@ -357,7 +357,9 @@ where an upgrade keeps it, and create the `SKILLS.MD` it points to.
 | role | extends | choose it for |
 | --- | --- | --- |
 | `engineer` | `general` | most coding: debugging, refactors, repo changes |
-| `design_engineer` | `engineer` | architecture plans, component boundaries, ADRs |
+| `design_engineer` | `general` | keeping the documents about your code true: architecture, components, tests, source graph, and the patches before a change. It writes no product code |
+| `architect` | `general` | working out with you what a system should be: architectures and methods with their trade-offs, and a design that you sign off. It writes no code |
+| `project_manager` | `general` | cutting work into pieces, ordering it, keeping it moving, honest dates and costs |
 | `platform_engineer` | `engineer` | CI/CD, deployment, observability, production safety |
 | `qa_engineer` | `engineer` | test strategy, quality gates, release signoff |
 | `security_engineer` | `engineer` | threat modeling, security review, hardening |
@@ -371,13 +373,13 @@ once, and tells you what a team gives you and what it costs.
 | role | extends | what it does in a team |
 | --- | --- | --- |
 | `architect` | `general` | works the design out with you, recommends an architecture and methods with their trade-offs, has you sign it off, and checks each plan against it |
-| `design_engineer` | `engineer` | keeps the documents about the code true; the architect designs |
+| `design_engineer` | `general` | keeps the documents about the code true; the architect designs |
 | `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
 | `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
 
 A team needs `github_issues` and `claude_internal_communication`, at least four agents
-that run at the same time, and more tokens. Its roles, skills and ticket forms are part
-of every install, and nobody reads them while the team is off.
+that run at the same time, and more tokens. What it adds to the roles is part of every
+install, and nobody reads it while the team is off. Each of these roles also works alone with you.
 
 **Generalize, probe, then specialize.** At first, the architect reads broadly about architecture
 and methods, and leads you in a short interview to the ones that fit: two or three by name,
@@ -490,7 +492,7 @@ context_compass/
   context_management/           optional reusable reread packs
   system_docs/                  SHIPS EMPTY - your architecture maps
   special_instructions/         project-specific rules
-  config/roles/                 what each role of a team specializes in
+  config/roles/                 what each role specializes in
   user_defined/                 free space, never written to
   examples/                     the quality bar - read these, don't edit them
   tools/                        stdlib-only Python
@@ -521,9 +523,9 @@ alone. Notable keys:
 | `artifacts.*` | store root, disposition defaults, ticket-link requirements |
 | `reading.read_loc_max` | chunk size for manual reads of large documents |
 | `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
-| `design.architect_reads_code` | with a team: `true` lets the architect read code to write a design; with `false`, it asks a developer |
+| `design.architect_reads_code` | `true` lets the architect read code to write a design; with `false`, it asks whoever builds |
 | `owner_sign_off.code_changes` | `true` lets a ticket that changes code close only after you have read that code; `false` by default |
-| `design.*`, `dev_cycle` | with a team: how much design comes before code, and which methods, architectures and cycles agents may offer |
+| `design.*`, `dev_cycle` | for an architect and a project manager: how much design comes before code, and which methods, architectures and cycles agents may offer |
 | `private_details.folder` | with a team: the folder outside every repository for what its documents must not name, such as hostnames |
 
 Config is merged key by key on upgrade. New keys arrive with their comments; a

@@ -2,12 +2,13 @@
 # design_engineer_execution
 
 Purpose
-- Define how `design_engineer` agents produce decision-quality software designs.
+- Define how `design_engineer` agents design a change to something that exists already.
 - Convert ambiguous goals into implementable plans with explicit tradeoffs and handoff artifacts.
+- Something new is the architect's work.
 
 Core rules
 - Follow `AGENTS.MD` and the shared baseline skills in `agent_onboarding/default/general/`.
-- This role inherits `engineer` implementation discipline; do not invent new execution contracts.
+- This role doesn't build the change. Whoever builds it follows the guidelines of their own role.
 - Enforce `patch_framework_design.md` for system-impacting design changes before
   handing off implementation.
 - Author patch contracts using:
@@ -46,7 +47,7 @@ Preferred workflow
    - "Design review checkpoint" before any implementation.
 5) Build required patch artifacts when design is system-impacting.
 6) Convert design into tickets and next actions.
-7) Hand off cleanly to `engineer` execution only after design patch gate passes.
+7) Hand off to whoever builds it only after the design patch gate passes.
 
 Artifact discipline (design)
 - Durable design belongs in tickets and artifacts:

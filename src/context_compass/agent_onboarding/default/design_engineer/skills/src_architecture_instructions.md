@@ -104,7 +104,7 @@ still returning content - the WRONG content, confidently. On mismatch: STOP,
 regenerate, do not eyeball an offset.
 
 Full format specification:
-`agent_onboarding/default/engineer/skills/system_document_build.md`
+`agent_onboarding/default/design_engineer/skills/system_document_build.md`
 
 ## Unknowns Gate (Non-Negotiable)
 - New claims start as `UNKNOWN`.
@@ -300,7 +300,7 @@ and this gate fails until you can name where it went.
 Pass only when all checks are true:
 - [ ] Content Preservation Gate satisfied: every baseline line is present
       in this document or in a named migration target.
-- [ ] Required section order exists and is complete.
+- [ ] Required section order exists and is complete. A section that isn't written yet says so.
 - [ ] Unknowns are explicit and carry investigation targets.
 - [ ] Boundary/interfaces and boot sequence are concrete and testable.
 - [ ] C1 entries include path, range, LOC, and verified_at.

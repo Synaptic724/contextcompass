@@ -79,7 +79,7 @@ The developer works by rules 1 to 5 in the same words.
 
 - A line that isn't there holds the opening. Or open for less: fewer hours, or invited people only, as long as rule 1 holds.
 - When the comparison isn't clean by the agreed hour, the new one stays closed, and the old one opens again. Nothing is lost. The next try starts with a rehearsal.
-- When something goes wrong after the first new order, it's an incident (`team/incident_loop.md`). Opening the old one again is no way out then.
+- When something goes wrong after the first new order, it's an incident (`team_onboarding/default/software_development/general/team/incident_loop.md`). Opening the old one again is no way out then.
 
 **Close.**
 
@@ -108,7 +108,7 @@ The developer works by rules 1 to 5 in the same words.
 
 ## Then open
 
-- `team/release_loop.md` for whose turn it is.
+- `team_onboarding/default/software_development/general/team/release_loop.md` for whose turn it is.
 - `cache/practices/a_place_to_try_it.md` for the test place that lines 5 to 7 need.
 - `working/let_somebody_try_it.md` for the try before the yes.
 - `cache/practices/which_one_fits_rolling_out_a_new_version.md` for who gets it first.

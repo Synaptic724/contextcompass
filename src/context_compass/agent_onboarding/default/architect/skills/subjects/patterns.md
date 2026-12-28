@@ -11,7 +11,7 @@ Use it when
 Don't use it when
 - A value may change at any time, such as a preference. That's a field.
 - The steps run in a row inside one request. That's a function.
-- The pattern stays inside one part and changes none of its promises. That's the developer's choice.
+- The pattern stays inside one part and changes none of its promises. That's for whoever builds it to choose.
 
 Ask first
 - "If the balance and the list of changes disagree, which one do you go by?" The balance: current rows with a log. The list: event sourcing, or a table of movements that the balance is built from.

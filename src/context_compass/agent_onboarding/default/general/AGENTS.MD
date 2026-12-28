@@ -32,7 +32,7 @@ Project replacements/waivers resolved in the Project Instructions Bootstrap
 scope; later baseline MUST statements do not reinstate overridden requirements.
 They are not optional references or soft suggestions.
 
-With a team on, `agent_onboarding/default/general/skills/team/team_rules.md`
+With a team on, `team_onboarding/default/software_development/general/team/team_rules.md`
 says how the roles work together.
 
 ## Non-Negotiables

@@ -4,7 +4,7 @@ Purpose
 - Finish more by having less open at once, and help the right piece first.
 
 Use it when
-- A developer is free, and you're about to hand out the next piece.
+- Somebody is free, and you're about to hand out the next piece.
 - You look for what is stuck.
 - Finished drafts pile up in front of whoever checks them.
 
@@ -17,10 +17,10 @@ Ask first
 - What is started and not finished? Count the pieces that wait for a check, came back or are blocked.
 
 The rules that make it what it is
-1. **The checkers set the limit, not the builders.** The architect checks each plan. The design engineer writes each docs patch and updates the docs. The owner decides. Every new draft gives them more to read. A free developer tells you nothing about how much room the checkers have.
+1. **Whoever checks sets the limit, not whoever builds.** Every new draft gives them, and the owner, more to read. Somebody who is free tells you nothing about how much room the checkers have.
 2. **Start with one open piece when you don't know how long the checks take.** Add a second one when three things are true. The two can be checked separately. Both checks fit, with a round of rework. And the second start really shortens a wait.
 3. **Count everything that is started and not finished.** Blocked and returned pieces count too. When a piece goes back, its checker is free again, but the piece keeps its place in the total.
-4. **Finish before you start.** A free developer helps with an open piece first: reproduce the failure, collect real examples, or get the one missing answer. Help means facts and checks, not a second draft of the same code. Something new needs a place of its own.
+4. **Finish before you start.** Whoever is free helps with an open piece first: reproduce the failure, collect real examples, or get the one missing answer. Help means facts and checks, not a second draft of the same work. Something new needs a place of its own. A returned piece comes before a new one.
 5. **Start a piece only when four things are true.** An empty place is a permission, not an order.
    - Fit: it has what the next step needs, and no open piece changes the same rule or the same files, or what this one counts on. The same part alone is no clash.
    - Order: it's next in the agreed order.
@@ -38,8 +38,8 @@ The rules that make it what it is
 
 Example for rule 2: the owner has two hours this week and keeps 20 minutes back. The refund screen needs 60 minutes with rework, and the new label needs 30. Both fit, so two may be open. With 90 minutes, only the refund screen may.
 
-How to run it with this team
-- **Plan.** Write down when a piece counts as started and as finished, who checks each step, the limit and the order. Here a piece starts when a developer gets it. It's finished when its checks have passed, the developer has confirmed the context docs, and the architect has worked in what it built of its design patch.
+How to run it
+- **Plan.** Write down when a piece counts as started and as finished, who checks each step, the limit and the order. A piece starts when somebody takes it up, and it's finished when its checks have passed.
 - **Get ready.** Prepare the next piece before the checker is free. A piece without an agreed example isn't ready, even when it's first in line. Put it on hold with the reason, and take the next one that is ready. If none is, leave the place empty, and help elsewhere.
 - **Hand out.** A piece is taken when its ticket says so, and only one agent can take it. If too many pieces got started anyway, count them all. Start nothing new until you're back under the limit.
 - **Look.** Do it when your schedule or a message calls for it, and at the start of each conversation.
@@ -54,24 +54,19 @@ Find out what stopped a piece. Each cause needs its own help:
 | What stopped it | What helps |
 | --- | --- |
 | A decision that nobody has made | Take it to the one who can decide, with the options |
-| A next step with no name on it | Give it to one role, by name |
+| A next step with no name on it | Give it to one person or agent, by name |
 | A line in front of one checker | Start nothing new. Help finish the first in line, and make the next pieces smaller |
 | No access, or no test system | Get it. No report replaces it |
 | An answer from outside | Ask once, clearly. Go on with what doesn't need it |
 | The result exists, and the receiver doesn't know | Show them where it is. Don't build it again |
-| Two roles read the same rule differently | Put both readings beside one example. Take what stays open to the one who decides it |
+| Two of them read the same rule differently | Put both readings beside one example. Take what stays open to the one who decides it |
 
 Leave a note on each held piece, so that an agent without your memory can go on:
 
-> **Held:** address check for parcels going abroad. Started May 3, blocked since May 6. We don't know what the address service returns for an unknown country. Asked its support on May 6. The project manager looks again on May 8. It takes one of our two places. Until then nobody offers those countries at the counter. It goes on when the answer is in, and its check runs again on the current version.
-
-What changes for the other roles
-- Architect: takes the next plan when there is room for it. Nobody hands over a plan and calls the piece done.
-- Design engineer: is needed twice for each piece, before the build and after it. Count both waits.
-- Developer: stays with a piece until its checks have passed. A returned piece comes before a new one.
+> **Held:** address check for parcels going abroad. Started May 3, blocked since May 6. We don't know what the address service returns for an unknown country. Asked its support on May 6. pm_1 looks again on May 8. It takes one of our two places. Until then nobody offers those countries at the counter. It goes on when the answer is in, and its check runs again on the current version.
 
 Watch for
-- Every developer is busy, and the number of finished pieces doesn't grow.
+- Everybody is busy, and the number of finished pieces doesn't grow.
 - A blocked piece taken off the count, so that another one can start.
 - Everything is urgent. Then the rule protects nothing.
 - Pieces finish fast, and people still can't do the whole job. Set a shared goal, and look at the joined result.

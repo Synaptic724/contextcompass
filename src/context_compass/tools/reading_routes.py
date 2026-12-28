@@ -14,10 +14,6 @@ class RouteError(ValueError):
     """A declaration cannot safely establish a reading route."""
 
 
-class RoleNeedsATeam(RouteError):
-    """A role that only works in a team, in a project that has none."""
-
-
 GENERAL = "agent_onboarding/default/general/"
 ENTRY = (
     "AGENTS.MD", "SKILLS.MD", "config/context_compass_config.yaml",
@@ -47,7 +43,11 @@ CONDITIONS = {
     "general training": (("training", "general"),),
     "on-demand skills after the choice": (("training", "chosen"),),
 }
+# What the team adds has a folder for each role in here, with its list, its skills and its cache.
+TEAM_HOME = "team_onboarding/default/software_development/"
 TEAM_LIST = "TEAM_SKILLS.MD"
+# Where the big pages about one method each are, for a role by itself and for what the team adds to it.
+CACHES = ("agent_onboarding/default/{role}/skills/cache/", TEAM_HOME + "{role}/cache/")
 # One file for each role that specializes. The first three keys are chosen with the owner, and
 # `reads` is the role's own list. A role reads no more whole pages at its start than this.
 ROLE_FILES = "config/roles/"
@@ -95,7 +95,7 @@ def registry(root: pathlib.Path) -> dict:
         name, path, parent, user_defined, selectable, readme = cells
         path = relative_path(root, path)
         twin = next((other for other in result if other.casefold() == name.casefold()), None)
-        # A project may have a role of its own under the name of one that only a team uses.
+        # A project may have a role of its own under the name of one that came with the team.
         # The project's own counts, and `chain` refuses it once a team is on.
         in_place_of = None
         if twin and path in TEAM_ROLES:
@@ -207,8 +207,6 @@ def chain(root: pathlib.Path, roles: dict, name: str, team: str = "off") -> tupl
             raise RouteError(f"Role inheritance cycle at {role}")
         visiting.add(role)
         row = roles[role]
-        if team == "off" and row["path"] in TEAM_ROLES:
-            raise RoleNeedsATeam(f"The {role} role works in a team: set team.enabled to true")
         if team == "on" and row["in_place_of"]:
             raise RouteError(f"A team needs its own {role} role, and the project has one of its own under that "
                              "name: rename the project's, or set team.enabled to false")
@@ -229,10 +227,10 @@ def chain(root: pathlib.Path, roles: dict, name: str, team: str = "off") -> tupl
 
 def team_lists(root: pathlib.Path, roles: dict, order: list[str]) -> list[tuple[str, dict]]:
     """What a role reads for a team, after its own lists: the one that everybody shares, and the
-    one in its folder, or in that of the closest role it is built on."""
+    one for the role, or for the closest role it is built on."""
     found = []
     for role in order:
-        path = str(pathlib.PurePosixPath(roles[role]["path"]).with_name(TEAM_LIST))
+        path = f"{TEAM_HOME}{role}/{TEAM_LIST}"
         if (root / path).is_file():
             found.append((role, manifest(root, path)))
     return [each for each in found if each[0] == order[0]] + [each for each in found[-1:] if each[0] != order[0]]
@@ -284,17 +282,17 @@ def chosen_pages(root: pathlib.Path, file: dict) -> tuple[list[str], list[str]]:
 
     A name that only another role has a page for is left out: the architect writes down names for the developers, too.
     """
-    roles = root / "agent_onboarding/default"
+    homes = [p for cache in CACHES for p in root.glob(cache.format(role="*"))]
 
     def page(name):
         """The page in the folder of the closest role that has one."""
-        paths = [f"agent_onboarding/default/{role}/skills/cache/{name}.md" for role in reversed(file["chain"])]
+        paths = [f"{cache.format(role=role)}{name}.md" for role in reversed(file["chain"]) for cache in CACHES]
         return next((p for p in paths if (root / p).is_file()), None)
 
     names = [n for key in CHOSEN for n in file["lists"].get(key, []) if n != "plain"]
     wanted = file["lists"].get("reads", [])
     reads = [relative_path(root, n) if "." in n.rsplit("/", 1)[-1] else page(n) for n in wanted]
-    unknown = [n for n in names if not any((r / f"skills/cache/{n}.md").is_file() for r in roles.iterdir())]
+    unknown = [n for n in names if not any((home / f"{n}.md").is_file() for home in homes)]
     unknown += [n for n, path in zip(wanted, reads) if path is None]
     most = next((MOST_PAGES[role] for role in file["chain"] if role in MOST_PAGES), 7)
     return [p for p in map(page, names) if p][:most] + [p for p in reads if p], unknown
@@ -419,7 +417,7 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
         required.append({"path": "mailbox_board.md", "reason": "Shared session state; relevant Notes/messages remain session-specific",
                          "source": GENERAL + "skills/agent_session_state.md", "line": 9,
                          "state": "baseline", "if_exists": False})
-    file = role_file(root, order) if team == "on" else None
+    file = role_file(root, order)
     chosen = file and any(file["lists"].get(key) for key in CHOSEN)
     selected = {"ticket": ticket, "communication": communication, "boards": boards,
                 "training": "chosen" if chosen else "general"}

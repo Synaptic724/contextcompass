@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from conftest import PKG_ROOT, write
+from conftest import PKG_ROOT, TEAM_HOME, write
 from reading_routes import (COMMUNICATIONS, ENTRY, GENERAL, TICKETS, RouteError, chain, configured_backends,
                             configured_reading_mode, heading, manifest, registry)
 from token_report import Inventory, build_report, markdown, write_report
@@ -240,9 +240,9 @@ def test_unsafe_skill_path_cannot_escape_root(report_root):
 
 def test_every_shipped_role_and_conditional_section_is_parsed():
     report = build_report(PKG_ROOT, fake_count, role="engineer")
-    without_a_team = set(registry(PKG_ROOT)) - {"architect", "project_manager"}
-    assert {r["role"] for r in report["routes"]} == without_a_team
-    assert len(report["routes"]) == len(without_a_team) * len(TICKETS) * len(COMMUNICATIONS) * 2
+    shipped = set(registry(PKG_ROOT))
+    assert {r["role"] for r in report["routes"]} == shipped
+    assert len(report["routes"]) == len(shipped) * len(TICKETS) * len(COMMUNICATIONS) * 2
     assert all(r["status"] == "resolved_declarations" for r in report["routes"])
     route = selected(report)
     assert GENERAL + "skills/llm_full_usage.md" not in {p["path"] for p in route["paths"]}
@@ -350,7 +350,7 @@ def team_root(report_root):
     architect = "agent_onboarding/default/architect/SKILLS.MD"
     write(report_root / "SKILLS.MD", text + f"| `architect` | `{architect}` | `general` | no | yes | no |\n")
     write(report_root / architect, "- `INHERITS_SKILLS_FROM: roles/general/SKILLS.MD`\n")
-    write(report_root / "roles/custom_role/TEAM_SKILLS.MD",
+    write(report_root / f"{TEAM_HOME}custom_role/TEAM_SKILLS.MD",
           "Team baseline\n- `with_a_team.md`\n")
     write(report_root / "with_a_team.md", "team policy.\n")
     return report_root
@@ -364,7 +364,7 @@ def test_the_report_follows_the_team_setting_and_can_compare_the_other_one(team_
     solo = build_report(team_root, fake_count)
     assert solo["team"] == {"selected": "off", "configured": "off"}
     alone = {"custom.md", "roles/custom_role/SKILLS.MD", "roles/engineer/SKILLS.MD"}
-    together = {"with_a_team.md", "roles/custom_role/TEAM_SKILLS.MD"}
+    together = {"with_a_team.md", f"{TEAM_HOME}custom_role/TEAM_SKILLS.MD"}
     assert alone <= reads(solo) and not together & reads(solo)
     team = build_report(team_root, fake_count, team="on")
     assert team["team"] == {"selected": "on", "configured": "off"}
@@ -389,13 +389,11 @@ def test_a_folder_named_after_a_role_is_for_that_role_only(report_root):
     assert reads("custom_role") == everybody | {"Custom_Role/deep/mine.md"}
 
 
-def test_a_role_that_needs_a_team_is_named_and_does_not_fail_the_report(team_root):
+def test_an_architect_is_counted_without_a_team(team_root):
     report = build_report(team_root, fake_count)
-    assert {route["role"] for route in report["routes"]} == {"general", "engineer", "custom_role"}
+    assert {route["role"] for route in report["routes"]} == {"general", "engineer", "custom_role", "architect"}
     assert not any(route["status"] == "unresolved" for route in report["routes"])
-    assert any("architect role works in a team" in warning for warning in report["warnings"])
-    with pytest.raises(RouteError, match="works in a team"):
-        build_report(team_root, fake_count, role="architect")
+    assert build_report(team_root, fake_count, role="architect")["selected_route"].startswith("architect/")
 
 
 def test_the_config_alone_counts_the_roles_of_a_team(team_root):

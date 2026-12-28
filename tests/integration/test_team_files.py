@@ -7,7 +7,7 @@ import sys
 import pytest
 
 from conftest import PKG_ROOT, REPO_ROOT, TOOLS, is_a_teams, run_tool, write
-from reading_routes import RoleNeedsATeam, RouteError, chain, configured_team, registry
+from reading_routes import RouteError, chain, configured_team, registry
 
 pytestmark = pytest.mark.integration
 
@@ -21,8 +21,8 @@ ROLES = ("# SKILLS.MD\n\n## Role registry\n\n" + ROW.format("general", "agent_on
          + "{table}\n### Your project's roles\n\n" + OPEN + "{own}" + CLOSE)
 LIST = "- `INHERITS_SKILLS_FROM: none`\n"
 ARCHITECT = "agent_onboarding/default/architect/SKILLS.MD"
-TEAM_FILES = (ARCHITECT, "agent_onboarding/default/engineer/skills/team_developer.md",
-              "agent_onboarding/default/general/skills/team/team_rules.md", "templates/issues/developer-design-ticket.md")
+TEAM_FILES = (ARCHITECT, "team_onboarding/default/software_development/engineer/team_developer.md",
+              "team_onboarding/default/software_development/general/team/team_rules.md", "templates/issues/developer-design-ticket.md")
 
 
 def snapshot(root: pathlib.Path) -> dict[str, bytes]:
@@ -66,8 +66,7 @@ def test_an_upgrade_brings_them_and_leaves_the_team_off(pair):
     assert all((install / rel).read_bytes().replace(b"\r\n", b"\n") == (new / rel).read_bytes() for rel in TEAM_FILES)
     assert "  enabled: ask" in (install / CONFIG).read_text(encoding="utf-8") and configured_team(install) == "off"
     assert run_tool(MANIFEST, "--root", install, "--check").returncode == 0
-    with pytest.raises(RoleNeedsATeam, match="team.enabled"):
-        chain(install, registry(install), "architect")
+    assert chain(install, registry(install), "architect")[0] == ["architect"], "it works alone, too"
 
 
 def test_the_config_alone_switches_the_team_on(pair):
@@ -182,13 +181,13 @@ def test_init_brings_all_of_them_and_says_that_the_team_is_off(tmp_path):
     assert made.returncode == 0, made.stderr
     install = tmp_path / "context_compass"
     there = {rel for rel in snapshot(install) if is_a_teams(rel)}
-    assert len(there) > 700 and there == {rel for rel in snapshot(PKG_ROOT) if is_a_teams(rel)}
+    assert len(there) > 300 and there == {rel for rel in snapshot(PKG_ROOT) if is_a_teams(rel)}
     assert "`team.enabled`" in made.stdout and configured_team(install) == "off"
     assert run_tool(install / "tools/package_manifest.py", "--root", install, "--check").returncode == 0
 
 
 def test_the_review_copy_holds_the_index_of_a_cache_and_not_its_skills(manifested, tmp_path):
-    cache = manifested / "agent_onboarding/default/engineer/skills/cache/data"
+    cache = manifested / "team_onboarding/default/software_development/engineer/cache/data"
     write(cache / "INDEX.md", "# which skill\n")
     write(cache / "big.md", "# a big skill\n")
     out = tmp_path / "llm_full.md"

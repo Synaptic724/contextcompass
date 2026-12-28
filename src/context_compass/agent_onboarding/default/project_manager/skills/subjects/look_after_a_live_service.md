@@ -4,20 +4,20 @@ Purpose
 - Set up the service ticket with the owner, look in a way that changes something, and notice when nobody looks any more.
 
 Use it when
-- People use what the team has built, and the tickets of the plan are closed
+- People use software that was built here, and the tickets of the plan are closed
 - The service ticket has to be set up, or its last entry is old
 - The monthly page is due
 
 Don't use it when
 - Only the people who build it use it, and it can't reach real people or real money. Then one line is enough: who looks, and what runs out by itself.
-- Something does harm now. That's `team/incident_loop.md`.
+- Something does harm now. That's `subjects/when_it_breaks.md`.
 
 Ask first
 Fill in the ticket from the design and from "Running It" (`src_architecture.md`). Then ask the owner what is missing, one question at a time:
 1. **Who answers for it, from end to end (the service owner)?** One person. When two people name somebody different, or say "the team", it's nobody. Next to it: who signs and ends the contracts, who can reach each supplier, and who may accept that a promise isn't kept. Who can change each key stands in a list of its own (`cache/access/keys_and_secrets.md`). One person can be all of these.
 2. **What do people get, and what isn't part of it?** From the outside in, and in their words: "Order by two, and it leaves today."
 3. **Which one or two results matter most to them, and how would we see that they came?** A number without any experience behind it is a guess. Say so, and set a day on which you look at it again.
-4. **When do people need it, and when does somebody answer?** When the design doesn't say it, that's a question for the architect.
+4. **When do people need it, and when does somebody answer?** When the design doesn't say it, that's a question for whoever decides what it should be.
 5. **What do we get from each supplier?** "Labels: they promise that their system is up 99.5 percent of the time. They help on weekdays from nine to five, and we last tried that on March 3. The contract ends on June 30. Without them, we write 30 labels a day by hand." Put their hours next to yours. Every hour in which people need it and the supplier doesn't answer is yours.
 6. **What is still owed from before?** Old orders, old versions, and gaps that the owner has accepted.
 
@@ -29,8 +29,8 @@ The rules that make it what it is
 - **Silence isn't health.** When nothing came in, or a number stands still, it's unknown until somebody has sent a case through.
 - **Every action has one owner, and an end that anybody can see.** "Done" comes with what shows it.
 
-How to run it with this team
-- **Set it up** with the first release, or as the first thing when people already use the software that you take over. The form is `project-manager-service.md`. Names, phone numbers and accounts go in the private folder, and the ticket gives the role, such as "the owner". What may be done without asking goes in `special_instructions/live_system.md`.
+How to run it
+- **Set it up** with the first release, or as the first thing when people already use the software that you take over. There is one for each thing that is released by itself. The form is `project-manager-service.md`. Nobody holds it. Write on it only when something has changed. Names, phone numbers and accounts go in the private folder, and the ticket gives the role, such as "the owner". What may be done without asking goes in `special_instructions/live_system.md`.
 - **A good look** asks the same questions each time, in this order:
   1. Did what we decided last time happen?
   2. Did the result reach people? Look at the result, and not at the parts.
@@ -39,6 +39,8 @@ How to run it with this team
   5. Is every line on the ticket still true?
 
   It ends with a decision: change something, watch it, or leave it alone. Reading the numbers isn't a look.
+- **What comes round** stands on the ticket, with who does it and when it was last done: the monthly page, the suppliers every quarter, a backup put back at least once a year, who can get in when somebody leaves, and what runs out by itself (`cache/running/what_runs_out.md`).
+- **At the end of each piece,** ask whether it brings a new alarm, a new kind of request, a supplier or a date, and put that on the ticket. See that "Running It" changes when a supplier or a part comes or goes. During an incident, an old map sends people to the wrong place.
 - **The monthly page** is one page for the owner, in the same shape every month:
 
 | Line | What it says |
@@ -62,11 +64,6 @@ How to run it with this team
 - **Keep it small.** Enough is: one name, one place to turn to that somebody reads every day, one check of the main path from outside, one check of the result that people care about most, a list of the suppliers with a way to reach help, and one safeguard that somebody tries each year. With less than that, nobody really looks after it. When something was missed, add to that place, and nowhere else.
 - **When somebody wants a method or more process,** such as ITIL, open `cache/running/which_one_fits_how_much_process.md`. It starts from the last cases that went badly, and often ends at this ticket.
 - **When you close it,** after a year or with a new main version, ask the owner what they decided because of the page. Drop what nobody reads. Take over what is still owed, and every gap that was accepted.
-
-What changes for the other roles
-- **Architect:** decides with the owner when a promise doesn't fit the hours or a supplier. The design changes first, and then the ticket.
-- **Developer:** says at the end of each piece whether it brings a new alarm, a new kind of request, a supplier or a date. You put that on the ticket.
-- **Design engineer:** corrects "Running It" whenever a supplier or a part comes or goes. During an incident, an old map sends people to the wrong place.
 
 Watch for
 - A supplier closes its ticket, and you take that for the end. Check whether customers are served again.

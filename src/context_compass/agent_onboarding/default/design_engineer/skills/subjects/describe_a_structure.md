@@ -64,7 +64,7 @@ Not shown: tariff rules, loaded by name from settings
 How to compare it with the code
 1. Fix the revision. Every line is true for that revision only. When something is live, read from the running system which one it is. It can be another one.
 2. Start from what runs, not from the folder tree. Read what the deployment starts. Then look for apps in a browser or on a phone, which no deployment setting starts.
-3. Settle the parts and the map from code to parts. A wrong map gives confident, wrong lines, so have a developer check it.
+3. Settle the parts and the map from code to parts. A wrong map gives confident, wrong lines, so have somebody who knows the code check it, or hold it against what the deployment starts.
 4. Make each list from the code and the settings, not from memory, the old doc or the patch. The patch says what was expected. After a build, read the code that changed, and report where it differs from the patch.
 5. On an update, go through all six lists for the parts that changed. A change can add a job, a writer or a subscriber without one new import.
 6. Check the lists against each other:
@@ -95,7 +95,7 @@ Done when
 - Every line has a place in the code or the settings behind it.
 - What the lists can't show is written down.
 - The code works the way that each pattern name promises.
-- A developer has confirmed the doc.
+- Whoever knows the code has confirmed the doc, or the doc says that nobody has.
 
 Then open
 - `subjects/compare_code_with_a_design.md` to hold the lists against the design entries.

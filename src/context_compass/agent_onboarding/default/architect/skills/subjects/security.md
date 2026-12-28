@@ -11,7 +11,7 @@ Use it when
 
 Don't use it when
 - It's a local trial with made-up data, no live accounts and no outside service. Agree on the allowed data, and keep a few checks until real people or real data arrive.
-- The roles, flows and protections are familiar, and the change adds none. The usual checks, a short review and permission tests are enough.
+- The roles, flows and protections are familiar, and the change adds none. The usual checks, a short review and a check of the permissions are enough.
 - The code broke a rule that's already clear. Repair the code. The design only changes when the rule does.
 
 Ask first
@@ -57,10 +57,10 @@ Steps
 7. When one costly outcome has several routes, draw an attack tree. Closing one route leaves the others open.
 8. Rank by harm and by how plausible it is. Harm is worse when it hits many people or can't be undone. Write "unknown until the contract is checked", not a made-up number.
 9. Answer each threat. First try to remove the data or the route. That's often cheapest. Then add protection. What's left goes to the owner, with its scope, its reason and what reopens it.
-10. Decide who has to look before users get it. Usually the developer is the second reader. It takes a qualified person who didn't design it when one of these is true:
+10. Decide who has to look before users get it. Usually whoever builds it is the second reader. It takes a qualified person who didn't design it when one of these is true:
     - A law, a contract or a policy asks for an independent review. An AI agent can't stand in for that person.
     - The change touches private data, an outside company's powers or a shared protection, and the harm would be serious or hard to undo.
-    - You and the developer can't check an assumption that matters.
+    - You and whoever builds it can't check an assumption that matters.
 
     Give that person one clear question, the design, what the provider has shown, and any test results. Ask while it can still change the design. The answer covers only the version and settings they saw. If nobody can look, hold that part back.
 
@@ -95,7 +95,7 @@ A parcel service wants a link in a text message that lets people redirect a parc
 - Too general: "Spoofing. An attacker could use the link."
 - Threat: when the text is forwarded, or opened after the delivery was planned again, whoever has the link can make Dispatch send the parcel to a stranger. Nobody can get it back.
 - Promise: Dispatch changes an address only for the signed-in recipient or the dispatcher of that parcel, and only while the request names the current delivery plan. Opening the link changes nothing. Anybody who's refused can call the depot. Check: with made-up parcels, send a current request twice, an old one and a stranger's. The address changes once.
-- Assumption: the text company deletes its messages after a month. The developer checks the contract. Until then, the text doesn't name the contents.
+- Assumption: the text company deletes its messages after a month. Whoever builds it checks the contract. Until then, the text doesn't name the contents.
 - Left over: somebody else can use the recipient's unlocked phone. The owner accepts that as long as the parcels are cheap.
 
 Done when

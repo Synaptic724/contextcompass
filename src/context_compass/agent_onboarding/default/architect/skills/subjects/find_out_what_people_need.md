@@ -11,7 +11,7 @@ Use it when
 
 Don't use it when
 - A law, a contract or an agreed rule already fixes the result. Agree how to check it. Only the way to meet it can still be open.
-- Somebody already looked at these people, this task and these conditions, and the change is one narrow detail. A short requirement and one check of the real result are enough.
+- Somebody already looked at these people, this task and these conditions, and the change is one narrow detail. A short requirement and a check of the real result are enough.
 - No answer would change what gets built.
 
 Ask first
@@ -28,10 +28,10 @@ Ask first
 | Who else touches this work, or pays for it when it's late or wrong? | People who aren't in the conversation | Add them by role, with what you don't know about them |
 | Who has to manage alone, and when is it fine to ask for help? | Alone | Check it without help, on the devices and with the assistive technology (such as a screen reader) that they use |
 | | Help is fine | The helper is part of the design: when they're there, and what they may say |
-| What do they use it on? Which phones and computers, how old, and on what kind of line? | Old ones, or a weak line | Write down the oldest one that has to work, and what has to work without a line. The developer builds and tests for that |
-| Will people send files, such as photos? | Yes | Settle which kinds, how large, how much for each person, who may send and see them, how long they stay, and what happens with a harmful one. The developer needs all six (`cache/risk/files_from_strangers.md`) |
+| What do they use it on? Which phones and computers, how old, and on what kind of line? | Old ones, or a weak line | Write down the oldest one that has to work, and what has to work without a line. Whoever builds it builds and tests for that |
+| Will people send files, such as photos? | Yes | Settle which kinds, how large, how much for each person, who may send and see them, how long they stay, and what happens with a harmful one. Whoever builds it needs all six (`files_from_strangers`) |
 | Which guess would waste the most if it's wrong? | People may not understand it, trust it or act on it | Have them try a real task before the owner commits |
-| | The system may not be able to keep the promise | Have a developer try that part for real first |
+| | The system may not be able to keep the promise | Have that part tried for real first |
 
 What it costs
 - Time from the people who do the work, and from somebody who watches and takes notes. Whoever is watched or recorded agrees to it first, and knows what it's for.

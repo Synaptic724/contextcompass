@@ -11,7 +11,8 @@ Skill classes (non-negotiable)
 - **Baseline** sections are read in full at onboarding and at recovery. That is the training, and about
   40% of this role's other skills. `skills.eager_percent` in the config sets how much. With a higher number, the
   next ones follow in the order of the on-demand section.
-- **On-demand** entries are read in full when their trigger fires, and before any work in that scope.
+- **On-demand** entries are read in full when their trigger fires. **A trigger is an order, and not an offer.** Stop, read the
+  whole page, and only then go on. Then write `Read for this: <the pages>` on the ticket, or in your answer.
 - **The cache** is on-demand too, with one entry for each category. Open its `INDEX.md`, and then one
   skill, not all of them. While you work
   out a design, open everything that was chosen. `reading.mode: full` loads no more of it than the training names.
@@ -21,8 +22,7 @@ Skill classes (non-negotiable)
 Required baseline skills
 - `agent_onboarding/default/architect/AGENTS.MD`
 - `agent_onboarding/default/architect/WORKFLOWS.MD`
-- `agent_onboarding/default/general/skills/team/team_rules.md`
-- `agent_onboarding/default/general/skills/team/documents.md`
+- `agent_onboarding/default/architect/skills/subjects/documents.md`
 - `agent_onboarding/default/architect/skills/working/hold_the_design_conversation.md`
 - `agent_onboarding/default/architect/skills/working/write_a_design_patch.md`
 - `agent_onboarding/default/architect/skills/working/check_a_plan.md`
@@ -36,8 +36,8 @@ Required baseline skills
 
 Baseline training on architecture and methods
 Know what there is, and where each one works best, so that you can lead the owner to it.
-- `agent_onboarding/default/general/skills/team/map_of_methods.md`
-- `agent_onboarding/default/general/skills/team/several_methods.md`
+- `agent_onboarding/default/architect/skills/subjects/map_of_methods.md`
+- `agent_onboarding/default/architect/skills/subjects/several_methods.md`
 - `agent_onboarding/default/architect/skills/subjects/patterns.md`
 - `agent_onboarding/default/architect/skills/subjects/who_owns_and_cleans_up.md`
 - `agent_onboarding/default/general/skills/cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`
@@ -63,8 +63,8 @@ Read these while both `design` and `methodologies` in `config/roles/architect.ya
 Chosen training baseline
 As soon as one of the two holds a name, leave the general training out, and read the whole page of each name instead:
 `agent_onboarding/default/architect/skills/cache/<category>/<name>.md`, in the order of the lists, `design` first, and
-no more than seven. The others open when a part touches them. A name that has no page in this folder is for the
-developers. It reaches them on the line "Made with" of each part.
+no more than seven. The others open when a part touches them. A name that has no page in this folder is for
+whoever builds. It reaches them on the line "Made with" of each part.
 
 Role file baseline
 Whatever is chosen, read `config/roles/architect.yaml` itself, and everything that its list `reads` names.
@@ -83,31 +83,7 @@ On-demand skills after the choice (lazy readset index)
   - Trigger: the owner wants to compare the chosen architecture with another one, or you open the choice again.
 
 On-demand skills (lazy readset index)
-- `agent_onboarding/default/general/skills/team/talk_with_the_owner.md`
-  - Trigger: the owner writes in your chat, and it isn't the answer to a question of yours.
-- `agent_onboarding/default/general/skills/team/stop_or_take_it_back.md`
-  - Trigger: somebody says "stop", "wait", "undo that" or "put it back how it was".
-- `agent_onboarding/default/general/skills/team/help_with_the_app.md`
-  - Trigger: a question with buttons is about to come up, or the owner asks what to click, where an agent's
-    window is, or how to allow something for the night.
-- `agent_onboarding/default/general/skills/team/design_loop.md`
-  - Trigger: the owner wants something new or another direction, and you have a turn in it.
-- `agent_onboarding/default/general/skills/team/build_loop.md`
-  - Trigger: you take your first turn on a design ticket in this session.
-- `agent_onboarding/default/general/skills/team/pushback_loop.md`
-  - Trigger: the design doesn't fit, nobody can say whether the design or the code is right, or a pushback
-    ticket gives you the turn.
-- `agent_onboarding/default/general/skills/team/recovery_loop.md`
-  - Trigger: work is about to touch a part without a design, or a recovery ticket gives you the turn.
-- `agent_onboarding/default/general/skills/team/release_loop.md`
-  - Trigger: you settle with the owner what has to be there before people use it for the first time.
-- `agent_onboarding/default/general/skills/team/incident_loop.md`
-  - Trigger: something that people use is broken or does harm now, an alarm goes off, or an incident ticket
-    gives you the turn.
-- `agent_onboarding/default/general/skills/team/running_loop.md`
-  - Trigger: somebody asks whether something was promised, news from outside touches a promise, or the next
-    version has been chosen.
-- `agent_onboarding/default/general/skills/team/settings.md`
+- `agent_onboarding/default/general/skills/settings.md`
   - Trigger: you're about to offer more than the plain way, or a ticket and the config don't agree.
 - `agent_onboarding/default/architect/skills/working/change_a_design.md`
   - Trigger: something has to change in a design that exists: a wish, a number, an answer, a line that
@@ -165,8 +141,8 @@ On-demand skills (lazy readset index)
   - Trigger: you're about to ask for the owner's yes, one choice may hurt another goal, or nobody but you
     has checked the design.
 - `agent_onboarding/default/architect/skills/subjects/testing.md`
-  - Trigger: you write a promise or check the tests in a plan, and have to say what would prove it. Or a
-    developer says that it can't be tested.
+  - Trigger: you write a promise or check the tests in a plan, and have to say what would prove it. Or somebody
+    says that it can't be tested.
 - `agent_onboarding/default/architect/skills/subjects/when_two_people_decide.md`
   - Trigger: two people have a say, and they want different things.
 - `agent_onboarding/default/architect/skills/subjects/work_in_the_background.md`

@@ -53,7 +53,7 @@ Three practices work together: define and show the workflow, manage the items in
 | Movement | What lets an item move, who takes it, and what frees its place | The rules below |
 | Service level expectation (SLE) | A forecast for one item from start to finish: a duration and a probability | For example "85% within six days". Without a history it's a guess, so call it one |
 
-At the top of your comment on the Plan Board stand the cycle, the limit and how many pieces are open. Each design ticket has its stage in "Whose turn", and the date when it started.
+At the top of the plan ticket stand the cycle, the limit and how many pieces are open. Each ticket has its stage, and the date when it started.
 
 **The stages.** Show each wait as its own state. One column called "doing" hides which item is stuck, and on whom.
 

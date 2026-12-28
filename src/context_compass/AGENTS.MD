@@ -250,8 +250,8 @@ After any context compaction or handoff, apply the bootstrap before these recove
 - Re-read `agent_onboarding/default/general/skills/compaction_requirements.md`.
 - Re-read `special_instructions/<your role>/` too, when there is such a folder.
 - With a team on (`team.enabled: true`), re-read the `TEAM_SKILLS.MD` files too, after
-  the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4), and then
-  `config/roles/<your role>.yaml`, when there is one, with what it names.
+  the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4). Then, with a team and
+  without one, `config/roles/<your role>.yaml`, when there is one, with what it names.
 - Re-read the roster and relevant setup Notes in
   `context_compass/mailbox_board.md` through `agent_session_state.md`. In mailbox
   mode also recover addressed messages through `mailbox_protocol.md`; in
@@ -339,9 +339,10 @@ Before any tooling, edits, or execution:
   files in parent-first order, walking each file's `INHERITS_SKILLS_FROM`
   header.
   With a team on (`team.enabled: true`), read
-  `agent_onboarding/default/general/TEAM_SKILLS.MD` after them. It names what your role
-  reads for working in a team. Read `config/roles/<your role>.yaml` too, when there is one,
-  and what it names. It holds what your role specializes in.
+  `team_onboarding/default/software_development/general/TEAM_SKILLS.MD` after them.
+  It names what your role reads for working in a team.
+- Read `config/roles/<your role>.yaml`, when there is one, and what it names, with a team
+  and without one. It holds what your role specializes in.
 - Treat every path in every section a resolved `SKILLS.MD` marks as **baseline**
   as required unless an applicable project override changes that requirement.
   Sections marked `Local backend baseline` or `GitHub Codex plugin baseline`
@@ -416,7 +417,7 @@ Certification gating (default unless explicitly overridden):
 - If certification remains required and is missing, stop and request it before
   non-onboarding edits or tool use. A waiver does not waive other unmet requirements.
 - **With a team** (`team.enabled: true` in the config),
-  `agent_onboarding/default/general/skills/team/team_rules.md` says how the
+  `team_onboarding/default/software_development/general/team/team_rules.md` says how the
   roles work together.
 - **First actions after effective onboarding authorization, in order:**
   1. Write your check-in row on `mailbox_board.md` using the supplied `AGENT_NAME`.
@@ -428,7 +429,7 @@ Certification gating (default unless explicitly overridden):
   3. Route from `attention_board.md` to the active ticket and begin.
   4. If `team.enabled` in the config is `ask`, nobody has decided yet whether this
      project has a team. Ask the owner once. What to tell them first is in
-     `agent_onboarding/default/general/skills/team/settings.md`, under "Whether
+     `agent_onboarding/default/general/skills/settings.md`, under "Whether
      there is a team". Write `true` or `false` into the config.
 
 ## Communication Style and Feedback Standards

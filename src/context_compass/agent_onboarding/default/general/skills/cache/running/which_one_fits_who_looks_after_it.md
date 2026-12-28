@@ -91,7 +91,7 @@ These sound like an answer, and aren't one:
 
 ## Then open
 
-- The team stays: `team/running_loop.md`, and for the project manager `subjects/look_after_a_live_service.md`
+- The team stays: `team_onboarding/default/software_development/general/team/running_loop.md`, and for the project manager `subjects/look_after_a_live_service.md`
 - A handover, on one day or in steps: `cache/running/hand_it_over.md`
 - A smaller promise: `cache/promises/service_levels.md`. The architect's `subjects/running_it.md` has the four ways to cover the hours when nobody is there
 - Nobody needs it any more: `cache/running/switch_off.md`

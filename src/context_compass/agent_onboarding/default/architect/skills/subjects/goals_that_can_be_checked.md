@@ -37,7 +37,6 @@ How it shapes the parts
 - Put a time limit on the whole path that the user waits for. Limits for each part can all pass while the whole is too slow, because nobody measures the time between the parts.
 
 Rules
-The developer works by rules 1 to 8 in the same words.
 1. **Every goal can fail.** You can name the result that would show it isn't met.
 2. **"Never" is not a percentage.** One case breaks it, and no gain in another goal pays for it.
 3. **An average is not a promise to a person.** Use a share of good cases or a percentile.
@@ -58,7 +57,7 @@ Steps
 2. Collect goals from real events: everyday use, changes that you expect, stress, failures, and the recovery after a failure.
 3. Split them until each has one event and one promise. Then narrow down each number with the owner.
 4. Only now walk the characteristics in ISO/IEC 25010 and ask what's missing. Don't write a goal for every name.
-5. Rank twice. The owner ranks importance, and you rank risk. Risk is High when the team knows no design that clearly meets the goal, when it touches everything that writes some data, or when it depends on an outside system that nobody understands yet.
+5. Rank twice. The owner ranks importance, and you rank risk. Risk is High when nobody knows a design that clearly meets the goal, when it touches everything that writes some data, or when it depends on an outside system that nobody understands yet.
 6. Design first for goals that are High on both, important and risky, then for those with one High and one Medium. If more than five or six are High on both, let the owner rank again. In a tie, start with the goal that could overturn what you've already decided.
 7. For each of these, name the one decision that it rests on (its sensitivity point).
 8. Give each of these a check: a test on every change, an alarm on the live system, or a review when the expected change arrives. Write a missing check down as a risk, and say who closes it.
@@ -67,7 +66,7 @@ What to write in the design
 - In the HLD, each goal as a quality attribute scenario, with its six parts: source (who or what causes it), stimulus (the event), environment (the conditions), artifact (the part that responds), response, and response measure.
 - Beside it: the reason for the number, who agreed to it, which cases don't count, what a missing record means, both ranks, the check, and open questions.
 - The decision that it rests on, so that nobody removes that by accident. Also what has to stay true, such as "a release takes less than an hour". When that changes, look at the goal again.
-- Each goal also goes into the design entry of the part that has to keep it, or under "What holds everywhere" in the design docs when it covers the whole system. The developer plans against those, not against the HLD. Its six parts also stand beside the check, in `tests_components_design.md`.
+- Each goal also goes into the design entry of the part that has to keep it, or under "What holds everywhere" in the design docs when it covers the whole system. Whoever builds plans against those, not against the HLD. Its six parts also stand beside the check, in `tests_components_design.md`.
 - An expected change becomes a goal once the owner commits to it. Until then it's a note. A what-if, such as ten times as many shops, is a probe. Write down the risk that it shows.
 
 What to look for in a plan

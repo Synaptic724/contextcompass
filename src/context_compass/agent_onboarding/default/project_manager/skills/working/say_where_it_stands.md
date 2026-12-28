@@ -16,7 +16,7 @@ Steps
 5. Name every answer from outside that nobody has confirmed, also when the rest looks fine. That's how "all fine" turns bad in a day.
 6. Keep apart what you saw, what you expect and what you recommend. When a date moves, name the old one too. For what you don't know, say when you will.
 7. Give it to the owner in the chat. The second and third form go out only when the owner sends them.
-8. When they ask why it takes so long, say what the last few pieces waited for, and for how long (`subjects/keep_work_flowing.md`). Then the next thing that they can use, and its day. When it waited for them, name the open question, and leave the blame out. When it's the steps themselves, open `team/settings.md`.
+8. When they ask why it takes so long, say what the last few pieces waited for, and for how long (`subjects/keep_work_flowing.md`). Then the next thing that they can use, and its day. When it waited for them, name the open question, and leave the blame out. When it's the steps themselves, open `agent_onboarding/default/general/skills/settings.md`.
 
 The three forms
 - **For the owner:** what people can do now, what comes next, what isn't confirmed, and the decision, or "none needed".
@@ -26,7 +26,7 @@ The three forms
   > **From you, by Friday:** may we tell the third town March 19?
 - **For somebody with two minutes:** the same facts, shorter. No ticket numbers, and no names of parts.
   > Customers in two of three towns order their pickups online. The third should follow on March 19, five days late. That depends on an account with the map service.
-- **For somebody who was promised something:** what changes for them, what still holds, what they can do, and when they hear more. Leave out the team's troubles.
+- **For somebody who was promised something:** what changes for them, what still holds, what they can do, and when they hear more. Leave out the troubles behind it.
   > Online pickups in your town start on March 19, not on March 14. Pickups that you have ordered stay as they are, and you can go on ordering by phone. We'll write again on March 17.
 
 Without being asked
@@ -41,7 +41,7 @@ Write down
 
 Stop when
 - A promise would move, or somebody has to choose. The owner decides that first (`working/put_a_decision_to_the_owner.md`).
-- Something does harm now. That goes through `team/incident_loop.md`. When many people have to hear it, open `subjects/tell_people.md`.
+- Something does harm now. That goes by `subjects/when_it_breaks.md`. When many people have to hear it, open `subjects/tell_people.md`.
 
 Done when
 - The reader can say what works now, what comes next, and what is wanted from them.

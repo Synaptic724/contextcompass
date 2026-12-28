@@ -4,8 +4,8 @@ import re
 
 TEAM_STATES = ("off", "on")
 
-# These two work only in a team. Every install has them. While no team is on, they make
-# room for a role of the project's own that has the same name.
+# These two came with the team. Anybody can take them alone, too. While no team is on, they
+# make room for a role of the project's own that has the same name.
 TEAM_ROLES = ("agent_onboarding/default/architect/SKILLS.MD",
               "agent_onboarding/default/project_manager/SKILLS.MD")
 

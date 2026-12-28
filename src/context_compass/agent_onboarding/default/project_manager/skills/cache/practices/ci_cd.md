@@ -124,7 +124,7 @@ Hold these back:
 - **The same kind of failure keeps showing up late.** Plan a piece that moves this check to the earliest stage that can show it reliably. Some checks have to stay late, because they need real conditions.
 - **Finished work waits for a yes.** Bring the owner the choices: leave it as it is, add a window, or write a standing rule for a narrow class. Start with a class that changes no stored data and sends nothing.
 - **The owner wants a standing rule.** What it has to say is in `cache/practices/release.md`.
-- **A release failed.** Go to `team/incident_loop.md` first. What you plan after that is in `cache/practices/release.md`.
+- **A release failed.** Go to `team_onboarding/default/software_development/general/team/incident_loop.md` first. What you plan after that is in `cache/practices/release.md`.
 
 **Close**
 

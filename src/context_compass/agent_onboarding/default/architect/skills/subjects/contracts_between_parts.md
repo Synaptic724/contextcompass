@@ -10,7 +10,7 @@ Use it when
 - Somebody wants to change an answer that others read, or replace the part that gives it.
 
 Don't use it when
-- One team changes both sides in the same release and can quickly test the real result. A function and one test on the real path are enough. Write the contract before another team, a partner or an installed app relies on it.
+- One team changes both sides in the same release and can quickly test the real result. A function is enough. Write the contract before another team, a partner or an installed app relies on it.
 - The interface still changes every week, and every caller changes with it. Write the contract when the shape settles.
 
 Ask first
@@ -43,8 +43,6 @@ How it shapes the parts
 - A request and an event for the same work get it done twice, unless both carry the same identity.
 
 Rules
-
-The words in bold are the same in the coding version.
 1. **Say what each outcome lets the caller do next. Fields and types give the shape of an answer, not its meaning.** "Sent" is "handed over" to one reader and "arrived" to another.
 2. **Ask the caller only for what it can keep true until the call. If somebody else can change it in between, the provider checks and acts in one step, and reports the outcome.** As a precondition, "this product exists" is fine, and "it is still in stock" is not.
 3. **Keep "accepted" apart from "done". The caller can ask which of the two it has.** If the thing now exists and only its business state is open, say "created" and name the state. If the request itself still waits, say "accepted".
@@ -68,7 +66,7 @@ What to write in the design
 - **HLD:** the connection, the one you turned down, and what would change the choice.
 - **SDD, or the HLD when there is no SDD:** the contract's version, the list from step 1, the outcome table, what each outcome leaves unchanged, what must never be in an answer, the end date of an old version, agreed with the owner of each reader, and the open points with a name on each.
 - **Beside it, the terms for a repeat:** who makes the key, for whom it counts, what counts as the same request, what a repeat gets (also while the first one runs), which outcomes are kept, and for how long. Callers stop sending again well before the keys expire, because after that "not found" proves nothing. "Idempotent" alone says none of this.
-- **Design entries of both parts:** the promises that must stay true, and where the outcome table and the terms for a repeat are. Both developers build from those.
+- **Design entries of both parts:** the promises that must stay true, and where the outcome table and the terms for a repeat are. Whoever builds each side works from those.
 - **For an outside system:** the exact promises you rely on, such as what a repeat gets and how long a key counts. You can't promise more than it does. Keep its words in one thin adapter.
 
 What to look for in a plan

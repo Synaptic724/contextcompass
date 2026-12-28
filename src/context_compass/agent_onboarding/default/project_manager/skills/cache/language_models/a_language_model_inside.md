@@ -38,7 +38,7 @@ Use it when
 | 3. The path around it | It works from start to end, with a person in the model's place. A refused answer and a day without the model have their way too | The developer has shown both |
 | 4. Rounds of improving | One line for each round | It meets the bar. At the end of the budget, the owner decides |
 | 5. Running along | It answers live cases, and nobody acts on it. The same people judge it and today's way | It holds the bar there too |
-| 6. A few, then more | First the kinds of cases that it did best, with a person looking at every one. Then fewer looks | The owner says yes to each step (`team/release_loop.md`) |
+| 6. A few, then more | First the kinds of cases that it did best, with a person looking at every one. Then fewer looks | The owner says yes to each step (`team_onboarding/default/software_development/general/team/release_loop.md`) |
 
 - **Get ready.** The ticket for a round names the one thing that changes, the cases, and the last result. A new wording for the instructions is a change like any other. It gets a ticket, a second look and a run of the cases.
 - **Look.** Report it as cases, and never as a percentage of work: "41 of 50 right. The bar is 45. None of the forbidden mistakes." Read the wrong ones, not only the number.

@@ -355,10 +355,10 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
         "    return ()",
     ),
     (
-        "team: a role that needs a team can be read without one",
+        "team: an architect alone never gets what the project has chosen",
         "tools/reading_routes.py",
-        "        if team == \"off\" and row[\"path\"] in TEAM_ROLES:",
-        "        if False:",
+        "    file = role_file(root, order)\n",
+        "    file = role_file(root, order) if team == \"on\" else None\n",
     ),
     (
         "team: a role name that is taken no longer stops the upgrade",

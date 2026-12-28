@@ -9,7 +9,7 @@ Use it when
 Steps
 1. What can people do now that they couldn't do a week ago? When it's nothing, look at how the pieces are cut (`subjects/cut_and_order_the_work.md`).
 2. Which piece came back, or waited longest? Follow that one from its first day. What would have shown it sooner?
-3. Change one thing, in one file: a form, a rule, a check, or the way a piece gets ready. It's a file of the project. A change to a file that came with Context Compass is gone with the next version, so that becomes a proposal to the owner. Name the next piece that will show whether it helped. When nothing went wrong, change nothing.
+3. Change one thing, in one file: a form, a rule, a check, or the way a piece gets ready. It's a file of the project. A file that came with Context Compass is the owner's, and an upgrade that changes it too replaces your edit (`agent_onboarding/default/general/skills/package_upgrade.md`). So that change becomes a proposal to the owner. Name the next piece that will show whether it helped. When nothing went wrong, change nothing.
 4. Hold today's forecast against each promise (`subjects/forecasts_and_promises.md`).
 5. What does next week need from the owner, and do they have those hours?
 6. Which look, report or agent changed nothing? It could go.

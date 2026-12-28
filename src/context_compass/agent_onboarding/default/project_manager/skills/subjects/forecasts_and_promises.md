@@ -39,20 +39,20 @@ The rules that make it what it is
 10. **A warning isn't a change, and neither is your proposal.** The plan stands until the right person approves another one. Being able to write a proposal doesn't give you the right to decide it.
 
 What could go wrong
-- List only the few things that somebody can act on. Start from the risks in the HLD, and keep the list on the plan ticket.
+- List only the few things that somebody can act on. Start from the risks that are known already, such as in the design, and keep the list on the plan ticket.
 - Write three things for each: what is true now, what could happen because of it, and what that does to the promise. Nobody can do anything with "the supplier is a risk". This helps: "Our test account needs the supplier's approval. If that comes after the 18th, we miss the release."
 - Add who watches it, the sign that it's coming, and the answer that is ready. Whatever makes it less likely is work, so put it in a piece. A line without work or an answer behind it changes nothing.
 - When nobody knows how likely it is, write "unknown", and plan a piece that finds out. Something unlikely still needs an answer when nobody could accept the damage.
 - Look for one cause behind several lines. One supplier who fails can set off three of them on the same day, and all three answers may need the same agent.
 - When the sign shows, start the answer, and bring the forecast up to date. What can still happen after that stays on the list.
 
-How to run it with this team
+How to run it
 - **Plan.** Write down the promise, the target, the limits and who decides beyond them. An agent that takes over needs all four. Count days for what waits on people and suppliers. Count pieces and tokens for what agents do, because they only work while a session is open.
-- **Look.** Compare at every look, and at once when something important happens. Count accepted pieces, not drafts, because drafts can arrive faster than anybody checks them. Spare days that are gone after the first piece are a warning. After the last check they aren't.
+- **Look.** Compare at every look, and at once when something important happens. Ask whoever does a piece to tell you on the day that the expectation changes, not at the hand-over. Count accepted pieces, not drafts, because drafts can arrive faster than anybody checks them. Spare days that are gone after the first piece are a warning. After the last check they aren't.
 - **Replan.**
   1. Ask about the missing result. Perhaps it exists, and the receiver doesn't know.
   2. Walk backward from the promised result. What has to be there? Include outside people, test systems and each check.
-  3. Add up the longest chain from today. Count the days that pass, not the work. A supplier's ten-minute answer can take a week to arrive. How long stores, payment companies and others take is in `cache/running/what_takes_weeks.md`. If two chains need the same role at the same time, they run one after the other.
+  3. Add up the longest chain from today. Count the days that pass, not the work. A supplier's ten-minute answer can take a week to arrive. How long stores, payment companies and others take is in `cache/running/what_takes_weeks.md`. If two chains need the same person at the same time, they run one after the other.
   4. Put the end on the calendar: the next release, or the next day on which the checker or the supplier is there.
   5. Compare with the limits. Inside: adjust, and tell those who wait. Outside: go to the owner now.
   6. Look for what really helps. Overlap steps and accept some rework, add help to the slow step, or deliver a smaller part first. More agents can't speed up an outside answer or a single approval.
@@ -69,14 +69,10 @@ How to run it with this team
 - **After the decision.** Write down who decided, when and why. The approved plan is the new reference. Keep the old plan and the difference, because you need them when you close.
 - **Somebody wants something new.** Treat it the same way. Write down what would be different, what it touches and what it costs. The owner says now, later or no. Keep the noes too, with the reason and what would reopen them.
 
-What changes for the other roles
-- Developer: tells you on the day that the expectation changes, not at the handover.
-- Architect: says what an option does to the design, before the owner chooses it.
-
 Watch for
 - The old date has disappeared from the plan.
 - Most tickets are closed, and the one result that everything waits for hasn't moved.
-- The same spare day, promised to the developer, the checker and the supplier.
+- The same spare day, promised to the builder, the checker and the supplier.
 - Safe times added up. A time that 85 of 100 similar pieces met is a fair forecast for one piece. The sum of several such times isn't.
 - What a supplier owes, overwritten with what you now expect from them.
 - Bad news without a question that the owner can answer.

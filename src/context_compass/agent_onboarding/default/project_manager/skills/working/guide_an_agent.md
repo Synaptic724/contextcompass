@@ -10,7 +10,7 @@ Use it when
 
 Steps
 1. Look first at what it was given: the ticket, its access, and the place where the rule stands. When two agents make the same mistake, it's yours.
-2. **It did more than its ticket.** The extra leaves the commit, unless the piece can't keep its own promise without it. It gets a ticket of its own, or it goes. When it did harm, "An agent did harm" in `team/moving_loop.md` comes first.
+2. **It did more than its ticket.** The extra leaves the commit, unless the piece can't keep its own promise without it. It gets a ticket of its own, or it goes. When it did harm, such as deleting something that its ticket didn't name, first save what is left, and tell the owner. Then ask what let it happen, such as access that it didn't need.
 3. **It keeps asking.** Sort its last five questions:
    - The answer stands somewhere: send the place, and not the answer.
    - The ticket didn't have it: put it there.
