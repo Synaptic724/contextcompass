@@ -6,12 +6,12 @@ The software development team, with `synaptic_python_developer` as its developer
 
 ## Who is in it
 
-| Role | How many | Usually takes | Who can step in |
+| Role | How many | Usually takes | When it's missing, until there is another one |
 | --- | --- | --- | --- |
-| `project_manager` | 1 | The order of the work, and getting the right people together | The lead developer, or the architect |
-| `architect` | 1 | The design docs: what the system should be. Looks at code only when a design needs it | The design engineer, for a change to something that exists |
-| `design_engineer` | 1 | The context docs: what the system is today, and the patches for what changes | A `synaptic_python_developer` |
-| `synaptic_python_developer` | 1 or more | Code and tests | Another developer. The design engineer can help with reading code |
+| `project_manager` | 1 | The order of the work, handing it out, and the owner's decisions | The lead developer keeps the order and hands out the work |
+| `architect` | 1 | What the system should be: new things, the design docs, and whether a plan fits | The `design_engineer` works out changes to something that exists. New things wait |
+| `design_engineer` | 1 | What the system is today: the documents about the code, and the patches for what changes | Nobody. What is out of date is listed on the tickets, and the owner knows |
+| `synaptic_python_developer` | 1 or more. With several, one leads | Code and tests | Another developer, or a role that is built on `engineer`. Nobody else writes the product's code |
 
 Useful in addition: `synaptic_finishing_developer`, `qa_engineer`, `security_engineer`, `platform_engineer`.
 
@@ -78,19 +78,30 @@ When other people will read or use the code.
 | 1 | `synaptic_finishing_developer`, or a `synaptic_python_developer` | Works on docstrings, comments and tests. Follow your role's finishing guidelines | What became clearer, and what the code really promises |
 | 2 | `design_engineer` | Corrects the context docs where that shows a mistake | Docs that are true |
 
+When it does harm now, open `PLAYBOOKS.MD` first: "Something is broken now".
+
 ## Playbook: the design doesn't fit
 
 | | Who | What they do | Passes on |
 | --- | --- | --- | --- |
-| 1 | Whoever sees it | Shows it: a failing test, or the code | What the design says, and what is really there |
+| 1 | Whoever sees it | Shows it: a failing test, the code, or a measurement. Offers ways out, and leaving it as it is stands among them | What the design says, and what is really there |
 | 2 | `architect` | Looks for the reason behind the design, and answers | Why it stays, or what changes |
-| 3 | The owner | Decides when a promise changes, or when the two don't agree | The decision |
-| 4 | `design_engineer` | Changes the patch to match | The patch, up to date |
+| 3 | `synaptic_python_developer`, with the `architect` | When they still disagree: tries out one example that would settle it for both | What the try showed |
+| 4 | The owner | Decides when a promise changes, or when the two still don't agree | The decision |
+| 5 | `architect`, then `design_engineer` | Change the design, and the docs patch that rests on it | The held work goes on |
 
-## Playbook: release it
+**Only what rests on it waits.** The rest of the piece goes on.
 
-| | Who | What they do | Passes on |
-| --- | --- | --- | --- |
-| 1 | `project_manager` | Asks the owner about this version | The owner's yes |
-| 2 | `platform_engineer`, or an `synaptic_python_developer` | Releases it. Follow the project's release guidelines, or your role's | The version is out |
-| 3 | Somebody who didn't release it | Tries what a user does | It works, or go back |
+## When it doesn't go straight through
+
+| What happens | Who does what |
+| --- | --- |
+| The design doesn't say something | When the answer changes what somebody was promised or what they see, the `architect` asks the owner. Everything else it decides itself, with the reason |
+| The piece turns out too big | Whoever builds it says where it could be cut. The lead cuts it so that each part gives a result |
+| Something else turns up that should be done | It goes along only when this piece can't work without it. Otherwise the `project_manager` gets it, as a piece of its own |
+| Another file, or another place that writes the same data, turns up | Add it to the plan, and tell the `architect`. When that changes the answer, the plan gets checked again |
+| The code has left the design | When the design is right, it's a defect, and gets repaired. When nobody can say, it's "the design doesn't fit" |
+| The updated docs aren't true | Whoever built it points to the line of code, and the `design_engineer` corrects them |
+
+**For everything else there is `PLAYBOOKS.MD`,** in `team_onboarding/default/software_development/`: a release, something that is broken
+now, old code without a design, and looking after what people use. Open it when one of these begins, before anybody acts.

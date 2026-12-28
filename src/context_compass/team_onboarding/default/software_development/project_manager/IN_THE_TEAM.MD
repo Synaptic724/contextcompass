@@ -52,6 +52,24 @@ What that looks like:
 | **It's handed over** | Ask whether the role's guidelines are met, and see the result of the run | The role that built it |
 | **It's done** | Tell the owner what they can do now, and what is still open | Yours |
 
+## What the team adds to your steps
+
+- **Something comes in:** harm goes first. What's new, or changes a promise, goes to the `architect`. What was promised already and
+  doesn't work goes to an `engineer`. What the docs say wrong goes to the `design_engineer`.
+- **A piece is next:** is what it changes agreed, is somebody free to do it, does it clash with an open piece, and does everybody who has
+  to check it have room? With several engineers, hand the goal to the lead, and not each piece.
+- **Somebody is missing:** ask the owner whether you may bring in an agent with that role, and say what waits for it. In a new project, the
+  `architect` comes first, an `engineer` with the first question that only trying can answer, and the `design_engineer` before the first code
+  that stays.
+- **A report comes in:** a claim about the design goes to the `architect`, and a claim about the code to another `engineer`. What a user sees, you
+  try yourself.
+- **The owner has to decide:** you ask about order, dates, money and people. The `architect` asks about the design, in its own chat.
+- **The plan changes:** tell whoever is on it right now first. A dropped piece leaves no wrong design and no wrong patch behind.
+- **The boards:** your comment on the Plan Board holds the order for everybody. Write it from the tickets, and with the time of your last look.
+- **A plan is finished:** everything that was promised can be used, nothing waits in `patches/active/` without a piece, and somebody looks
+  after it from now on.
+- **A new version of Context Compass:** put it in when nobody is in the middle of a piece, and tell each agent which of its pages have changed.
+
 ## Questions that always help
 
 - "What do you need from me, so that you can do it properly?"

@@ -7,7 +7,7 @@ from the files themselves, which is the only reason it can be trusted.
 | --- | --- |
 | manifest_version | 1.0.0 |
 | package_version | 3.4.2 |
-| files | 1290 |
+| files | 1292 |
 
 ## Lane policy
 
@@ -31,7 +31,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 
 | class | files | cleanup | update |
 | --- | --- | --- | --- |
-| PACKAGE | 1182 | restore | replace |
+| PACKAGE | 1184 | restore | replace |
 | RESET | 26 | keep listed, remove unlisted | leave alone |
 | INSTANCE | 77 | never touched | never touched |
 | LIVE | 4 | reset managed block | swap managed block |
@@ -1203,7 +1203,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `system_docs/patches/active/_template_patch_id/code_description_patch_TEMPLATE_COMPONENT.md` | RESET | `262130e44568da2ce6720095b9ab9956ab9787d81a5e2daa73ba3300e3c04d13` |
 | `system_docs/patches/active/_template_patch_id/component_patch_TEMPLATE_COMPONENT.md` | RESET | `fedc2095f94e5be8f11bed1fae34faee05730d78c435819e907970356ecebd1c` |
 | `system_docs/system_docs_read_first.md` | RESET | `c41ae56a2f0fe286ce7adf6b1ff8fc754d8ed75caeff77a1bc0011c686d7bd5e` |
-| `team_onboarding/default/general/TEAM.MD` | PACKAGE | `bac9f0ff32e722419ed2a0759aa0f4b0d0bc23593b70f6ed9e24e06aa843ee63` |
+| `team_onboarding/default/general/TEAM.MD` | PACKAGE | `c089005d3325b24778a15e1353f60e03003fd385c208e20ce8a41e36ff012525` |
 | `team_onboarding/default/software_development/architect/IN_THE_TEAM.MD` | PACKAGE | `f97be9d602e8c1f6cb7bcbe2eedb727ec2347695a0679d569a64f63803b19a7b` |
 | `team_onboarding/default/software_development/architect/subjects/several_methods.md` | PACKAGE | `4963208c99b871fa914c9fcb6573543093c24d04c094f316723cb57ef4f574f9` |
 | `team_onboarding/default/software_development/architect/TEAM_SKILLS.MD` | PACKAGE | `ad79eb2b8b87f7dbdf1100f0548ff3107071f694cbf7f89b95ef01d353d37291` |
@@ -1211,6 +1211,7 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `team_onboarding/default/software_development/architect/working/work_in_a_design_patch.md` | PACKAGE | `f0cd524aed5279e13b042af4dd2b041b16c738542097a997c3c6d4961602e9df` |
 | `team_onboarding/default/software_development/design_engineer/IN_THE_TEAM.MD` | PACKAGE | `9e998452d44b2692e1920bb0e3782331772bfd973b6a9ae5757c1a7115305dab` |
 | `team_onboarding/default/software_development/design_engineer/TEAM_SKILLS.MD` | PACKAGE | `6aa96ea07a8857b17d914ab6460a14721bb0a544401a2492786523e0a437399b` |
+| `team_onboarding/default/software_development/engineer/IN_THE_TEAM.MD` | PACKAGE | `57ac27190492dd1f0ed139267423ae98ee0813fed20f01aa030a6bb651a95606` |
 | `team_onboarding/default/software_development/engineer/team_developer.md` | PACKAGE | `46f19853760dacd3fb0688c89a575cee7acb11305d968f5c3ed280fb28b30ea8` |
 | `team_onboarding/default/software_development/engineer/TEAM_SKILLS.MD` | PACKAGE | `cddcf6936fbb33fc2d9367365c902d08cd4086e677f4fa218f2ee5045b6a77aa` |
 | `team_onboarding/default/software_development/engineer/working/hand_over_a_change.md` | PACKAGE | `b7d14827308ce0eab9b4d1dd88dc5abcd7bc504c9e09131f5156fac24ce11a33` |
@@ -1233,7 +1234,8 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `team_onboarding/default/software_development/general/team/team_rules.md` | PACKAGE | `8b8eff2b01c312653a8e67361dc0ab10ea7afaa28bbeb63da00c7b9398bd5b08` |
 | `team_onboarding/default/software_development/general/team/tickets_and_boards.md` | PACKAGE | `d612a6bbb2eb371162c03a1298a0f770a888a0b9ed6a9ebd5046565315b8696d` |
 | `team_onboarding/default/software_development/general/TEAM_SKILLS.MD` | PACKAGE | `55aeccb77d178aedfada07fd9076d2751eb30997e02a2a3e120e476d9eee4e5c` |
-| `team_onboarding/default/software_development/project_manager/IN_THE_TEAM.MD` | PACKAGE | `04afa07bc3a55c78bf5600b73438404e7f14f16aac26a7eada8d7c0fc406c47f` |
+| `team_onboarding/default/software_development/PLAYBOOKS.MD` | PACKAGE | `5dc45cc5180534a4b9e1f5ca089be6d30adf87ac6c3dcccf0eeaf13921317e1f` |
+| `team_onboarding/default/software_development/project_manager/IN_THE_TEAM.MD` | PACKAGE | `a8784c5b4fb37b9a8b6f799e6157d9d9d631890cf1c11f5f6ab2543861408156` |
 | `team_onboarding/default/software_development/project_manager/subjects/choose_among_wishes.md` | PACKAGE | `d428102c8bd1db2494296d48ea69e50bc355006d92f00a240e1d6c55f17a31eb` |
 | `team_onboarding/default/software_development/project_manager/subjects/choose_how_to_run_the_work.md` | PACKAGE | `ae80fcedc69d5631bda31a57769a8be6d5da04185752de0a23000f6fc75c7dae` |
 | `team_onboarding/default/software_development/project_manager/subjects/cut_and_order_the_work.md` | PACKAGE | `75a295f4b60f80bb30decce0ba4af7d3acd985251a2f273e1986d33a4b2490ec` |
@@ -1262,9 +1264,9 @@ Everything outside them is STRICT: an upgrade sweeps what is not listed here.
 | `team_onboarding/default/software_development/project_manager/working/take_over_a_project.md` | PACKAGE | `6e56556ccdc4326a84efa5fe39c5e9f0eb0cd238ebf5184657fc185009896443` |
 | `team_onboarding/default/software_development/project_manager/working/turn_a_design_into_tickets.md` | PACKAGE | `3be4fb7ee14a8cde7e3a840761fd02a40dc600874c6ae0cb78be5d0764cccd01` |
 | `team_onboarding/default/software_development/project_manager/working/update_context_compass.md` | PACKAGE | `42a7aea8906ee2ad9239e08142ffbd8ef292d60f1906b205dfc154041c139119` |
-| `team_onboarding/default/software_development/TEAM.MD` | PACKAGE | `d7bcf41ee13faad687b273d15445ffe071b3f2019446aa842288ac6d43ceb088` |
+| `team_onboarding/default/software_development/TEAM.MD` | PACKAGE | `2fd39870430e3ae6646f88718fb95de9439fe4f124ca644d825fe4febc53b2d5` |
 | `team_onboarding/user_defined/README.md` | INSTANCE | `214b4f5bc0ef7ef9c38e40814eb5f0853f212821470c894ca3fbbba90aaa9250` |
-| `team_onboarding/user_defined/synaptic_software_development/TEAM.MD` | INSTANCE | `49e4c2653126809a00146c7e3adf92b36973f29c7198b5cbbda551774b8b8b36` |
+| `team_onboarding/user_defined/synaptic_software_development/TEAM.MD` | INSTANCE | `d4436d1c8e02b7562d8fcff126cc4a81a35fddd2bdce02ac8671e34ad6ba53d1` |
 | `templates/architecture_design_patch_template.md` | PACKAGE | `19a3dcadaa6673d16fd26a26db37ac351bc91e1f75429ea835cab9203c565989` |
 | `templates/boards/attention-board.md` | PACKAGE | `11b350fc88a298cc46a8a23ac6693644b5ae6c40b6e7657c6917dfbe609bebd6` |
 | `templates/boards/plan-board.md` | PACKAGE | `af23ebb31b693c8e3b381de42f46703f997fd483caa736658f4b571c4200e475` |
