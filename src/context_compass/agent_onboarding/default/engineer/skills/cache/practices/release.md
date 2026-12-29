@@ -79,7 +79,6 @@ Ask this for each field that the new version writes, and for the waiting jobs to
 - Why: each of them can be true without the next one.
 - Do: list the versions and settings that are really running, in the workers and scheduled jobs too. Then follow a real request to its end: the process that did the last step, and what the recipient got.
 - A settings change can start code that was installed weeks ago. Roll it out and watch it as you would a package.
-- The release loop says installed, open and proven. Open is switched on. Proven is used and working.
 - What breaks: the installer reports success, and an old worker goes on sending the wrong messages.
 
 | Fact | What shows it | What doesn't |

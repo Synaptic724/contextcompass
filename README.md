@@ -334,9 +334,9 @@ Not every handoff should be broadcast. `mailbox_board.md` carries point-to-point
 messages between named agents — handoff, notice, question, ack — so directed
 communication does not turn the routing board into noise.
 
-If your agents have Codex MCP messaging tools, you can use those for handoffs
-instead, and a team made only of Claude agents can use Claude Code's built-in
-agent messaging. The switch changes how messages travel, not where your work is kept.
+When your agents have to reach each other while they work, choose a communication
+layer of your own instead: a message bus such as NATS, the messaging of an app for
+agents, or anything else. The switch changes how messages travel, not where your work is kept.
 Registration, counters, tickets and the boards keep their existing jobs.
 
 ## Roles
@@ -364,22 +364,25 @@ where an upgrade keeps it, and create the `SKILLS.MD` it points to.
 | `qa_engineer` | `engineer` | test strategy, quality gates, release signoff |
 | `security_engineer` | `engineer` | threat modeling, security review, hardening |
 
-### A team of four roles
+### Working as a team
 
-Several Claude Code agents can work on one project as a team. It is off until you say
-yes: set `team.enabled: true` in the config, or let the first agent ask you. It asks
-once, and tells you what a team gives you and what it costs.
+Each of these roles works alone with you. Several agents can also work together as a team. It is off
+until you say yes: set `team.enabled: true` in the config, or let the first agent ask you.
 
-| role | extends | what it does in a team |
+| role | extends | what it brings into a software team |
 | --- | --- | --- |
-| `architect` | `general` | works the design out with you, recommends an architecture and methods with their trade-offs, has you sign it off, and checks each plan against it |
-| `design_engineer` | `general` | keeps the documents about the code true; the architect designs |
-| `engineer`, or your own role built on it | `general` | plans, builds, tests, and hands over |
-| `project_manager` | `general` | lines up the work and the agents, and notices when something stops |
+| `project_manager` | `general` | keeps the tickets and the boards, goes to the others, and notices when something stops |
+| `architect` | `general` | works the design out with you, and recommends an architecture and methods with their trade-offs |
+| `design_engineer` | `general` | keeps the documents about the code true, and notices when the code goes another way than was agreed |
+| `engineer`, or your own role built on it | `general` | plans, builds, tests, and works out the code standards with you. With several, one is the captain, who helps the others |
 
-A team needs `github_issues` and `claude_internal_communication`, at least four agents
-that run at the same time, and more tokens. What it adds to the roles is part of every
-install, and nobody reads it while the team is off. Each of these roles also works alone with you.
+**A team gives no role new skills, and changes none of its rules.** `team_onboarding/` only describes how
+they can work together: who is who, a page for each two of them, and playbooks for a new project, a
+feature, maintenance, defects, releases, or the moment in which something breaks. What you like goes
+into the config and into `special_instructions/`, and every agent reads it. You can put a team of your
+own into `team_onboarding/user_defined/`, and name it in `team.kind`.
+
+A team needs `github_issues`, a communication layer of yours (`custom`), and more tokens.
 
 **Generalize, probe, then specialize.** At first, the architect reads broadly about architecture
 and methods, and leads you in a short interview to the ones that fit: two or three by name,
@@ -517,12 +520,12 @@ alone. Notable keys:
 | --- | --- |
 | `system_of_record.enforce` | when `true`, agents may not use harness task lists, plans or session memory to track work. This package is the only tracking surface. |
 | `work_tracking.backend` | `local` reads ticket folders; `github_codex_plugin` uses the connected GitHub plugin's Issues; `github_issues` keeps tickets and every board in GitHub Issues |
-| `agent_communication.backend` | `mailbox` sends file messages; `codex_mcp` uses available chat tools; `claude_internal_communication` uses Claude Code's built-in agent messaging (Claude agents only); both chat transports keep board/session state local |
+| `agent_communication.backend` | `custom` is a communication layer of your own, such as NATS or the messaging of an app for agents, and requires a page in `special_instructions/`; `mailbox` sends file messages. Board and session state stays in Context Compass in both |
 | `workflow.ticket_microcycle.*` | strict or relaxed loop, note score floor, expansion gate |
 | `workflow.note_behavior.*` | append-only notes, required evidence ranges, per-ticket focus |
 | `artifacts.*` | store root, disposition defaults, ticket-link requirements |
 | `reading.read_loc_max` | chunk size for manual reads of large documents |
-| `team.enabled` | `ask` until you decide; `true` works as [a team of four roles](#a-team-of-four-roles) |
+| `team.enabled` | `ask` until you decide; `true` works as [a team](#working-as-a-team) |
 | `design.architect_reads_code` | `true` lets the architect read code to write a design; with `false`, it asks whoever builds |
 | `owner_sign_off.code_changes` | `true` lets a ticket that changes code close only after you have read that code; `false` by default |
 | `design.*`, `dev_cycle` | for an architect and a project manager: how much design comes before code, and which methods, architectures and cycles agents may offer |
@@ -594,36 +597,28 @@ The YAML choices, plugin capabilities, and existing-config migration are in
 Existing file tickets are not published or migrated just because you enable the
 mode; review their content and destination first.
 
-### Optional MCP Messaging
+### How your agents message each other
 
-For agents with Codex MCP chat tools, choose:
-
-```yaml
-agent_communication:
-  backend: codex_mcp
-```
-
-`mailbox` remains the default, including older installs without this setting.
-Either choice works with local tickets or GitHub Issues. MCP agents read the
-MCP messaging skill instead of mailbox messaging instructions and use the chat
-tools for authorized handoffs and replies. The setting does not install an MCP
-server or grant permission to contact agents.
-
-For a team made only of Claude agents, choose:
+Choose the communication layer that you have. It can be anything: a message bus such as NATS, the
+messaging of an app for agents, a chat, or a tool of your own.
 
 ```yaml
 agent_communication:
-  backend: claude_internal_communication
+  backend: custom
 ```
 
-Agents then message each other through Claude Code's built-in agent messaging
-(`ListAgents` and `SendMessage`), which needs Claude Code 2.1.224 or later
-(2.1.234 or later on native Windows). Sessions on other machines or in the cloud
-also need Remote Control. A team that includes Codex or another harness should
-keep `mailbox`.
+`custom` requires special instructions: a page in `special_instructions/` that says how a message is
+sent and read, what each agent is called there, and how an agent finds out that one has come.
+`examples/communication/` has pages for Claude Code and for Codex that are nearly ready, and a form
+for any other layer. Selecting `custom` installs nothing, and doesn't give an agent permission to
+contact others.
+
+`mailbox` remains the default, including older installs without this setting. It keeps messages in
+files, works without any setup, and wakes nobody up. Installs that still say
+`claude_internal_communication` or `codex_mcp` go on working.
 
 The existing mailbox board still holds registration and setup outcomes.
-Agents on either chat transport read just those state sections, not stored
+With `custom`, agents read just those state sections, not stored
 messages or message alerts. Existing messages and all other boards stay intact.
 
 ## Upgrading An Existing Install

@@ -13,7 +13,8 @@ Steps
 3. **Match what you heard** with the table "What you found" in `subjects/choose_how_to_run_the_work.md`, and take the two ways that come closest. The plain list always stands beside them.
 4. **Show both,** with what each one asks of the owner in a normal week, what it gives, and when it stops fitting. Recommend one. They can pick several that go together, such as a cycle and a way to release.
 5. **Write it down with their yes.** The reason, and what would change it, go on the plan ticket. The names go into `way_of_working`, such as `[agile/kanban, practices/trunk_based]`. "The plain list" is `[plain]`.
-6. **Read the whole page of each name,** and tell whoever does the work what changes for them.
+6. **Settle the two entries beside it,** `piece_size` and `report`, when they're empty: how big a piece should be, and what they want to see regularly.
+7. **Read the whole page of each name,** and tell whoever does the work what changes for them.
 
 The questions
 

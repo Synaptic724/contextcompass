@@ -10,6 +10,7 @@ labels: ["cc-design-change"]
 **Whose turn:** Architect, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## Part of the design
 
@@ -43,3 +44,11 @@ labels: ["cc-design-change"]
 - [ ] The design engineer has said whether the code does it already, and corrected any open docs patch: <link, or nothing>
 - [ ] What the code does already is worked into the design docs. The rest waits in the patch for its piece
 - [ ] The project manager knows, and the affected tickets say so
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

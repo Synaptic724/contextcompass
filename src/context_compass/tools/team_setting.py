@@ -10,6 +10,10 @@ TEAM_ROLES = ("agent_onboarding/default/architect/SKILLS.MD",
               "agent_onboarding/default/project_manager/SKILLS.MD")
 
 
+# The team that counts when `team.enabled` is true and `team.kind` names none.
+DEFAULT_KIND = "software_development"
+
+
 class TeamSettingError(ValueError):
     """The team setting cannot be read without guessing."""
 
@@ -40,3 +44,18 @@ def team_from_yaml(text: str) -> str:
     if value not in ("true", "false", "ask"):
         raise TeamSettingError(f"team.enabled is {value!r}: set it to true, false or ask")
     return "on" if value == "true" else "off"
+
+
+def kind_from_yaml(text: str) -> str:
+    """Return the name of the team in `team.kind`: a folder in `team_onboarding/user_defined/` or `default/`.
+
+    A config from before 4.0 has no such line, so a missing one means the software team.
+    """
+    block = re.search(r"(?m)^team:[^\n]*\n((?:[ \t]+[^\n]*\n|[ \t]*(?:#[^\n]*)?\n)*)", text.lstrip("\ufeff").rstrip() + "\n")
+    found = re.findall(r"(?m)^\s+kind:[ \t]*([^\n#]*)", block[1]) if block else []
+    if len(found) > 1:
+        raise TeamSettingError("team.kind is set more than once")
+    name = found[0].strip().strip("'\"") if found else ""
+    if name and not re.fullmatch(r"[a-z0-9_]+", name):
+        raise TeamSettingError(f"team.kind is {name!r}: write the name of a folder in team_onboarding/")
+    return name or DEFAULT_KIND

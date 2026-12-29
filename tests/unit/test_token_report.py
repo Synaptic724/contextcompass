@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from conftest import PKG_ROOT, TEAM_HOME, write
+import reading_routes
 from reading_routes import (COMMUNICATIONS, ENTRY, GENERAL, TICKETS, RouteError, chain, configured_backends,
                             configured_reading_mode, heading, manifest, registry)
 from token_report import Inventory, build_report, markdown, write_report
@@ -46,7 +47,7 @@ GitHub Codex plugin baseline
 Mailbox communication baseline
 - `mailbox.md`
 
-Codex MCP communication baseline
+Custom communication baseline
 - `mcp.md`
 
 On-demand topic skills
@@ -74,7 +75,7 @@ My baseline contracts
     for name in ("shared", "local", "github", "mailbox", "mcp", "optional", "custom"):
         write(root / f"{name}.md", f"{name} policy.\n")
     write(root / (GENERAL + "skills/mailbox_protocol.md"), "Mailbox transport.\n")
-    write(root / (GENERAL + "skills/codex_mcp.md"), "MCP transport.\n")
+    write(root / (GENERAL + "skills/custom_communication.md"), "A layer of our own.\n")
     write(root / (GENERAL + "skills/compaction_requirements.md"), "Recovery policy.\n")
     write(root / "system_docs/component.md", "Component reference.\n")
     write(root / "special_instructions/nested/custom.md", "Project-specific instruction.\n")
@@ -102,19 +103,19 @@ def test_all_route_choices_and_inheritance_deduplication(report_root):
     assert {p["state"] for p in route["optional_paths"]} == {"on_demand", "self_directed"}
 
 
-@pytest.mark.parametrize("ticket,transport", [("local", "mailbox"), ("local", "codex_mcp"),
-                                             ("github_codex_plugin", "mailbox"), ("github_codex_plugin", "codex_mcp")])
+@pytest.mark.parametrize("ticket,transport", [("local", "mailbox"), ("local", "custom"),
+                                             ("github_codex_plugin", "mailbox"), ("github_codex_plugin", "custom")])
 def test_inactive_backend_documents_are_not_charged(report_root, ticket, transport):
     route = selected(build_report(report_root, fake_count, role="engineer", ticket=ticket, communication=transport))
     paths = {p["path"] for p in route["paths"]}
     assert ("local.md" in paths) == (ticket == "local")
     assert ("github.md" in paths) == (ticket == "github_codex_plugin")
     assert ("mailbox.md" in paths) == (transport == "mailbox")
-    assert ("mcp.md" in paths) == (transport == "codex_mcp")
+    assert ("mcp.md" in paths) == (transport == "custom")
 
 
 def test_partial_mailbox_and_mcp_alert_scope_are_visible(report_root):
-    report = build_report(report_root, fake_count, role="engineer", communication="codex_mcp")
+    report = build_report(report_root, fake_count, role="engineer", communication="custom")
     route = selected(report)
     mailbox = next(p for p in route["paths"] if p["path"] == "mailbox_board.md")
     assert mailbox["known_tokens"] < mailbox["full_file_tokens"]
@@ -187,13 +188,13 @@ def test_registry_cycles_parent_mismatches_and_unknown_sections(report_root):
         manifest(report_root, "roles/general/SKILLS.MD")
 
 
-@pytest.mark.parametrize("value", ["'codex_mcp'", '"codex_mcp"', "codex_mcp # selected"])
+@pytest.mark.parametrize("value", ["'custom'", '"custom"', "custom # selected"])
 def test_quoted_communication_selector(report_root, value):
     write(report_root / "config/context_compass_config.yaml", f"agent_communication:\n  backend: {value}\n")
-    assert configured_backends(report_root) == ("local", "codex_mcp")
+    assert configured_backends(report_root) == ("local", "custom")
 
 
-@pytest.mark.parametrize("block", ["  backend: invalid", "  backend: mailbox\n  backend: codex_mcp",
+@pytest.mark.parametrize("block", ["  backend: invalid", "  backend: mailbox\n  backend: custom",
                                     "  <<: *other", "  backend: *other"])
 def test_ambiguous_selectors_are_rejected(report_root, block):
     write(report_root / "config/context_compass_config.yaml", "agent_communication:\n" + block + "\n")
@@ -324,7 +325,9 @@ def test_explicit_startup_read_paths_remain_covered_by_entry_model():
         if path.startswith("context_compass/"):
             path = path[len("context_compass/"):]
         if (PKG_ROOT / path).is_file():
-            assert path in ENTRY, path
+            # The files in config/roles/ aren't the same for every role, so the routes add them.
+            by_role = {found for found, _ in reading_routes.shared_role_files(PKG_ROOT, ["general"])}
+            assert path in ENTRY or path in by_role, path
 
 
 @pytest.mark.parametrize("condition", ["if a feature is enabled", "when a workflow runs", "unless disabled"])

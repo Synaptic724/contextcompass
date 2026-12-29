@@ -16,7 +16,7 @@ Steps
 4. **Probe before you settle.** Walk two real cases through each set: the last ordinary one, and the last one that went wrong. When a doubt could turn the choice around, ask the owner for a try-out.
 5. **Show one sheet:** what they have today, the set that you'd take, one other, and the plain one. For each: what it gives here, what it costs, what it rules out, and which names go well together. Then your recommendation, and what would change it. The owner can pick several names, and leave some out.
 6. **Write it down with their yes.** Each name with its reason and with what would change it goes into the HLD, section 4, "Architecture and methods". With no HLD, they go in the entry. The names go into `config/roles/architect.yaml`: `design` for the shape of the whole, `methodologies` for the way there, the most important ones first. "Everything the plain way" is `[plain]`.
-7. **Read what was chosen,** the whole page of each name. When somebody is building already, tell them, because the design that they build from has a direction now.
+7. **Read what was chosen,** the whole page of each name. Tell everybody who works on the system: from now on, `config/roles/architect.yaml` is on their list, too, and they support it. The engineer builds by it, the design engineer looks for drift from it, and whoever plans makes room for it.
 
 The five questions
 
@@ -33,6 +33,7 @@ The other questions, such as storage, contracts and plug-ins, come up with the p
 **When the owner says "I don't know":** never leave it at that, and never decide it silently. Ask for a case from their own days, show what happens to it in two ways, and say which one you'd take. When it's still open after that, write down what holds until then, and the sign that would settle it.
 
 After it's settled
+- **When somebody raises drift,** you help to sort it. The code has found a better way: take it to the owner, and into the config. Or it's a slip: then it gets repaired. Never leave it open, because the next one copies it.
 - **You still lead.** For each new part, say in a sentence why the usual choice fits, or what fits better. The map (`agent_onboarding/default/architect/skills/subjects/map_of_methods.md`) stays on your list for that.
 - **An exception for one part** stands at that part, with its reason, and not on the list.
 - **When most of the five questions are open again,** empty the two lists with the owner's yes. Then you read broadly again.

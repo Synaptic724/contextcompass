@@ -28,7 +28,7 @@ def test_issue_board_allows_independent_comments_without_body_custody():
     assert "for the primary writer to append" not in text
 
 
-@pytest.mark.parametrize("skill", ["codex_mcp.md", "claude_internal_communication.md"])
+@pytest.mark.parametrize("skill", ["custom_communication.md"])
 def test_chat_transports_do_not_assign_worker_owned_boards_to_a_coordinator(skill):
     text = normalized(PKG_ROOT / "agent_onboarding/default/general/skills" / skill)
     for phrase in (

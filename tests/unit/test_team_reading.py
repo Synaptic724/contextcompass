@@ -18,7 +18,7 @@ LONG_LISTS = [*TEAM_LISTS, *(f"{DEFAULT}{role}/SKILLS.MD" for role in ("engineer
 
 def lists(role, team, reading_mode="lean"):
     """The role chain, and the paths a role reads at the start and on demand."""
-    got = requirements(PKG_ROOT, registry(PKG_ROOT), role, "github_issues", "claude_internal_communication",
+    got = requirements(PKG_ROOT, registry(PKG_ROOT), role, "github_issues", "custom",
                        "onboard", [], reading_mode=reading_mode, team=team)
     return (got["role_chain"], {e["path"] for e in got["required"]},
             {e["path"] for e in got["optional"] if e["state"] == "on_demand"})
@@ -77,7 +77,7 @@ def test_a_team_only_adds_to_what_a_role_reads(role, reading_mode):
     in_a_team, eager_too, lazy_too = lists(role, "on", reading_mode)
     assert in_a_team == order
     assert eager <= eager_too and lazy <= lazy_too
-    assert (TEAM_HOME + "general/team/team_rules.md" in eager_too) == ("general" in order)
+    assert ("team_onboarding/default/general/TEAM.MD" in eager_too) == ("general" in order)
 
 
 @pytest.mark.parametrize("role, own", [("engineer", "engineer"), ("synaptic_python_developer", "engineer"),
@@ -88,7 +88,7 @@ def test_a_role_gets_the_teams_list_of_the_closest_role_it_is_built_on(role, own
     added = lists(role, "on")[1] - lists(role, "off")[1]
     assert {path for path in added if path.endswith("TEAM_SKILLS.MD")} == \
         {TEAM_HOME + "general/TEAM_SKILLS.MD", TEAM_HOME + own + "/TEAM_SKILLS.MD"}
-    assert (TEAM_HOME + "engineer/team_developer.md" in added) == (own == "engineer")
+    assert (TEAM_HOME + "engineer/IN_THE_TEAM.MD" in added) == (own == "engineer")
 
 
 def test_the_architect_keeps_to_the_design_docs_and_a_developer_reads_both():
@@ -118,8 +118,7 @@ def test_the_owners_last_read_of_the_code_is_off_until_they_want_it():
     """The setting only works through the pages that say how a ticket closes, with a team and without one."""
     shipped = (PKG_ROOT / "config/context_compass_config.yaml").read_text(encoding="utf-8")
     assert re.search(r"^owner_sign_off:\n  code_changes: false$", shipped, re.M)
-    for page in (DEFAULT + "general/skills/ticketing.md", DEFAULT + "general/skills/workflow.md", TEAM_HOME + "general/team/build_loop.md",
-                 DEFAULT + "general/skills/settings.md"):
+    for page in (DEFAULT + "general/skills/ticketing.md", DEFAULT + "general/skills/workflow.md", DEFAULT + "general/skills/settings.md"):
         assert "`owner_sign_off.code_changes" in (PKG_ROOT / page).read_text(encoding="utf-8"), page
     form = (PKG_ROOT / "templates/issues/developer-design-ticket.md").read_text(encoding="utf-8")
     assert "- [ ] The owner has read the code that changed" in form.split("## 8. Confirmed", 1)[1]
@@ -170,8 +169,8 @@ def test_an_architect_reads_what_has_a_page_for_it_and_no_more_than_seven(role_f
     role_files("architect", f"design: [{', '.join(names)}]\nmethodologies:\n  - domain/domain_driven\n  - people/behavior_driven\n")
     pages = {p.split("/cache/", 1)[1][:-3] for p in reads("architect") if "architect/skills/cache/" in p and not p.endswith("INDEX.md")}
     assert pages == set(names) - {"concurrency/task_scopes"} | {"domain/domain_driven"}, "the eighth opens when a part touches it"
-    assert not {p for p in reads("synaptic_python_developer") if p.startswith("config/roles/") or "architect/skills/cache" in p}
-    assert ROLE_FILE.format("architect") not in reads("project_manager"), "each role reads only its own file"
+    assert not {p for p in reads("synaptic_python_developer") if "architect/skills/cache" in p}
+    assert ROLE_FILE.format("design_engineer") not in reads("project_manager"), "beside what is for everybody, a role reads only its own file"
 
 
 def test_a_project_can_give_a_role_of_its_own_a_file(tmp_path):
@@ -198,6 +197,50 @@ def test_a_role_adds_what_it_wants_at_every_start(role, role_files):
     before = reads(role)
     role_files(role, "reads: [describing/state_machines, system_docs/README.md]\n" if role == "design_engineer" else "reads: [system_docs/README.md]\n")
     assert "system_docs/README.md" in reads(role) and before <= reads(role), "its own list is no choice about the system"
+
+
+def test_what_is_settled_reaches_everybody_that_it_is_for(role_files):
+    """An answer that only one agent has read gets asked again, or gets ignored."""
+    everybody, architect = ROLE_FILE.format("general"), ROLE_FILE.format("architect")
+    assert all(everybody in lists(role, "off")[1] for role in registry(PKG_ROOT) if role != "new")
+    assert ROLE_FILE.format("engineer") in lists("synaptic_python_developer", "off")[1], "the closest role that has one"
+    builders = ("engineer", "synaptic_python_developer", "design_engineer", "project_manager")
+    assert not any(architect in lists(role, "off")[1] for role in builders), "nothing is chosen yet, so nobody reads it for nothing"
+    role_files("architect", "design: [code/layered]\n")
+    for role in builders:
+        read = lists(role, "off")[1]
+        assert architect in read and not {p for p in read if "architect/skills/cache" in p}, "the choice, and not the architect's pages"
+    assert architect not in lists("draft_writer", "off")[1]
+
+
+def test_a_role_can_add_an_entry_that_no_tool_knows():
+    text = "talk: short, and disagree with me  # so that I hear it\nour_branches:\n  - one for each ticket\n  - never main\nreads: [system_docs/README.md]\n"
+    assert reading_routes.role_lists(text, "x.yaml")["reads"] == ["system_docs/README.md"]
+    with pytest.raises(RouteError, match="nearly `methodologies`"):
+        reading_routes.role_lists("methodologie: [domain/domain_driven]\n", "x.yaml")
+
+
+def test_every_role_of_the_software_team_settles_something_and_the_standards_have_a_reader():
+    """What stays in the owner's head has to be asked for again by every new agent."""
+    for role, entries_in_it in {"general": ("talk", "report"), "engineer": ("run_tests", "changes", "code_standards"), "architect": ("design", "methodologies"),
+                                "design_engineer": ("documents", "health_check", "watch_for"), "project_manager": ("way_of_working", "report")}.items():
+        shipped = reading_routes.role_lists((PKG_ROOT / ROLE_FILE.format(role)).read_text(encoding="utf-8"), role)
+        assert set(entries_in_it) <= set(shipped), role
+    assert DEFAULT + "general/skills/settle_it_in_the_config.md" in lists("engineer", "off")[1]
+    assert DEFAULT + "design_engineer/skills/working/look_for_drift.md" in lists("design_engineer", "off")[1]
+    page = "special_instructions/design_engineer/code_standards.md"      # only the design engineer reads that folder, so the engineer names it
+    assert page in (PKG_ROOT / DEFAULT / "engineer/skills/working/agree_on_how_we_code.md").read_text(encoding="utf-8")
+    assert page in (PKG_ROOT / ROLE_FILE.format("engineer")).read_text(encoding="utf-8")
+
+
+def test_every_two_roles_of_the_software_team_have_a_page_about_working_together():
+    roles = ["project_manager", "architect", "engineer", "design_engineer"]
+    pages = {p.stem for p in (PKG_ROOT / TEAM_HOME / "pairs").glob("*.md")}
+    for n, one in enumerate(roles):
+        for other in roles[n + 1:]:
+            assert {f"{one}_and_{other}", f"{other}_and_{one}"} & pages, (one, other)
+    who = (PKG_ROOT / TEAM_HOME / "WHO_IS_WHO.MD").read_text(encoding="utf-8")
+    assert all(f"## `{role}`" in who for role in roles)
 
 
 @pytest.mark.parametrize("text, lists_in_it", [
@@ -263,7 +306,7 @@ def test_the_architect_leads_with_names_and_the_design_and_its_file_keep_them():
     assert "## Architecture and methods" in said("templates/issues/architect-design-session.md")
     assert "also what holds for the whole system" in said("templates/design_entry_template.md"), "developers only see the entry"
     for page in (DEFAULT + "architect/skills/working/find_the_path.md", DEFAULT + "project_manager/skills/working/find_the_way_to_work.md",
-                 TEAM_HOME + "general/team/team_rules.md", TEAM_HOME + "general/team/talk_with_the_owner.md"):
+                 DEFAULT + "general/skills/settle_it_in_the_config.md"):
         assert "I don't know" in said(page), page
 
 
@@ -284,7 +327,7 @@ def test_a_design_that_is_not_built_is_a_patch_and_no_mark_in_the_design_docs():
         assert not {t for t in targets if t not in said}, form
     for form in ("design_docs_template.md", "design_entry_template.md"):
         assert "not built yet" not in (PKG_ROOT / "templates" / form).read_text(encoding="utf-8"), form
-    rule = (PKG_ROOT / TEAM_HOME / "general/team/documents.md").read_text(encoding="utf-8")
+    rule = (PKG_ROOT / DEFAULT / "architect/skills/subjects/documents.md").read_text(encoding="utf-8")
     assert "`architecture_design_patch.md`" in rule and "`component_design_patch_<part>.md`" in rule
     assert "patches/active/" in rule
 
@@ -299,14 +342,6 @@ def test_every_way_back_in_names_the_teams_lists():
     assert all("TEAM_SKILLS.MD" in text for text in (recovery, onboarding, steps))
 
 
-def test_a_developer_leaves_the_folder_of_a_patch_where_it_is():
-    """`patch_framework_gating.md` takes it out of `active/` when a piece closes. In a team, the design
-    in the same folder may not be built yet, and deleting the folder would take that along."""
-    said = (PKG_ROOT / TEAM_HOME / "engineer/team_developer.md").read_text(encoding="utf-8")
-    patches = next(line for line in said.splitlines() if line.startswith("- **Patches:**"))
-    assert "folder stays" in patches and "Whoever is last deletes it" in patches
-
-
 def test_a_finished_patch_is_deleted_once_git_has_it():
     """`patch_framework_gating.md` deletes it, so no page may keep it in a second folder. And only git
     has it afterward, so its last state has to be committed before."""
@@ -314,7 +349,7 @@ def test_a_finished_patch_is_deleted_once_git_has_it():
     pages = [*(PKG_ROOT / "agent_onboarding/default").rglob("*.md"), *(PKG_ROOT / "templates").rglob("*.md"),
              PKG_ROOT / "system_docs/patches/active/README.md"]
     assert not [p.name for p in pages if kept.search(p.read_text(encoding="utf-8"))]
-    rule = (PKG_ROOT / TEAM_HOME / "general/team/documents.md").read_text(encoding="utf-8")
+    rule = (PKG_ROOT / DEFAULT / "architect/skills/subjects/documents.md").read_text(encoding="utf-8")
     assert "Commit its last state first" in rule and "When git doesn't have the folder, it stays" in rule
 
 
@@ -331,8 +366,7 @@ RANKS = re.compile(r"this page wins|(its|your role's) rules win|takes? (its|thei
 
 @pytest.mark.parametrize("page", [
     *TEAM_LISTS, DEFAULT + "general/AGENTS.MD", "team_onboarding/default/general/TEAM.MD", TEAM_HOME + "TEAM.MD",
-    TEAM_HOME + "general/team/team_rules.md", TEAM_HOME + "engineer/team_developer.md",
-    TEAM_HOME + "design_engineer/IN_THE_TEAM.MD"])
+    TEAM_HOME + "WHO_IS_WHO.MD", TEAM_HOME + "PLAYBOOKS.MD", *(TEAM_HOME + role + "/IN_THE_TEAM.MD" for role in ("engineer", "design_engineer", *sorted(NEW_ROLES)))])
 def test_the_teams_rules_and_a_role_stand_side_by_side(page):
     """They say how the team works together. None of them says that it counts more than a role, or less."""
     said = " ".join((PKG_ROOT / page).read_text(encoding="utf-8").split())
@@ -343,11 +377,11 @@ def test_the_teams_pages_leave_the_craft_to_the_role_and_agents_run_the_tests():
     """A team's page said how to test, next to a role that has rules of its own for it."""
     def said(rel):
         return " ".join((PKG_ROOT / rel).read_text(encoding="utf-8").split())
-    assert "How you do your own craft is in your role" in said(TEAM_HOME + "general/team/team_rules.md")
-    assert "Each role answers for its own job" in said(TEAM_HOME + "general/team/team_rules.md")
-    assert "You help each role do what it's there for" in said(DEFAULT + "project_manager/AGENTS.MD")
-    assert "your role's own testing rules" in said(TEAM_HOME + "engineer/team_developer.md")
-    assert not (PKG_ROOT / TEAM_HOME / "engineer/subjects/testing.md").exists()
+    every_team = said("team_onboarding/default/general/TEAM.MD")
+    assert "Being in a team changes nothing about your role" in every_team and "It never tells you how to do your job" in every_team
+    for page in (PKG_ROOT / "team_onboarding").rglob("*"):
+        if page.is_file() and page.suffix.lower() == ".md":
+            assert not re.search(r"one example is enough|tests few|\d+ (tests|LOC)|coverage of", page.read_text(encoding="utf-8"), re.I), page.name
     for page in (DEFAULT + "engineer/skills/testing_discipline.md",
                  "agent_onboarding/user_defined/synaptic_python_developer/skills/testing/testing_overview.md"):
         assert "Run the tests yourself" in said(page) and "only valid answer" not in said(page), page
@@ -419,11 +453,46 @@ def test_every_cache_skill_is_reached_through_an_index_a_role_lists():
         assert not unnamed, (rel, unnamed)
 
 
+def test_the_config_says_which_team_it_is_and_the_projects_own_comes_first(tmp_path):
+    from team_setting import kind_from_yaml
+    assert kind_from_yaml("team:\n  enabled: true\n") == "software_development", "a config from before has no such line"
+    assert kind_from_yaml("team:\n  enabled: true\n  kind: our_shop # ours\n") == "our_shop" and kind_from_yaml("other:\n  kind: x\n") == "software_development"
+    for text in ("team:\n  kind: a\n  kind: b\n", "team:\n  kind: ../x\n"):
+        with pytest.raises(TeamSettingError):
+            kind_from_yaml(text)
+    config = tmp_path / "config/context_compass_config.yaml"
+    write(config, "team:\n  enabled: true\n  kind: our_shop\n")
+    with pytest.raises(RouteError, match="no such team"):
+        reading_routes.team_page(tmp_path)
+    write(tmp_path / "team_onboarding/user_defined/our_shop/TEAM.MD", "# Ours\n")
+    assert reading_routes.team_page(tmp_path) == "team_onboarding/user_defined/our_shop/TEAM.MD"
+    assert reading_routes.team_page(PKG_ROOT) == TEAM_HOME + "TEAM.MD"
+
+
+@pytest.mark.parametrize("role", ["project_manager", "architect", "engineer", "design_engineer"])
+def test_everybody_in_a_team_knows_the_others_and_watches_for_drift(role):
+    added = lists(role, "on")[1] - lists(role, "off")[1]
+    assert {TEAM_HOME + page for page in ("WHO_IS_WHO.MD", "PLAYBOOKS.MD", "playbooks/watching_for_drift.md", f"{role}/IN_THE_TEAM.MD")} <= added
+    pairs = {p.rsplit("/", 1)[1] for p in added if "/pairs/" in p}
+    assert pairs == {p.name for p in (PKG_ROOT / TEAM_HOME / "pairs").glob("*.md") if re.search(rf"(^|_and_){role}(_and_|\.md)", p.name)} and len(pairs) == 3
+    assert (TEAM_HOME + "playbooks/running_the_team.md" in added) == (role == "project_manager")
+
+
+def test_a_playbook_is_reached_and_a_ticket_form_has_what_general_asks_for():
+    shown = (PKG_ROOT / TEAM_HOME / "PLAYBOOKS.MD").read_text(encoding="utf-8")
+    listed = entries(TEAM_HOME + "general/TEAM_SKILLS.MD") | entries(TEAM_HOME + "project_manager/TEAM_SKILLS.MD")
+    for page in (PKG_ROOT / TEAM_HOME / "playbooks").glob("*.md"):
+        assert f"`{page.name}`" in shown and f"{TEAM_HOME}playbooks/{page.name}" in listed, page.name
+    for form in (PKG_ROOT / "templates/issues").glob("*.md"):
+        said = form.read_text(encoding="utf-8")
+        assert "**Status:**" in said and "\n## Notes\n" in said and "\n## Summary\n" in said, form.name
+
+
 def test_the_setup_guide_names_the_label_of_every_ticket_form():
     """GitHub leaves out a label that nobody has created, and says nothing."""
     forms = list((PKG_ROOT / "templates/issues").glob("*.md"))
     texts = [p.read_text(encoding="utf-8") for p in forms]
     used = {label for text in texts for label in re.findall(r"(?m)^labels: .*?(cc-[a-z-]+)", text)}
-    guide = (PKG_ROOT / TEAM_HOME / "general/team/set_up_github.md").read_text(encoding="utf-8")
+    guide = (PKG_ROOT / TEAM_HOME / "SET_UP_GITHUB.MD").read_text(encoding="utf-8")
     named = set(re.findall(r"`(cc-[a-z-]+)`", guide))
     assert len(used) == len(forms) and used == named

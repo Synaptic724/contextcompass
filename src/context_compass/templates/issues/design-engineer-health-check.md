@@ -10,6 +10,7 @@ labels: ["cc-health-check"]
 **Whose turn:** Design engineer, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## Why now
 
@@ -34,3 +35,11 @@ labels: ["cc-health-check"]
 - [ ] Each part still matches its design, or the design already says where it doesn't, or there is a ticket for it
 - [ ] No private details are in any document
 - [ ] There is a ticket for each thing that was wrong: <links>
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

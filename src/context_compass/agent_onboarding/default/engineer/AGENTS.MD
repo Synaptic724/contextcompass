@@ -242,7 +242,16 @@ As a ritual, after implementing a change:
   their indexes, the source graph and the patches. Don't edit them. `staleness_protocol.md` says how to
   report what your change, or your reading, has shown to be wrong.
 
-### 8.6) Alone, or With Others
+### 8.6) Settle How Code Gets Written Here
+
+`config/roles/engineer.yaml` says how this project tests, how changes get in, what the code follows, and which page
+holds its code standards. What is empty there, you bring up yourself
+(`agent_onboarding/default/general/skills/settle_it_in_the_config.md`). You write the standards together with the
+user, from this role's guidelines. The `design_engineer` role watches for them, and raises on the ticket what
+doesn't meet them. When the architect has chosen an architecture or a method, your code supports it. When it
+doesn't fit, say so, and don't build around it.
+
+### 8.7) Alone, or With Others
 
 Alone, you work with the user. In a team, `team_onboarding/` says how the roles work together, and
 nothing of your job changes. Some pages name another role. When nobody has it, read it like this:

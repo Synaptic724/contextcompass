@@ -10,6 +10,7 @@ labels: ["cc-plan"]
 **Whose turn:** Project manager, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## The design it comes from
 
@@ -64,3 +65,11 @@ labels: ["cc-plan"]
 - [ ] Every piece is in the project manager's comment on the Plan Board, and the next few have a ticket
 - [ ] The owner has seen the order
 - [ ] Every piece is finished or dropped, and there is a close-out ticket: <link>
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

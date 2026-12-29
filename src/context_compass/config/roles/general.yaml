@@ -1,0 +1,19 @@
+# What every agent goes by when it works with you, whatever its role. Every agent reads this at every start.
+# It's yours: an upgrade never changes it. Every entry gets the reason behind it on the same line.
+# How an entry gets here: agent_onboarding/default/general/skills/settle_it_in_the_config.md
+# Add entries of your own when something is missing, such as `our_word_for_it: ...`
+
+# How the agents talk with you.
+# Such as: short and direct. Or: disagree with me when you see it differently, and say why. Or: explain it without technical words
+talk:
+
+# When you want to hear from them without asking, and where.
+# Such as: when a piece is finished, and when something is stuck. Not in between
+report:
+
+# What the project is in: active development, maintenance, or both. A team takes other playbooks for each.
+phase:
+
+# What you decide yourself, also when an agent could.
+# Such as: new libraries, and everything that a customer sees
+always_ask_me:

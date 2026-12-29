@@ -63,7 +63,11 @@ work_tracking:
 # The roster and setup outcomes stay on the local mailbox board. In github_issues
 # mode the roster is on the Attention Board issue.
 agent_communication:
-  backend: mailbox # mailbox | codex_mcp | claude_internal_communication (Claude agents only); absent means mailbox
+  # custom  - a communication layer of your own: NATS, the messaging of your app for agents,
+  #           or anything else. REQUIRES SPECIAL INSTRUCTIONS: a page in special_instructions/ that
+  #           says how it works. examples/communication/ has some that are nearly ready.
+  # mailbox - messages in files. Works without any setup, and wakes nobody up. Missing means mailbox.
+  backend: mailbox
 
 # Guidance and templates for NEW tickets. This does not select an agent role
 # or rewrite existing tickets. Optional metadata belongs to the chosen design.
@@ -148,22 +152,21 @@ reading:
 # Only the owner changes this block and the four below it.
 # What the values mean: agent_onboarding/default/general/skills/settings.md
 #
-# A team of four roles: architect, design engineer, developers and a project manager.
-# true  - all required roles must be running before any agent writes code. Needs
-#         work_tracking.backend: github_issues and
-#         agent_communication.backend: claude_internal_communication.
-#         An agent that finds another value there stops and says so.
+# Several agents that work together, each with a role of its own. What a team shares out is
+# in team_onboarding/. It gives no role new skills, and takes none away.
+# enabled:
+# true  - they work as a team. They need work_tracking.backend: github_issues, and
+#         agent_communication.backend: custom, with a layer that reaches every agent.
 # false - one agent or several work as they do without a team. An architect still goes
 #         by the design block below, and a project manager by dev_cycle.
 # ask   - the first agent asks the owner once, and writes true or false here.
 #         Until then the team is off. What to tell the owner is in the file above.
+# kind: which team it is, the name of a folder in team_onboarding/default/ or in
+#         team_onboarding/user_defined/, where you can put one of your own.
+#         Missing means software_development.
 team:
   enabled: ask
-  required_roles: # how many of each must be running; more can be added when needed
-    architect: 1
-    design_engineer: 1
-    project_manager: 1
-    engineer: 1 # or a role that is built on it
+  kind: software_development
 
 # How much has to be designed before there is code, and what the architect may offer.
 # Each category answers a different question and has a mode of its own:

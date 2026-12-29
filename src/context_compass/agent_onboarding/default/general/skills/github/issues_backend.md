@@ -123,7 +123,7 @@ text stays as it is. You keep one comment on each board and edit it in place:
   start one and its finish time when you are done. Take the line off if you hand
   the ticket over unfinished. Keep your last ten finished tickets.
 - **Plan Board**: the same marker and name, then a numbered list of the tickets you
-  do next, in the order your owner or lead gave you. Take one off when you start
+  do next, in the order that the owner or the project manager gave you. Take one off when you start
   it. Listing a ticket does not claim it.
 - **Waiting for the owner**: when a ticket you hold or filed needs the owner, say
   so on its line, on either board, with the time it started waiting and a few
@@ -178,8 +178,8 @@ Board comment.
 - **Check in** as your first authorized action. Find your Attention Board comment
   by its marker, or post it, and set `active` and the time.
 - **Stay current.** Update `last checked` whenever you read your messages, and at
-  each state check under a chat transport (`codex_mcp` or
-  `claude_internal_communication`).
+  each state check under a
+  communication layer of the project's own (`custom`).
 - **Messages** (`mailbox` transport only). They arrive on your agent issue. Use
   your open `Agent: <AGENT_NAME>` issue, reopen your closed one, or create it as
   `github/issues_setup.md` describes. A `message` event there carries TO, FROM,

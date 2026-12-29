@@ -258,6 +258,11 @@ read the whole file before proceeding in that scope.
   - Covers: jobs, queues and workers that survive a crash and don't lie about "done".
   - Trigger: a piece starts work that goes on by itself, a job has to survive a crash, or a job says "done"
     and items are missing.
+- `agent_onboarding/default/engineer/skills/working/agree_on_how_we_code.md`
+  - Covers: working out with the user how code, docstrings and tests look here, and
+    writing the page that the design engineer watches for.
+  - Trigger: `code_standards` in `config/roles/engineer.yaml` is empty and you're about
+    to write more than a small fix, or the user corrects the same thing twice.
 - `agent_onboarding/default/engineer/skills/working/let_somebody_try_it.md`
   - Covers: preparing a real task in a safe place, and saying what a try can't show.
   - Trigger: people will see or use what you built and you're about to hand it over, or somebody is meant to

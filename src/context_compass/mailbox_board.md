@@ -51,9 +51,8 @@ Purpose
 - Unused in `github_issues` mode: each agent's Attention Board comment holds its
   presence, and agent issues receive its messages
   (`agent_onboarding/default/general/skills/github/issues_backend.md`).
-- Message transport: `agent_communication.backend` in the config selects mailbox,
-  codex_mcp or claude_internal_communication. Agents on codex_mcp or
-  claude_internal_communication read only Checked-In Agents and relevant Notes; they skip
+- Message transport: `agent_communication.backend` in the config selects mailbox
+  or custom, a communication layer of the project's own. Agents on custom read only Checked-In Agents and relevant Notes; they skip
   the messaging rules below and the Messages region. Existing messages remain untouched.
 
 Shared state rules

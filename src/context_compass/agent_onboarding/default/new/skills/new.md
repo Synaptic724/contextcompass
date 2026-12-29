@@ -48,8 +48,8 @@ Commonly used default roles:
 
 ## 3) One agent, or a team
 
-- A new project can have a team of four roles: an architect, a design engineer,
-  developers and a project manager. `team.enabled` in the config is `ask` until the
+- Each role works alone with the user. Several agents can also work as a team, such as a
+  project manager, an architect, a design engineer and developers. `team.enabled` in the config is `ask` until the
   owner has decided.
 - Ask them before they choose a role. What to tell them first is in
   `agent_onboarding/default/general/skills/settings.md`, under "Whether there

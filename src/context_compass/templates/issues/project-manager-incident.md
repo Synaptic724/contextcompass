@@ -11,6 +11,7 @@ labels: ["cc-incident"]
 **Whose turn:** Project manager, <agent>
 **Next:** <one action, and when somebody looks again>
 **On hold:** <other changes to that part, or nothing>
+**Status:** open
 
 ## What is wrong
 
@@ -46,3 +47,11 @@ labels: ["cc-incident"]
 - [ ] Everybody who was told has heard how it ended
 - [ ] What was changed in a hurry has a design ticket: <link, or nothing was changed>
 - [ ] Why it happened has a ticket: <link, or why it doesn't need one>
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

@@ -11,8 +11,8 @@ Use it when
 
 ## Don't use it when
 - Everybody can see the result at once, it can do little harm, and it's cheap to take back. Make it, and watch. A page that loads again needs no trial.
-- Something does harm now. That's `team_onboarding/default/software_development/general/team/incident_loop.md`, and it waits for no count.
-- The question is whether it was built as agreed. The tests and `team_onboarding/default/software_development/general/team/release_loop.md` answer that.
+- Something does harm now. That's `subjects/when_it_breaks.md`, and it waits for no count.
+- The question is whether it was built as agreed. The tests and `cache/practices/release.md` answer that.
 
 ## Ask first
 - "What should change, for whom, and what is the number today?" When nobody has counted it, count it now. A number from memory, or one that was counted another way, can't be compared with a later one.

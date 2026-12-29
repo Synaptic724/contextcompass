@@ -21,8 +21,8 @@ ROLES = ("# SKILLS.MD\n\n## Role registry\n\n" + ROW.format("general", "agent_on
          + "{table}\n### Your project's roles\n\n" + OPEN + "{own}" + CLOSE)
 LIST = "- `INHERITS_SKILLS_FROM: none`\n"
 ARCHITECT = "agent_onboarding/default/architect/SKILLS.MD"
-TEAM_FILES = (ARCHITECT, "team_onboarding/default/software_development/engineer/team_developer.md",
-              "team_onboarding/default/software_development/general/team/team_rules.md", "templates/issues/developer-design-ticket.md")
+TEAM_FILES = (ARCHITECT, "team_onboarding/default/software_development/engineer/IN_THE_TEAM.MD",
+              "team_onboarding/default/general/TEAM.MD", "templates/issues/developer-design-ticket.md")
 
 
 def snapshot(root: pathlib.Path) -> dict[str, bytes]:
@@ -181,7 +181,7 @@ def test_init_brings_all_of_them_and_says_that_the_team_is_off(tmp_path):
     assert made.returncode == 0, made.stderr
     install = tmp_path / "context_compass"
     there = {rel for rel in snapshot(install) if is_a_teams(rel)}
-    assert len(there) > 60 and there == {rel for rel in snapshot(PKG_ROOT) if is_a_teams(rel)}
+    assert len(there) > 40 and there == {rel for rel in snapshot(PKG_ROOT) if is_a_teams(rel)}
     assert "`team.enabled`" in made.stdout and configured_team(install) == "off"
     assert run_tool(install / "tools/package_manifest.py", "--root", install, "--check").returncode == 0
 

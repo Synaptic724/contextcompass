@@ -20,31 +20,31 @@ Only the owner decides what stands in the config. Once they've said it in the ch
 
 | Value | What it means |
 | --- | --- |
-| `true` | Four roles work together: an architect, a design engineer, developers and a project manager. No code is written until all four are running |
+| `true` | Several agents work together, each with a role of its own. The roles of the software team are a project manager, an architect, a design engineer and one or more developers |
 | `false` | One agent or several work as they do without a team. The rest of this page is only for an architect and a project manager |
 | `ask` | Nobody has decided yet. The first agent asks the owner once, and writes the answer here. Until then it counts as `false` |
 
-**Ask first: "Do you build software for a living?"** With a no, say it in their words, such as: "I can do this alone, or bring in three helpers. One works it out with you, one builds it, and one keeps our papers true. That costs more, because all of us use your AI budget. We work only while this app is open. Nothing reaches your customers without your yes."
+`team.kind` says which team it is: the name of a folder in `team_onboarding/default/`, or in `team_onboarding/user_defined/`, where the owner can put one of their own. When the line is missing, it's `software_development`.
 
-**Then recommend one of the two:**
+**Every role also works alone.** An architect, a project manager, a design engineer or an engineer can work with the owner by itself, with all of its skills. A team only shares out the work between them.
 
-- **A team is worth it** when people depend on the result, when it holds money or private data, or when several pieces run at once.
-- **One agent is enough** for a small tool, a trial, or something that nobody relies on yet.
+**Ask what they need,** in their words, such as: "I can do this alone, or bring in others. One works it out with you, one builds it, one keeps the documents true, and one keeps the overview. That costs more, because all of us use your AI budget."
+
+- **A team is worth it** when people depend on the result, when several pieces run at once, or when a project will be looked after for a long time.
+- **One agent is enough** for a small tool, a trial, or something that nobody relies on yet. They can also begin with one, and bring in others later.
 
 **This is what a team means for the owner:**
 
-- **They get** a design that says what they want, docs that stay true, and somebody who notices when work stops.
-- **They sign off every design** before anybody builds from it. For a small part, that's a page.
-- **It costs more.** At least four agents run, and each one uses part of the owner's AI budget while it works. A piece of work goes through up to eight steps, also a small fix.
-- **Old code gets a short design first,** and the owner signs it off, before somebody changes it. `design.required_before_code` can switch that off.
-- **It needs** GitHub Issues, and Claude Code for every agent.
-- **Agents do less by themselves.** Developers don't edit the docs, and the project manager hands out the work.
+- **They get** a design that says what they want, docs that stay true, somebody who notices when work stops, and roles that keep an eye on each other's blind spots.
+- **It costs more.** Each agent uses part of the owner's AI budget while it works.
+- **They choose how it works.** The playbooks in `team_onboarding/` show ways, and what they like goes into the config and into `special_instructions/`.
+- **It needs** GitHub Issues, and a communication layer over which the agents reach each other (`custom`). They choose it, and it can be anything, such as NATS or the messaging in their app.
 
-**When the owner says yes,** write `true`. Then the project manager comes first, because that role brings in the others. Ask the owner whether it may be you, so that they go on talking to the agent that they know. With a yes, read that role's list from its beginning. When they don't want a team, write `false`.
+**When the owner says yes,** write `true`. Then the project manager comes first, because that role helps to bring in the others and to set up the project ("Setting up the project" on the team's page). Ask the owner whether it may be you, so that they go on talking to the agent that they know. When they don't want a team, write `false`.
 
 **One thing in Claude Code belongs to it:** ask the owner to type `/autocompact 1m` once. Otherwise it summarizes long conversations early, and an agent loses the detail in the middle of a piece. The value is saved for that model only, and counts in later sessions too. So when a running agent gets another model, they type it again in its window. Or one line in their own `~/.claude/settings.json` settles it for every model: `"autoCompactWindow": 1000000`. It's missing when a window says "This session is on auto", or when an agent gets compacted again and again.
 
-**When a team gets too much for them,** ask which step they mean. Say what that step has found lately, which setting makes it lighter, and what they would lose. When the pieces only waited, say that first, because no setting helps with it. The owner decides, and nobody leaves out a step alone.
+**When a team gets too much for them,** ask what costs them the most. Then look together what you can leave out or do another way, and write it into `special_instructions/how_we_work_together.md`.
 
 ## How much design comes first
 
@@ -96,7 +96,7 @@ Every category of methods and structures has its own mode, and so does the devel
 
 - **The config says what is allowed. The ticket says what is used.** What the owner chose goes in the HLD with the reason, and the cycle goes on the plan ticket. Every design ticket then names the cycle and what its part uses, and that opens the skills for them.
 - **The architect brings it up, and doesn't wait to be asked.** For each question that this work has, it names two or three that fit, what each one gives, costs and rules out, and which of them go well together. The plain way stands beside them, so that the owner sees the difference. It recommends, and the owner picks one or several. For the cycle, the project manager does the same, and starts with the plain list.
-- **What is allowed stands here. What was chosen stands in `config/roles/`.** Each file there belongs to one role, and only that role reads it. In `architect.yaml` are the architecture and the methods of the whole system, in `project_manager.yaml` the way of working. The role writes them down with the owner's yes. While they are empty, that role reads broadly at its start, and helps the owner find what fits. Once they are filled, it goes deep on them. `reads` is each role's own list of what it wants at every start, up to about 60,000 characters together, and needs no yes.
+- **What is allowed stands here. What was chosen stands in `config/roles/`.** Each role has a file there, and `general.yaml` is for all of them. In `architect.yaml` are the architecture and the methods of the whole system. As soon as something stands there, everybody who works on the system reads it and supports it. In `project_manager.yaml` is the way of working, in `engineer.yaml` how code gets written and brought in, and in `design_engineer.yaml` which documents are kept, and what gets watched. The roles write that down with the owner's yes, and can add entries of their own (`agent_onboarding/default/general/skills/settle_it_in_the_config.md`). `reads` is each role's own list of what it wants at every start, up to about 60,000 characters together, and needs no yes.
 - **When something outside the list would fit better,** say what, why, and what the smallest exception would be. Go on with what the list allows until the owner answers.
 - **When the owner names a way of working that has no skill,** say so once. Ask which version of it they follow, and what they expect to see. What they answer is what was agreed, and the team's own loops go on underneath.
 - **When a locked one fits badly,** say so once, with the reason. The owner can keep it, make an exception for one part, or change it. An exception goes in the HLD.

@@ -43,6 +43,7 @@ Shared baseline skills
 - `agent_onboarding/default/general/skills/career_selection.md`
 - `agent_onboarding/default/general/skills/mrp_policy.md`
 - `agent_onboarding/default/general/skills/configuration_standards.md`
+- `agent_onboarding/default/general/skills/settle_it_in_the_config.md`
 - `agent_onboarding/default/general/skills/context_gold.md`
 - `agent_onboarding/default/general/skills/security_and_secrets.md`
 - `agent_onboarding/default/general/skills/repo_topology.md`
@@ -95,15 +96,11 @@ mode, mailbox messages are events on agent issues, described in
 `github/issues_backend.md`.
 - `agent_onboarding/default/general/skills/mailbox_protocol.md`
 
-Codex MCP communication baseline
-Read this path only when `agent_communication.backend` resolves to
-`codex_mcp`.
-- `agent_onboarding/default/general/skills/codex_mcp.md`
-
-Claude internal communication baseline
-Read this path only when `agent_communication.backend` resolves to
-`claude_internal_communication`: teams of Claude agents only.
-- `agent_onboarding/default/general/skills/claude_internal_communication.md`
+Custom communication baseline
+Read this path only when `agent_communication.backend` resolves to `custom`: a
+communication layer of the project's own. It requires a page in
+`special_instructions/` that describes it.
+- `agent_onboarding/default/general/skills/custom_communication.md`
 
 Every shared-state instruction stays baseline in every transport.
 

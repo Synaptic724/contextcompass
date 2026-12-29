@@ -10,6 +10,7 @@ labels: ["cc-try-out"]
 **Whose turn:** Developer, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## The question
 
@@ -41,3 +42,11 @@ labels: ["cc-try-out"]
 
 - [ ] Whoever asked has the answer, and has written down what it changes
 - [ ] The code for it is thrown away
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

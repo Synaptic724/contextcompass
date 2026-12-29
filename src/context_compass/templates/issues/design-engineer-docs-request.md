@@ -10,6 +10,7 @@ labels: ["cc-docs-request"]
 **Whose turn:** Design engineer, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## What is wrong or missing
 
@@ -32,3 +33,11 @@ labels: ["cc-docs-request"]
 - [ ] The claim was checked against the code
 - [ ] The docs and their indexes are updated
 - [ ] Whoever asked has used the answer, and it's true. When nobody else asked: a developer whom the project manager has named has read the changed entry against the code
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

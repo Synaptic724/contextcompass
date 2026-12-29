@@ -11,7 +11,7 @@ Use it when
 
 ## Don't use it when
 - Nobody does anything differently afterward, such as the same screen on a faster computer. One line is enough.
-- It fails, or it doesn't do what was promised. Then they're right. Sort it at the door in `team_onboarding/default/software_development/general/team/running_loop.md` first.
+- It fails, or it doesn't do what was promised. Then they're right. Sort it at the door in `subjects/look_after_a_live_service.md` first.
 - They're customers. They can stay away, and nobody can give them an hour to practice. `cache/people/user_centered.md` fits better.
 - Only the owner works with it. The design conversation has asked them already.
 

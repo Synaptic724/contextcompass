@@ -72,8 +72,9 @@ Run this sequence exactly once per trigger event.
 5) Read the resolved role `SKILLS.MD` chain in parent-first order.
    With a team on, then read `TEAM_SKILLS.MD` of `general`, and the one of your role
    (`context_compass/SKILLS.MD`, step 4). Step 6 goes for them, too.
-   With a team and without one, then read `context_compass/config/roles/<your role>.yaml`,
-   when there is one, and what it names.
+   With a team and without one, then read the files in `context_compass/config/roles/` that are
+   for you, as at your start: `general.yaml`, the one of your role, and `architect.yaml` when
+   something is chosen there, with what they name.
 6) Read every path in every section each resolved `SKILLS.MD` marks as
    **baseline**. Roles name these differently - **Active skills**, **Required
    baseline skills**, **Baseline system orientation** - and a role may add

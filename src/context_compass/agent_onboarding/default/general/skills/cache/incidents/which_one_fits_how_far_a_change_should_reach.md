@@ -110,4 +110,4 @@ Then open
 - `cache/deployment/which_one_fits_modular_monolith_or_microservices.md` when a part should go out by itself
 - `cache/practices/which_one_fits_release_frequency_and_control.md` when finished work waits
 - `cache/running/monitoring.md` when nobody noticed
-- `working/push_back_on_a_design.md` (developer) and `working/answer_a_pushback.md` (architect) when you don't agree
+- `team_onboarding/default/software_development/playbooks/the_design_doesnt_fit.md` (developer) and `working/answer_a_pushback.md` (architect) when you don't agree

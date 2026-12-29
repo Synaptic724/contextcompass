@@ -9,7 +9,7 @@ Use it when
 - The whole software ends, and its service ticket with it.
 
 ## Don't use it when
-- It does harm now: `team_onboarding/default/software_development/general/team/incident_loop.md`. Ending it for good comes later.
+- It does harm now: `subjects/when_it_breaks.md`. Ending it for good comes later.
 - The design doesn't say yet who is owed what. The architect settles that with the owner first.
 - Nobody ever used it, and nothing leans on it. Then it's one small piece like any other.
 
@@ -73,5 +73,5 @@ Months can pass between 3 and 6. By then, every agent who knew about it is gone.
 ## Then open
 - `subjects/tell_people.md` for the words.
 - `cache/promises/suppliers.md` to leave a supplier.
-- `team_onboarding/default/software_development/general/team/release_loop.md` for pieces 3 and 6.
+- `cache/practices/release.md` for pieces 3 and 6.
 - `subjects/look_after_a_live_service.md` for the service ticket.

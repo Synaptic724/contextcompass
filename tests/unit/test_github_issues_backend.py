@@ -76,7 +76,7 @@ def test_github_issues_reads_no_local_board_and_loads_its_baseline(role, event):
 
 
 @pytest.mark.parametrize("ticket", ["local", "github_codex_plugin"])
-@pytest.mark.parametrize("communication", ["mailbox", "codex_mcp", "claude_internal_communication"])
+@pytest.mark.parametrize("communication", ["mailbox", "custom"])
 def test_local_board_backends_still_read_their_boards(ticket, communication):
     _, eager, _ = route("engineer", ticket, communication)
     assert {"attention_board.md", "mailbox_board.md"} <= eager
@@ -87,11 +87,11 @@ def test_local_board_backends_still_read_their_boards(ticket, communication):
 
 def test_transport_selection_inside_github_issues():
     _, mailbox, _ = route("engineer", "github_issues", "mailbox")
-    _, mcp, _ = route("engineer", "github_issues", "codex_mcp")
+    _, mcp, _ = route("engineer", "github_issues", "custom")
     assert GENERAL + "skills/mailbox_protocol.md" not in mailbox | mcp
-    assert GENERAL + "skills/codex_mcp.md" in mcp
-    assert GENERAL + "skills/codex_mcp.md" not in mailbox
-    assert mcp - mailbox == {GENERAL + "skills/codex_mcp.md"}
+    assert GENERAL + "skills/custom_communication.md" in mcp
+    assert GENERAL + "skills/custom_communication.md" not in mailbox
+    assert mcp - mailbox == {GENERAL + "skills/custom_communication.md"}
 
 
 def test_setup_is_a_lazy_entry_with_its_own_trigger():
@@ -106,9 +106,9 @@ def test_configured_backends_reads_the_new_value(tmp_path):
     (tmp_path / "config").mkdir()
     config = tmp_path / "config/context_compass_config.yaml"
     config.write_text("work_tracking:\n  backend: github_issues\n  github_issues:\n"
-                      "    repository: owner/repo\nagent_communication:\n  backend: codex_mcp\n",
+                      "    repository: owner/repo\nagent_communication:\n  backend: custom\n",
                       encoding="utf-8")
-    assert configured_backends(tmp_path) == ("github_issues", "codex_mcp")
+    assert configured_backends(tmp_path) == ("github_issues", "custom")
     config.write_text("work_tracking:\n  backend: github\n", encoding="utf-8")
     with pytest.raises(RouteError):
         configured_backends(tmp_path)
@@ -246,7 +246,7 @@ def test_the_comment_boards_exist_only_in_github_issues_mode():
     assert named, "no shared document points at the boards, so this checked nothing"
     for role in sorted(registry(PKG_ROOT)):
         for ticket in ("local", "github_codex_plugin"):
-            _, eager, _ = route(role, ticket, "claude_internal_communication")
+            _, eager, _ = route(role, ticket, "custom")
             assert not eager & own, (role, ticket)
 
 

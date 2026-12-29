@@ -49,7 +49,7 @@ The selected detail view uses your current YAML settings unless you explicitly
 choose alternatives for the report:
 
 ```sh
-contextcompass token-report --role engineer --ticket-backend github_codex_plugin --communication-backend codex_mcp --event reonboard --out-dir context_compass_report
+contextcompass token-report --role engineer --ticket-backend github_codex_plugin --communication-backend custom --event reonboard --out-dir context_compass_report
 ```
 
 These flags do not edit YAML or enable a connector. They let you compare declared
@@ -75,7 +75,7 @@ contextcompass token-report --role engineer --reading-mode full --out-dir contex
   The mailbox roster is measurable; relevant Notes and addressed messages are not
   assumed to mean the whole mailbox. A trailing `+` means this extra cost is unresolved.
 - **Full-file reference size:** the size of a file containing a required read. It
-  is not automatically the amount the agent should read. MCP attention-board costs
+  is not automatically the amount the agent should read. With `custom`, attention-board costs
   exclude the Message Alerts section.
 - **Conditional and self-directed paths:** shown separately, not added to the
   baseline. Their full sizes do not establish the cost of a topic-specific slice.

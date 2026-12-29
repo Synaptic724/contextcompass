@@ -18,7 +18,8 @@ Steps
 6. Keep an entry for a flag, or for an old form beside a new one, until its code is gone. When the change brings in an outside component, or takes one out, bring the list of them in `src_architecture` up to date. When a part got a new name, was split or is gone, open `skills/working/rename_split_or_remove_a_part.md`.
 7. Rebuild each index right after you've changed its document. When the project has a graph, build it from a clean copy of the last commit.
 8. Look for other open docs patches that quote a line that you've just changed, and bring what they say about "now" up to date. Commit the docs. Then delete the folder of the finished patch, once its last state is committed. When a design patch in it still waits to be worked in, the folder stays.
-9. When the project has design docs, compare the part with its design (`skills/working/compare_a_pair.md`).
+9. While you have the changed code open, look for drift (`skills/working/look_for_drift.md`).
+10. When the project has design docs, compare the part with its design (`skills/working/compare_a_pair.md`).
 
 Write down
 - Which sections changed, what you corrected in the docs patch, what you couldn't check, and any difference from the design, with its ticket.

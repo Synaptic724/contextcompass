@@ -1,7 +1,19 @@
-# What the design engineer of this project wants at every start. Only agents with this role read the file.
-# It's yours: an upgrade never changes it.
+# What the design engineer keeps, and what it watches for. It reads this at every start.
+# It's yours: an upgrade never changes it. Every entry gets the reason behind it on the same line.
+# How an entry gets here: agent_onboarding/default/general/skills/settle_it_in_the_config.md
+# Add entries of your own when something is missing, such as `our_word_for_it: ...`
 
-# Write a list on one line, or with one `- name` on each line below its key.
+# The documents that this project keeps. Such as: architecture, components, tests. No source graph
+documents:
+
+# How deep they go. Such as: every part in full. Or: the parts that change often in full, and one line for the others
+depth:
+
+# When they get checked without anybody asking. Such as: before every release. Or: on the first of the month
+health_check:
+
+# What else to watch for. Such as: drift from the methods, code that doesn't meet our standards, tests that got skipped
+watch_for:
 
 # Files that the design engineer itself wants, up to about 60,000 characters together. It needs no yes.
 # A name such as describing/state_machines, or a path below context_compass/, such as system_docs/src_graph_index.md

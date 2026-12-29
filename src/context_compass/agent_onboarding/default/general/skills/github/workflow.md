@@ -67,8 +67,8 @@ Parent owners synthesize child outcomes and remaining work; child completion doe
 - `issue_board.md` holds local agent claims; `mailbox_board.md` is the roster.
   Keep one primary writer for conflicting body/field edits and coordinate reviewer/support work.
   Independent append-only comments do not acquire that body claim or require its permission.
-  Coordination transport follows `agent_communication.backend`; in `codex_mcp`
-  or `claude_internal_communication` mode skip mailbox messages and alerts while
+  Coordination transport follows `agent_communication.backend`; in
+  `custom` mode skip mailbox messages and alerts while
   preserving shared state per
   `agent_session_state.md`.
   GitHub usernames and assignees are separate from Context Compass agent names.

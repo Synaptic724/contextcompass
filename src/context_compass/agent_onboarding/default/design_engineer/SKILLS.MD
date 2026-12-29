@@ -36,6 +36,7 @@ Baseline: the jobs of nearly every day
 - `agent_onboarding/default/design_engineer/skills/working/check_a_claim_against_the_code.md`
 - `agent_onboarding/default/design_engineer/skills/working/check_the_docs.md`
 - `agent_onboarding/default/design_engineer/skills/working/turn_a_plan_into_a_patch.md`
+- `agent_onboarding/default/design_engineer/skills/working/look_for_drift.md`
 
 Baseline: patches
 - `agent_onboarding/default/design_engineer/skills/patch_framework_design.md`
@@ -88,8 +89,8 @@ format, and `system_docs/system_docs_read_first.md` the order in which to build 
 generated for each project, and are never read whole or edited by hand.
 
 Role file baseline
-When there is one, read `config/roles/design_engineer.yaml`, and everything that its list `reads` names. It's your own list: put
-there what you want at every start in this project, up to about 60,000 characters together.
+Read `config/roles/design_engineer.yaml`, and everything that its list `reads` names. It says which documents this project
+keeps, and what you watch for. `reads` is your own list, up to about 60,000 characters together.
 
 On-demand skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/tests_architecture_instructions.md`
@@ -104,6 +105,10 @@ On-demand skills (lazy readset index)
 - `agent_onboarding/default/design_engineer/skills/subjects/describe_how_to_use_a_part.md`
   - Covers: an entry that a caller can use without opening the code.
   - Trigger: somebody asks how to use a part, or a change alters what others call.
+- `agent_onboarding/default/design_engineer/skills/working/agree_on_the_documents.md`
+  - Covers: which documents this project keeps, how deep they go, and when they get checked.
+  - Trigger: one of these entries in `config/roles/design_engineer.yaml` is empty, and you're about to write or
+    check a document.
 - `agent_onboarding/default/design_engineer/skills/working/rename_split_or_remove_a_part.md`
   - Covers: one name in every document, and a way from the old one to the new one.
   - Trigger: a part gets a new name, is split, joined or taken out, or somebody searched for a word and found

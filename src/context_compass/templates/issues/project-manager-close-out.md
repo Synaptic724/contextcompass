@@ -10,6 +10,7 @@ labels: ["cc-close-out"]
 **Whose turn:** Project manager, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## The plan
 
@@ -49,3 +50,11 @@ labels: ["cc-close-out"]
 - [ ] The schedule has nothing left for this plan
 - [ ] Every agent that isn't needed any more has written down what only it knew, and is closed
 - [ ] The project manager's comments on both boards are right
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

@@ -10,6 +10,7 @@ labels: ["cc-design-session"]
 **Whose turn:** Architect, <agent>, or Owner: whoever has to act now
 **Next:** <the one question that is open, or one action>
 **On hold:** nothing
+**Status:** open
 
 ## What the owner wants
 
@@ -74,3 +75,11 @@ What fits this kind of work, by name. The owner can pick several that go well to
 - [ ] The design engineer has said which lines the code keeps already, or there is no code yet
 - [ ] Those lines are worked into the design docs. The rest waits in the patch for its pieces
 - [ ] The project manager has the folder, and the ideas that weren't agreed
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

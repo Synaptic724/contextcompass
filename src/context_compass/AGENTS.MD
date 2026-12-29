@@ -66,9 +66,9 @@ holds state about the work that lives outside this repository.
   If config, tools, or access are invalid, stop; never silently switch backends
   or use CLI authentication as a substitute for the selected plugin.
 - Resolve `agent_communication.backend` independently from the ticket backend.
-  Missing means `mailbox`; `codex_mcp` selects the available Codex/MCP chat tools
-  for messages only; `claude_internal_communication` selects Claude Code's built-in
-  agent messaging for messages only, for teams of Claude agents only. Agent
+  Missing means `mailbox`; `custom` selects a communication layer of the project's
+  own, for messages only, and requires a page in `special_instructions/` that
+  describes it. Agent
   registration, setup outcomes and
   ticket/board ownership stay in Context Compass. Read the shared session-state
   skill and only the selected communication baseline; do not read inactive
@@ -251,11 +251,11 @@ After any context compaction or handoff, apply the bootstrap before these recove
 - Re-read `special_instructions/<your role>/` too, when there is such a folder.
 - With a team on (`team.enabled: true`), re-read the `TEAM_SKILLS.MD` files too, after
   the `SKILLS.MD` files of your role (`SKILLS.MD`, step 4). Then, with a team and
-  without one, `config/roles/<your role>.yaml`, when there is one, with what it names.
+  without one, the files in `config/roles/` that you read at your start, with what they name.
 - Re-read the roster and relevant setup Notes in
   `context_compass/mailbox_board.md` through `agent_session_state.md`. In mailbox
   mode also recover addressed messages through `mailbox_protocol.md`; in
-  `codex_mcp` or `claude_internal_communication` mode skip mailbox Messages and
+  `custom` mode skip mailbox Messages and
   message alerts and use that transport's skill.
   Update shared session state as the first authorized action, then recover the
   selected transport. Both state/message writes wait for effective authorization.
@@ -304,8 +304,7 @@ Before any tooling, edits, or execution:
   resolve `local`, `github_codex_plugin` or `github_issues` before reading ticket state. Count
   this read once if the role's general baseline also lists it.
 - Read `agent_onboarding/default/general/skills/agent_communication_backend.md`
-  and resolve `mailbox`, `codex_mcp` or `claude_internal_communication`
-  independently. Read the shared
+  and resolve `mailbox` or `custom` independently. Read the shared
   `agent_session_state.md`; count these reads once in the general baseline.
 - Read `SKILLS.MD`.
 - Read `agent_onboarding/default/general/skills/harness_custom_instructions.md`.
@@ -340,9 +339,12 @@ Before any tooling, edits, or execution:
   header.
   With a team on (`team.enabled: true`), read
   `team_onboarding/default/software_development/general/TEAM_SKILLS.MD` after them.
-  It names what your role reads for working in a team.
-- Read `config/roles/<your role>.yaml`, when there is one, and what it names, with a team
-  and without one. It holds what your role specializes in.
+  It names what your role reads for working in a team. `team.kind` says which team it is.
+- Read `config/roles/general.yaml`, which is for every role, and `config/roles/<your role>.yaml`,
+  or the one of the closest role that yours is built on, with what it names. When you work on the
+  system and `config/roles/architect.yaml` names an architecture or a method, read that file too.
+  They hold what was settled with the user, and what is still open
+  (`agent_onboarding/default/general/skills/settle_it_in_the_config.md`).
 - Treat every path in every section a resolved `SKILLS.MD` marks as **baseline**
   as required unless an applicable project override changes that requirement.
   Sections marked `Local backend baseline` or `GitHub Codex plugin baseline`
@@ -417,15 +419,15 @@ Certification gating (default unless explicitly overridden):
 - If certification remains required and is missing, stop and request it before
   non-onboarding edits or tool use. A waiver does not waive other unmet requirements.
 - **With a team** (`team.enabled: true` in the config),
-  `team_onboarding/default/software_development/general/team/team_rules.md` says how the
-  roles work together.
+  `team_onboarding/default/general/TEAM.MD` says how the roles work together. It
+  gives your role no new skills, and changes none of its rules.
 - **First actions after effective onboarding authorization, in order:**
   1. Write your check-in row on `mailbox_board.md` using the supplied `AGENT_NAME`.
      Update only your check-in row in that same check-in pass, following
      `agent_session_state.md`.
   2. Recover the selected message transport: consume addressed mailbox messages
-     only in mailbox mode; use authorized MCP reads in `codex_mcp` mode; in
-     `claude_internal_communication` mode, messages arrive on their own.
+     only in mailbox mode; in `custom` mode, go by the project's page in
+     `special_instructions/`.
   3. Route from `attention_board.md` to the active ticket and begin.
   4. If `team.enabled` in the config is `ask`, nobody has decided yet whether this
      project has a team. Ask the owner once. What to tell them first is in
