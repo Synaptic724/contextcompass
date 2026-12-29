@@ -93,7 +93,7 @@ Watch for
 - An unfair contest. A model with a guarded save always beats forms that each write on their own. Set it against one guarded procedure.
 - A rule that may catch up, held at every save. The aggregate grows until unrelated saves block each other. The other way round, the forbidden thing gets saved.
 - A difficult part taken for an important one. Put the effort into the part that makes the software worth building (the core domain). Privacy and safety still hold in every part.
-- A developer who needs two words where the design has one. Ask the owner what people do next in each case.
+- A builder who needs two words where the design has one. Ask the owner what people do next in each case.
 
 Example
 - A shop gives out vouchers. The website calls one "used" when the code is typed in, and the bookkeeper when the order is paid. After a failed payment, the website refuses the code, and the bookkeeper would accept it. The design gets two words: "held" and "used".

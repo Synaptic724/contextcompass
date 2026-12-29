@@ -4,7 +4,7 @@ Purpose
 - Find the mistake that its builder and a green test run can't see
 
 Use it when
-- The build loop gives you the turn to read a piece that another developer built, because a mistake in it would be expensive
+- You're asked to read a piece that somebody else built, because a mistake in it would be expensive
 - Somebody asks "Can you look over this? It's 900 lines", or "All tests are green, but is it right?"
 - A commit says "simplify", "tidy" or "refactor", and touches something that people rely on
 - Your own change came back with a remark, and you think that the remark is wrong
@@ -12,7 +12,7 @@ Use it when
 Don't use it when
 - You built it yourself. You would read what you meant, and not what is there.
 - It's a small, familiar edit, and a mistake in it would be cheap. A quick look and the shared checks are enough.
-- The code does what the design says, and you doubt the design. That's a pushback, and not a finding.
+- The code does what the design says, and you doubt the design. That's a question for whoever decides the design, and not a finding.
 
 What it looks like in code
 
@@ -101,7 +101,7 @@ When to push back
 - The remark is about something that the design leaves free, such as the style or the name of a test. That isn't a finding.
 
 Watch for
-- A mistake that's in the live version too. When it does harm now, that comes before the reading (`team/incident_loop.md`).
+- A mistake that's in the live version too. When it does harm now, that comes before the reading (`subjects/when_it_breaks.md`).
 - What was there before the change: open orders, waiting messages, old records. Run one of each through the new code.
 - The way back. When the version before can't read what this one saves, going back isn't safe after the first save. Say so on the ticket.
 - A tool that finds nothing. It only knows what somebody has put into it. Its questions help, and its silence proves nothing.
@@ -111,14 +111,14 @@ Done when
 - You wrote down the expected results before you opened the code.
 - Every path that the change touches has been read, or stands on the list of what hasn't.
 - Each finding has a case, and the ticket names the commit that you read and ran.
-- With a finding, the builder has the turn again, and the ticket says whether you need to see the repair. For a missing test, name the mistake that it has to notice. Then you usually don't. Without a finding, it goes to the design engineer.
+- With a finding, the builder has the turn again, and the ticket says whether you need to see the repair. For a missing test, name the mistake that it has to notice. Then you usually don't. Without a finding, the piece goes on.
 
 Then open
-- `subjects/testing.md` when a test can't fail, or a rule has none
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` when a test can't fail, or a rule has none
 - `subjects/rules_that_must_never_break.md` when two can act at once
 - `subjects/security.md` when private data, rights or money are on the path
 - `subjects/errors_and_logs.md` when errors get caught
 - `cache/data/schema_evolution.md` when saved data changes its form
 - `cache/principles/refactoring.md` when only the structure should have changed
 - `cache/contracts/api_design.md` when others use what gets a new name
-- `working/push_back_on_a_design.md` when the design itself is wrong
+- Ask whoever decides the design when the design itself is wrong

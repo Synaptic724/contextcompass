@@ -321,4 +321,4 @@ When it is slow, find out which wait has grown:
 - `cache/describing/state_machines.md` for the states of the work record
 - `cache/data/schema_evolution.md` when the form of an input changes
 - `subjects/rules_that_must_never_break.md` when two writers share a rule
-- `subjects/testing.md` when you decide what to test at which level
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` when you decide what to test at which level

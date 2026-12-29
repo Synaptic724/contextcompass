@@ -13,7 +13,7 @@ Use it when
 
 - Only your own team writes what the model reads, and a person reads its answer as plain text. Check first whether a form, a ticket title or a file name lets a stranger in.
 - You build the tools themselves: names, sizes, errors. Open `cache/language_models/tools_for_a_model.md`.
-- Somebody has already got in this way. `team/incident_loop.md` comes first.
+- Somebody has already got in this way. `subjects/when_it_breaks.md` comes first.
 
 ## What it looks like in code
 

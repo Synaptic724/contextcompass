@@ -82,7 +82,7 @@ def cmd_init(args: argparse.Namespace) -> int:
     n = sum(1 for p in target.rglob("*") if p.is_file())
     print(f"CREATED: {target}")
     print(f"  {n} files, version {__version__}")
-    print("  A team of four roles is part of it, and off: `team.enabled` in the config switches it on.")
+    print("  Working as a team is part of it, and off: `team.enabled` in the config switches it on.")
     print()
     print("Next:")
     print(f"  1. Point your agent at {INSTALL_DIRNAME}/AGENTS.MD and ask it to onboard")
@@ -201,7 +201,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--role", help="registered role for a detailed path explanation")
     p.add_argument("--ticket-backend", choices=("local", "github_codex_plugin", "github_issues"))
     p.add_argument("--communication-backend",
-                   choices=("mailbox", "codex_mcp", "claude_internal_communication"))
+                   choices=("mailbox", "custom"))
     p.add_argument("--event", choices=("onboard", "reonboard"), default="onboard")
     p.add_argument("--reading-mode", choices=("lean", "full"),
                    help="lean loads lazy entries by trigger; full reads them up front; default: config")

@@ -127,17 +127,16 @@ Coverage Target: 95%+ (Non-Negotiable)
 Where a number appears below without qualification it means line coverage, because
 that is the only one a tool can report.
 
-Agent Execution Constraint (Read Carefully)
-AI agents cannot truthfully confirm repository-wide coverage levels (including the >=95% target) unless the user runs the test suite and reports the result.
-* Agents must not claim coverage numbers.
-* Agents must not imply pytest or pytest --cov was executed.
-* If the user asks "did you run tests/coverage?", the only valid answer is "Not run."
+Agents run the tests
+* Run the tests yourself, and say what ran, on which commit, and what failed or was skipped.
+* Name a coverage number only when you measured it in this run, and say for which modules. A number for a part says nothing about the whole.
+* What you didn't run or measure is "Not run.", with the reason. Never guess.
 
-Agent Policy: Prefer Test Density Now; Verify Coverage Later
-In the agent environment, coverage measurement is treated as a follow-up step that the user performs. Agents should default to producing a strong test suite using the density heuristic, and then ask the user to verify >=95% coverage later.
+While you write tests, go by density
+The heuristic below tells you early whether tests are missing. Measure the coverage once the change is complete.
 
-Default Path - Test Density (Preferred for Agent Work):
-Use this path unless the user explicitly provides coverage output.
+Default Path - Test Density (While Writing):
+Use it until you have a measured number.
 * Baseline density: target >= 10 tests per 100 LOC for the changed/covered module(s).
 * Dense / high cyclomatic complexity code: increase target to >= 20 tests per 100 LOC when the code shows any of the following:
   * high cyclomatic complexity (many branches/guards)
@@ -147,12 +146,12 @@ Use this path unless the user explicitly provides coverage output.
   * non-trivial invariants (dirty tracking, revalidation, promotion semantics)
 These are heuristics - not a license to create filler tests. Every test must still meet the quality criteria below.
 
-Follow-Up Path - Coverage Verification (User-Run, Later):
+Follow-Up Path - Measured Coverage:
 * Target: >= 95% line coverage for the relevant package/module(s).
-* Requirement: the user runs the suite (e.g., pytest --cov) and reports the output.
-* Agent reporting: if the user has not run it, you must say "Not run." and you must not guess.
+* Run the suite with coverage on the finished change, and report the output.
+* When you could not run it, say "Not run." with the reason, and do not guess.
 
-If the user reports coverage below target, agents should add tests by increasing branch/error/lifecycle coverage - not by adding filler assertions.
+When the coverage is below target, add tests by increasing branch/error/lifecycle coverage - not by adding filler assertions.
 
 We target >= 95% line coverage across the library.
 * Heuristic: we want at least 10 tests per 100 LOC, but do not game it. If you have 95%+ coverage but fewer than 10 tests per 100 LOC, that is acceptable.

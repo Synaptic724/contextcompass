@@ -48,6 +48,7 @@ class SendTexts:
             return
         self._closed = True
         self._log.close()
+        del self._log, self._pool  # the pool stays open for whoever lent it
 
 
 def close_all(things: List[Closable]) -> None:

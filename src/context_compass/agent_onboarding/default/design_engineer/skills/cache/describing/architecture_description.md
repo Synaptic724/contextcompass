@@ -87,7 +87,7 @@ Lockers -> Notices: send a pickup code        (not in design 1.2)
 4. Go through the other claims with the table below.
 5. Compare the names: views, glossary, context docs, code.
 6. Run the checks between the views, or read them through. Report what breaks to the architect. Don't repair a view yourself.
-7. Report each real finding that the design entry doesn't name yet. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback. Give its kind, its place in the code, the sentence in the design, and who has to decide.
+7. Report each real finding that the design entry doesn't name yet. When the design is right and the code breaks it, it's a defect: open a ticket. When the design doesn't fit, or nobody can say which side is right, ask whoever decides the design, and quote both sides. Give its kind, its place in the code, the sentence in the design, and who has to decide.
 
 | The design claims | Look at |
 | --- | --- |

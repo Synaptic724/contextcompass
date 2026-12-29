@@ -11,7 +11,7 @@ Use it when
 - The clean copy is green, and you can't say whose code it ran.
 
 Don't use it when
-- You commit your files by name, and the push goes through. `working/work_in_the_shared_folder.md` is enough.
+- You commit your files by name, and the push goes through. Then you don't need this page.
 
 What it looks like in code
 

@@ -4,7 +4,7 @@ Purpose
 - Tell the owner what the work will cost, how sure that is, and what they have got for the money so far.
 
 Use it when
-- The owner asks "What will it cost me?" before they say yes. Or the architect asks for a range for each option of a design.
+- The owner asks "What will it cost me?" before they say yes. Or whoever works out what it should be asks for a range for each option.
 - Somebody has a fixed amount and asks what they get for it, or a customer wants a fixed price.
 - Part of the money is spent, and somebody asks whether you're halfway.
 
@@ -17,7 +17,7 @@ Ask first
 - The owner: What is solving this worth to you, at most, in money, in your own hours and in AI budget?
 - The owner: What may be spent without asking you, and who may agree to more?
 - The owner: Who pays every month, once people use it?
-- The architect: What does each option cost every month, and what makes that grow?
+- Whoever knows what each option runs on: What does it cost every month, and what makes that grow?
 
 The four sums
 
@@ -34,8 +34,8 @@ The rules that make it what it is
 1. **Give a range, and what it rests on.** Say what it covers, what it leaves out, where each number comes from, what you assumed, and the day. One confident number hides all of that.
 2. **Keep the quote, the budget and the forecast apart.** One is what somebody charges, one is what the owner can afford, and one is what the work will take. They can be three different numbers.
 3. **Two estimates that rest on the same guess are one estimate.** When two differ, find out what one of them left out. Don't take the middle.
-4. **Measure the AI budget.** Measure the first two or three pieces with the usage that each session shows, and estimate the rest from them. Before that, give a range in pieces, such as "5 to 8", and say that nobody has measured one yet. A loop's page, a form or a skill costs little. What costs is every start of an agent, and each turn on a ticket. How to measure that in tokens is in `subjects/how_much_an_agent_can_carry.md`.
-5. **Give a firm number only after a few real pieces.** Before that, the work can take four times the estimate, or a quarter of it. When a customer wants a fixed price by Friday, offer two steps. The first is short, with a fixed time and price. It ends in software that runs and a clear list of what is needed. The price for the second comes after that. You give the cost, and the owner names the price.
+4. **Measure the AI budget.** Measure the first two or three pieces with the usage that each session shows, and estimate the rest from them. Before that, give a range in pieces, such as "5 to 8", and say that nobody has measured one yet. A page, a form or a skill costs little. What costs is every start of an agent, and each turn on a ticket. How to measure that in tokens is in `subjects/how_much_an_agent_can_carry.md`.
+5. **Give a firm number only after a few real pieces.** Before that, the work can take four times the estimate, or a quarter of it. When a customer wants a fixed price by Friday, offer two steps. The first is short, with a fixed time and price. It ends in something that works and a clear list of what is needed. The price for the second comes after that. You give the cost, and the owner names the price.
 6. **Set money aside for what you can name,** such as a second test with a supplier. Set aside what it costs when it happens. A one in four chance of paying 800 dollars isn't covered by 200. For what nobody can foresee, the owner holds a separate amount. Neither one pays for new wishes.
 7. **Hold the spending against what has been accepted.** A piece counts when its agreed check has passed. Until then it counts as nothing, even when it's "almost finished". Repairing it doesn't make it count twice. This only works with small pieces, so give a long one steps that can each be checked.
 8. **Rebuild the forecast from what is left.** The new total is what has been spent, plus what is left, estimated today. Stretch the old trend only when the trouble behind it will go on.
@@ -51,22 +51,18 @@ The rules that make it what it is
 "I have 4,000 dollars. What do I get for that?"
 1. Turn it round. Ask what fits into the amount, and not what the wish costs.
 2. Take off what is set aside, and the monthly costs for as long as this money has to pay them.
-3. Look for the smallest version that does a whole job for somebody. Put a bigger one beside it, and a way without new software.
+3. Look for the smallest version that does a whole job for somebody. Put a bigger one beside it, and a way without building anything.
 4. For each one, show what people can do afterward, what stays as it is, and the four sums.
 5. When even the smallest doesn't fit, make the job narrower, pay for one answer first, or say no. Never make it fit by leaving out a check that is needed.
 
 "Is it worth that?"
 - Put "leave it as it is" and a cheaper way beside it, over the same time. What it brings is a guess as well. So say how far that may fall before the cheaper way wins.
 
-How to run it with this team
-- **Plan.** Get the monthly costs from the architect. They stand in section 6 of the HLD. Write the four sums on the plan ticket. The owner sees them before they agree to the plan.
-- **Look.** When one of the first three pieces is accepted, write down what it used. After that, only when one took much more or less than you expected. After the second or third one, estimate the rest again. Tell the owner the new range, also when it's lower.
+How to run it
+- **Plan.** Get the monthly costs from whoever knows what it runs on, or from the design, where there is one. Write the four sums on the plan ticket. The owner sees them before they agree to the plan.
+- **Look.** When one of the first three pieces is accepted, write down what it used. After that, only when one took much more or less than you expected. After the second or third one, estimate the rest again. Tell the owner the new range, also when it's lower. Ask to hear the same day when a piece takes much more than expected.
 - **Replan.** When the forecast crosses the limit, order nothing new. Show the owner the ways out: more money, a smaller version, waiting for an answer, or stopping.
 - **Close.** Put the first estimate, what was allowed and what was spent side by side, with the reasons. "300 less than you allowed" and "700 more than the first estimate" can both be true, so say both. The monthly costs go on the service ticket, with whoever pays them.
-
-What changes for the other roles
-- Architect: gives each option with its monthly costs, and says what makes them grow.
-- Developer: tells you on the day when a piece takes much more than you expected.
 
 Watch for
 - Low spending that looks thrifty, while nothing has been accepted.

@@ -108,7 +108,7 @@ One developer does it, and another agent watches and keeps the times. Whoever bu
 
 After a real loss
 
-It's an incident, so `team/incident_loop.md` says whose turn it is. Putting a backup back wipes out what is newer. It takes the owner's yes, or a line in `special_instructions/live_system.md`.
+It's an incident, so go by `subjects/when_it_breaks.md`. Putting a backup back wipes out what is newer. It takes the owner's yes, or a line in `special_instructions/live_system.md`.
 
 1. Switch off everything that sends, pays or runs by the clock, before the data comes back.
 2. Save what the restore will wipe out, even when it's damaged.

@@ -23,6 +23,21 @@ What counts as a secret
 - Internal endpoints that include authentication material.
 - Any value the user labels as secret/confidential.
 
+Private details (not secrets, and still not for the repository)
+- Documents, tickets, boards, templates and commit messages say structure: "the billing database", and
+  never its address. That goes for private repositories too, because any of them can be copied or shared.
+- Leave out hostnames, IP addresses, internal URLs, real account names and paths on one machine. Give each
+  one a name, and keep what it stands for in the folder that `private_details.folder` in the config names,
+  outside every repository.
+- People's data stays where it is: names, addresses, orders and messages, also in an example, a log line or
+  a screenshot. Make the example up.
+- In a public repository, write no quotes from the user's chats, and no fault that somebody could use before
+  it's repaired.
+
+When a secret got out
+- Tell the user at once: which one, and where it stands. Only they can replace it.
+- Deleting it isn't enough, because git keeps it in the history and in every clone.
+
 Approved alternatives
 - Environment variables injected at runtime.
 - OS keychain or secret manager (1Password, Keychain, Vault, etc.).

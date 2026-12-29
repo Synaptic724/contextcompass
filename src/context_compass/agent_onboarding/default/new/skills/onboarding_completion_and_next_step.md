@@ -22,7 +22,9 @@ and role prompts below. Do not repeat a waived step or declare skipped reads com
    a convenience gloss for the shipped default roles, not the list itself:
    - `general` (shared baseline)
    - `engineer` (recommended default)
-   - `design_engineer` (design/architecture/handoff)
+   - `design_engineer` (keeps the documents about the code true)
+   - `architect` (works out what a system should be)
+   - `project_manager` (plans the work and keeps it moving)
    - `platform_engineer` (CI/CD/deploy/observability/ops)
    - `qa_engineer` (test strategy/quality gates/release signoff)
    - `security_engineer` (security review/threat modeling/hardening)
@@ -42,7 +44,8 @@ and role prompts below. Do not repeat a waived step or declare skipped reads com
 
 Recommended wording
 - "Onboarding is complete. Role options are `general`, `engineer`,
-  `design_engineer`, `platform_engineer`, `qa_engineer`, `security_engineer`,
+  `design_engineer`, `architect`, `project_manager`, `platform_engineer`,
+  `qa_engineer`, `security_engineer`,
   `story_designer`, `story_novel_artist`, `researcher`, `draft_writer`,
   `developmental_editor`, `line_copy_editor`, `continuity_fact_checker`,
   or `proofreader`.

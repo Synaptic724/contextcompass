@@ -10,6 +10,7 @@ labels: ["cc-map-system"]
 **Whose turn:** Design engineer, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## What to map
 
@@ -35,3 +36,11 @@ labels: ["cc-map-system"]
 - [ ] The indexes are built, and the graph if somebody needs one
 - [ ] The docs are scored: <score>
 - [ ] A developer has confirmed that a sample is true
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

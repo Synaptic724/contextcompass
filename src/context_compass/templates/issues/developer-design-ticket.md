@@ -10,6 +10,7 @@ labels: ["cc-design-ticket"]
 **Whose turn:** Project manager, <agent>
 **Next:** <one action>
 **On hold:** nothing, or <what waits, and the ticket it waits for>
+**Status:** open
 
 ## 1. What we want
 
@@ -75,3 +76,14 @@ labels: ["cc-design-ticket"]
 - [ ] The developer has read the updated sections, and they are true
 - [ ] The architect has worked the design patch in, as far as this piece has built it, or has taken a repaired difference off the entry: <which lines, and what still waits. Or nothing to do>
 - [ ] The owner has read the code that changed: <the link to the commit, and the day of their yes. Only with `owner_sign_off.code_changes: true`, and when the piece changes code that the project ships. Otherwise take this line out>
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+**Docs to update:** <each line in the documents that isn't true any more, or none>
+**Drift, or not by our standards:** <what somebody has noticed, with the place. Or nothing>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

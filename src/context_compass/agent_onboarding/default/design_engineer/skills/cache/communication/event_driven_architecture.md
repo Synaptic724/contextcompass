@@ -21,4 +21,4 @@ What to write down, and what shows that the code has left it
   - a handler adds or sends something without a check for repeats
   - two different consumers use the same group name
   - nothing measures a delay that the design sets, or the list of events set aside grows and nobody reads it
-- Your rows say what the code does now. When that differs from the design, don't edit the difference away. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback
+- Your rows say what the code does now. When that differs from the design, don't edit the difference away. When the design is right and the code breaks it, it's a defect: open a ticket. When the design doesn't fit, or nobody can say which side is right, it's a pushback

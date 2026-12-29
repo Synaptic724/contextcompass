@@ -11,7 +11,7 @@ Use it when
 Don't use it when
 - You can show that the library touches nothing that people get, such as a tool that only formats the code. Update it, run the tests, let another agent read the change (`subjects/read_a_change.md`), and name it in the release. That's enough.
 - The library is new here. Open `cache/practices/secure_development.md`. When everything will rest on it, `cache/existing/which_one_fits_choosing_a_technology.md` comes first. Whether you may use it at all is in `cache/risk/licenses_of_free_code.md`.
-- It does harm right now. Stop that first, with `team/incident_loop.md`.
+- It does harm right now. Stop that first, with `subjects/when_it_breaks.md`.
 - It's your own package, and others install it. Open `cache/contracts/a_package_for_others.md`.
 - It's a language model that changes, and not a library. Open `cache/language_models/change_the_model.md`.
 

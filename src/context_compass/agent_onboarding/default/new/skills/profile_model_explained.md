@@ -62,7 +62,9 @@ Profile classes
 
 Inheritance model
 - `engineer` extends `general`.
-- `design_engineer` extends `engineer`.
+- `design_engineer` extends `general`.
+- `architect` extends `general`.
+- `project_manager` extends `general`.
 - `platform_engineer` extends `engineer`.
 - `qa_engineer` extends `engineer`.
 - `security_engineer` extends `engineer`.

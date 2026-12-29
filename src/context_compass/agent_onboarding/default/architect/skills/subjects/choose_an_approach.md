@@ -60,7 +60,7 @@ Rules
 - Size, traffic and regulation don't choose a method by themselves. They count when they change what can go wrong, or what has to be shown.
 - Let the people who own a rule settle it before a model or a test fixes it. Without their time, don't start domain-driven design.
 - Before you build a richer model, try one shared operation. Go further when the next agreed change still doesn't fit in one place.
-- Settle early only what's expensive to reverse, such as a published interface or who may write the data. Leave the rest to the developer and the tests.
+- Settle early only what's expensive to reverse, such as a published interface or who may write the data. Leave the rest to whoever builds it, and to its tests.
 - Say when you'll stop. It's enough when the serious risks were tested on the real path, and each quality goal has a way to be met and a check.
 
 Steps
@@ -70,7 +70,7 @@ Steps
 4. Walk both through two real cases, the last ordinary one and the last exception. Give both the same facts and the same failures.
 5. Take the smaller one that gets both cases right. If they tie, ask where the next expected change would land.
 6. Show the owner both by name, with the trade-offs, your recommendation, and what would change it. When several methods go well together, offer them together, and let the owner pick.
-7. When a locked method fits badly, write less first, but keep what its skill says has to stay. If it still costs more than it settles, say so once: show the owner the case and the smaller way. The owner decides, and until then the lock holds.
+7. When a locked method fits badly, say so once, with the reason and the goal that suffers. Show the owner the case and the smaller way. They can keep it, make an exception for one part, or change it. Until then, work within it, and do it properly.
 
 What to write in the design
 - For each part: the method or "plain", the question that it settles, and the case that decided it.
@@ -80,7 +80,7 @@ What to write in the design
 What to look for in a plan
 - A plain part stays plain, without layers or models that the design doesn't ask for.
 - No rule is written in two operations.
-- The first test aims at the agreed result. It checks a call between parts only when that call is itself a promise.
+- Its tests aim at the agreed result, and turn no call between parts into a promise that the design doesn't make.
 - A test with one caller isn't offered as proof that two can't collide.
 
 Watch for

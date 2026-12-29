@@ -80,7 +80,7 @@ What to write in the design
 - Beside it: the relationships as sentences, the rules with what enforces and checks each one, what each empty value means, and every copy.
 - In the HLD: which part is the home of which facts, and what stays in another system.
 - In the design entry: what identifies the part's things, what always holds, which facts keep their past, and where the rows above are. No tables, no columns.
-- Leave table layout, column types, indexes and names to the developer.
+- Leave table layout, column types, indexes and names to whoever builds it.
 
 What to look for in a plan
 - A new fact, or a changed key, limit, meaning or history. The design changes first.

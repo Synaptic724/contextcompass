@@ -12,7 +12,7 @@ Use it when
 ## Don't use it when
 
 - The owner won't hold a feature when the numbers say so. Then the error budget, which is what a target allows to fail, is a chart that nobody obeys.
-- The software hardly changes. Then a budget has nothing to decide. Alarms and `team/incident_loop.md` are enough.
+- The software hardly changes. Then a budget has nothing to decide. Alarms and `subjects/when_it_breaks.md` are enough.
 - There are few cases, and each one matters, such as one price list a night. Check each one (`cache/promises/which_one_fits_slas_and_slos.md`).
 - Nobody can see whether people got what they came for, not even roughly. Counting some inner step gives false confidence.
 - The team can't change the software. Then all of this ends in reports.
@@ -38,11 +38,11 @@ Most of SRE is here already, under other names. Show the owner this table, and d
 | 2. **Few targets, each below 100%, and taken from what people need** (objective, SLO) | The same | What must never happen stays outside. Each case of it is an incident |
 | 3. **The error budget is what the target allows to fail, in whole cases** | New | With 8,000 orders in 28 days and a target of 99.5%, 40 may fail. With fewer orders, it's fewer |
 | 4. **Agree beforehand what happens when it's used up, and then do it** (error budget policy) | Rule 9 in `subjects/keep_work_flowing.md` | The lines under "Plan" |
-| 5. **Ring only when a person can do something, it has to be now, and no script could do it** (page) | The developer's `cache/running/monitoring.md` | Nothing |
+| 5. **Ring only when a person can do something, it has to be now, and no script could do it** (page) | The developer's `agent_onboarding/default/engineer/skills/cache/running/monitoring.md` | Nothing |
 | 6. **Every alarm has one person, and a second one after them** (on call) | The same, and the service ticket | A handover whenever the person changes |
-| 7. **Stop the harm before you look for the cause** (incident command) | `team/incident_loop.md`. You are the incident commander. The one developer who may touch the live system is the operations lead. You write to people (communications lead), and the owner sends it | Nothing |
+| 7. **Stop the harm before you look for the cause** (incident command) | `subjects/when_it_breaks.md`. You are the incident commander. The one developer who may touch the live system is the operations lead. You write to people (communications lead), and the owner sends it | Nothing |
 | 8. **Ask what made it possible, and not who did it** (blameless postmortem) | `cache/incidents/problem_management.md` | A number of failed cases from which on it has to happen |
-| 9. **A new version reaches a few people first when a mistake would hurt** (canary) | `team/release_loop.md`, steps 6 to 8 | How many failed cases stop it, settled before the start |
+| 9. **A new version reaches a few people first when a mistake would hurt** (canary) | `cache/practices/release.md`, steps 6 to 8 | How many failed cases stop it, settled before the start |
 | 10. **Count the chores, and remove the ones that grow** (toil) | New | A list, kept for four weeks |
 
 Leave one out, and it isn't SRE any more. The numbers are free to choose. 28 days is a good window to start with. Other known numbers are examples from huge services with teams that do nothing else: a postmortem from 20% of the budget on, at most half of the working time for chores, an alarm at a burn rate of 14.4, which means that the budget goes 14.4 times as fast as it may. Give each number in your rule its own reason.

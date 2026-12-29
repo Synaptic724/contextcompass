@@ -10,6 +10,7 @@ labels: ["cc-pushback"]
 **Whose turn:** Architect, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## The part of the design
 
@@ -50,3 +51,11 @@ labels: ["cc-pushback"]
 - [ ] The design, the plan or the code is changed to match. A fix in the code has its design ticket: <link, or none>
 - [ ] Work that is needed in another part has its own ticket: <link, or none>
 - [ ] The waiting work has gone on. Whoever raised this closes it
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

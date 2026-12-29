@@ -296,4 +296,4 @@ If the last row is true, say it plainly: one build with modules would do the sam
 - `cache/contracts/api_design.md` when you change the server interface
 - `cache/practices/release.md` for the release of one part, and the way back
 - `subjects/security.md` when the page handles sensitive data
-- `subjects/testing.md` when you decide what to test at which level
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` when you decide what to test at which level

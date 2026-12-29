@@ -10,7 +10,7 @@ Use it when
 
 ## Don't use it when
 
-The door in `team/running_loop.md` says where each of these goes:
+The door in `subjects/look_after_a_live_service.md` says where each of these goes:
 - They didn't get what they were promised. That's a sign of a fault, whatever they ask for.
 - Nobody ever offered it. That's a wish.
 - Something in the software has to change for it, such as a new kind of role. That's a design change.

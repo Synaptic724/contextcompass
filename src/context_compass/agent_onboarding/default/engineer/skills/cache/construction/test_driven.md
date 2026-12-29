@@ -93,7 +93,7 @@ def drop_off(path: str, lockers: list[Locker], parcel: str, parcel_cm: int) -> U
 - **Classical TDD** runs the decision and the database together, and checks the saved drop-off. It shows what really got saved. It can fail for several reasons, so add quick tests of the decision.
 - **Mockist TDD** starts at the entry, and asks what the entry needs from its neighbor: "take this parcel". A mock plays that role until the real part exists. It shows early which service the entry needs. Then run the same outward examples through the real part. Until you do, nobody has shown that anything gets saved.
 
-Follow the style of the project. If it has none, choose by your doubt: real parts when you aren't sure what gets saved, a mock when you aren't sure what the entry needs.
+Which one to take is in your role's testing rules (`testing_discipline.md`): mock at the true boundaries, and use the real parts for what a mock can't show, such as what gets saved.
 
 ## Rules
 
@@ -127,7 +127,7 @@ The architect has the first nine in the same words.
    - Why: it is one more place to look, and it hides the real path.
    - What breaks: you need six nested stand-ins to learn one fact. Then a job sits in the wrong part. A real adapter to something outside is a good reason. A plain function can play a role without a class.
 
-**What may vary:** the test framework, the names of the tests, how many assertions a test has, where the first test starts, and classical or mockist style. A sketch or a hard decision may come before the first test.
+**What may vary:** the test framework, the names of the tests, how many assertions a test has, and where the first test starts. A sketch or a hard decision may come before the first test.
 
 **When a reply can get lost,** these come on top. The caller sees the same timeout whether the request never arrived, is still running, or was saved.
 
@@ -243,7 +243,7 @@ def test_the_writer_holds_the_guard_around_its_read(station_db: str) -> None:
 - Let the saving of the answer fail. The change has to be gone too.
 - Let two callers use the same key. Each one gets an answer of its own.
 
-**Stand-ins (test doubles).** A real part that is cheap to run and easy to control is better evidence. Put stand-ins only in the place of roles that you own. The link to somebody else's package needs a test of its own. The job in the test decides what it is: an object of the type `Mock` that only returns a value is a stub.
+**Stand-ins (test doubles).** A real part that is cheap to run and easy to control is better evidence. Where stand-ins go is in `testing_discipline.md`: at the true boundaries, such as files, the network, a database or a clock. The link to somebody else's package also needs a test against the real one. The job in the test decides what it is: an object of the type `Mock` that only returns a value is a stub.
 
 | Stand-in | Use it to | What it can't show |
 | --- | --- | --- |
@@ -265,7 +265,7 @@ def test_the_writer_holds_the_guard_around_its_read(station_db: str) -> None:
 | A timeout is a stand-in that says "failed" | It assumes the very thing that the caller has to find out | One case lost before the effect, one after it |
 | An expected result and the code changed together | It may hide a new promise | The decision behind it |
 
-When a rule gets broken in real use and you find several of these, reproduce it at the real entry, and put the real writer behind its guard first. Then keep one outward example with a separate reader. Then add a few quick cases for each rule and limit. Clean out the tests of private calls last. A large new layer of stand-ins at the start makes the defect harder to find.
+When a rule gets broken in real use and you find several of these, reproduce it at the real entry, and put the real writer behind its guard first. Then keep one outward example with a separate reader. Then add the quick cases for each rule and limit. Clean out the tests of private calls last. A large new layer of stand-ins at the start makes the defect harder to find.
 
 ## When to push back
 
@@ -299,7 +299,7 @@ When a rule gets broken in real use and you find several of these, reproduce it 
 
 ## Then open
 
-- `subjects/testing.md`: when you plan the tests of a whole part.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: when you plan the tests of a whole part.
 - `cache/people/behavior_driven.md`: when the examples still have to be found with the people who use the system.
 - `cache/storage/functional_core.md`: to keep a decision apart from its write.
 - `subjects/rules_that_must_never_break.md`: when you choose a guard.

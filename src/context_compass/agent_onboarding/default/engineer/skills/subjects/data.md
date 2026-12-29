@@ -92,7 +92,7 @@ In PostgreSQL
 - Build an index with `CONCURRENTLY`, outside a transaction, or writers wait.
 
 Steps: hand over
-- On the design ticket: which step has run, which old rows didn't fit and who decided, what you compared, and the date of the last step.
+- On the ticket: which step has run, which old rows didn't fit and who decided, what you compared, and the date of the last step.
 
 Tests that prove it
 - For each constraint, a row it accepts and a row it refuses.

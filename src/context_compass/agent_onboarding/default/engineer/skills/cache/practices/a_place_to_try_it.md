@@ -11,7 +11,7 @@ Use it when
 - Two agents test at the same time, and each one finds the other's rows
 
 ## Don't use it when
-- It only calculates, and nothing leaves the program. A test on your own computer is enough (`subjects/testing.md`).
+- It only calculates, and nothing leaves the program. A test on your own computer is enough (`agent_onboarding/default/engineer/skills/testing_discipline.md`).
 - The place is there, and the question is who gets the new version, and when (`cache/practices/release.md`).
 
 ## What it looks like in code
@@ -120,7 +120,7 @@ def test_the_test_shop_refuses_a_live_key() -> None:
 - Remove the place, and make it again. It has no old rows, and nobody did anything by hand.
 
 ## What a break looks like
-- A customer answers a mail from the test shop. That's an incident (`team/incident_loop.md`).
+- A customer answers a mail from the test shop. That's an incident (`subjects/when_it_breaks.md`).
 - `if place == "test"` stands next to a calculation.
 - The tests are green, and the place sends for real. The test runner had caught the mail, and the place runs the ordinary server.
 - A "fresh" place has last week's orders. `docker compose down` keeps named volumes, unless you add `--volumes`.

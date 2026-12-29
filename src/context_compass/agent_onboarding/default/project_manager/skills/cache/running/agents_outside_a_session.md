@@ -11,7 +11,7 @@ Use it when
 
 ## Don't use it when
 - A program can tell whether it works. A check that rings a phone is cheaper and faster, and gives the same answer every time. An agent is for what has to be read and put into words.
-- Something does harm now. That's `team/incident_loop.md`.
+- Something does harm now. That's `subjects/when_it_breaks.md`.
 
 ## What to tell the owner
 "Yes, a run can start while nobody is there. But nobody is on duty then. It starts, does what was written down, and ends. When it doesn't start, we can only be sure to hear about it if we've set that up. And when something breaks, it rings your phone first."

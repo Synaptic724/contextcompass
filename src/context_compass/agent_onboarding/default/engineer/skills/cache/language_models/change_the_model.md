@@ -86,7 +86,7 @@ def is_stranger(model: ComparedModel, answered_by: str) -> bool:
 5. Tune, and compare again. The cases and the pass mark stay as they are.
 6. Then let the new one run beside the old one on a part of the real requests, with the owner's yes. Its answers go nowhere, and it gets no tool that changes anything.
 7. **Hand over** both results, what got worse, the time and the cost of each solved case, the way back, and the day on which that ends.
-8. The switch is a release of its own (`team/release_loop.md`). Move the traffic in steps, because a new model can have a limit for how fast it may grow.
+8. The switch is a release of its own (`cache/practices/release.md`). Move the traffic in steps, because a new model can have a limit for how fast it may grow.
 
 ## What a break looks like
 

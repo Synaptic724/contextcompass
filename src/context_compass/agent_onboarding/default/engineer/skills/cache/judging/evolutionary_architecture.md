@@ -296,4 +296,4 @@ Bring a measurement, not an opinion.
 - `cache/failure/transactional_outbox.md`: when the design says that another part may be late.
 - `cache/practices/ci_cd.md`: when the pipeline itself has to be built or repaired.
 - `subjects/rules_that_must_never_break.md`: for the guard behind a binding promise.
-- `subjects/testing.md`: for the ordinary tests beside these checks.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: for the ordinary tests beside these checks.

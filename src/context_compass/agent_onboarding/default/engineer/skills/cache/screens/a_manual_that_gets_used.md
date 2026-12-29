@@ -11,7 +11,7 @@ Use it when
 
 Don't use it when
 - The screen can say it: a clearer label, a sentence at the field, a message that says what to do. A page that says what a button does helps nobody.
-- It's for people who build the software. That's `working/write_a_way_in.md` of the design engineer.
+- It's for people who build the software. That's `agent_onboarding/default/design_engineer/skills/working/write_a_way_in.md` of the design engineer.
 - It's the owner's own page for the day when it breaks. The project manager writes that one.
 - What a law asks for in instructions isn't covered here. Ask the owner.
 
@@ -84,7 +84,7 @@ How it stays true
 Steps
 1. **Plan.** Put the list of tasks on the ticket, and beside each one the rules of the shop that it needs, such as when cash is allowed. What the design doesn't say, the architect asks the owner.
 2. **Build.** Do the task yourself in the test place, with only your page. Then the project manager gets the owner's yes to the words.
-3. **Let somebody try it** (`working/let_somebody_try_it.md`). The project manager finds the person and the day: somebody from the shop who has never done this task.
+3. **Let somebody try it** (`working/let_somebody_try_it.md`). Take somebody from the shop who has never done this task.
 
 How to find out that it works
 - Give them the task, and not the page: "A customer wants the money back, and the card is gone." First see whether they find the page, then whether they do the right thing.

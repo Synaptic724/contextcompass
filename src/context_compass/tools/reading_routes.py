@@ -4,18 +4,15 @@ from __future__ import annotations
 
 import pathlib
 import re
+import difflib
 import json
 
-from team_setting import TEAM_ROLES, TEAM_STATES, TeamSettingError, team_from_yaml
+from team_setting import TEAM_ROLES, TEAM_STATES, TeamSettingError, kind_from_yaml, team_from_yaml
 from ticket_backend import BACKENDS, backend_from_yaml, BackendConfigError
 
 
 class RouteError(ValueError):
     """A declaration cannot safely establish a reading route."""
-
-
-class RoleNeedsATeam(RouteError):
-    """A role that only works in a team, in a project that has none."""
 
 
 GENERAL = "agent_onboarding/default/general/"
@@ -28,9 +25,12 @@ ENTRY = (
     GENERAL + "skills/harness_custom_instructions.md",
 )
 TICKETS = BACKENDS
-COMMUNICATIONS = ("mailbox", "codex_mcp", "claude_internal_communication")
+COMMUNICATIONS = ("mailbox", "custom")
 # Chat transports carry messages only; registration and setup state stay on the boards.
-CHAT_TRANSPORTS = ("codex_mcp", "claude_internal_communication")
+CHAT_TRANSPORTS = ("custom",)
+# Two layers had a name of their own up to 3.4. A config that still has one goes on working: it counts as
+# `custom`, with the page that ships for it.
+OLDER_LAYERS = {"claude_internal_communication": "examples/communication/claude_code.md", "codex_mcp": "examples/communication/codex.md"}
 EVENTS = ("onboard", "reonboard")
 READING_MODES = ("lean", "full")
 # Each heading prefix maps to every (dimension, value) pair that must hold.
@@ -42,16 +42,23 @@ CONDITIONS = {
     "github issues backend": (("ticket", "github_issues"),),
     "local boards": (("boards", "local"),),
     "mailbox communication": (("communication", "mailbox"), ("boards", "local")),
-    "codex mcp communication": (("communication", "codex_mcp"),),
-    "claude internal communication": (("communication", "claude_internal_communication"),),
+    "custom communication": (("communication", "custom"),),
     "general training": (("training", "general"),),
     "on-demand skills after the choice": (("training", "chosen"),),
 }
+# What the team adds has a folder for each role in here, with its list, its skills and its cache.
+TEAM_HOME = "team_onboarding/default/software_development/"
 TEAM_LIST = "TEAM_SKILLS.MD"
-# One file for each role that specializes. The first three keys are chosen with the owner, and
-# `reads` is the role's own list. A role reads no more whole pages at its start than this.
+# Where a role has its big pages about one method each.
+CACHE = "agent_onboarding/default/{role}/skills/cache/"
+# One file for each role, and `general.yaml` for all of them. The first three keys hold names of pages,
+# and are chosen with the owner. `reads` is the role's own list. Every other key is for the agents
+# alone, so a role can add what it needs. A role reads no more whole pages at its start than this.
 ROLE_FILES = "config/roles/"
 CHOSEN = ("design", "methodologies", "way_of_working")
+FOR_EVERYBODY = "general"
+# What the architect has chosen with the owner is for everybody who works on the system.
+BUILD_ON_THE_DESIGN = {"engineer", "design_engineer", "project_manager"}
 MOST_PAGES = {"project_manager": 3}
 OWN_READS_LIMIT = 60_000        # characters, because an agent can count those itself
 
@@ -95,7 +102,7 @@ def registry(root: pathlib.Path) -> dict:
         name, path, parent, user_defined, selectable, readme = cells
         path = relative_path(root, path)
         twin = next((other for other in result if other.casefold() == name.casefold()), None)
-        # A project may have a role of its own under the name of one that only a team uses.
+        # A project may have a role of its own under the name of one that came with the team.
         # The project's own counts, and `chain` refuses it once a team is on.
         in_place_of = None
         if twin and path in TEAM_ROLES:
@@ -207,8 +214,6 @@ def chain(root: pathlib.Path, roles: dict, name: str, team: str = "off") -> tupl
             raise RouteError(f"Role inheritance cycle at {role}")
         visiting.add(role)
         row = roles[role]
-        if team == "off" and row["path"] in TEAM_ROLES:
-            raise RoleNeedsATeam(f"The {role} role works in a team: set team.enabled to true")
         if team == "on" and row["in_place_of"]:
             raise RouteError(f"A team needs its own {role} role, and the project has one of its own under that "
                              "name: rename the project's, or set team.enabled to false")
@@ -229,10 +234,10 @@ def chain(root: pathlib.Path, roles: dict, name: str, team: str = "off") -> tupl
 
 def team_lists(root: pathlib.Path, roles: dict, order: list[str]) -> list[tuple[str, dict]]:
     """What a role reads for a team, after its own lists: the one that everybody shares, and the
-    one in its folder, or in that of the closest role it is built on."""
+    one for the role, or for the closest role it is built on."""
     found = []
     for role in order:
-        path = str(pathlib.PurePosixPath(roles[role]["path"]).with_name(TEAM_LIST))
+        path = f"{TEAM_HOME}{role}/{TEAM_LIST}"
         if (root / path).is_file():
             found.append((role, manifest(root, path)))
     return [each for each in found if each[0] == order[0]] + [each for each in found[-1:] if each[0] != order[0]]
@@ -257,21 +262,45 @@ def role_file(root: pathlib.Path, order: list[str]) -> dict | None:
     """What the closest role in the chain has chosen: its file in `config/roles/`, with the lists in it."""
     for role in reversed(order):
         path = f"{ROLE_FILES}{role}.yaml"
-        if (root / path).is_file():
+        if role != FOR_EVERYBODY and (root / path).is_file():
             return {"role": role, "path": path, "lists": role_lists(read_text(root, path), path), "chain": order}
     return None
 
 
+def shared_role_files(root: pathlib.Path, order: list[str]) -> list[tuple[str, str]]:
+    """The files beside its own that a role reads: the one for everybody, and what the architect has settled."""
+    everybody, architect = (f"{ROLE_FILES}{role}.yaml" for role in (FOR_EVERYBODY, "architect"))
+    found = [(everybody, "Settled for every role")] if FOR_EVERYBODY in order and (root / everybody).is_file() else []
+    if BUILD_ON_THE_DESIGN & set(order) and (root / architect).is_file():
+        lists = role_lists(read_text(root, architect), architect)
+        if any(lists.get(key) for key in CHOSEN):
+            found.append((architect, "The architecture and the methods that everybody goes by"))
+    return found
+
+
 def role_lists(text: str, path: str) -> dict[str, list[str]]:
-    """The lists in a role file, written as `key: [a, b]` or with one `- a` for each line."""
+    """The lists in a role file, written as `key: [a, b]` or with one `- a` for each line.
+
+    A key that isn't known here belongs to the project. It may hold any text, and nothing is done with it.
+    A key that is nearly a known one is refused, because its names would be lost without a word.
+    """
     lists, key = {}, None
+    known = (*CHOSEN, "reads")
     for number, line in enumerate(text.lstrip("\ufeff").splitlines(), 1):
         line = re.sub(r"(^|\s)#.*$", "", line).rstrip()
         item = re.fullmatch(r"\s*- (\S+)", line)
         start = re.fullmatch(r"([a-z_]+):\s*(\[[^\[\]]*\])?", line)
-        if item and key:
+        own = re.fullmatch(r"([a-z][a-z0-9_]*):(?:\s.*)?", line)
+        if own and own[1] not in known:
+            meant = difflib.get_close_matches(own[1], known, 1, 0.8)
+            if meant or own[1] in lists:
+                raise RouteError(f"{path}:{number}: {own[1]} " + (f"is nearly `{meant[0]}`: write that, or choose another name" if meant else "is there twice"))
+            key, lists[own[1]] = own[1], []
+        elif key and key not in known and re.fullmatch(r"\s*- \S.*|\s+\S.*", line):
+            continue
+        elif item and key:
             lists[key].append(item[1].strip("'\""))
-        elif start and start[1] in (*CHOSEN, "reads") and start[1] not in lists:
+        elif start and start[1] in known and start[1] not in lists:
             key = None if start[2] else start[1]
             lists[start[1]] = [x.strip().strip("'\"") for x in (start[2] or "[]")[1:-1].split(",") if x.strip()]
         elif line:
@@ -284,17 +313,17 @@ def chosen_pages(root: pathlib.Path, file: dict) -> tuple[list[str], list[str]]:
 
     A name that only another role has a page for is left out: the architect writes down names for the developers, too.
     """
-    roles = root / "agent_onboarding/default"
+    homes = list(root.glob(CACHE.format(role="*")))
 
     def page(name):
         """The page in the folder of the closest role that has one."""
-        paths = [f"agent_onboarding/default/{role}/skills/cache/{name}.md" for role in reversed(file["chain"])]
+        paths = [f"{CACHE.format(role=role)}{name}.md" for role in reversed(file["chain"])]
         return next((p for p in paths if (root / p).is_file()), None)
 
     names = [n for key in CHOSEN for n in file["lists"].get(key, []) if n != "plain"]
     wanted = file["lists"].get("reads", [])
     reads = [relative_path(root, n) if "." in n.rsplit("/", 1)[-1] else page(n) for n in wanted]
-    unknown = [n for n in names if not any((r / f"skills/cache/{n}.md").is_file() for r in roles.iterdir())]
+    unknown = [n for n in names if not any((home / f"{n}.md").is_file() for home in homes)]
     unknown += [n for n, path in zip(wanted, reads) if path is None]
     most = next((MOST_PAGES[role] for role in file["chain"] if role in MOST_PAGES), 7)
     return [p for p in map(page, names) if p][:most] + [p for p in reads if p], unknown
@@ -355,9 +384,18 @@ def configured_backends(root: pathlib.Path) -> tuple[str, str]:
             raise RouteError("Communication backend must be a literal string") from exc
     elif value.startswith("'") and value.endswith("'"):
         value = value[1:-1].replace("''", "'")
+    if value in OLDER_LAYERS:
+        return ticket, "custom"
     if value not in COMMUNICATIONS:
-        raise RouteError("Select mailbox, codex_mcp or claude_internal_communication explicitly")
+        raise RouteError("Select mailbox or custom explicitly")
     return ticket, value
+
+
+def older_layer(root: pathlib.Path) -> str | None:
+    """The page for a layer that the config still calls by the name it had up to 3.4."""
+    text = read_text(root, "config/context_compass_config.yaml")
+    found = re.search(rf"(?m)^\s+['\"]?backend['\"]?:\s*['\"]?({'|'.join(OLDER_LAYERS)})\b", text)
+    return OLDER_LAYERS[found[1]] if found else None
 
 
 def configured_reading_mode(root: pathlib.Path) -> str:
@@ -394,6 +432,19 @@ def configured_team(root: pathlib.Path) -> str:
         raise RouteError(f"Cannot resolve the team setting: {exc}") from exc
 
 
+def team_page(root: pathlib.Path) -> str:
+    """The page of the team that `team.kind` names. One of the project's own comes before a shipped one."""
+    try:
+        kind = kind_from_yaml(read_text(root, "config/context_compass_config.yaml"))
+    except TeamSettingError as exc:
+        raise RouteError(f"Cannot resolve the team setting: {exc}") from exc
+    for where in ("user_defined", "default"):
+        path = f"team_onboarding/{where}/{kind}/TEAM.MD"
+        if (root / path).is_file():
+            return path
+    raise RouteError(f"team.kind is {kind}, and team_onboarding/ has no such team")
+
+
 def requirements(root, roles, name, ticket, communication, event, special_paths, resolved=None,
                  reading_mode="lean", team="off"):
     if reading_mode not in READING_MODES:
@@ -419,7 +470,10 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
         required.append({"path": "mailbox_board.md", "reason": "Shared session state; relevant Notes/messages remain session-specific",
                          "source": GENERAL + "skills/agent_session_state.md", "line": 9,
                          "state": "baseline", "if_exists": False})
-    file = role_file(root, order) if team == "on" else None
+    if communication == "custom" and GENERAL + "SKILLS.MD" in {row["path"] for name, row in roles.items() if name in order} and (page := older_layer(root)):
+        required.append({"path": page, "reason": "The communication layer that the config names", "source": GENERAL + "skills/agent_communication_backend.md",
+                         "line": 1, "state": "baseline", "if_exists": False})
+    file = role_file(root, order)
     chosen = file and any(file["lists"].get(key) for key in CHOSEN)
     selected = {"ticket": ticket, "communication": communication, "boards": boards,
                 "training": "chosen" if chosen else "general"}
@@ -442,10 +496,14 @@ def requirements(root, roles, name, ticket, communication, event, special_paths,
             if condition and any(selected[dimension] != wanted for dimension, wanted in condition):
                 continue
             entry = dict(entry, reason=f"{role}: {entry['section']}")
+            if entry["path"] == TEAM_HOME + "TEAM.MD":
+                entry["path"] = team_page(root)
             eager = entry["state"] == "baseline" or (reading_mode == "full" and entry["state"] == "on_demand")
             if eager and entry["state"] == "on_demand":
                 entry["reason"] += " (reading.mode full)"
             (required if eager else optional).append(entry)
+    required += [{"path": path, "reason": reason, "source": "AGENTS.MD", "line": locate("## Onboarding Gate"), "state": "baseline", "if_exists": False}
+                 for path, reason in shared_role_files(root, order) if not file or path != file["path"]]
     if file:
         required += [{"path": path, "reason": reason, "source": file["path"], "line": 1, "state": "baseline", "if_exists": False}
                      for path, reason in [(file["path"], f"Role file: {file['role']}"),

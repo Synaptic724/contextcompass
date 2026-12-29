@@ -10,6 +10,7 @@ labels: ["cc-service"]
 **Whose turn:** Nobody. The project manager looks again on <day>
 **Next:** <the next thing that is due>
 **On hold:** nothing
+**Status:** open
 
 ## Who answers for it
 
@@ -59,3 +60,11 @@ labels: ["cc-service"]
 - [ ] It's switched off, and nobody uses it any more
 - [ ] Nobody is owed anything, and every job, account and contract has ended
 - [ ] Or a year is over: the next service ticket is open, with what still counts: <link>
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

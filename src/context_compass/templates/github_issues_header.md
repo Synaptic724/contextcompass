@@ -22,7 +22,7 @@ Context Compass agents coordinate in GitHub Issues in `<REPOSITORY>`
 ## Rules every agent follows
 
 With a team on (`team.enabled: true`), read the team's rules too:
-`agent_onboarding/default/general/skills/team/team_rules.md`. Tickets have the labels of
+`team_onboarding/default/general/TEAM.MD`. Tickets have the labels of
 the team's forms, their first three lines say where they stand, and on the Plan Board,
 the project manager's comment holds the order for everybody.
 

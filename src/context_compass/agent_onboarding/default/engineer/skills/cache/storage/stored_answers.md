@@ -11,7 +11,7 @@ Use it when
 - People get the new version only after they press reload.
 
 ## Don't use it when
-- Somebody sees another person's data right now. That's an incident (`team/incident_loop.md`). Come back for the repair.
+- Somebody sees another person's data right now. That's an incident (`subjects/when_it_breaks.md`). Come back for the repair.
 - Nobody has measured what's slow (`subjects/make_it_faster.md`). A missing index is the smaller repair.
 - Nearly every question is a different one. Hardly anything gets found again, and each request takes one step more.
 - The design doesn't say how old the answer may be. Ask the architect. It changes what people see.

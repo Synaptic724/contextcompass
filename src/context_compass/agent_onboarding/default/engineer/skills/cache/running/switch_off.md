@@ -10,7 +10,7 @@ Use it when
 
 ## Don't use it when
 - A new form takes its place: `subjects/changing_what_exists.md`.
-- It does harm now: `team/incident_loop.md`.
+- It does harm now: `subjects/when_it_breaks.md`.
 - It never started anything for anybody, and nothing leans on it. Then delete it with its tests, in a commit of its own.
 
 ## What it looks like in code

@@ -18,5 +18,5 @@ class GoodCleanupExample:
         if self._cleaned:
             return
         self._resource.close()
-        self._resource = None
+        del self._resource
         self._cleaned = True

@@ -10,7 +10,7 @@ Use it when
 - All queries on one table hang
 
 Don't use it when
-- It does harm right now. Then `team/incident_loop.md` counts, and only "Save this first" is for you. It takes a minute.
+- It does harm right now. Then `subjects/when_it_breaks.md` counts, and only "Save this first" is for you. It takes a minute.
 - The process is gone. When it says `OOMKilled`, open `cache/slow_or_stuck/memory_that_grows.md`. 137 alone only means that it was killed from outside. A hung program ends like that too, when it doesn't react to a stop.
 - It gets on, only slowly. Open `cache/slow_or_stuck/where_the_time_goes.md`.
 

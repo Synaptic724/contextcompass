@@ -31,6 +31,6 @@ Versioning/compatibility checklist
 References
 - `agent_onboarding/default/design_engineer/skills/adr_and_decision_hygiene.md`
 - `agent_onboarding/default/design_engineer/skills/nonfunctional_requirements.md`
-- `agent_onboarding/default/engineer/skills/documentation_standards.md`
+- `agent_onboarding/default/design_engineer/skills/documentation_standards.md`
 
 

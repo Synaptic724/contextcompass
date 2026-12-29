@@ -106,7 +106,7 @@ Done when
 - Every rule, and all data that gets written, has one part next to it.
 - Each expected change reaches one part, or changes a promise that the owner knows about.
 - The list of uses has no circles, and marks the required ones.
-- A developer can tell from the design where a new rule goes.
+- Whoever builds can tell from the design where a new rule goes.
 
 Then open
 - `subjects/contracts_between_parts.md`, to write what each part offers.

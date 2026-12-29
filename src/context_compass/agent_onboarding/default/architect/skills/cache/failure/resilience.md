@@ -188,7 +188,7 @@ Load shedding and sagas always change a promise. A key, an outbox and a bulkhead
   - "Placing an order doesn't need the courier to be up."
   - "The checkout keeps its own share of the database connections."
   - "A payment that comes after the end of a hold is refunded once. The stock stays with its new owner."
-- In the design entry, the name of each pattern that the part uses. The project manager copies it to the design ticket, and that opens the developer's skill, such as `cache/failure/retries.md`.
+- In the design entry, the name of each pattern that the part uses. The project manager copies it to the design ticket, and that opens the developer's skill, such as `retries`.
 - What the "In the design" line of each pattern asks for, such as the budgets, the latest useful times, and what people see for "pending", "unknown" and "refused". Put it in the design entry, or point from there to the place in the HLD or the SDD, because the developer builds from the entry.
 
 ## What to look for in a plan

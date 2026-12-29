@@ -7,7 +7,7 @@ Use it when
 - The project runs on Kanban, and you're about to take a ticket or hand one on
 
 What changes for you
-- Start only when there's room. At the top of the project manager's comment on the Plan Board stand the limit and how many pieces are open.
+- Start only when there's room. The limit and how many pieces are open stand at the top of the plan ticket.
 - Nothing new starts when work already waits for the design engineer's place or the architect's. A full place alone doesn't stop a new start, as long as the total has room. Being free isn't a reason: your draft would join the queue in front of whoever checks it.
 - The plan ticket has the stages, the limits and the finish rule. Each design ticket has its stage in "Whose turn", and the date when it started.
 - Help finish first. Pick the ticket closest to its finish, then the old and the blocked ones. Help by reading, testing and asking, because two agents who edit the same change collide.

@@ -10,6 +10,7 @@ labels: ["cc-owner-decision"]
 **Whose turn:** Owner
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## The question
 
@@ -41,3 +42,11 @@ labels: ["cc-owner-decision"]
 
 - [ ] It is on every ticket that was waiting
 - [ ] If it changes what the design says, the architect has written it there, and has said on each waiting ticket what that means for the plan
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

@@ -31,15 +31,14 @@ def readsets():
             ("shared", "Shared baseline skills"), ("local", "Local backend baseline"),
             ("github_codex_plugin", "GitHub Codex plugin baseline"),
             ("mailbox", "Mailbox communication baseline"),
-            ("codex_mcp", "Codex MCP communication baseline"),
-            ("claude_internal_communication", "Claude internal communication baseline"),
+            ("custom", "Custom communication baseline"),
         )
     }
 
 
 @pytest.mark.parametrize("role", sorted(registered_roles()))
 @pytest.mark.parametrize("ticket_backend", ["local", "github_codex_plugin"])
-@pytest.mark.parametrize("communication", ["mailbox", "codex_mcp", "claude_internal_communication"])
+@pytest.mark.parametrize("communication", ["mailbox", "custom"])
 def test_every_role_resolves_independent_ticket_and_message_baselines(role, ticket_backend, communication):
     rows, sets = registered_roles(), readsets()
     active, seen, current = set(), set(), role
@@ -61,7 +60,7 @@ def test_every_role_resolves_independent_ticket_and_message_baselines(role, tick
         assert "agent_session_state.md" in gate
     else:
         assert sets[communication] <= active
-        for inactive in {"mailbox", "codex_mcp", "claude_internal_communication"} - {communication}:
+        for inactive in {"mailbox", "custom"} - {communication}:
             assert not sets[inactive] & active
         inactive_ticket = "local" if ticket_backend == "github_codex_plugin" else "github_codex_plugin"
         assert not sets[inactive_ticket] & active
@@ -74,46 +73,32 @@ def test_every_role_resolves_independent_ticket_and_message_baselines(role, tick
 
 def test_default_and_message_only_boundary():
     config = read("config/context_compass_config.yaml")
-    assert re.search(r"(?m)^agent_communication:\n  backend: mailbox", config)
+    assert re.search(r"(?m)^agent_communication:\n(?:  #.*\n)*  backend: mailbox", config)
     selector = normalized(read(GENERAL + "skills/agent_communication_backend.md"))
     assert "absent backend key means mailbox" in selector
     assert "independent selectors" in selector
     assert "blank value" in selector and "unknown value" in selector
     sets = readsets()
     assert sets["mailbox"] == {GENERAL + "skills/mailbox_protocol.md"}
-    assert sets["codex_mcp"] == {GENERAL + "skills/codex_mcp.md"}
-    assert sets["claude_internal_communication"] == {GENERAL + "skills/claude_internal_communication.md"}
-    assert not sets["claude_internal_communication"] & sets["shared"]
-    assert not sets["mailbox"] & sets["shared"]
-    assert not sets["codex_mcp"] & sets["shared"]
+    assert sets["custom"] == {GENERAL + "skills/custom_communication.md"}
+    assert not (sets["mailbox"] | sets["custom"]) & sets["shared"]
 
 
-def test_mcp_keeps_state_but_skips_mailbox_messages_and_alerts():
-    mcp = normalized(read(GENERAL + "skills/codex_mcp.md"))
+def test_a_layer_keeps_state_but_skips_mailbox_messages_and_alerts():
+    layer = normalized(read(GENERAL + "skills/custom_communication.md"))
     state = normalized(read(GENERAL + "skills/agent_session_state.md"))
     for heading in ("Checked-In Agents", "Notes"):
-        assert heading in state and heading in mcp
+        assert heading in state and heading in layer
     assert "Request Tracking" not in state
     assert "effective onboarding authorization" in state
     assert "must never be guessed" in state
-    assert "message alerts" in mcp and "## Messages" in mcp
-    assert "Never write mailbox messages or alerts" in mcp
-    assert "No silent transport fallback" in mcp
+    assert "message alerts" in layer and "## Messages" in layer
+    assert "Never write mailbox messages or alerts" in layer
+    assert "No silent transport fallback" in layer
     assert "Selecting" in read(GENERAL + "skills/agent_communication_backend.md")
-    for source in (mcp, state):
+    for source in (layer, state):
         assert "prompt_id" not in source
         assert "request counter" not in source
-
-
-def test_mcp_names_real_tools_and_separates_delivery_from_completion():
-    text = normalized(read(GENERAL + "skills/codex_mcp.md"))
-    for name in ("list_threads", "send_message_to_thread", "read_thread", "wait_threads"):
-        assert name in text
-    assert "threadId" in text and "hostId" in text
-    assert "cursor" in text
-    assert "delivery" in text and "completion" in text
-    assert "human-authorized" in text
-    assert "pauses" in text and "pending approvals" in text
 
 
 def test_shared_registration_retains_original_roster_and_authorization_semantics():
@@ -163,12 +148,12 @@ def test_counter_protocol_is_not_shipped_or_required():
     assert {name for name, _, _ in user_regions(board)} == {"checked_in", "messages", "notes"}
 
 
-def test_mcp_does_not_disable_non_message_attention_flags():
+def test_a_layer_does_not_disable_non_message_attention_flags():
     board = normalized(read("attention_board.md"))
-    mcp = normalized(read(GENERAL + "skills/codex_mcp.md"))
+    layer = normalized(read(GENERAL + "skills/custom_communication.md"))
     assert "Non-mailbox blockers and cross-agent flags" in board
     assert "remain active in every mode" in board
-    assert "skipping mailbox notices does not deactivate" in mcp
+    assert "skipping mailbox notices does not deactivate" in layer
 
 
 @pytest.mark.parametrize("path", ["mailbox_board.md", "attention_board.md", "issue_board.md"])
@@ -189,7 +174,7 @@ def test_transport_changes_preserve_every_original_user_region(path, tmp_path):
 
 
 @pytest.mark.parametrize("ticket_backend", ["local", "github_codex_plugin"])
-@pytest.mark.parametrize("communication", ["mailbox", "codex_mcp", "claude_internal_communication"])
+@pytest.mark.parametrize("communication", ["mailbox", "custom"])
 def test_upgrade_never_changes_selected_modes(ticket_backend, communication):
     current = (
         f"work_tracking:\n  backend: {ticket_backend}\n"

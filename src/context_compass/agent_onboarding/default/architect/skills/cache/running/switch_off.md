@@ -10,7 +10,7 @@ Use it when
 
 ## Don't use it when
 - Something new takes its place. Then it's the last step of that change: `subjects/changing_what_exists.md`.
-- It does harm now. `team/incident_loop.md` stops it at once. Whether it ends for good is decided later.
+- It does harm now. Stop it at once. Whether it ends for good is decided later.
 - It never took money, an order or data from anybody, and nothing leans on it. Remove it like any other code.
 
 ## Ask first

@@ -30,7 +30,7 @@ Uses and entry points go into `src_architecture`, the map and the writers of dat
 - Every use that the map couldn't place, by name. "99% are mapped" is worth nothing if the rest writes the orders.
 - The known blind spots, and what covers them.
 
-**For each finding that the design entry doesn't name yet,** on its ticket. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback. Either way, write down:
+**For each finding that the design entry doesn't name yet,** on its ticket. When the design is right and the code breaks it, it's a defect: open a ticket. When the design doesn't fit, or nobody can say which side is right, ask whoever decides the design, and quote both sides. Either way, write down:
 
 | Field | Example from a shop |
 | --- | --- |

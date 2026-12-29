@@ -309,4 +309,4 @@ Not a break:
 - `cache/principles/information_hiding.md` when a format or an outside service is likely to change.
 - `cache/data/functional.md` to keep the central transform free of side effects.
 - `cache/describing/state_machines.md` or `cache/domain/object_oriented.md` when rules pile up around one thing.
-- `subjects/testing.md` to build the tests.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` to build the tests.

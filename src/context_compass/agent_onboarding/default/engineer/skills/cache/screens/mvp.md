@@ -289,5 +289,5 @@ def test_the_view_follows_the_model_without_the_presenter() -> None:
 - `cache/screens/mvc.md` when only plain copying is left, for desktop MVC.
 - `cache/objects/observer.md` when the model has to tell the presenter or the view about changes.
 - `cache/objects/mediator.md` when a presenter starts to coordinate several views.
-- `subjects/testing.md` when you decide which check belongs where.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` when you decide which check belongs where.
 - `subjects/structure_a_screen.md` when a direct handler may be enough.

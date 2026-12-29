@@ -297,5 +297,5 @@ Bring the proof to the architect, or to the project manager when it is about the
 - `subjects/changing_what_exists.md`: when others depend on what you change.
 - `cache/principles/refactoring.md`: when a slice changes the structure and keeps the behavior.
 - `cache/data/schema_evolution.md`: when stored records change their form.
-- `subjects/testing.md`: when you decide which tests a slice needs.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: when you decide which tests a slice needs.
 - `cache/practices/which_one_fits_release_frequency_and_control.md`: when changes wait for the release, not for the landing.

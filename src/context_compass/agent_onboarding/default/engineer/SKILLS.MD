@@ -15,9 +15,10 @@ Skill classes (non-negotiable)
   C) **Self-directed system reading** - every other system document. Not baseline,
      not trigger-gated: **agent-driven OR user-driven**, and agent-driven is the
      ordinary case.
-  D) **On-demand skills (lazy readset index)** - the system-document guides, patch
-     gates and maintenance procedures, each read in full when its trigger fires.
-     The index is at the end of this file.
+  D) **On-demand skills (lazy readset index)** - know-how for one kind of work each,
+     patch gates and maintenance procedures, at the end of this file. **A trigger is an
+     order, and not an offer.** When it fires, stop, read the whole page, and only then
+     go on. Then write `Read for this: <the pages>` on the ticket.
 
 Why Self-directed is not On-demand
 - On-demand entries wait for a trigger; class C has none. Self-directed means the
@@ -65,12 +66,14 @@ Required baseline skills
 - `agent_onboarding/default/engineer/WORKFLOWS.MD`
 - `agent_onboarding/default/engineer/skills/engineer_execution.md`
 - `agent_onboarding/default/engineer/skills/technical_expertise.md`
-- `agent_onboarding/default/engineer/skills/documentation_standards.md`
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`
 - `agent_onboarding/default/engineer/skills/staleness_protocol.md`
 - `agent_onboarding/default/engineer/policies/engineer_quality_policy.md`
 - `agent_onboarding/default/engineer/behavioral_guidelines/engineer_workflow.md`
 - `agent_onboarding/default/engineer/behavioral_guidelines/task_execution_and_validation.md`
 - `agent_onboarding/default/engineer/examples/eng_task_flow.md`
+- `agent_onboarding/default/engineer/skills/subjects/patterns.md`
+- `agent_onboarding/default/engineer/skills/subjects/who_owns_and_cleans_up.md`
 
 Baseline system orientation (read every one that exists)
 - `system_docs/system_docs_read_first.md`
@@ -197,9 +200,76 @@ Note on the source graph
 
 On-demand skills (lazy readset index)
 These files are not in the eager readset. Once a trigger fires, the file is mandatory:
-read the whole file before proceeding in that scope. `design_engineer` adds its own
-triggers for the system-document entries below.
+read the whole file before proceeding in that scope.
 
+- `agent_onboarding/default/engineer/skills/subjects/business_rules_and_words.md`
+  - Covers: one home for each business rule, in the words that people use.
+  - Trigger: your change contains a rule of the business, such as who gets a discount, or one word means two
+    things.
+- `agent_onboarding/default/engineer/skills/subjects/changing_what_exists.md`
+  - Covers: changing code and data in use without breaking what somebody relies on.
+  - Trigger: others rely on what changes, such as a file, a link, stored data or a public call. Or old code
+    has few tests, or needs another shape first.
+- `agent_onboarding/default/engineer/skills/subjects/contracts_between_parts.md`
+  - Covers: what the two sides of a call, a message or a file may count on.
+  - Trigger: you're about to name or change a call that others build on, or either side of a message or a
+    file between programs.
+- `agent_onboarding/default/engineer/skills/subjects/data.md`
+  - Covers: stored data that stays right, and changes of its shape.
+  - Trigger: a piece adds or changes stored data, or takes in a file or a message.
+- `agent_onboarding/default/engineer/skills/subjects/errors_and_logs.md`
+  - Covers: what to catch, what to say to whom, and what to log.
+  - Trigger: you don't know what to catch, to say or to log. Or the log is full, and helps nobody.
+- `agent_onboarding/default/engineer/skills/subjects/find_the_cause.md`
+  - Covers: showing why something goes wrong before anybody repairs it.
+  - Trigger: something is wrong and nobody knows why, it happens only sometimes, or it's back.
+- `agent_onboarding/default/engineer/skills/subjects/goals_that_can_be_checked.md`
+  - Covers: limits, shares and "never" that a check can prove.
+  - Trigger: your piece has to keep a limit, a share or a "never", or you change a timeout, a retry count or
+    a threshold.
+- `agent_onboarding/default/engineer/skills/subjects/make_it_faster.md`
+  - Covers: measuring first, and changing what the time really goes into.
+  - Trigger: somebody waits too long, or you're about to add a cache, an index or a bigger machine.
+- `agent_onboarding/default/engineer/skills/subjects/parts_and_boundaries.md`
+  - Covers: which part owns a rule or a table, and who may use what.
+  - Trigger: you add a module, a table or a call between parts, or don't know which part a rule belongs to.
+- `agent_onboarding/default/engineer/skills/subjects/read_a_change.md`
+  - Covers: finding what the builder and a green run can't see.
+  - Trigger: you read somebody else's change, or yours came back with a remark that you think is wrong.
+- `agent_onboarding/default/engineer/skills/subjects/rules_that_must_never_break.md`
+  - Covers: keeping a rule true when two writers, a repeat or a crash hit the same data.
+  - Trigger: something else can change the same data, a request can come twice, or you're about to write "if
+    it's free, save it".
+- `agent_onboarding/default/engineer/skills/subjects/security.md`
+  - Covers: who may do what, private data, and everything that comes from outside.
+  - Trigger: a piece checks who may do what, or touches private data, money, or something from outside.
+- `agent_onboarding/default/engineer/skills/subjects/structure_a_screen.md`
+  - Covers: where the state of a screen lives.
+  - Trigger: a screen has unsaved input, slow answers or several displays, or fields that depend on each
+    other.
+- `agent_onboarding/default/engineer/skills/subjects/what_happens_when_it_fails.md`
+  - Covers: calls that are slow, silent or down, and doing nothing twice.
+  - Trigger: a piece calls something that can be slow, silent or down, you're about to send it again,
+    messages can repeat, or saving has to start work in another system.
+- `agent_onboarding/default/engineer/skills/subjects/when_it_breaks.md`
+  - Covers: stopping the harm on a live system, one safe step at a time.
+  - Trigger: people can't do what they were promised right now. Before you touch the live system.
+- `agent_onboarding/default/engineer/skills/subjects/work_in_the_background.md`
+  - Covers: jobs, queues and workers that survive a crash and don't lie about "done".
+  - Trigger: a piece starts work that goes on by itself, a job has to survive a crash, or a job says "done"
+    and items are missing.
+- `agent_onboarding/default/engineer/skills/working/agree_on_how_we_code.md`
+  - Covers: working out with the user how code, docstrings and tests look here, and
+    writing the page that the design engineer watches for.
+  - Trigger: `code_standards` in `config/roles/engineer.yaml` is empty and you're about
+    to write more than a small fix, or the user corrects the same thing twice.
+- `agent_onboarding/default/engineer/skills/working/let_somebody_try_it.md`
+  - Covers: preparing a real task in a safe place, and saying what a try can't show.
+  - Trigger: people will see or use what you built and you're about to hand it over, or somebody is meant to
+    try it.
+- `agent_onboarding/default/engineer/skills/working/stop_or_pause_a_plan.md`
+  - Covers: leaving code and data safe when the work stops in the middle.
+  - Trigger: a plan stops or pauses, and you have a piece of it.
 - `agent_onboarding/default/engineer/skills/context_protocol.md`
   - Covers: navigating the system documents to the code worth opening.
   - Trigger: before you read or slice `src_architecture.md`, `src_components.md`,
@@ -208,23 +278,6 @@ triggers for the system-document entries below.
 - `agent_onboarding/default/engineer/skills/src_graph_usage.md`
   - Covers: reading the generated source graph through its index.
   - Trigger: before you read `src_graph_index.md` or slice `src_graph.md`.
-- `agent_onboarding/default/engineer/skills/system_document_build.md`
-  - Covers: the authoring format for `src_architecture.md` and `src_components.md`,
-    and how their indexes are built.
-  - Trigger: you are asked to create or update those documents or their indexes,
-    or your change requires updating them.
-- `agent_onboarding/default/engineer/skills/src_graph_generation.md`
-  - Covers: building and maintaining the generated source graph with the
-    extraction tools.
-  - Trigger: you are asked to generate, regenerate or refresh the source graph, or
-    your change requires refreshing it.
-- `agent_onboarding/default/engineer/policies/ctx_autonomy_rubric.md`
-  - Covers: ranking context quality across file, directory, component and
-    architecture layers.
-  - Trigger: you create or refresh any layer of system context.
-- `agent_onboarding/default/engineer/policies/ctx_autonomy_policy.md`
-  - Covers: applying that ranking to engineer context work.
-  - Trigger: the same as `ctx_autonomy_rubric.md`.
 - `agent_onboarding/default/engineer/skills/patch_framework_gating.md`
   - Covers: the patch gates for system-impacting changes.
   - Trigger: the task changes architecture or component boundaries, lifecycle
@@ -235,11 +288,6 @@ triggers for the system-document entries below.
     implementation.
   - Trigger: `patch_framework_gating.md` applies to the task, or the task points at
     a patch under `system_docs/patches/active/`.
-- `agent_onboarding/default/engineer/skills/testing_discipline.md`
-  - Covers: test-value ranking, unit-first rules, when integration tests are required,
-    the coverage policy, and fixing base code found while testing.
-  - Trigger: before you write, change or review tests, or report test or coverage
-    results.
 - `agent_onboarding/default/engineer/skills/system_orientation.md`
   - Covers: explaining this repository's workflow and documents to the user.
   - Trigger: the user asks how the system works or how to interact with it, or
@@ -254,3 +302,8 @@ triggers for the system-document entries below.
   - Trigger: you are preparing the package for distribution, one project's content
     has ended up inside another install, or a newer Context Compass version needs
     rolling into a repository.
+- `agent_onboarding/default/engineer/skills/cache/INDEX.md`
+  - Covers: a library with a page for each method, pattern and awkward job, such as money, time zones,
+    uploads, locks, retries, releases, slow queries or calls to an AI model. It leads to the right page.
+  - Trigger: your plan touches something that you don't do every day, or a ticket, a design or the user
+    names a method or a pattern. Look here before you write the plan.

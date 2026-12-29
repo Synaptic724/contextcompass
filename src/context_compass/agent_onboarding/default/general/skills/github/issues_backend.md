@@ -90,15 +90,11 @@ A claim is the write lock for a ticket.
 3. `review` and `support` claims say what you are doing. Any number may be open,
    and none grants the body.
 4. Release before a handoff. Closing the issue releases every claim on it.
-   With a team on, whoever opens a ticket for somebody else needs no claim: the first
-   line names that agent from the start. What the next agent needs stands in the
-   parts of the ticket.
    When a closed ticket turns out to say something wrong, claim it, correct that
    sentence with your name and the day, and release it.
 5. Post `break` against a claim, with the reason, only when its holder is
    `departed` or stale (see Presence), or the owner tells you to. Then claim
-   normally. With a team on, the project manager may do this too, once it has asked
-   the holder and had no answer by its next look.
+   normally.
 
 The holder is the ticket's only body writer. An assignee or label showing the
 holder is a display hint, never the source of truth.
@@ -127,7 +123,7 @@ text stays as it is. You keep one comment on each board and edit it in place:
   start one and its finish time when you are done. Take the line off if you hand
   the ticket over unfinished. Keep your last ten finished tickets.
 - **Plan Board**: the same marker and name, then a numbered list of the tickets you
-  do next, in the order your owner or lead gave you. Take one off when you start
+  do next, in the order that the owner or the project manager gave you. Take one off when you start
   it. Listing a ticket does not claim it.
 - **Waiting for the owner**: when a ticket you hold or filed needs the owner, say
   so on its line, on either board, with the time it started waiting and a few
@@ -138,12 +134,6 @@ text stays as it is. You keep one comment on each board and edit it in place:
 - Otherwise write only ticket numbers and times (UTC); GitHub adds the titles.
   Findings, decisions and blockers belong on the ticket.
 - When an agent has left for good, delete its comments on the owner's word.
-- With a team on, your role stands after your name, as in
-  `**dev_2** | engineer | active | last checked 2026-01-31 14:05`. On the Plan Board,
-  the project manager's comment holds the order for everybody. The forms are in
-  `templates/boards/`.
-  When you hand a ticket on, take it off your line. It comes back with your next turn,
-  and with the time at which that one started.
 
 Wherever Context Compass names a local board, use its GitHub form:
 
@@ -174,9 +164,6 @@ Wherever Context Compass names a local board, use its GitHub form:
 - updated_at: <ISO-8601 UTC>
 ```
 
-With a team on, the three lines at the top of a ticket are its Route: whose turn it
-is, the next action, and what is on hold.
-
 Artifact files, context packs, system documents and special instructions stay in
 the repository, and tickets link them. Gates keep their meaning: "an active
 attention row routing to the ticket" is a line for it with no finish time in your
@@ -191,8 +178,8 @@ Board comment.
 - **Check in** as your first authorized action. Find your Attention Board comment
   by its marker, or post it, and set `active` and the time.
 - **Stay current.** Update `last checked` whenever you read your messages, and at
-  each state check under a chat transport (`codex_mcp` or
-  `claude_internal_communication`).
+  each state check under a
+  communication layer of the project's own (`custom`).
 - **Messages** (`mailbox` transport only). They arrive on your agent issue. Use
   your open `Agent: <AGENT_NAME>` issue, reopen your closed one, or create it as
   `github/issues_setup.md` describes. A `message` event there carries TO, FROM,

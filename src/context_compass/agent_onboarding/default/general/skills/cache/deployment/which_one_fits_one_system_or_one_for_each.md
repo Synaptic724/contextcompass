@@ -78,7 +78,7 @@ Use it when
 | Decisions rested on one customer, or on today's numbers | Which ones? Each of them is open again. Can one database carry them all? | A reason that's gone still decides |
 | A breakdown stopped one business | May all of them stop at once? | One bad release, and everybody stands still |
 
-**Look for this order in the plan.** First, every record that's there is marked as the first one's. Then every way of writing checks the wider rule, also the nightly job and an older version that's still running. The second one opens last (`team/release_loop.md`), and only when these results are there:
+**Look for this order in the plan.** First, every record that's there is marked as the first one's. Then every way of writing checks the wider rule, also the nightly job and an older version that's still running. The second one opens last (`team_onboarding/default/software_development/playbooks/managing_the_environment.md`), and only when these results are there:
 - Two people in different branches book the van for the same hour, at the same moment. One of them gets it.
 - Each branch rents out its own Drill 3 for the same hour. Both can.
 - A message from each branch shows that branch's address.

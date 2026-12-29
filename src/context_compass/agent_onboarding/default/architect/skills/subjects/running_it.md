@@ -11,7 +11,7 @@ Use it when
 Don't use it when
 - Only the people who build it use it, and it can't reach real people or real money. Where it runs, what it costs and who can get in is enough.
 - It's a library or a framework. It runs in other people's programs, so most of this page doesn't apply. Two questions stay: who answers, and whose account publishes it? For the rest, open `cache/contracts/a_package_for_others.md`.
-- It does harm right now. That's `team/incident_loop.md`.
+- It does harm right now. Stop the harm first.
 
 Ask first
 
@@ -66,8 +66,8 @@ What to write in the design
 | --- | --- |
 | Section 6 of the HLD | Where it runs, and what that costs each month. The hours in which people need it, the hours in which somebody answers, and what happens in between. How long it may be down, and how much may be lost. What we do without each supplier. What is hard to change later |
 | The design entry of a part | What it holds back when it can't check, and what it may never do twice |
-| `special_instructions/live_system.md` | Who agrees to what, how long to wait, what may be done without an answer, and what never. The owner decides, and the project manager drafts it. What it allows at night also has to be allowed in Claude Code's own settings, and only the owner changes those |
-| The service ticket | Who answers, the promises and the suppliers. The project manager writes it |
+| `special_instructions/live_system.md` | Who agrees to what, how long to wait, what may be done without an answer, and what never. The owner decides, and an agent may draft it. What it allows at night also has to be allowed in Claude Code's own settings, and only the owner changes those |
+| The service ticket | Who answers, the promises and the suppliers. Write it with the owner, when no other role keeps it |
 | The private folder | Names, phone numbers and accounts. Never in the design |
 
 What to look for in a plan
@@ -96,5 +96,4 @@ Then open
 - `cache/running/which_one_fits_who_looks_after_it.md`: nobody can be named, or somebody else takes it over
 - `cache/running/monitoring.md` and `cache/running/recovery.md`: the signals, the backup and the way back in depth
 - `cache/promises/service_levels.md` and `cache/promises/suppliers.md`: a number that somebody is held to, and what others owe you
-- `team/release_loop.md`: what has to be there before people use it for the first time
 - `cache/risk/outside_rules.md`: a law or a contract has a say in where data is kept, or in how long it may be down. What a law asks for isn't covered here, so ask the owner

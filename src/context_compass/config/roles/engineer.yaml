@@ -1,0 +1,27 @@
+# How code gets written, tested and brought in here. Every engineer reads it at every start, and so does a role that is built on it.
+# It's yours: an upgrade never changes it. Every entry gets the reason behind it on the same line.
+# How an entry gets here: agent_onboarding/default/general/skills/settle_it_in_the_config.md
+# Add entries of your own when something is missing, such as `our_word_for_it: ...`
+
+# The commands that show whether it works. The engineer looks these up, and tells you.
+# Such as: pytest -q tests/unit
+run_tests:
+run_checks:
+
+# How a change gets in. Such as: small commits straight on main. Or: a pull request that you read
+changes:
+
+# What the code here follows, beside what the architect has chosen. Such as: composition before inheritance
+patterns:
+
+# With several developers: who is the captain. The captain builds, too, helps the others to work together, and decides nothing for them.
+# Such as: dev_1
+captain:
+
+# The page that says how code, docstrings and tests look here. The engineer writes it with you, and the design engineer watches for it.
+# Such as: special_instructions/design_engineer/code_standards.md
+code_standards:
+
+# Files that the engineer itself wants at every start, up to about 60,000 characters together. It needs no yes.
+# A name from its library, such as storage/repository, or a path below context_compass/
+reads: []

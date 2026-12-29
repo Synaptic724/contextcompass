@@ -36,16 +36,17 @@ Preferred workflow
 5) Review existing docstrings and contracts in the target modules.
 6) Implement changes with small, cohesive functions and explicit error handling.
 7) Run tests (or report "Not run" with reasoning).
-8) Summarize changes and list follow-ups.
+8) List under `Docs to update` what the documents don't say right any more (`staleness_protocol.md`).
+9) Summarize changes and list follow-ups.
 
 Artifact discipline (engineer)
 - Ideas/opinions/todo: `user_defined/` only.
 - Plans and scope control: use `templates/` and create Epic/Story/Task tickets
   in the selected backend.
 - For system-impacting changes under patch framework:
-  - maintain active patch docs under `system_docs/patches/active/<patch_id>/`,
-  - link patch docs from active tickets,
-  - complete merge+cleanup closure gates before marking work done.
+  - build from the patch docs under `system_docs/patches/active/<patch_id>/`, and link them from the ticket,
+  - write on the ticket what came out differently from the patch. The design engineer corrects it, merges it
+    into the documents and removes it.
 - Status updates: keep `attention_board.md` current and append detailed
   findings to ticket `## Notes`.
 - Closures: use the selected backend's closure procedure with summary + date.

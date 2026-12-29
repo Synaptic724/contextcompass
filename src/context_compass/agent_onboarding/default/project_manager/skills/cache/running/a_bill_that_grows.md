@@ -34,7 +34,7 @@ The rules that make it what it is
 | One high day, and then as before | A payment for the whole year | Nothing. Spread it over the year when you compare |
 
 How to run it with this team
-- **Plan.** When it grows by the hour, run it like an incident (`team/incident_loop.md`): one developer, the smallest step, the owner's yes. Everything else is a small ticket with a day on it.
+- **Plan.** When it grows by the hour, run it like an incident (`subjects/when_it_breaks.md`): one developer, the smallest step, the owner's yes. Everything else is a small ticket with a day on it.
 - **Get ready.** Name two times that can be compared, such as the last seven days and the seven before. Put beside them what went live in between.
 - **Look.** Bring the owner three amounts: an ordinary month, this month if nothing changes, and what each way out saves and takes in work. Say how old the figures are.
 - **Replan.** What nobody misses goes first, such as a test machine. What has to be designed comes after it. A contract for a year is cheaper only while you need the thing for that long. It goes on when you don't, and only the owner signs it.

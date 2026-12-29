@@ -23,10 +23,10 @@ Ask first
   - Which rule let it through? Change that one. The new check has to fail on the version that went wrong.
 
 The rules that make it what it is
-1. **Keep two questions apart.** Is the result good? And did the work go well? The owner and the users answer the first. The team answers the second.
+1. **Keep two questions apart.** Is the result good? And did the work go well? The owner and the users answer the first. You and whoever did the work answer the second.
 2. **Follow real pieces, not impressions.** Take the ones that came back, waited longest, moved a date or led to a pushback that was right. Follow each one from its first example to its first real use. Read the tickets, because agents don't remember.
 3. **Go back to the first decision that turned out wrong, and fix that one.** Don't go to the code by habit, and don't start over.
-4. **A lesson is a changed file, with a name and a next test.** Agents lose their memory. What isn't written where the next one looks is gone. A project's own rules go into its own files. Agents don't change the files that Context Compass ships, and an upgrade replaces them. A lesson that belongs in one of those is a proposal to the owner, on a ticket.
+4. **A lesson is a changed file, with a name and a next test.** Agents lose their memory. What isn't written where the next one looks is gone. A project's own rules go into its own files. Agents don't change the files that Context Compass ships: an upgrade that changes one too replaces the edit (`agent_onboarding/default/general/skills/package_upgrade.md`). A lesson that belongs in one of those is a proposal to the owner, on a ticket.
 5. **After one serious mistake, add the check that would have caught it. When the same kind comes back, change how the work is done.** Try one change on the next similar piece before you make it a rule for everything.
 6. **Take away what changed nothing.** A report, a check or an approval that never led to a different decision only costs time. Keep it when somebody outside requires it.
 7. **Compare fairly.** Count unfinished and dropped pieces too. Don't credit or blame a way of working when the work, the people or a supplier changed at the same time.
@@ -36,9 +36,9 @@ First ask where it showed. That tells you which check comes too late:
 
 | It first showed | What to try in the next plan |
 | --- | --- |
-| In a test of one rule, after the code was written | Put the example into the ticket. Write the test first, and see it fail for the right reason |
-| After every test had passed, because the tests repeated the code's mistake | Take the expected result from the owner or the design, before anybody writes code |
-| When two pieces that had both passed came together | Make pieces smaller, join them sooner and check the joined path. More separate tests won't show it |
+| In a test of one rule, after the code was written | Put the example into the ticket. How it gets tested sooner is for whoever builds it, by the guidelines of their role |
+| After every test had passed, because the tests repeated its mistake | Take the expected result from the owner or what was agreed, before anybody starts on it |
+| When two pieces that had both passed came together | Make pieces smaller, and join them sooner. How the joined path gets tested is for whoever builds it, by the guidelines of their role |
 | When the real outside system answered | Put the real system into the first pieces. A stand-in can't show this |
 | When the owner or a user looked at it | Settle the disputed example with the owner before the piece is ready |
 | In real use | Add that case to the checks for every change of that kind |
@@ -47,21 +47,21 @@ Then ask what was wrong. That tells you which file has to change:
 
 | What was wrong | Who fixes it | What changes |
 | --- | --- | --- |
-| The code broke a design that was right | Developer | A test that fails on the old code. The design stays |
-| Each part kept its promise, and together they failed | Architect | The design entries on both sides, and the check of the joined path |
-| The team built what was agreed, and something was missing from it | The owner decides, the architect writes | The HLD or the SDD, and the design entries under it |
-| The test setup was wrong, not the product | Developer | The test setup. Code and design stay |
-| The context docs described something that wasn't there | Design engineer | The context docs |
+| The work broke what was rightly agreed | Whoever built it | A check that fails on the old work, such as a test. What was agreed stays |
+| Each part kept its promise, and together they failed | Whoever decides what it should be | What was agreed on both sides, and the check of the joined path |
+| What was agreed got built, and something was missing from it | The owner decides, whoever keeps it writes | What says what it should be |
+| The test setup was wrong, not the product | Whoever built it | The test setup. The work stays |
+| The documents described something that wasn't there | Whoever keeps them | The documents |
 | The plan missed a wait, a check or a name | You | The project's own rules for when a piece is ready |
-| Only one agent knew it | The one who knew | The document in which the next one will look |
+| Only one knew it | The one who knew | The document in which the next one will look |
 
-How to run it with this team
+How to run it
 - **Close.**
   1. Compare the results with the original promise and the original plan, not with their last versions.
   2. If somebody else will run the result, let an agent that didn't build it handle a case that nobody explained beforehand, with the docs alone. A demonstration by the builder shows something else.
   3. Give each open matter to somebody who agrees to take it, with a date for the next look. Writing "accepted" for somebody who wasn't asked leaves it yours.
   4. Take the few mistakes that cost the most, and put each one through both tables.
-  5. Give each change to the role that owns the file. Open a ticket for each proposal to the owner. Close the plan when the changes are in and those tickets exist.
+  5. Give each change to whoever owns the file. Open a ticket for each proposal to the owner. Close the plan when the changes are in and those tickets exist.
   6. Have temporary access and temporary switches removed.
   7. Write the closing note: what was promised and delivered, what is open and who has it, and which files changed.
 - **Note the same few numbers for every plan.** How long until a mistake first showed, how often pieces came back, how long finished work waited, what stayed unfinished and what people really used. Compare only plans with similar work.
@@ -74,7 +74,7 @@ A lesson that can work looks like this:
 > **Mistake:** the test list had ten pupils, and the real one had 900. The page took a minute to open.
 > **First showed:** on the first school day.
 > **Change:** the first piece that shows a list is checked with a list of real size.
-> **File:** the project's own rules for when a piece is ready. **By:** the project manager.
+> **File:** the project's own rules for when a piece is ready. **By:** pm_1.
 > **Next test:** the timetable page.
 
 Watch for

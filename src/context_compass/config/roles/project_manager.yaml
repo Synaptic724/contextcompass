@@ -1,5 +1,7 @@
-# What the project manager of this project specializes in. Only agents with this role read the file, at every start.
-# It's yours: an upgrade never changes it.
+# What the project manager of this project specializes in. It reads this at every start.
+# It's yours: an upgrade never changes it. Every entry gets the reason behind it on the same line.
+# How an entry gets here: agent_onboarding/default/general/skills/settle_it_in_the_config.md
+# Add entries of your own when something is missing, such as `our_word_for_it: ...`
 #
 # While way_of_working is empty, the project manager reads broadly, and helps the owner find what fits.
 # Once it's filled, it keeps a small general part, and goes deep on what stands here.
@@ -11,6 +13,12 @@
 # The project manager fills it in once the owner has said yes.
 # Such as: [agile/kanban, practices/trunk_based]. Or [plain], for one ordered list.
 way_of_working: []
+
+# How big a piece of work should be. Such as: small ones that I can check one by one. Or: one big change, tested once
+piece_size:
+
+# What you want to see regularly, and when. Such as: every Friday, what works now and what it cost
+report:
 
 # Files that the project manager itself wants at every start, up to about 60,000 characters together. It needs no yes.
 # A name such as managing/project_management, or a path below context_compass/

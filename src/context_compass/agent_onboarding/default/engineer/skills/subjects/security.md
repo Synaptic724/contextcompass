@@ -9,7 +9,7 @@ Use it when
 
 Don't use it when
 - Your change adds none of those. Call the check that's already there, and test your route.
-- It's a local trial with made-up data, no live accounts and no outside service. A few checks are enough until real people or real data arrive.
+- It's a local trial with made-up data, no live accounts and no outside service. Your usual tests are enough until real people or real data arrive.
 
 What it looks like in code
 

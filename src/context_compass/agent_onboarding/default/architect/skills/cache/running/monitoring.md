@@ -12,7 +12,7 @@ Use it when
 
 ## Don't use it when
 - Nobody depends on the software yet, and it can't reach real people or real money.
-- It's broken right now. Open `team/incident_loop.md`.
+- It's broken right now. Stop the harm first.
 
 A small service needs only the plain way: one check from outside that does what a user does, one check that the result arrived, an alarm when either of them stops, and a person whose phone rings. Alarms on a service level need many cases.
 

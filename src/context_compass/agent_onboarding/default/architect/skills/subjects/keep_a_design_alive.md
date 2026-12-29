@@ -12,7 +12,7 @@ Use it when
 - A large change is coming to a part that nobody has looked at for a long time.
 
 Don't use it when
-- Something is still doing harm. Then `team/incident_loop.md` comes first.
+- Something is still doing harm. Stop the harm first.
 - The code has left a design whose reasons still hold. That's `cache/judging/conformance.md`.
 - You already know what has to change. That's `subjects/changing_what_exists.md`.
 
@@ -66,7 +66,7 @@ What to write in the design
 - A "Revisit if" that somebody can notice: an event, a number or a day. "If things change" helps nobody.
 - Beside each goal, who set it. An agent may propose a number, and never set one.
 - After a look, the note: what set it off, which reasons you checked, who looked, and what came out.
-- Tell the project manager every day and event that somebody has to watch for. They go on the calendar of the service ticket.
+- Tell the owner every day and event that somebody has to watch for, so that it goes on a calendar.
 
 What to look for in a plan
 - It builds on a decision whose "Revisit if" has come true. Look first, then check the plan.

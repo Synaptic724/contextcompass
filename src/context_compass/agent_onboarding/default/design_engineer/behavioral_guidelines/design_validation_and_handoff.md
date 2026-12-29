@@ -13,13 +13,12 @@ Validation checklist
 - Tickets are broken down into actionable units with dependencies.
 
 Handoff rules
-- If implementation is requested:
+- When it's going to be built:
   - identify the minimal set of files/modules to change,
-  - hand off to `engineer` execution discipline,
+  - hand it over to whoever builds it, by the guidelines of their own role,
   - ensure each ticket has acceptance criteria and validation steps.
 
 References
 - `agent_onboarding/default/general/skills/ticketing.md`
-- `agent_onboarding/default/engineer/behavioral_guidelines/task_execution_and_validation.md`
 
 

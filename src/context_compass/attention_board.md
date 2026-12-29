@@ -90,7 +90,7 @@ Active detail entry format (add actual entries only inside the USER-DEFINED regi
 
 Message alert rules
 - Apply only when `agent_communication.backend` resolves to `mailbox`. In
-  `codex_mcp` or `claude_internal_communication` mode do not read, create,
+  `custom` mode do not read, create,
   consume or clear mailbox message alerts; preserve historical alert entries and
   use the selected transport's skill.
 - Non-mailbox blockers and cross-agent flags in `alerts` remain active in every

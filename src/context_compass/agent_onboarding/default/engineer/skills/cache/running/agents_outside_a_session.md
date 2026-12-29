@@ -11,7 +11,7 @@ Use it when
 
 ## Don't use it when
 - A script can do it. It's faster, and gives the same answer every time. An agent is for what has to be read and put into words.
-- It should repair the live system. A person gets that alarm first (`team/incident_loop.md`).
+- It should repair the live system. A person gets that alarm first (`subjects/when_it_breaks.md`).
 
 ## What it looks like
 The clock starts your own script, and not the agent. The script looks whether one is running already, and tells a watcher "started". It starts the agent with few rights and a limit, judges what came back, stores the report, and tells the watcher "done". In the maker's cloud, no script of yours starts the agent. There, a hook in the repository says "done", or the agent's own last step does, and the watcher's address has to be allowed.

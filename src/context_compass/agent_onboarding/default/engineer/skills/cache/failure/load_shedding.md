@@ -96,7 +96,7 @@ Hand over
 8. Tell the design engineer the order of importance, the values, and what callers get in each case.
 
 ## On the evening itself
-It's slow right now, and somebody asks for a bigger server. When people can't do what they were promised, open `team/incident_loop.md` first. Then find out whether it's a shortage or a jam. Count how many come in a minute and how many get finished, and look at how old the oldest waiting one is.
+It's slow right now, and somebody asks for a bigger server. When people can't do what they were promised, open `subjects/when_it_breaks.md` first. Then find out whether it's a shortage or a jam. Count how many come in a minute and how many get finished, and look at how old the oldest waiting one is.
 
 | What you see | What it is | What helps |
 | --- | --- | --- |

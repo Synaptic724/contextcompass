@@ -11,7 +11,7 @@ Use it when
 - The alarms are due for their look, once a quarter
 
 ## Don't use it when
-- It's broken right now, and people are hit. Open `team/incident_loop.md`.
+- It's broken right now, and people are hit. Open `subjects/when_it_breaks.md`.
 - You need to know where one message is, in work that crosses several channels. Open `cache/failure/watching_and_changing.md`.
 - Nobody depends on it yet, and it can't reach real people or real money.
 
@@ -210,7 +210,7 @@ Then send one test alarm the real way, to the real phone, at a time that this pe
 - No name and no contact detail stands in an alarm or on a dashboard.
 
 ## Then open
-- `team/incident_loop.md`: when an alarm turns out to be real.
+- `subjects/when_it_breaks.md`: when an alarm turns out to be real.
 - `subjects/goals_that_can_be_checked.md`: for the number behind an alarm.
 - `cache/running/sre.md`: when the ticket names SRE, an SLO or an error budget.
 - `cache/failure/watching_and_changing.md`: for work that crosses several channels.

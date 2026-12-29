@@ -16,7 +16,7 @@ Steps
 4. Follow one normal path through the parts, and one that goes wrong.
 5. Write the first page last. It's the owner's: what they sign off, in their words, on one page.
 6. Read it as the owner. Explain any word they haven't used, or drop it.
-7. Check that there are no private details (see `agent_onboarding/default/general/skills/team/documents.md`) in it.
+7. Check that there are no private details (see `agent_onboarding/default/architect/skills/subjects/documents.md`) in it.
 8. Try it out on paper (`subjects/test_a_design.md`). Then it's step 8 of the conversation.
 
 When a part gets an SDD

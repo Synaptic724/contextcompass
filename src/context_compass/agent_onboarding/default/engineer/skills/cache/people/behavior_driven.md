@@ -311,7 +311,7 @@ Don't push back with a changed case. Even a better result is the owner's to deci
 
 - `cache/construction/test_driven.md`: for the decision behind the entrance
 - `cache/people/use_case_driven.md`: when the ticket names a case with moves, contests or lost replies
-- `subjects/testing.md`: to decide what gets tested where
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: to decide what gets tested where
 - `subjects/rules_that_must_never_break.md`: when another writer can change a deciding fact before the save
 - `cache/failure/idempotency_keys.md`: for repeated messages
 - `cache/failure/transactional_outbox.md`: when an effect is sent on after the save

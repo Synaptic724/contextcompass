@@ -25,7 +25,7 @@ How to use it
 
 What goes on top of any set
 - Somebody relies on a part and can't change on the same day, such as another team or a plug-in from outside: `contracts/contract_first`.
-- Much runs side by side in one process: `concurrency/structured_concurrency`, and for the developer `concurrency/task_scopes`.
+- Much runs side by side in one process: `concurrency/structured_concurrency`, and for whoever builds it `concurrency/task_scopes`.
 - Something outside the team's control comes close to money or private data: `risk/threat_modelling`.
 - Stored data will change its shape while people use it: `data/schema_evolution`.
 
@@ -44,5 +44,5 @@ Done when
 - Each name has a reason in this system, and something that would change it.
 
 Then open
-- The whole page of each name that was picked, and "What they take from each other" in `agent_onboarding/default/general/skills/team/several_methods.md`.
+- The whole page of each name that was picked, and "What they take from each other" in `agent_onboarding/default/architect/skills/subjects/several_methods.md`.
 - `working/find_the_path.md`, step 6, to write it down.

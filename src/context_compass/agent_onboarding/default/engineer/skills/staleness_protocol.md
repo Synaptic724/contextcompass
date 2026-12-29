@@ -1,49 +1,30 @@
-
-
 # staleness_protocol
 
 Purpose
-- Define required actions for stale documentation or ticket context.
+- Say what to do when an architecture, component, test or graph document is wrong, old or missing.
+- You read these documents. The `design_engineer` role keeps them.
 
-Required flow
-- Resolve stale or missing documentation/tickets before feature work.
+Use it when
+- A document and the code disagree, or a part has no entry.
+- Your change makes a line in one of them untrue.
 
-States and required actions
-- missing: create the missing doc or ticket immediately.
-- stale: refresh the doc to match current code or intent.
-- needs_review: confirm architecture and update notes if needed.
-- fresh: no action.
-- blocked: record a blocker in the relevant ticket.
+What to do
+1. Go by the code. It's what runs.
+2. Don't edit the document, its index or a patch, and don't write a new one.
+3. Write one line on the ticket for each place, under `Docs to update`:
+   `<document>, <section>: says <what it says>. The code does <what it does>, in <path:Symbol>, since <commit>`
+   For your own change, go through the sections about the parts that you touched, and list every line that isn't true any more.
+4. Tell whoever keeps the documents. When a design engineer is there, hand over the ticket. When nobody has that role, tell the
+   user which documents are out of date, and what that means for the next change.
+5. Go on with your work. A wrong document doesn't hold you up, because the code answers.
 
-Noise control
-- Update docs only when state or semantic content changes.
-- Avoid churn or rewording without new information.
+Before a change that needs a patch
+- `patch_framework_gating.md` says when. When the patch is missing and there is no design engineer, ask the user once: get one
+  first, or go on without a patch? Write the answer on the ticket.
 
-Enforcement rule
-- Do not handwave around stale docs. When boundaries, invariants, or documented
-  source wiring change, bring the canonical `system_docs/` files current.
-- **AUTHORED documents you edit directly:** `src_architecture.md`,
-  `src_components.md`, `tests_architecture.md`, `tests_components.md`. Regenerate
-  each one's `*_index.md` in the same pass.
-- **GENERATED documents you must NOT edit:** `src_graph.md` and
-  `src_graph_index.md`. Edit the per-file descriptors and reassemble; a hand-edit
-  is overwritten by the next run and, in the meantime, breaks the index hash so
-  every slice is refused. See
-  `agent_onboarding/default/engineer/skills/src_graph_generation.md`.
-- The distinction is not cosmetic. "Update `src_graph.md`" is an instruction that
-  cannot be carried out correctly, and an agent that follows it literally
-  corrupts the staleness proof the whole slicing protocol depends on.
-
-Example transitions
-- missing -> fresh after doc creation.
-- stale -> fresh after refresh.
-- fresh -> needs_review after a significant refactor.
+Docstrings and comments are different
+- They're part of the code, and they're yours. When one is wrong in code that you touch, correct it.
 
 References
-- `system_docs/src_architecture.md`
-- `system_docs/src_components.md`
-- `system_docs/src_graph.md`
-- `system_docs/tests_architecture.md`
-- `system_docs/tests_components.md`
-
-
+- `agent_onboarding/default/general/skills/unknowns_gate_reference.md`
+- `agent_onboarding/default/engineer/skills/context_protocol.md`

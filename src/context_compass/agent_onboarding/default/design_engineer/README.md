@@ -1,62 +1,27 @@
+# Design Engineer
 
-# Design Engineer Career
+This role keeps the documents about a repository true. It reads the code, and writes down what is there: the architecture, the
+components, the tests, their indexes and the source graph. Before a change, it writes the patch that says what will be different.
 
-Purpose
-- Design-engineer-specific onboarding deltas on top of the shared `general` baseline and the `engineer` implementation baseline.
-- Optimized for software/system design, architecture planning, and high-quality handoff to implementation.
+Take it when:
+- a repository has no documents yet, or nobody believes the ones that it has
+- agents or people keep looking for the right place in the code
+- a change is about to touch several parts, and somebody has to say what that means for the documents
+- you want to know whether the code still follows its design
 
-Scope rule
-- Keep only design-engineer-specific policy/behavior here.
-- Shared rules remain in:
-  - `agent_onboarding/default/general/` (process, ticketing, gates, certification)
-  - `agent_onboarding/default/engineer/` (implementation and engineering quality discipline)
-- Design Engineer extends `engineer` and must remain a delta layer:
-  no path overlap with `agent_onboarding/default/engineer/SKILLS.MD`.
+It doesn't write the product's code: that's `engineer`. And it doesn't design new things: that's `architect`. It works alone with
+you, or in a team.
 
-Design Engineer inventory
-- `agent_onboarding/default/design_engineer/SKILLS.MD`: design-engineer-specific read sequence.
-- `skills/architecture_contexts.md`: architecture/components source-of-truth policy.
-- `skills/src_architecture_instructions.md`: creation/maintenance mechanics for
-  `system_docs/src_architecture.md`.
-- `skills/src_components_instructions.md`: creation/maintenance mechanics for
-  `system_docs/src_components.md`.
-- `agent_onboarding/default/engineer/skills/src_graph_usage.md`: how to read
-  `system_docs/src_graph_index.md` and slice `system_docs/src_graph.md`.
-  Inherited from `engineer`; it does not live in this folder.
-- `agent_onboarding/default/engineer/skills/src_graph_generation.md`: how those
-  two files are produced by `tools/system_documents/python/`.
-- `agent_onboarding/default/engineer/skills/system_document_build.md`: authoring
-  format and index mechanics for the authored system documents. Inherited from
-  `engineer`; it does not live in this folder.
-- `skills/tests_architecture_instructions.md`: creation/maintenance mechanics
-  for `system_docs/tests_architecture.md`.
-- `skills/tests_components_instructions.md`: creation/maintenance mechanics for
-  `system_docs/tests_components.md`.
-- `skills/design_engineer_execution.md`: design execution discipline and artifact expectations.
-- `skills/requirements_to_architecture.md`: convert goals to requirements, constraints, and acceptance criteria.
-- `skills/system_design_method.md`: system design structure (components, data flows, failure modes).
-- `skills/decomposition_and_boundaries.md`: decomposition, boundaries, and coupling control.
-- `skills/api_and_interface_design.md`: interface/API design discipline (contracts, versioning, errors).
-- `skills/data_modeling.md`: schema and data modeling discipline.
-- `skills/architecture_tradeoffs.md`: tradeoff analysis and option evaluation.
-- `skills/adr_and_decision_hygiene.md`: ADR format, decision recording, and decision hygiene.
-- `skills/nonfunctional_requirements.md`: NFR design (performance, reliability, security, operability).
-- `skills/design_review_protocol.md`: review/checkpoint protocol and handoff to tickets.
-- `policies/design_quality_policy.md`: design artifact quality bar.
-- `policies/decision_record_policy.md`: ADR and decision-record gating.
-- `policies/design_review_policy.md`: review gate rules before implementation.
-- `behavioral_guidelines/design_engineer_workflow.md`: design task execution flow.
-- `behavioral_guidelines/design_validation_and_handoff.md`: validation and implementation handoff flow.
-- `examples/design_task_flow.md`: example design task flow.
-- `examples/adr_example.md`: ADR example template.
+What's in this folder
+- `AGENTS.MD`: what the role is for, and how it works
+- `WORKFLOWS.MD`: what it does in each situation, and which page it has to read for that
+- `SKILLS.MD`: what it reads at the start, and what opens later
+- `skills/`: the guides for each document, for docs patches, and for the source graph
+- `skills/working/`: one page for each job, such as "write the first docs" or "check the docs"
+- `skills/subjects/`: how to describe a structure, a part, or the tests, and how to compare code with a design
+- `skills/cache/`: a library with a short page for each method. It says what to write down when the code or the design uses it
+- `policies/`: how good a document has to be, and when a decision gets recorded
+- `behavioral_guidelines/` and `examples/`: for the times when the owner asks what a change to something that exists would mean
 
-Overlap rules
-- If a skill is already defined in `engineer` or `general`, reference it instead of duplicating.
-- Implementation tasks still follow engineer execution discipline:
-  - `agent_onboarding/default/engineer/skills/engineer_execution.md`
-  - `agent_onboarding/default/engineer/behavioral_guidelines/task_execution_and_validation.md`
-
-Unknowns Gate
-- Apply the canonical policy in
-  `agent_onboarding/default/general/skills/unknowns_gate_reference.md`.
-
+Some pages about system documents are also in `engineer`. They're copies on purpose: both roles need them, and each one can change
+without the other.

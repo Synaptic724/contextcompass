@@ -11,11 +11,11 @@ Use it when
 
 Don't use it when
 - One decides, and others have wishes. That's `subjects/choose_among_wishes.md`.
-- Two agents disagree. That's `team/pushback_loop.md`.
+- Two agents disagree. Try it out, and when that doesn't settle it, the owner hears both sides and decides.
 - Several teams work on one product. That's `cache/teams/cross_team_coordination.md`.
 
 Ask first
-Look at the top of the HLD. When the architect has asked already, the list stands there. Otherwise ask both of them, best while there is nothing to argue about:
+Look whether there is a list already, on the plan ticket or at the top of the design. Otherwise ask both of them, best while there is nothing to argue about:
 - "Who else has a say, and in what?" Somebody who turns up later and says that they decide too gets heard. Their word counts once an owner you know has said so.
 - "Which of these does one of you decide alone, and which do you decide together?"
 - "Who decides when you can't agree?" It's a third person whom you both name, or nobody. With nobody, it stays as it was.
@@ -29,7 +29,7 @@ The answers become a list. Here it is for two people who run a music school:
 | What it may cost | Lou up to $300 a month. Above that, both |
 | What comes first, and how it looks | Kim |
 | What goes live, and when | Lou, and `special_instructions/live_system.md` says the same |
-| How the parts keep a promise | The architect |
+| How it gets done | Whoever does it |
 
 The rules that make it what it is
 1. **Each kind of decision belongs to one person, by name.** The other one is heard before, and told afterward. Where no name stands, ask both whose it is.
@@ -40,18 +40,19 @@ The rules that make it what it is
 6. **No compromise on something that has to be protected:** a rule that must never break, somebody's safety or private data, a promise that people rely on. Only the one who answers for it changes it, openly and with the reason. A check that has failed stays failed, also when both want to go on. About time, order or taste, meeting in the middle is fine.
 7. **What is disputed stays out, and the rest goes on,** as long as it can stand alone. Nobody builds what rests on the answer. A try-out that gets thrown away may go ahead, because it changes nothing that was agreed.
 8. **Both positions stand in one place, with their reasons,** in words that each of them accepts, and without guesses about motives. A second summary soon says something else.
-9. **Stopping harm doesn't wait until they agree.** `team/incident_loop.md` and the project's `special_instructions/live_system.md` say what the team may do.
+9. **Stopping harm doesn't wait until they agree.** The project's `special_instructions/live_system.md` says what may be done without them.
 
-How to run it with this team
-- **Plan.** The list is the first decision that you put to both of them. The architect writes it at the top of the HLD. The order of the work gets one name, also when the money takes both. When two people set it, each undoes the other's plan.
+How to run it
+- **Plan.** The list is the first decision that you put to both of them. Write it at the top of the plan ticket. The order of the work gets one name, also when the money takes both. When two people set it, each undoes the other's plan.
 - **Get ready.** A ticket that changes what people see, pay or were promised says whose yes it rests on, with the day. Otherwise it isn't ready. One page can hold two decisions: a new price is a promise and takes both, and a new photo beside it is Kim's. Building a repair that only keeps an agreed promise needs no new yes.
 - **Look.** When somebody asks an agent for something that the other one decides, it goes on a ticket for that one, with what is behind the wish. Whoever asked hears that it's there, and when they get an answer.
-- **Replan.** Ask the architect what rests on the disputed part, and whether the rest can stand alone. If it can, take out what rests on the dispute, and go on. If it can't, all of it waits.
+- **Replan.** Find out what rests on the disputed part, and whether the rest can stand alone. If it can, take out what rests on the dispute, and go on. If it can't, all of it waits.
 - **Close.** The decision stands in one place, with the name, the day, the reason and the objection. Tell both in the same words, and say where it stands.
+- The yes for the live system goes straight to whoever does it, from the one whom `live_system.md` names.
 
 When they disagree
 Use `working/put_a_decision_to_the_owner.md`. With two people, four things are different:
-- When it's about the design, the architect first hears each one alone, and tries the same cases on each solution.
+- When it's about what it should be, whoever works that out first hears each one alone, and tries the same cases on each solution.
 - The ticket says whose decision it is, and what each of the two needs and would lose.
 - Both get the same text. Ask how you reach the one who isn't in your chat.
 - It says what holds until then, which work waits, and from which day on waiting costs something.
@@ -64,10 +65,6 @@ When it's done already, such as the price page
 2. It was that person's decision: it stands, and the other one hears it today.
 3. It was the other one's, or takes both: ask the other one whether it stays. Don't take it back by yourself. On the live system that's a change too, and takes its own yes.
 4. No name stands there: that's a new line for the list, and both agree on it.
-
-What changes for the other roles
-- **Architect:** hears both, and writes the list and the decisions in the HLD.
-- **Developer and design engineer:** send you whatever is new, whoever asks for it. The yes for the live system goes straight to the developer, from the one whom `live_system.md` names.
 
 Watch for
 - A piece that moves up one week and down the next. Two people set the order.

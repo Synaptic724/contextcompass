@@ -68,7 +68,7 @@ For a message that can come late, compare versions in the same write: `UPDATE pa
 
 Rules
 
-The architect has these in the same words:
+When there's an architect, that role has these in the same words:
 - **Every remote call has a time limit, inside one budget for the whole operation.** Background jobs too. Without a limit, waiting calls end up holding every worker.
 - **A lost reply means unknown, not failed.** The other side may have done the work, or may still do it. Only a request that provably never left counts as not sent.
 - **One place retries an operation, up to a limit.** Layers multiply: three layers that each try twice make eight attempts.

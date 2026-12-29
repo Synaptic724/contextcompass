@@ -2,7 +2,7 @@
 """Concatenate the whole package into one file, with a line-range index.
 
 `llm_full.md` is every shipped file end to end, each bracketed by markers naming
-its path. One kind is left out: the big skills in a `skills/cache/` folder. An agent
+its path. One kind is left out: the big skills in a `cache/` folder of a team. An agent
 opens one of those at a time through the `INDEX.md` beside it, and together they are
 several times the size of everything else. Their indexes are in.
 
@@ -61,7 +61,7 @@ HEADER = _MARKER.replace("{kind}", "START")
 FOOTER = _MARKER.replace("{kind}", "END")
 
 BINARY_NOTE = "[binary file, {size} bytes - contents omitted]"
-CACHE = "/skills/cache/"
+CACHE = "/cache/"
 
 
 def in_cache(rel: str) -> bool:
@@ -89,7 +89,7 @@ def build(root: pathlib.Path, label: str) -> tuple[str, list[dict]]:
     lines: list[str] = [
         f"# {label} - full package",
         "",
-        "Every shipped file, concatenated, except the skills in the `skills/cache/`",
+        "Every shipped file, concatenated, except the skills in the `cache/`",
         "folders: their `INDEX.md` files are here. Each file opens with an HTML-style",
         "comment reading START OF FILE followed by its path, and closes with the",
         "matching END OF FILE comment.",

@@ -15,11 +15,11 @@ Story steps
    - Request approval when required.
 5) Produce handoff artifacts.
    - Ticketize the work and define validation/rollout.
-6) Transition to implementation (if requested).
-   - Follow `engineer` execution discipline.
+6) Hand it over to whoever builds it.
+   - This role doesn't build it. When the owner asks for that, name the `engineer` role.
 
 References
 - `agent_onboarding/default/design_engineer/behavioral_guidelines/design_validation_and_handoff.md`
-- `agent_onboarding/default/engineer/skills/engineer_execution.md`
+- `agent_onboarding/default/design_engineer/skills/patch_framework_design.md`
 
 

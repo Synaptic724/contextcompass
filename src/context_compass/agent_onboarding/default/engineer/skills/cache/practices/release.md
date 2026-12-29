@@ -11,7 +11,7 @@ Use it when
 
 ## Don't use it when
 
-- **Something live does harm right now.** `team/incident_loop.md` and `subjects/when_it_breaks.md` come first. "When it fails live" adds only what is special about a release.
+- **Something live does harm right now.** `subjects/when_it_breaks.md` come first. "When it fails live" adds only what is special about a release.
 - **Nobody depends on it yet.** Install it, and look. But a test place that can write to real people, or move real money, counts as live.
 - **The change hasn't landed, or its package isn't checked.** That is `cache/practices/ci_cd.md`.
 - **Only for rule 4: the old copy stops before the new one starts.** Then nothing runs twice.
@@ -79,7 +79,6 @@ Ask this for each field that the new version writes, and for the waiting jobs to
 - Why: each of them can be true without the next one.
 - Do: list the versions and settings that are really running, in the workers and scheduled jobs too. Then follow a real request to its end: the process that did the last step, and what the recipient got.
 - A settings change can start code that was installed weeks ago. Roll it out and watch it as you would a package.
-- The release loop says installed, open and proven. Open is switched on. Proven is used and working.
 - What breaks: the installer reports success, and an old worker goes on sending the wrong messages.
 
 | Fact | What shows it | What doesn't |
@@ -136,7 +135,7 @@ Ask this for each field that the new version writes, and for the waiting jobs to
 
 ## Steps
 
-`team/release_loop.md` says whose turn it is. This is how to do yours well.
+In a team, the release ticket says whose turn it is. This is how to do yours well.
 
 **Get ready**
 1. Write the entry above. List everything that is in the package, also what nobody has mentioned.

@@ -86,7 +86,7 @@ The architect works by rules 1 to 3 in the same words.
 
 ## How to run it: they fail tonight
 
-`team/incident_loop.md` says whose turn it is. This is what's different when the fault is theirs.
+`subjects/when_it_breaks.md` says whose turn it is. This is what's different when the fault is theirs.
 
 1. **Test it yourself.** Send one case of your own through, to your own phone or account. Where that would move real money, use their test mode, or stop at the last safe step. A green page there doesn't mean that the fault is here.
 2. **Open a case with them.** Say since when, how many, and one example with the number that *they* know it by. With only our number, they can turn it away.
@@ -109,7 +109,7 @@ The plan is on the record since the day on which the owner signed. If it's missi
 1. **Try the new one with the hard cases:** one that it refuses, the same one twice, a late answer to an old case, and a call for help while their usual contact is away. A quiet demonstration with fresh cases shows none of that.
 2. **Draw a line in time.** A case belongs to the company that accepted it first, with all its repeats and late answers, even when they come after the line.
 3. **Only one company may act on a case.** To compare the two, let the second one only read. Two real senders reach the customer twice, or charge them twice.
-4. **Move a small share first,** compare what arrived, and then move the rest. It's a release, with the owner's yes (`team/release_loop.md`).
+4. **Move a small share first,** compare what arrived, and then move the rest. It's a release, with the owner's yes (`cache/practices/release.md`).
 5. **Going back moves only new cases.** What went out stays out, and somebody still has to account for it. It also needs a contract that still runs.
 6. **A case that fits neither side waits.** Nobody repeats it until you know what became of it.
 7. **Before the old access ends,** list what is still open there: refunds, disputes, late answers, claims. Compare the totals with theirs. Each open case needs somebody who can still see its records, and who has said yes to it.

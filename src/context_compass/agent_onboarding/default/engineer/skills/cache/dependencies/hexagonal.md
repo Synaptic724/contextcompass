@@ -322,6 +322,6 @@ They hold for each part that the design calls hexagonal. The design version has 
 - `cache/storage/unit_of_work.md` and `cache/storage/repository.md` for the storage ports, and `cache/storage/data_mapper.md` for the mapping.
 - `cache/failure/transactional_outbox.md` when an effect can wait, and `cache/failure/idempotency_keys.md` when a repeat does harm.
 - `cache/storage/functional_core.md` when the inside is mostly calculation.
-- `subjects/testing.md` for the test plan, and `subjects/rules_that_must_never_break.md` for the race.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` for the test plan, and `subjects/rules_that_must_never_break.md` for the race.
 - `subjects/changing_what_exists.md` when you pull ports out of running code.
 - `cache/judging/conformance.md` to set up the import check on old code.

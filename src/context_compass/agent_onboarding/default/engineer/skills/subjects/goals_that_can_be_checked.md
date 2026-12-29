@@ -57,7 +57,7 @@ def percentile_verdict(seconds: list[float], unfinished: int, percent: int, limi
 - Where nothing happens, as on a screen with today's prices, count good minutes out of all minutes in the agreed hours, and say what makes one bad. Where there are real cases, count those. A quiet minute weighs as much as a busy one.
 
 Rules
-The architect works by the same rules in the same words.
+When there's an architect, that role works by the same rules in the same words.
 
 | Rule | Reason | What breaks without it |
 | --- | --- | --- |
@@ -128,7 +128,7 @@ Done when
 
 Then open
 - `subjects/rules_that_must_never_break.md` for a "never" goal.
-- `subjects/testing.md` for the tests themselves.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` for the tests themselves.
 - `subjects/what_happens_when_it_fails.md` for a goal about an outage.
 - `cache/failure/watching_and_changing.md` to watch the live system.
 - `cache/judging/evolutionary_architecture.md` when such checks should guard the design in every build.

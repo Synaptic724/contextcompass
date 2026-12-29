@@ -56,7 +56,7 @@ tests_components, Payments: adds the test that a callback leaves a receipt and a
 Checks: the search for writers of orders now expects only Orders.
 ```
 
-**For every real disagreement that the design entry doesn't name yet, a finding on a ticket.** When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback.
+**For every real disagreement that the design entry doesn't name yet, a finding on a ticket.** When the design is right and the code breaks it, it's a defect: open a ticket. When the design doesn't fit, or nobody can say which side is right, ask whoever decides the design, and quote both sides.
 
 ```text
 Difference 12: Payments writes the orders table itself

@@ -77,7 +77,7 @@ def compare(old: list[Order], moved: list[Order]) -> dict[str, str]:
 | What has happened | Going back to the old one |
 | --- | --- |
 | The new one is closed, or it is open and has saved nothing of its own | Open the old one again. Nothing is lost |
-| It has saved something: an order, a new address, a refusal | Not any more. Pause what does harm, keep what is new, and repair forward (`team/incident_loop.md`). Or carry the new records back first, if you have rehearsed that |
+| It has saved something: an order, a new address, a refusal | Not any more. Pause what does harm, keep what is new, and repair forward (`subjects/when_it_breaks.md`). Or carry the new records back first, if you have rehearsed that |
 | A mail or a payment has gone out | Nothing calls it back |
 
 - Let a query answer it: is there an order without an old number, or a moved one that the new system has changed? Ask every table that moves, and leave the test order out.

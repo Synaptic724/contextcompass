@@ -88,7 +88,7 @@ Where things live:
 
 ### Plan
 
-**1. Write the gate plan.** Agree on it with the owner before the conversation about the design goes into detail. How the gates fit into the design loop is in `agent_onboarding/default/general/skills/team/design_loop.md`, under "When the cycle has gates".
+**1. Write the gate plan.** Agree on it with the owner before the conversation about the design goes into detail. How the gates fit into the design loop is in `team_onboarding/default/software_development/playbooks/adding_a_feature.md`, under "When the cycle has gates".
 
 | Gate | It passes when | Evidence | Who decides |
 | --- | --- | --- | --- |

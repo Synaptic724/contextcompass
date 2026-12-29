@@ -13,10 +13,10 @@ Steps
 1. **Look at what is there.** In a new project, that's what the owner has said. When there is code, read the entries of the design docs, above all "Made with", and look at how the code is really built (`cache/describing/which_one_fits_an_unknown_structure.md`). Name it: "This is one program, with modules that call each other directly."
 2. **Interview the owner,** one question at a time, with the five below. Skip what you know already. Tell them that "I don't know" is a good answer, because then you find it out together.
 3. **Take the two sets that come closest** (`subjects/ready_sets.md`), and hold them against what you heard, and against `design` in the config. What is `locked` there is settled, and goes on the list. What it doesn't allow stays out. Take out what settles nothing here.
-4. **Probe before you settle.** Walk two real cases through each set: the last ordinary one, and the last one that went wrong. When a doubt could turn the choice around, ask the project manager for a try-out.
+4. **Probe before you settle.** Walk two real cases through each set: the last ordinary one, and the last one that went wrong. When a doubt could turn the choice around, ask the owner for a try-out.
 5. **Show one sheet:** what they have today, the set that you'd take, one other, and the plain one. For each: what it gives here, what it costs, what it rules out, and which names go well together. Then your recommendation, and what would change it. The owner can pick several names, and leave some out.
 6. **Write it down with their yes.** Each name with its reason and with what would change it goes into the HLD, section 4, "Architecture and methods". With no HLD, they go in the entry. The names go into `config/roles/architect.yaml`: `design` for the shape of the whole, `methodologies` for the way there, the most important ones first. "Everything the plain way" is `[plain]`.
-7. **Read what was chosen,** the whole page of each name. Then tell the other roles, because the design that they follow has a direction now.
+7. **Read what was chosen,** the whole page of each name. Tell everybody who works on the system: from now on, `config/roles/architect.yaml` is on their list, too, and they support it. The engineer builds by it, the design engineer looks for drift from it, and whoever plans makes room for it.
 
 The five questions
 
@@ -33,7 +33,8 @@ The other questions, such as storage, contracts and plug-ins, come up with the p
 **When the owner says "I don't know":** never leave it at that, and never decide it silently. Ask for a case from their own days, show what happens to it in two ways, and say which one you'd take. When it's still open after that, write down what holds until then, and the sign that would settle it.
 
 After it's settled
-- **You still lead.** For each new part, say in a sentence why the usual choice fits, or what fits better. The map (`agent_onboarding/default/general/skills/team/map_of_methods.md`) stays on your list for that.
+- **When somebody raises drift,** you help to sort it. The code has found a better way: take it to the owner, and into the config. Or it's a slip: then it gets repaired. Never leave it open, because the next one copies it.
+- **You still lead.** For each new part, say in a sentence why the usual choice fits, or what fits better. The map (`agent_onboarding/default/architect/skills/subjects/map_of_methods.md`) stays on your list for that.
 - **An exception for one part** stands at that part, with its reason, and not on the list.
 - **When most of the five questions are open again,** empty the two lists with the owner's yes. Then you read broadly again.
 - **Your own list, `reads`,** holds what you want at every start, such as an SDD that you keep coming back to. You fill it yourself, up to about 60,000 characters together. Take out what you haven't used.

@@ -15,7 +15,7 @@ Use it when
 - There is no target, or nobody would hold a release because of it. Then the count decides nothing. The check from outside and the alarms are enough (`cache/running/monitoring.md`).
 - There are only a few cases a week. Then one failure uses up everything. Look at each case.
 - It must never happen, such as charging twice. That has no budget, and each case is an incident (`subjects/rules_that_must_never_break.md`).
-- It's broken right now. `team/incident_loop.md` comes first.
+- It's broken right now. `subjects/when_it_breaks.md` comes first.
 
 `cache/running/monitoring.md` has the alarms, and `subjects/goals_that_can_be_checked.md` has the count itself. This page has what SRE puts on top of them.
 

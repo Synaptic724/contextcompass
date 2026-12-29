@@ -79,7 +79,7 @@ context_compass/
   agent_onboarding/
     default/                    ships with the package, replaced on upgrade
       new/  general/  engineer/  design_engineer/  platform_engineer/
-      architect/  project_manager/        for a team of four roles
+      architect/  project_manager/
       qa_engineer/  security_engineer/  story_designer/  story_novel_artist/
       researcher/  draft_writer/  developmental_editor/  line_copy_editor/
       continuity_fact_checker/  proofreader/
@@ -135,14 +135,13 @@ The two YAML examples, plugin setup, and migration instructions are in
 existing project with local tickets until you have reviewed their full content
 and the exact Issue destination.
 
-## Optional MCP Messaging
+## How agents message each other
 
-`agent_communication.backend` selects `mailbox`, `codex_mcp` or
-`claude_internal_communication` independently of ticket storage. Missing means
-`mailbox`, preserving existing installations. With `codex_mcp`, agents read the
-MCP skill instead of mailbox message features. With
-`claude_internal_communication`, a team made only of Claude agents messages through
-Claude Code's built-in agent messaging instead.
+`agent_communication.backend` selects `mailbox` or `custom` independently of ticket
+storage. Missing means `mailbox`, preserving existing installations. `custom` is a
+communication layer of your own: a message bus such as NATS, the messaging of an app
+for agents, or anything else. It requires a page in `special_instructions/` that says
+how it works; `examples/communication/` has some that are nearly ready.
 Existing registration and setup outcomes stay in the mailbox
 board's state sections; other boards and their ownership rules do not change.
 Stored messages and alerts are left untouched. Available tools and human
@@ -235,8 +234,8 @@ wins.
 - `general`
 - `engineer`
 - `design_engineer`
-- `architect` (only in a team)
-- `project_manager` (only in a team)
+- `architect`
+- `project_manager`
 - `platform_engineer`
 - `qa_engineer`
 - `security_engineer`
@@ -276,8 +275,9 @@ It does not enumerate roles and is never consulted to resolve one.
 - `artifacts` for artifact retention rules,
 - `documentation_format` for line length and evidence formatting,
 - `reading` for read-window and chunking limits,
-- `team`, `design` and `dev_cycle` for a team of four roles, which is off until the
-  owner says yes,
+- `team` for agents that work together, which is off until the owner says yes,
+- `design` and `dev_cycle` for what an architect and a project manager may offer, alone
+  or in a team,
 - `skills` for how much a team's role reads at the start,
 - `owner_sign_off` for a last read of the code by the owner before a ticket closes,
 - `private_details` for the folder outside every repository that holds what a

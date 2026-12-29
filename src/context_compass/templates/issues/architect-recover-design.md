@@ -10,6 +10,7 @@ labels: ["cc-recover-design"]
 **Whose turn:** Architect, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## Part
 
@@ -49,3 +50,11 @@ labels: ["cc-recover-design"]
 - [ ] The entry is worked into the design docs, because its code is there already, and the folder is deleted
 - [ ] The accidents to fix have tickets, and the entry names them
 - [ ] The waiting work can go on
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

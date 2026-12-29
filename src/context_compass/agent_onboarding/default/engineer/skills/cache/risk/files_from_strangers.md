@@ -12,7 +12,7 @@ Use it when
 Don't use it when
 - A partner's program sends it, as agreed. That's `cache/data/files_in_and_out.md`. When anybody can upload a table, you need both: this page for the door, and that one for the rows.
 - The question is what a language model does with the text in it. That's `cache/language_models/text_from_outside.md`.
-- Somebody has already got in this way. `team/incident_loop.md` comes first.
+- Somebody has already got in this way. `subjects/when_it_breaks.md` comes first.
 
 What it looks like in code
 

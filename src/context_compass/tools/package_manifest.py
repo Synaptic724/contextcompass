@@ -117,6 +117,7 @@ CLASS_RULES: tuple[tuple[str, str], ...] = (
     ("context_management/", "RESET"),
     ("special_instructions/", "RESET"),
     ("agent_onboarding/user_defined/", "INSTANCE"),
+    ("team_onboarding/user_defined/", "INSTANCE"),
     ("user_defined/", "INSTANCE"),
     ("config/roles/", "INSTANCE"),        # what each role specializes in, chosen in the project
     ("attention_board.md", "LIVE"),
@@ -148,6 +149,7 @@ PERMISSIVE_LANES: tuple[str, ...] = (
     "special_instructions/",
     "user_defined/",
     "agent_onboarding/user_defined/",
+    "team_onboarding/user_defined/",
     "config/roles/",
 )
 

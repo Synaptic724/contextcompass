@@ -10,6 +10,7 @@ labels: ["cc-release"]
 **Whose turn:** Project manager, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## 1. What goes out
 
@@ -61,3 +62,11 @@ labels: ["cc-release"]
 - [ ] The design engineer has what changed in running it, or nothing did
 - [ ] Every old version and every switch has a day on which it goes: <where>
 - [ ] No case is unknown, or somebody has it
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

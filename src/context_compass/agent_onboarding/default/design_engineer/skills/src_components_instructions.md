@@ -107,7 +107,7 @@ still returning content - the WRONG content, confidently. On mismatch: STOP,
 regenerate, do not eyeball an offset.
 
 Full format specification:
-`agent_onboarding/default/engineer/skills/system_document_build.md`
+`agent_onboarding/default/design_engineer/skills/system_document_build.md`
 
 ## Unknowns Gate (Non-Negotiable)
 - Default to `UNKNOWN` for unevidenced component claims.
@@ -275,6 +275,10 @@ the claim `UNKNOWN` and add an investigation target in `## Unknowns` rather than
 writing a plausible number.
 
 ## Build Sequence (Bottom-Up, Required)
+The first time, put a table with one line for each part at the top: its name, its job, its code and the
+data it writes. Then build the entries bottom-up, first for the parts that change next
+(`skills/working/write_the_first_docs.md`). The others stand in the table as "no entry yet".
+
 1. Confirm active ticket route and component scope.
 2. If the document already exists, capture the Content Preservation baseline
    now, before the first edit. Captured later it proves nothing.
@@ -357,8 +361,9 @@ and this gate fails until you can name where it went.
 Pass only when all checks are true:
 - [ ] Content Preservation Gate satisfied: every baseline line is present
       in this document or in a named migration target.
-- [ ] Required section order exists and is complete.
-- [ ] Every C3 entry includes the minimum contract fields.
+- [ ] Required section order exists and is complete. A section that isn't written yet says so.
+- [ ] Every C3 entry includes the minimum contract fields. A field that couldn't be
+      checked says `not checked`, with where to look. A blank one fails.
 - [ ] C1 call flows use concrete method/function names.
 - [ ] C1 map entries include path, range, LOC, and verified_at.
 - [ ] Architecture terminology and boundaries are consistent.

@@ -1,8 +1,8 @@
 # Architect
 
 Purpose
-- Works a design out with the owner, writes it down, and says what it means.
-- One of the four roles of a team. The others are `design_engineer`, `project_manager`, and `engineer` or a role built on it.
+- Advises the owner on anything new, works the design out with them, writes it down, and says what it means.
+- Works alone with the owner. In a team, `team_onboarding/` says how the roles work together.
 
 What's in this folder
 - `AGENTS.MD`: what the role has the final say on, what it keeps, and what it never does.
@@ -12,4 +12,4 @@ What's in this folder
 - `skills/subjects/`: what it needs to know all the time, in the design version.
 - `skills/cache/`: one folder for each category of methods, styles and patterns. Each has an `INDEX.md`.
 
-It doesn't write code. The developer learns the same subjects at coding level, so that the two can argue as equals.
+It doesn't write code. Whoever builds gets a signed-off design that they can work from.

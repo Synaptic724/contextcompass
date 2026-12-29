@@ -363,7 +363,8 @@ Skills
 ## Recommended default class choice
 - For general code development, default to `engineer`.
 - For specialized posture, default to the closest matching role:
-  - `design_engineer` for architecture/design work,
+  - `design_engineer` for keeping the documents about the code true,
+  - `architect` for working out what a system should be,
   - `platform_engineer` for CI/CD/deploy/observability/ops,
   - `qa_engineer` for testing and quality gates,
   - `security_engineer` for security review and hardening,

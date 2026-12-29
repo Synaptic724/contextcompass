@@ -10,8 +10,8 @@ Use it when
 
 Don't use it when
 - There is only a goal and a list of tools, or the goals say "reliable" and "fast", and nobody can say what would prove that wrong. There's nothing to trace yet. First write each goal as a scenario: what happens, under which conditions, and a response that somebody can observe. Then make the design concrete.
-- The doubt is about one provider, data set or environment that nobody has tried. Have a developer try it out. Another discussion can't show what the real thing does.
-- The choice stays inside one part and is cheap to undo. One short trace with a developer is enough.
+- The doubt is about one provider, data set or environment that nobody has tried. Have whoever builds it try it out. Another discussion can't show what the real thing does.
+- The choice stays inside one part and is cheap to undo. One short trace with whoever builds it is enough.
 
 Ask first
 - What does this agreement commit us to, and can it be undone? That sets how much testing it deserves.
@@ -26,14 +26,14 @@ Choose the smallest test that answers the next decision.
 
 | The situation | Enough | What it leaves out |
 | --- | --- | --- |
-| One known risk, one person who decides, easy to undo | Trace that one failure with a developer and the owner | Paths that nobody brought up, and anything that has to be measured |
+| One known risk, one person who decides, easy to undo | Trace that one failure with whoever builds it and the owner | Paths that nobody brought up, and anything that has to be measured |
 | A promise that every release could break again | A scenario with a check that runs again. Show that the check fails on a result that you know is wrong | Every case outside its inputs |
 | One choice that's hard to undo, and goals that everybody agrees on | The steps below, for the goals that this choice can break | Needs of people that you didn't ask |
 | Disputed goals, or several expensive choices that each touch several goals | All the steps below, with scenarios from the people who will use it and run it. An ATAM, if the choice is also hard to undo | What really happens in use |
 
 Rules
 - **Trace a failure through the design. Don't proofread it.** Reading shows what's there. Most risks are decisions that aren't there.
-- **Somebody who didn't design it asks the questions.** The useful question is the one that the designer never asked. Best of all, take a developer who has to use the design. If nobody else looked, say so next to the result, so that the owner knows what the agreement rests on.
+- **Somebody who didn't design it asks the questions.** The useful question is the one that the designer never asked. Best of all, take somebody who has to build from it. If nobody else looked, say so next to the result, so that the owner knows what the agreement rests on.
 - **Behavior that nobody chose is an open decision.** When you know what happens, ask: "Did somebody choose that, or does it just follow from how it's built?"
 - **To find a tradeoff, take one property and name every goal that hangs on it.** If they pull in different directions, write down which way each one goes, and let the owner choose. Look at how much gets logged, at one database for everything, and at a local copy that may accept work.
 - **Judge against ranked goals only.** Until they're ranked, write down what the design does, without a verdict.
@@ -55,7 +55,7 @@ Steps
 | Fast | What runs while a person waits? How does that work grow? |
 | Easy to change | For each change in step 1: what has to change, and in how many places? |
 
-5. When a contract is concrete enough to use, ask a developer to write the calls for the top scenarios. Don't help. Every place where they get stuck is a gap in the design.
+5. When a contract is concrete enough to use, ask whoever builds it to write the calls for the top scenarios. Don't help. Every place where they get stuck is a gap in the design.
 6. When other people's needs could change the design, ask those who will use it and run it for their own scenarios. If one ranks high and isn't on your list, trace it too.
 7. Group the risks that share a cause. Say which goal each group threatens, in the owner's words. Take the open decisions to the owner.
 

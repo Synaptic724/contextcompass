@@ -54,7 +54,7 @@ def changed(old: Callable[[str], object], new: Callable[[str], object], cases: l
 - A lock there lasts until its transaction ends. So add a constraint as `NOT VALID`, and `VALIDATE` it in a transaction of its own. Build an index `CONCURRENTLY`, outside a transaction, because a plain one stops all writes while it's built.
 
 Rules
-The architect works by rules 1 to 6 in the same words.
+When there's an architect, that role works by rules 1 to 6 in the same words.
 
 | Rule | Reason | What breaks without it |
 | --- | --- | --- |
@@ -120,5 +120,5 @@ Done when
 Then open
 - `cache/principles/refactoring.md` for the refactorings, and when to stop.
 - `cache/data/schema_evolution.md` for migrations in depth.
-- `subjects/testing.md` for the tests around old code.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` for the tests around old code.
 - `subjects/contracts_between_parts.md` when callers outside the code base rely on it.

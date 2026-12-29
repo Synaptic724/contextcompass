@@ -354,7 +354,7 @@ When the code has only drifted from an agreed rule, fix the code. When the rule 
 - `cache/risk/threat_modelling.md` - when the design entry names it, to see which threat each check answers
 - `cache/contracts/which_one_fits_cross_cutting_concerns.md` - when many parts need the same access check or log entry, and it isn't clear where it belongs
 - `subjects/what_happens_when_it_fails.md` - when the outside service can be slow or down
-- `subjects/testing.md` - to build the cases above into the tests
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` - to build the cases above into the tests
 - `cache/practices/ci_cd.md` - to run the checks on each build and move the same build forward
 - `cache/risk/licenses_of_free_code.md` - when the question about a component is its license
 - `cache/practices/which_one_fits_secure_development_effort.md` - when the amount of process doesn't fit the risk

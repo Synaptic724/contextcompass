@@ -43,6 +43,7 @@ Shared baseline skills
 - `agent_onboarding/default/general/skills/career_selection.md`
 - `agent_onboarding/default/general/skills/mrp_policy.md`
 - `agent_onboarding/default/general/skills/configuration_standards.md`
+- `agent_onboarding/default/general/skills/settle_it_in_the_config.md`
 - `agent_onboarding/default/general/skills/context_gold.md`
 - `agent_onboarding/default/general/skills/security_and_secrets.md`
 - `agent_onboarding/default/general/skills/repo_topology.md`
@@ -95,15 +96,11 @@ mode, mailbox messages are events on agent issues, described in
 `github/issues_backend.md`.
 - `agent_onboarding/default/general/skills/mailbox_protocol.md`
 
-Codex MCP communication baseline
-Read this path only when `agent_communication.backend` resolves to
-`codex_mcp`.
-- `agent_onboarding/default/general/skills/codex_mcp.md`
-
-Claude internal communication baseline
-Read this path only when `agent_communication.backend` resolves to
-`claude_internal_communication`: teams of Claude agents only.
-- `agent_onboarding/default/general/skills/claude_internal_communication.md`
+Custom communication baseline
+Read this path only when `agent_communication.backend` resolves to `custom`: a
+communication layer of the project's own. It requires a page in
+`special_instructions/` that describes it.
+- `agent_onboarding/default/general/skills/custom_communication.md`
 
 Every shared-state instruction stays baseline in every transport.
 
@@ -145,6 +142,10 @@ system documents, which has no trigger; the states are defined in
   - Covers: the registry of artifacts linked to tickets and their dispositions.
   - Trigger: with local boards, the active ticket lists artifacts, or you create,
     link, retain or clean up an artifact.
+- `agent_onboarding/default/general/skills/stop_or_take_it_back.md`
+  - Covers: stopping safely, and undoing only what the user means.
+  - Trigger: the user says "stop", "wait", "undo that", "revert it" or "put it back
+    how it was". Read it before you do anything else.
 - `agent_onboarding/default/general/skills/context_management.md`
   - Covers: reusable context packs and how tickets reference them.
   - Trigger: a ticket sets `CONTEXT_MANAGEMENT_REQUIRED: true`, or the user asks

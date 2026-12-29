@@ -125,7 +125,7 @@ Done when
 Then open
 - `subjects/contracts_between_parts.md`, when you change what a part offers.
 - `subjects/rules_that_must_never_break.md`, when two requests can collide.
-- `subjects/testing.md`, to pick the right kind of test.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`, to pick the right kind of test.
 - `cache/dependencies/hexagonal.md`, when outside services or several ways in make the rules hard to test.
 - `cache/code/vertical_slices.md` or `cache/code/layered.md`, for the inside of a part, as the design orders it.
 - `cache/judging/conformance.md`, to add import checks to code that already breaks them.

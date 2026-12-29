@@ -12,7 +12,7 @@ Use it when
 
 Don't use it when
 - Your code sits between parts that already check and answer. Let the error pass. The same check in every part makes code brittle, and soon the checks differ.
-- It does harm right now. Stop that first (`team/incident_loop.md`).
+- It does harm right now. Stop that first (`subjects/when_it_breaks.md`).
 - You want to know why something broke. Open `subjects/find_the_cause.md`.
 - You decide which alarm calls somebody. Open `cache/running/monitoring.md`.
 

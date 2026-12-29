@@ -1,7 +1,7 @@
 # Tell people: planning version
 
 Purpose
-- Tell the people who use the software what they can do now, early enough to help them, and nothing that isn't true.
+- Tell the people who use it what they can do now, early enough to help them, and nothing that isn't true.
 
 Use it when
 - Somebody asks what to tell the customers, because something that they were promised doesn't work.
@@ -30,11 +30,11 @@ The rules that make it what it is
 - **"It works again" and "we're still going through the earlier ones" stand in one message.** Don't say that it works before somebody has tried it for each group that was hit.
 - **Use the same words everywhere:** on the page where people look (a status page), on the phone and at the desk. Whoever answers there gets them before the callers do. Have a second place that doesn't go down with the first, and let people know about it beforehand.
 - **Correct a mistake where it stood,** for the same readers, and say what changes for them. The old message stays visible.
-- **What went to certain people is corrected with each of them.** Stop the sending first. List who got it, by order and not as a number. Tell each one what was wrong, what is right, and what to do now. When that's a mail to many at once, ask the developer first. A sudden thousand can land in the spam folder.
+- **What went to certain people is corrected with each of them.** Stop the sending first. List who got it, by order and not as a number. Tell each one what was wrong, what is right, and what to do now. When that's a mail to many at once, ask whoever sends it first. A sudden thousand can land in the spam folder.
 - **Leave out names and order numbers, because anybody can read it.** Leave out blame for a supplier, and a cause that isn't known. People need to know what to do, and not whose fault it is.
 
-How to run it with this team
-1. Ask the developer what was seen, and for which group. Strike every sentence that nobody has checked.
+How to run it
+1. Ask whoever looked what was seen, and for which group. Strike every sentence that nobody has checked.
 2. Give the owner the finished text, the place, and the time by which it has to be out. The owner agrees, and sends it. A text that waits for the yes is still due. When a first message should go out without them, that takes a line in `special_instructions/live_system.md`, with the words.
 3. Hand over "nothing new yet" together with it. Then the owner can keep the promised time when no agent is running.
 4. Let somebody open the page from outside, as a customer. "Published" says where it stands, and not that anybody has read it.

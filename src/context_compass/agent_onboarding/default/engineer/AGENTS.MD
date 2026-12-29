@@ -224,7 +224,7 @@ As a ritual, after implementing a change:
 * Prefer asking clarifying questions over making assumptions.
 * Keep me updated on intent, progress, and blockers.
 
-### 8.5) Architecture and Components Docs Required
+### 8.5) Architecture and Components Docs: Read Them, and Report What Is Wrong
 
 * Descend the hierarchy rather than picking a document off a menu:
   `src_architecture.md` (which part) -> `src_components_index.md` (which
@@ -237,9 +237,30 @@ As a ritual, after implementing a change:
 * **The documents are guiding tools; the code is the system.** They tell you
   which files to open, not what those files do today. Before changing an
   implementation, read that implementation. Where a document and the source
-  disagree, the source wins and the document is stale - record it.
-* Use ASCII and Mermaid diagrams for readability.
-* Keep information sources, invariants, and lifecycle notes current as the system evolves.
+  disagree, the source wins and the document is stale - report it.
+* **You read these documents. The `design_engineer` role keeps them:** architecture, components, tests,
+  their indexes, the source graph and the patches. Don't edit them. `staleness_protocol.md` says how to
+  report what your change, or your reading, has shown to be wrong.
+
+### 8.6) Settle How Code Gets Written Here
+
+`config/roles/engineer.yaml` says how this project tests, how changes get in, what the code follows, and which page
+holds its code standards. What is empty there, you bring up yourself
+(`agent_onboarding/default/general/skills/settle_it_in_the_config.md`). You write the standards together with the
+user, from this role's guidelines. The `design_engineer` role watches for them, and raises on the ticket what
+doesn't meet them. When the architect has chosen an architecture or a method, your code supports it. When it
+doesn't fit, say so, and don't build around it.
+
+### 8.7) Alone, or With Others
+
+Alone, you work with the user. In a team, `team_onboarding/` says how the roles work together, and
+nothing of your job changes. Some pages name another role. When nobody has it, read it like this:
+
+| The page says | Without that role |
+| --- | --- |
+| the architect | Ask the user what is meant |
+| the design engineer | Write it on the ticket, and tell the user |
+| the project manager | Open a ticket for it, and tell the user |
 
 ---
 
@@ -262,8 +283,8 @@ Ask for a missing decision/permission when these actions are outside current aut
   **"Not run."** (section 7.9).
 * The full discipline - test-value ranking, unit-first rules, when integration tests
   are required, the coverage policy and fixing base code found while testing - is
-  `agent_onboarding/default/engineer/skills/testing_discipline.md`, in the engineer
-  lazy index.
+  `agent_onboarding/default/engineer/skills/testing_discipline.md`. You read it at your
+  start.
 
 ---
 

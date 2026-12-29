@@ -11,8 +11,8 @@ Use it when
 - A ticket asks why something happened
 
 Don't use it when
-- It's doing harm right now. Stop the harm first (`team/incident_loop.md`), and save what that step would wipe out.
-- The cause is shown, and only the repair is missing. Open `subjects/testing.md`, and start with a test that fails.
+- It's doing harm right now. Stop the harm first (`subjects/when_it_breaks.md`), and save what that step would wipe out.
+- The cause is shown, and only the repair is missing. Open `agent_onboarding/default/engineer/skills/testing_discipline.md`, and start with a test that fails.
 - It happened once, it's understood, and nothing would change. Write down which part failed.
 
 What it looks like in code
@@ -80,7 +80,7 @@ Steps
 3. Count the cases, and compare the bad ones with the good ones.
 4. Put the rivals on the ticket, with what speaks for and against each. Test where they differ.
 5. Write a test that fails the way the real case did, with the same message or the same wrong result. When you can't read the code, as with a bought product, check its settings or its behavior against the condition that failed, and ask the supplier to repeat it. When it won't happen for you, write down what would settle it.
-6. Look for the same weakness in other places. Tell the project manager about each one, even if nothing has failed there yet.
+6. Look for the same weakness in other places. Open a ticket for each one, even if nothing has failed there yet.
 7. Hand over the cause with its proof, and not a repair. After an incident, the architect says what it becomes. For a bug in your own piece, one line for each step is enough. Then repair it.
 8. When the repair has to wait, write a way around that somebody else can use: when it applies, who may do it, the steps, how to see that it worked, when to stop, what it costs, and who looks again on which day.
 
@@ -115,7 +115,7 @@ When to push back
 Watch for
 - A log can leave cases out. Not in the log doesn't mean that it didn't happen.
 - Your test shows that it can happen this way. It doesn't show that every old case did.
-- Names and other private details stay off the ticket. In a public repository, so does a fault that somebody could use. Tell only the owner and the project manager.
+- Names and other private details stay off the ticket. In a public repository, so does a fault that somebody could use. Tell only the owner.
 
 Done when
 - You can make it fail and make it stop. Or the ticket says what is open, and what would settle it.
@@ -124,7 +124,7 @@ Done when
 
 Then open
 - `cache/incidents/which_one_fits_how_far_a_change_should_reach.md` when you plan the repair
-- `working/push_back_on_a_design.md` when the design can't keep its own promise
+- Ask whoever decides the design when the design can't keep its own promise
 - `subjects/errors_and_logs.md` when the code hid the failure
 - `subjects/make_it_faster.md` when it works, and is too slow
 - `cache/running/what_runs_out.md` when it stopped from one minute to the next

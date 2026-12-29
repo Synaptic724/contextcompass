@@ -92,7 +92,7 @@ def stands_like_this(root: Path, name: str) -> bool:
 - A volume that has something in it hides what a newer image brings in that folder.
 - By default, Docker keeps everything that a program prints, without a limit. Set one, or the disk fills up.
 
-**When it's gone already,** and it was people's work, it's an incident (`team/incident_loop.md`). Nobody cleans up: no `prune`, no `docker compose down`, and no `up`. Even without `--volumes`, `down` deletes the containers and what was written in them, and `up` replaces them when something has changed. `docker ps -a` shows whether the old container is still there, and `docker cp` takes files out of it, even when it's stopped. `docker volume ls` shows the volumes without a name too, under a long random one. After that, it's the backup.
+**When it's gone already,** and it was people's work, it's an incident (`subjects/when_it_breaks.md`). Nobody cleans up: no `prune`, no `docker compose down`, and no `up`. Even without `--volumes`, `down` deletes the containers and what was written in them, and `up` replaces them when something has changed. `docker ps -a` shows whether the old container is still there, and `docker cp` takes files out of it, even when it's stopped. `docker volume ls` shows the volumes without a name too, under a long random one. After that, it's the backup.
 
 ## Tests that prove it
 - A fresh clone, in a container with the server's image: installation and tests pass, and there's no compiler in it.

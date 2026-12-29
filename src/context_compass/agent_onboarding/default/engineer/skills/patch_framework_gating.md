@@ -20,8 +20,9 @@ When this gate applies
 Non-negotiable entry gate
 - Do not implement system-impacting code changes until all required artifacts
   exist for the active patch id and are linked from the active ticket.
-- If artifacts are missing, mark `BLOCKED` and create/update patch artifacts
-  first.
+- If artifacts are missing, don't write them yourself: the `design_engineer` role does. Ask for them. When
+  nobody has that role, ask the user once whether to get one first or to go on without a patch, and write the
+  answer on the ticket.
 - Do not implement until the required artifact read order is completed and
   consumption mapping is documented in ticket notes.
 
@@ -49,9 +50,9 @@ Engineer execution gate checklist
 
 Engineer closure gate checklist
 - [ ] Implementation evidence captured in ticket notes.
-- [ ] Durable deltas merged into canonical docs.
-- [ ] Temporary patch docs removed from `system_docs/patches/active/<patch_id>/`
-      unless an explicit retention exception is approved.
+- [ ] What came out differently from the patch is on the ticket.
+- [ ] The design engineer has the ticket, to merge the patch into the canonical docs and to remove it. Without
+      one, the user knows that the patch still waits.
 - [ ] Attention board and artifact board synchronized.
 
 Manual validation expectation

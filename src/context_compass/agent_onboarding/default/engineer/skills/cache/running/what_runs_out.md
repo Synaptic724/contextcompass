@@ -16,7 +16,7 @@ Don't use it when
 - Nobody depends on it yet. Then the last day on the ticket is enough.
 
 When it has run out already
-1. It's an incident (`team/incident_loop.md`). Renewing and loading change the live system, so they take the owner's yes, or a line in `live_system.md`.
+1. It's an incident (`subjects/when_it_breaks.md`). Renewing and loading change the live system, so they take the owner's yes, or a line in `live_system.md`.
 2. Look from outside at what the server sends. If the file on the disk is newer, the renewal worked, and the program only has to load it.
 3. If the file is old too, find out why the renewal fails before you try again. Let's Encrypt, for example, allows five failed proofs for a name in an hour, and nobody there lifts that limit. Try in its staging environment.
 4. Then look at every other address and program that uses the same certificate.

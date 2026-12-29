@@ -13,7 +13,7 @@ Use it when
 ## Don't use it when
 
 - A rule or a small program could give the answer. Then there's nothing to estimate. Open `cache/language_models/which_one_fits_call_workflow_or_agent.md`.
-- You test the code around the call: limits, errors, repeats. A stand-in with prepared answers is enough for that (`subjects/testing.md`, `cache/language_models/a_language_model_inside.md`).
+- You test the code around the call: limits, errors, repeats. A stand-in with prepared answers is enough for that (`agent_onboarding/default/engineer/skills/testing_discipline.md`, `cache/language_models/a_language_model_inside.md`).
 - The answer is wrong because the search brought the wrong text. Open `cache/language_models/answers_from_your_own_documents.md`.
 
 ## What it looks like in code

@@ -30,9 +30,15 @@ Rules
   structure truly needs to be enforced across implementations.
 - Do not add `else: TypeName = Any` fallback aliases just to satisfy
   annotation resolution.
-- Because this repo is typed with mypy, widening a truthful concrete
-  collaborator type to `Any` is wrong unless it is genuinely unavoidable and
-  explicitly raised to the user first.
+- Widening a truthful concrete collaborator type to `Any` is wrong unless it
+  is genuinely unavoidable and explicitly raised to the user first.
+- Every parameter and every return carries an annotation, in nested functions
+  too. The only parameter left bare is the one Python passes implicitly: the
+  first parameter of a method (`self`, or `cls` of a classmethod) and `cls` of
+  `__new__`, even when `__new__` is written with `@staticmethod`. A
+  `@staticmethod`'s own parameters all need annotations.
+- An `Optional` annotation does not call for a guard at every use. Where a
+  `None` guard belongs is in `AGENTS.MD`, 5.9.
 
 Good vs bad
 - Good: "def load_config(path: Path) -> Config" with docstring describing Config fields.

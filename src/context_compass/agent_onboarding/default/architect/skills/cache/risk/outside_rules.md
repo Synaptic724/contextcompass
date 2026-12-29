@@ -20,7 +20,7 @@ The **trail** leads from a rule to its proof: rule, part, check, and result with
 - Nobody can name a text, and nobody outside will ask. Private data still needs protection (`subjects/security.md`), but no heavy process.
 - It's one duty that one person can check. The plain way is enough: a line with its source in the design entry, one check, and that person's yes to the tested version.
 - The rule is the owner's own, such as "returns are free for 30 days". That's `subjects/business_rules_and_words.md`.
-- Something has already leaked. That's `team/incident_loop.md`. Ask the owner at once what the law wants, because there can be deadlines.
+- Something has already leaked. That's an incident, and stopping it comes first. Ask the owner at once what the law wants, because there can be deadlines.
 
 ## Ask first
 

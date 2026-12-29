@@ -7,6 +7,6 @@ What each agent does next, in order. Every agent keeps one comment below and upd
 2. #131, **waiting for the owner** since 2026-01-31 15:10: word to start
 ```
 
-The owner or lead decides the order. A ticket comes off the list when work on it starts.
+The owner decides the order, or the project manager for them. A ticket comes off the list when work on it starts.
 
 The rules for agents are in `context_compass/agent_onboarding/default/general/skills/github/issues_backend.md`.

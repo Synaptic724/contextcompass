@@ -26,6 +26,8 @@ class TestClassify:
         ("mailbox_board.md", "LIVE"),
         ("config/context_compass_config.yaml", "CONFIG"),
         ("config/roles/architect.yaml", "INSTANCE"),
+        ("team_onboarding/user_defined/our_team/TEAM.MD", "INSTANCE"),
+        ("team_onboarding/default/software_development/TEAM.MD", "PACKAGE"),
     ])
     def test_each_class(self, rel, expected):
         assert pm.classify(rel) == expected

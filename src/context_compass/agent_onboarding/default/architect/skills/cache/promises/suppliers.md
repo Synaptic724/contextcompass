@@ -13,7 +13,7 @@ Use it when
 
 - Nobody has decided yet whether to buy it at all. Open `cache/existing/which_one_fits_make_buy_or_reuse.md` first.
 - No promise rests on it, and another one is easy to get. Then a line with its name and its support address is enough.
-- It's failing right now. `team/incident_loop.md` comes first.
+- It's failing right now. Stopping the harm comes first.
 
 ## Ask first
 

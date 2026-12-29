@@ -10,7 +10,7 @@ Use it when
 - You replace a provider, or move to a new version of one.
 
 ## Don't use it when
-- Every caller changes in your commit. A clear signature, a short docstring and one test of the real effect are enough.
+- Every caller changes in your commit. A clear signature, a rich docstring and the tests that your role asks for are enough.
 - It is a private helper with one obvious caller.
 - You would only repeat a check that the other side already owns. Every check has one owner. The edge to the outside is different: there, all the checks are yours.
 

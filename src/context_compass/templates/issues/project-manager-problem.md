@@ -10,6 +10,7 @@ labels: ["cc-problem"]
 **Whose turn:** Developer, <agent>
 **Next:** <one action>
 **On hold:** nothing
+**Status:** open
 
 ## What keeps happening
 
@@ -48,3 +49,11 @@ labels: ["cc-problem"]
 - [ ] The cause is shown, or the owner has agreed to live with it
 - [ ] The change is live, the same situation has come up again, and it held: <how often>
 - [ ] What would open this again: <the sign>
+
+## Notes
+
+<What you find while you work, each with its evidence, your name and the day. A comment does it, too>
+
+## Summary
+
+<When it closes: what came of it, on which commit, and what is left over>

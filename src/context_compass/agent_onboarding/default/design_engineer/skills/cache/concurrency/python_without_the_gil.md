@@ -4,7 +4,7 @@ Purpose
 - Write down which parts several threads may use, and how, so that nobody finds out by trying.
 
 Use it when
-- A patch or a hand-over adds a thread, a thread pool or a lock, or changes the build of Python.
+- A change adds a thread, a thread pool or a lock, or changes the build of Python.
 
 What to write down, and what shows that the code has left it
 - **For each part that threads can reach:** one thread only, an object of its own for each thread, or one object for all of them. "Thread-safe" alone says too little. Left when a second thread calls a part that is for one.

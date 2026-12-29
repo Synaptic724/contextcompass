@@ -96,7 +96,7 @@ The developer works by these in the same words.
 - "Only trusted sites." A trusted site can pass a visitor on to any other.
 - A user who brings the text in: "Can you run this for me?" In one exercise, the model carried that out in 24 of 25 runs, and sent out the credentials.
 - A clean log. A theft through an allowed way looks like an ordinary call.
-- A real attack, or the suspicion of one. Open `team/incident_loop.md`. In a public repository, the ticket says nothing about how it works.
+- A real attack, or the suspicion of one. Stop the harm first, and tell the owner. In a public repository, the ticket says nothing about how it works.
 
 ## Example
 

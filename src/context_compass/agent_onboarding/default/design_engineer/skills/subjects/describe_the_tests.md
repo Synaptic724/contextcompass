@@ -10,7 +10,7 @@ Use it when
 - There are hundreds of tests, and nobody can say what they protect.
 
 What to write down
-- **In `tests_architecture`:** how to run them, what has to be running first, what runs on every change, and what runs later. Then each kind of check that the project has, in the words of this table. After a hand-over, only the lines change that aren't true any more. The promises that no test shows stand with their parts in `tests_components`, and a line here points there.
+- **In `tests_architecture`:** how to run them, what has to be running first, what runs on every change, and what runs later. Then each kind of check that the project has, in the words of this table. After a change, only the lines change that aren't true any more. The promises that no test shows stand with their parts in `tests_components`, and a line here points there.
 
 | What runs | What a pass shows | What stays open |
 | --- | --- | --- |
@@ -58,8 +58,8 @@ How to compare it with the code
    - Has each fake passed the same tests as the real one?
 3. Ask which wrong code would still pass. With one customer and an empty shop, nearly any does.
 4. Count conditions, and not tests. A promise with two conditions needs both shown.
-5. When a hand-over touches tests, compare the list that the test runner collects with the document. Listing the tests isn't running them, so you may do that yourself. Nothing else watches these paths, because the graph only knows the source.
-6. When it has to be run to know, a developer runs it.
+5. When a change touches tests, compare the list that the test runner collects with the document. Listing the tests isn't running them, so you may do that yourself. Nothing else watches these paths, because the graph only knows the source.
+6. When it has to be run to be known, run it yourself when that's harmless, and otherwise ask whoever builds. Say which commit it was.
 
 What a break looks like
 - An expected result has changed, and nobody decided it. Only a change in the design changes one.
@@ -67,7 +67,7 @@ What a break looks like
 - A test has been skipped for weeks.
 - A fake was never held against the real one.
 - A promise has a test only where a stand-in keeps it.
-- **What happens next:** mark it on the line of its promise, and tell the project manager, who plans the test. For a result that nobody decided, open the design entry too. When the design is right and the code breaks it, it's a defect for the project manager. When the design doesn't fit, or nobody can say which side is right, it's a pushback.
+- **What happens next:** mark it on the line of its promise, and open a ticket for the missing test. For a result that nobody decided, open the design entry too, when there is one. When the design is right and the code breaks it, it's a defect. When the design doesn't fit, or nobody can say which side is right, ask whoever decides the design.
 - **What may go:** a test of a private choice goes with that choice. A test of a promise stays for as long as the promise does.
 
 Watch for
@@ -77,8 +77,8 @@ Watch for
 Done when
 - Every promise has its line: a test that you've opened, or "no test".
 - Every part has the same name as in `src_components`.
-- The project manager has the list of promises without a test.
-- A developer has confirmed the lines.
+- The owner has the list of promises without a test.
+- Whoever writes the tests has confirmed the lines, or they say that nobody has.
 
 Then open
 - `subjects/compare_code_with_a_design.md` when a test expects what the design forbids.

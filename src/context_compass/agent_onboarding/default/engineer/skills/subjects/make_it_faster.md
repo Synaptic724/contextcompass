@@ -10,7 +10,7 @@ Use it when
 - The design names a target for time, and nobody has measured it
 
 Don't use it when
-- It doesn't answer at all, and people are stuck. Stop the harm first (`team/incident_loop.md`). Before anybody restarts it, save what it's doing (`cache/slow_or_stuck/a_process_that_hangs.md`).
+- It doesn't answer at all, and people are stuck. Stop the harm first (`subjects/when_it_breaks.md`). Before anybody restarts it, save what it's doing (`cache/slow_or_stuck/a_process_that_hangs.md`).
 - The target is met, or nobody waits for it. Nobody would notice the gain, and the code would be harder to read.
 - You have measured already, and the time goes into very many rows. Go on with `cache/data/data_oriented.md`.
 

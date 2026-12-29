@@ -10,7 +10,7 @@ Use it when
 
 Don't use it when
 - Somebody may have got in, or has seen what they shouldn't. `cache/incidents/security_incident.md` goes first then, and nobody cleans up before the traces are saved.
-- Nobody lost what they were promised, and nothing wrong is being written or sent. A defect like that goes through the build loop.
+- Nobody lost what they were promised, and nothing wrong is being written or sent. A defect like that is an ordinary repair.
 
 Do this first
 1. **See it the way a user does.** Go their way to the result, and don't stop at a health page. Write down what fails, for which group, since when, and what still works.
@@ -37,7 +37,7 @@ Before you go back, ask what the old version does with the records that exist no
 
 Rules
 
-The project manager has these in the same words:
+When there's a project manager, that role has these in the same words:
 - **Begin with what people can't do, since when, and which group.** Every part can report "healthy" while they can't. Silence means unknown, not good. It began after the last good result, and not with the first complaint.
 - **Take the smallest step that stops it growing, before anybody knows the cause.** A bigger one also stops the people who are fine.
 - **Being in a hurry makes the step smaller. It doesn't replace the owner's yes, or the line in `live_system.md` that covers it.** A repair that somebody thinks of on the way is a new step, and nobody has tested it.

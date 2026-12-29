@@ -16,7 +16,7 @@ Write down
 - The answer, with the file and the commit you read.
 
 Stop when
-- The claim is about why something is so, which is the architect's. Or when it has to be run to know, which a developer does.
+- The claim is about why something is so. The code can't say that: look at the history, and ask whoever decided it. Or when it has to be run to be known: run a harmless check, ask whoever builds, or write "not checked".
 
 Done when
 - Somebody else could open the same lines and come to the same answer.

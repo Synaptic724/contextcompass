@@ -38,24 +38,20 @@ for _p in (TOOLS, TOOLS / "system_documents", GRAPH_TOOLS):
 
 # What only a team of roles uses. Every install has these files, and without a team nobody is sent to one.
 _ROLES = "agent_onboarding/default/"
-TEAM_PATHS = tuple(_ROLES + name for name in (
-    "architect/", "project_manager/", "general/TEAM_SKILLS.MD", "general/skills/team/", "general/skills/cache/",
-    "engineer/TEAM_SKILLS.MD", "engineer/skills/cache/", "engineer/skills/subjects/", "engineer/skills/working/",
-    "engineer/skills/team_developer.md", "design_engineer/TEAM_SKILLS.MD", "design_engineer/skills/cache/",
-    "design_engineer/skills/subjects/", "design_engineer/skills/working/",
-    "design_engineer/skills/team_design_engineer.md")) + (
-    "templates/boards/", "templates/issues/", "templates/design_docs_template.md", "templates/design_entry_template.md",
+TEAM_HOME = "team_onboarding/default/software_development/"
+TEAM_PATHS = ("team_onboarding/", "templates/boards/", "templates/issues/")
+
+# These two came with the team, and work alone, too. Their pages and forms are theirs, and nobody else is sent there.
+NEW_ROLES = {"architect", "project_manager"}
+NEW_ROLES_PATHS = (_ROLES + "architect/", _ROLES + "project_manager/", _ROLES + "general/skills/cache/",
+    "templates/design_docs_template.md", "templates/design_entry_template.md",
     "templates/architecture_design_patch_template.md", "templates/component_design_patch_template.md",
     "templates/hld_template.md", "templates/live_system_template.md", "templates/sdd_template.md")
 
 
-# Nobody can take one of these two roles without a team, so every read of one is a read with a team.
-TEAM_ONLY_ROLES = {"architect", "project_manager"}
-
-
 def is_a_teams(rel: str) -> bool:
-    """True for a file that only a team uses. `settings.md` explains the switch to everybody else."""
-    return rel.startswith(TEAM_PATHS) and rel != _ROLES + "general/skills/team/settings.md"
+    """True for a file that only a team uses."""
+    return rel.startswith(TEAM_PATHS)
 
 
 def write(path: pathlib.Path, text: str) -> pathlib.Path:

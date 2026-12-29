@@ -1,10 +1,13 @@
-# What the architect of this project specializes in. Only agents with this role read the file, at every start.
-# It's yours: an upgrade never changes it.
+# What the architect of this project specializes in. It reads this at every start, and goes deep on what stands here.
+# As soon as something is chosen, everybody who works on the system reads the file too, and supports it.
+# It's yours: an upgrade never changes it. Every entry gets the reason behind it on the same line.
+# How an entry gets here: agent_onboarding/default/general/skills/settle_it_in_the_config.md
+# Add entries of your own when something is missing, such as `our_word_for_it: ...`
 #
 # While design and methodologies are empty, the architect reads broadly, and helps the owner find what fits.
 # Once they're filled, it keeps a small general part, and goes deep on what stands here.
 # How that goes: agent_onboarding/default/architect/skills/working/find_the_path.md
-# All names: agent_onboarding/default/general/skills/team/map_of_methods.md
+# All names: agent_onboarding/default/architect/skills/subjects/map_of_methods.md
 
 # Write a list on one line, or with one `- name` on each line below its key.
 

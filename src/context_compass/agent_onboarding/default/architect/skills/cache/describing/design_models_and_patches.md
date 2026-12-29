@@ -81,7 +81,7 @@ The project's `required_before_code` says which parts need a design before there
 3. **Never undo code that carries out an approved decision just because the design lags behind.** Take it to whoever approved it. They confirm it or withdraw it.
 4. **Decide a change of intent before the code makes it.** The one exception is an emergency that restores a promise. Then write the decision down afterward, with the time when it was really made.
 5. **A design change that is still open changes nothing.** The current version stays in force, and no code that depends on it gets merged. A throwaway prototype is fine, because it changes no intent.
-6. **The owner decides what is promised. You decide how it is built.** Two agents who agree don't add up to the owner's yes. Finished code isn't a yes either. It only shows what was built.
+6. **The owner decides what is promised. You decide how it is built.** A contract, a boundary or a lifecycle rule that is already in use takes the owner's yes, too. Two agents who agree don't add up to the owner's yes. Finished code isn't a yes either. It only shows what was built.
 7. **Name the evidence before the code is written.** It has to show that the code follows the new design, not only that the code runs.
 8. **Never rewrite an accepted decision.** Write a new one that replaces it, for its whole scope or for a part of it, and keep the old one. The old one still explains why the system behaved as it did.
 9. **Keep what was rejected, with the reason and what would reopen it.** The same idea comes back otherwise. A rejection changes nothing in the design, so it needs no design change.

@@ -11,7 +11,7 @@ Use it when
 - An interface has a description, and nobody knows whether it keeps to it
 
 ## Don't use it when
-- You can't say the rule without writing the calculation a second time. Type in a few results from the design (`subjects/testing.md`).
+- You can't say the rule without writing the calculation a second time. Type in a few results from the design (`agent_onboarding/default/engineer/skills/testing_discipline.md`).
 - Three examples settle it, such as a table of fees.
 - The question is two requests at the same moment (`subjects/rules_that_must_never_break.md`), how a page looks, or speed.
 - A case needs a real supplier, or takes seconds. A hundred of them are too many for every change.
@@ -148,7 +148,7 @@ def test_joining_keeps_every_minute(case: list[tuple[int, int]]) -> None:
 - Every case that was found is in the test, and a run at night looks for more.
 
 ## Then open
-- `subjects/testing.md`: for the examples that stay beside the rule.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: for the examples that stay beside the rule.
 - `cache/risk/formal_specification.md`: when every order of steps has to be searched, and not only some.
 - `cache/concurrency/test_threaded_code.md`: when threads are part of the question.
 - `cache/contracts/api_design.md`: when the description of the interface is wrong.

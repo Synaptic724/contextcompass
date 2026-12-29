@@ -327,4 +327,4 @@ Bring a run, not an opinion. Use the same facts, rights and times for both sides
 - `cache/language_models/tools_for_a_model.md`: a language model acts through a tool.
 - `cache/language_models/what_it_remembers.md`: a language model holds the case, and has to go on after a stop.
 - `cache/domain/which_one_fits_modelling_autonomous_agents.md`: you want to push back on the choice of agents.
-- `subjects/testing.md`: choosing what each test has to show.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: choosing what each test has to show.

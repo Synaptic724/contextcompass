@@ -13,7 +13,7 @@ Use it when
 
 ## Don't use it when
 
-- It's doing harm right now. `team/incident_loop.md` comes first.
+- It's doing harm right now. `subjects/when_it_breaks.md` comes first.
 - It happened once, it's understood, and nothing would change. One line on its ticket is enough.
 - Nobody ever promised it. That's a wish, for the list of the next version.
 - The question is how the team worked on a plan. That's `subjects/learn_from_a_finished_plan.md`. This one is about a fault in software that people use.
@@ -69,7 +69,7 @@ Open one for each cause that you suspect, and not one for each report. The form 
 **Get it ready**
 
 1. Have everything saved today that will soon be gone.
-2. Hand it to one developer, who opens `subjects/find_the_cause.md`. The first result is the cause and what shows it, and not a repair.
+2. Hand it to one developer, who opens `agent_onboarding/default/engineer/skills/subjects/find_the_cause.md`. The first result is the cause and what shows it, and not a repair.
 3. Say which decision waits for the answer. They stop when knowing more wouldn't change it.
 4. Then the architect says whether the code is wrong, the design, or neither.
 

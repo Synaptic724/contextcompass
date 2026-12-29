@@ -278,5 +278,5 @@ Push back when:
 - `cache/failure/timeouts.md`: when a call can end without an answer
 - `cache/storage/transaction_script.md`: when one procedure covers the case
 - `cache/people/behavior_driven.md`: when the ticket brings agreed cases with their results
-- `subjects/testing.md`: to choose the smallest test that would notice the mistake
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: to choose the smallest test that would notice the mistake
 - `subjects/changing_what_exists.md`: when old requests and records don't have the new field

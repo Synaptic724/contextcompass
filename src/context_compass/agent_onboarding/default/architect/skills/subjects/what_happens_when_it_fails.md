@@ -49,7 +49,6 @@ Take the smallest shape that still recovers:
 
 Rules
 
-The developer has these in the same words:
 - **Every remote call has a time limit, inside one budget for the whole operation.** Background jobs too. Without a limit, waiting calls end up holding every worker.
 - **A lost reply means unknown, not failed.** The other side may have done the work, or may still do it. Only a request that provably never left counts as not sent.
 - **One place retries an operation, up to a limit.** Layers multiply: three layers that each try twice make eight attempts.
@@ -60,7 +59,7 @@ The developer has these in the same words:
 - **Promised work stays visible until it is settled.** Work that came too late to be useful is closed with a reason. Under pressure, refuse new work, not promised work.
 - **Undo with a new change, never by putting the old value back.** Others have used or changed it since.
 - **What can't be read goes to its own place, with an alert and someone to look at it.** A request that can be read but is wrong gets a normal refusal instead.
-- **Numbers inside the budget belong to the developer. Promises belong to the design.** Time limits, polling and worker counts can change while every promise holds. What unknown means, which part owns a rule, what people see and whether owed work survives a restart change only with the design.
+- **Numbers inside the budget belong to whoever builds it. Promises belong to the design.** Time limits, polling and worker counts can change while every promise holds. What unknown means, which part owns a rule, what people see and whether owed work survives a restart change only with the design.
 
 For the design:
 - **Every state between belongs to one part, and has words that people see and a way out.** Others see it and act on it while it's open.
@@ -90,11 +89,11 @@ In the HLD or the SDD, one table for each step that can go quiet. This one is fo
 | What goes on, and what waits | Orders and returns go on. Refunds wait |
 | What shows that it's stuck | The age of the oldest open refund |
 
-In the design entry, write only what must stay true: "An order gets at most one refund. A refund that is owed survives a restart. Nobody sees 'refunded' before the provider confirms it." Point to the table there, because the developer builds from it.
+In the design entry, write only what must stay true: "An order gets at most one refund. A refund that is owed survives a restart. Nobody sees 'refunded' before the provider confirms it." Point to the table there, because whoever builds it works from it.
 
 What to look for in a plan
 - One named place that retries. Ask for the retry settings of the client, the proxy and the job runner too.
-- A key that is saved before the first attempt, and the provider's own words that it honors the key. The team's fake proves nothing.
+- A key that is saved before the first attempt, and the provider's own words that it honors the key. A fake of the provider proves nothing.
 - "Unknown" and owed work as saved states, not in memory. Each leads somewhere.
 - A test that loses the request, and one that loses the reply after the work was done.
 - A test that blocks the slow part, and then does what has to go on.

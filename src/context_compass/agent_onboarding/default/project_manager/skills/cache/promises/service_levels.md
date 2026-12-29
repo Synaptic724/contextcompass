@@ -13,7 +13,7 @@ Use it when
 
 - Only the team itself depends on the software.
 - The number isn't settled yet. The architect works it out first, with their own version of this skill.
-- It's broken right now. `team/incident_loop.md` comes first, and the report later.
+- It's broken right now. `subjects/when_it_breaks.md` comes first, and the report later.
 
 ## Ask first
 

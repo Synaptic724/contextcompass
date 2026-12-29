@@ -39,7 +39,7 @@ Steps 1 and 2 keep every promise, so nobody has to decide anything. Step 3 is a 
 | --- | --- | --- | --- |
 | Mysterious Name | The name doesn't say what it does or holds | Change Function Declaration, Rename Variable | If no good name comes to mind, the design may have the problem |
 | Duplicated Code | The same structure in several places | Slide Statements to bring it together, then Extract Function | Does a promise break when the copies drift apart? See the rules |
-| Long Function | Blocks that need a comment to explain them | Extract Function for each block | Some long functions are fine. Is the body far from what the name says? |
+| Long Function | Blocks that need a comment to explain them | Extract Function for each block | Your role's guideline is about 50 to 60 lines of code. Is the body far from what the name says? |
 | Long Parameter List | Many arguments, or a flag that selects behavior | Introduce Parameter Object, Remove Flag Argument | Do all callers live in your code base? Then change them in the same commit |
 | Data Clumps | The same few values travel together | Introduce Parameter Object, Extract Class | Take one away. If the others lose their meaning, they're one object |
 | Primitive Obsession | A string or a number stands for an idea, such as money or a period | Replace Primitive with Object | Leave it when one module uses it and no coming change needs more |
@@ -52,7 +52,7 @@ Steps 1 and 2 keep every promise, so nobody has to decide anything. Step 3 is a 
 | Data Class | Other code works on its fields in detail | Move Function into it | A record that carries the result of one step to the next is fine |
 | Refused Bequest | A subclass doesn't want what it inherits | Replace Subclass with Delegate | Usually too faint to act on. Act when it refuses the parent's interface |
 | Lazy Element, Speculative Generality | Structure that does no work, often built for later | Inline Function, Inline Class, Remove Dead Code | Do only tests use it? Then nothing needs it |
-| Comments | A comment says what a block does | Extract Function, and let the name say it | Keep a comment that says why, or that marks a doubt |
+| Comments | A comment says what a block does | Extract Function when the block is a step of its own. The comment moves along, or into the docstring | Never delete a comment. When it's wrong, correct it |
 
 The table leaves out the smells that need no special check: Large Class, Temporary Field, Insider Trading, Loops, and Alternative Classes with Different Interfaces.
 
@@ -78,7 +78,7 @@ The table leaves out the smells that need no special check: Large Class, Tempora
 
 **What to refactor, and how far**
 
-6. **Find the problem behind the smell before you touch it.** Write down the place, the evidence, the problem that you suspect, the refactorings to try, and a decision with its reason. "Leave it" is a valid decision. No line count decides. Why: a smell is a sign, not a verdict. Without it, code changes because a rule fired, and nobody can say what got better.
+6. **Find the problem behind the smell before you touch it.** Write down the place, the evidence, the problem that you suspect, the refactorings to try, and a decision with its reason. "Leave it" is a valid decision. Your role's guideline on length says when to look, and the meaning says where to cut. Why: a smell is a sign, not a verdict. Without it, code changes because a rule fired, and nobody can say what got better.
 7. **Spend the effort where the changes land.** Before a large cleanup, count: the extra work that the mess adds to one change, times the agreed changes that will meet it. Clean up first when that's more than the cleanup costs. Why: a mess charges its interest only when somebody works in it. Without it, stable modules get polished, and the one that changes every week stays tangled.
 8. **Unify copies that guard one promise at the second copy. Let other copies wait for the third.** Ask: if the copies drift apart, does a promise break? If it does, unify them now. Why: one forgotten edit, and the rule holds on one route only. If nothing breaks, leave two copies alone. Why: two copies show what's the same, and not yet what varies. At the third copy, extract small named pieces that the callers put together. Without the wait, you get one shared function with a flag for each caller.
 9. **Use the lightest structure that removes the smell:**
@@ -273,7 +273,7 @@ Where the design promises a speed, measure it before and after. Elsewhere, don't
 - `cache/principles/grasp.md`: you're looking for the right home for a function
 - `cache/principles/which_one_fits_duplication_and_coupling.md`: you aren't sure whether two copies are the same rule
 - `cache/objects/which_one_fits_when_an_object_pattern_earns_its_place.md`: a condition seems to call for a pattern
-- `subjects/testing.md`: no test reaches the code that you're about to change
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: no test reaches the code that you're about to change
 - `cache/construction/test_driven.md`: the tests come first, and refactoring closes each round
 - `subjects/changing_what_exists.md`: the change is larger than one part, or others depend on it
 - `cache/judging/conformance.md`: the code has left the design in more than one place

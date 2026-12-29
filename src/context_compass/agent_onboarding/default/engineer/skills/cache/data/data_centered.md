@@ -331,7 +331,7 @@ Not a break:
 
 ## Then open
 
-- `subjects/testing.md` to turn the table of tests into a suite.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md` to turn the table of tests into a suite.
 - `cache/construction/test_driven.md` when tests come first. The structures give you the list.
 - `cache/processing/pipes_and_filters.md` when you join several programs by streams.
 - `cache/describing/state_machines.md` when a process has many places to wait.

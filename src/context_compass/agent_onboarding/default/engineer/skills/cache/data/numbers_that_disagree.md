@@ -9,7 +9,7 @@ Use it when
 - You are about to write a query for a number that already stands somewhere else.
 
 Don't use it when
-- Wrong data is being written right now, or people can't do what they were promised. Stop that first, with `team/incident_loop.md`.
+- Wrong data is being written right now, or people can't do what they were promised. Stop that first, with `subjects/when_it_breaks.md`.
 - There is only one number, and it looks wrong. That's `subjects/find_the_cause.md`.
 - Both stand on one screen, and a reload makes them agree. Then one display wasn't drawn again: `subjects/structure_a_screen.md`.
 

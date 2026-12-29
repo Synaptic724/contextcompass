@@ -232,7 +232,7 @@ Bring the proof to the architect, or to the project manager when it is about the
 
 - `cache/practices/release.md`: when it goes to real users, or when that went wrong.
 - `cache/practices/trunk_based.md`: for feature flags, for replacing something in steps, and for urgent fixes to an older version.
-- `subjects/testing.md`: when you decide which tests a piece needs.
+- `agent_onboarding/default/engineer/skills/testing_discipline.md`: when you decide which tests a piece needs.
 - `cache/data/schema_evolution.md`: when stored data changes its form.
 - `cache/failure/idempotency_keys.md`: when a request can arrive twice.
 - `cache/failure/retries.md`: before you repeat a call that failed or timed out.

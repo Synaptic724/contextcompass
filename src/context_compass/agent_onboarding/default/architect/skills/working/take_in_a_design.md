@@ -26,7 +26,7 @@ Steps
 | --- | --- |
 | What people get, rules and cases: a PRD, `spec.md`, `requirements.md` | Sections 1 and 2 of the HLD. Then the promises go into a design patch, and the cases beside its checks |
 | How it's built: `plan.md`, `design.md`, `research.md` | Sections 3 to 6, each choice with its reason. Contracts and tables go into an SDD. Folders and class names stay out |
-| Steps with boxes: `tasks.md` | Nowhere. The project manager cuts the pieces from the entries |
+| Steps with boxes: `tasks.md` | Nowhere. The pieces of work are cut from the entries |
 | Principles: `constitution.md`, steering files | What holds everywhere: `architecture_design_patch.md`. A method is a setting, and only the owner changes it |
 | "Assumptions", `[ASSUMPTION]`, `NEEDS CLARIFICATION` | Your questions. The tool guessed, or left it open |
 
